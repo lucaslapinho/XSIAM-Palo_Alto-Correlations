@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f8b924b6573146c8",
+  "titulo": "Linux Doas Conf File Creation",
+  "origem": {
+    "id": "00eee2a5-fdb0-4746-a21d-e43fbdea5681",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/file_event/file_event_lnx_doas_conf_creation.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Sittikorn S, Teoderick Contreras"
+  },
+  "plataforma": "Linux",
+  "servico": "file_event",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"linux\",\"category\":\"file_event\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1548"
+  ]
+}

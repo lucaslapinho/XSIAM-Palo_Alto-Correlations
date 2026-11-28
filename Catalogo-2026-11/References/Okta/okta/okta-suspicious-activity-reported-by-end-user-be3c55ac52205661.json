@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "be3c55ac52205661",
+  "titulo": "Okta Suspicious Activity Reported by End-user",
+  "origem": {
+    "id": "07e97cc6-aed1-43ae-9081-b3470d2367f1",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/identity/okta/okta_suspicious_activity_enduser_report.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "kelnage"
+  },
+  "plataforma": "Okta",
+  "servico": "okta",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"okta\",\"service\":\"okta\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1586.003"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "A user observed and reported unusual activity in Okta",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-user-observed-and-reported-unusual-activity-in-okta.md",
+    "motivo": "As duas detecções tratam do relato do usuário. O Analytics publica janela de teste de uma hora; a fonte seleciona cada evento individual."
+  }
+}

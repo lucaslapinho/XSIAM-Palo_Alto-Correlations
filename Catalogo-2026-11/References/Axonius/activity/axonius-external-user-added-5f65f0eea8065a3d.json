@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5f65f0eea8065a3d",
+  "titulo": "Axonius External User Added",
+  "origem": {
+    "id": "Axonius.AddExternalUser",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/axonius_rules/axonius_add_external_user.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Axonius",
+  "servico": "Activity",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Axonius.Activity e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

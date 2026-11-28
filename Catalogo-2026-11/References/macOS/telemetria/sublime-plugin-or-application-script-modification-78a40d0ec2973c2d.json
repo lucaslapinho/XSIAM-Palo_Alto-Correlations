@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "78a40d0ec2973c2d",
+  "titulo": "Sublime Plugin or Application Script Modification",
+  "origem": {
+    "id": "88817a33-60d3-411f-ba79-7c905d865b2a",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/persistence_modification_sublime_app_plugin_or_script.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1554"
+  ]
+}

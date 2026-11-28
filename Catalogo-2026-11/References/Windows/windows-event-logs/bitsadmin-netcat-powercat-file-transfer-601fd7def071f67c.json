@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "601fd7def071f67c",
+  "titulo": "BitsAdmin NetCat PowerCat File Transfer",
+  "origem": {
+    "id": "1067.1102",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/endpoint/bitsadmin_netcat_powercat_file_transfer/bitsadmin_netcat_powercat_file_transfer-splunk-winevent.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows event logs",
+  "status": "Avaliar dependências",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem."
+}

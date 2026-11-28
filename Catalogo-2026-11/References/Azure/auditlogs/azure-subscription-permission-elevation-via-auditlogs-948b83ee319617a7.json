@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "948b83ee319617a7",
+  "titulo": "Azure Subscription Permission Elevation Via AuditLogs",
+  "origem": {
+    "id": "ca9bf243-465e-494a-9e54-bf9fc239057d",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/audit_logs/azure_subscription_permissions_elevation_via_auditlogs.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Songer @austinsonger"
+  },
+  "plataforma": "Azure",
+  "servico": "auditlogs",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"auditlogs\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1078"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "48569db7b0eead86",
+  "titulo": "Auth0: Successful Access Token Exchange",
+  "origem": {
+    "id": "43109.83371",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/authentication/auth0_successful_access_token_exchange/auth0_successful_access_token_exchange-splunk-auth0.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem."
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6140b84c00caa9f4",
+  "titulo": "Detect Remote Access Software Usage DNS",
+  "origem": {
+    "id": "a16b797d-e309-41bd-8ba0-5067dae2e4be",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/network/detect_remote_access_software_usage_dns.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Steven Dick, Onur Mustafa Erdogan, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

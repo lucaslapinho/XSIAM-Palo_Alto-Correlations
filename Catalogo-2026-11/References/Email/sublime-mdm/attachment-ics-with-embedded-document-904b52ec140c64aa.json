@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "904b52ec140c64aa",
+  "titulo": "Attachment: ICS with embedded document",
+  "origem": {
+    "id": "8f9957d9-a06a-5c5a-83af-2dc5c25bed86",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_ics_embedded_document.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: file.parse_text, strings.ilike.",
+  "mitre": [
+    "T1566"
+  ]
+}

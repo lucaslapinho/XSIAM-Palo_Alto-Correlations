@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9feace3fe798a0d9",
+  "titulo": "Net.exe Use with URL",
+  "origem": {
+    "id": "21865.38561",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/endpoint/net_use_with_url/net_use_with_url-splunk-winevent.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Avaliar dependências",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem."
+}

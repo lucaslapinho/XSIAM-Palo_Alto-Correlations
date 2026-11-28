@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f42f2db7a0f62d10",
+  "titulo": "Windows Outlook WebView Registry Modification",
+  "origem": {
+    "id": "6e1ad5d4-d9af-496a-96ec-f31c11cd09f2",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_outlook_webview_registry_modification.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

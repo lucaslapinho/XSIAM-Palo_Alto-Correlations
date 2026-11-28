@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "41450e21220d0de6",
+  "titulo": "Spring4Shell Payload URL Request",
+  "origem": {
+    "id": "9d44d649-7d67-4559-95c1-8022ff49420b",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/web/spring4shell_payload_url_request.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Web",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious HTTP request - potential Spring4Shell exploit",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/suspicious-failed-http-request-potential-spring4shell-exploit.md",
+    "motivo": "Termos do título: spring4shell, request. Contexto: exploit, http. Variante de Suspicious failed HTTP request - potential Spring4Shell exploit."
+  }
+}

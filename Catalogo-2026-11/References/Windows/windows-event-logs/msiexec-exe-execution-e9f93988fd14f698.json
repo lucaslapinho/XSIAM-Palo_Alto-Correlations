@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e9f93988fd14f698",
+  "titulo": "MSIExec.exe Execution",
+  "origem": {
+    "id": "24144.44688",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/endpoint/msiexec_execution/msiexec_execution-splunk-winevent.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows event logs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Msiexec execution of an executable from an uncommon remote location",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/msiexec-execution-of-an-executable-from-an-uncommon-remote-location.md",
+    "motivo": "Termos do título: msiexec, execute. Predicado-fonte e ficha nativa contêm msiexec.exe."
+  }
+}

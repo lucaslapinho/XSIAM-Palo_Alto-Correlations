@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0857b617b9811ba5",
+  "titulo": "Malicious SSO DNS Lookup",
+  "origem": {
+    "id": "Standard.MaliciousSSODNSLookup",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/standard_rules/malicious_sso_dns_lookup.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "SaaS",
+  "status": "Avaliar dependências",
+  "motivo": "Requer CiscoUmbrella.DNS, Crowdstrike.DNSRequest, Crowdstrike.FDREvent, Suricata.DNS, Zeek.DNS e tradução de função rule(event), limiar 1000 e dependências utilizadas.",
+  "mitre": [
+    "T1566"
+  ]
+}

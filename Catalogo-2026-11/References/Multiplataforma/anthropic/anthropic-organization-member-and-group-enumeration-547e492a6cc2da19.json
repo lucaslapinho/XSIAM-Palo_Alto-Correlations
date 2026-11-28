@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "547e492a6cc2da19",
+  "titulo": "Anthropic Organization Member and Group Enumeration",
+  "origem": {
+    "id": "3fe56f6b-75c6-4ba1-88ff-e879145e0e1d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/anthropic/discovery_anthropic_organization_member_group_enumeration.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Anthropic",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1069",
+    "T1069.003",
+    "T1087",
+    "T1087.004"
+  ]
+}

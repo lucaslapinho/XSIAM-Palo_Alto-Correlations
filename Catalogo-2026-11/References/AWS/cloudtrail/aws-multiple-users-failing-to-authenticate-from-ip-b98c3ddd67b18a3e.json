@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b98c3ddd67b18a3e",
+  "titulo": "AWS Multiple Users Failing To Authenticate From Ip",
+  "origem": {
+    "id": "71e1fb89-dd5f-4691-8523-575420de4630",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/aws_multiple_users_failing_to_authenticate_from_ip.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Bhavin Patel"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

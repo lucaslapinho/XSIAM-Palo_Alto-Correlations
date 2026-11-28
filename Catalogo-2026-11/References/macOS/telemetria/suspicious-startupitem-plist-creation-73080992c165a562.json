@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "73080992c165a562",
+  "titulo": "Suspicious StartupItem Plist Creation",
+  "origem": {
+    "id": "15606250-449d-46a8-aaff-4043e42aefb9",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/persistence_startup_item_plist_creation.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1037",
+    "T1037.005"
+  ]
+}

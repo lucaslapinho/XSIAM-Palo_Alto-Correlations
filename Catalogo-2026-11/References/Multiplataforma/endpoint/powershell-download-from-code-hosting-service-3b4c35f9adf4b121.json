@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3b4c35f9adf4b121",
+  "titulo": "PowerShell Download from Code Hosting Service",
+  "origem": {
+    "id": "3ffbd4d4-84a7-453e-9e06-8e9cd0350366",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/powershell_download_from_code_hosting_service.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

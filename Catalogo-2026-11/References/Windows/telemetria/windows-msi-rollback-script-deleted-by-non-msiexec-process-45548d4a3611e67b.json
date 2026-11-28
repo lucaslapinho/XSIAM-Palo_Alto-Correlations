@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "45548d4a3611e67b",
+  "titulo": "Windows MSI Rollback Script Deleted By Non-Msiexec Process",
+  "origem": {
+    "id": "6ec7cbda-9547-4f6b-8a00-d1fb4b52c1e9",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_msi_rollback_script_deleted_by_non_msiexec_process.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Raven Tait, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon msiexec execution of an arbitrary file from a remote location",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-msiexec-execution-of-an-arbitrary-file-from-a-remote-location.md",
+    "motivo": "Termos do título: msiexec. Predicado-fonte e ficha nativa contêm msiexec.exe. Contexto: arbitrary."
+  }
+}

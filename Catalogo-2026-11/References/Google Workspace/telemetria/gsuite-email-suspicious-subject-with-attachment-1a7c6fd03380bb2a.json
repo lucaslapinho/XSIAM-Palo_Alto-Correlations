@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1a7c6fd03380bb2a",
+  "titulo": "Gsuite Email Suspicious Subject With Attachment",
+  "origem": {
+    "id": "8ef3971e-00f2-11ec-b54f-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/gsuite_email_suspicious_subject_with_attachment.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Splunk"
+  },
+  "plataforma": "Google Workspace",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 500323,
+    "name": "CAT_WINDOWS_Potential Defense Evasion Via Rename Of Highly Relevant Binaries [22c609f0]",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: Description, Image, OriginalFileName, Product.\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter event_type = ENUM.EVENT_LOG\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 1\n| alter sm_description = json_extract_scalar(action_evtlog_data_fields, \"$.Description\")\n| alter sm_image = json_extract_scalar(action_evtlog_data_fields, \"$.Image\")\n| alter sm_originalfilename = json_extract_scalar(action_evtlog_data_fields, \"$.OriginalFileName\")\n| alter sm_product = json_extract_scalar(action_evtlog_data_fields, \"$.Product\")\n| filter (((sm_description != null and sm_description = \"Execute processes remotely\") or (sm_product != null and sm_product = \"Sysinternals PsExec\") or (sm_description != null and (sm_description ~= \"\"\"(?is)^Windows PowerShell.*$\"\"\" or sm_description ~= \"\"\"(?is)^pwsh.*$\"\"\")) or (sm_originalfilename != null and (sm_originalfilename = \"certutil.exe\" or sm_originalfilename = \"cmstp.exe\" or sm_originalfilename = \"cscript.exe\" or sm_originalfilename = \"IE4UINIT.EXE\" or sm_originalfilename = \"finger.exe\" or sm_originalfilename = \"mshta.exe\" or sm_originalfilename = \"msiexec.exe\" or sm_originalfilename = \"msxsl.exe\" or sm_originalfilename = \"powershell_ise.exe\" or sm_originalfilename = \"powershell.exe\" or sm_originalfilename = \"psexec.c\" or sm_originalfilename = \"psexec.exe\" or sm_originalfilename = \"psexesvc.exe\" or sm_originalfilename = \"pwsh.dll\" or sm_originalfilename = \"reg.exe\" or sm_originalfilename = \"regsvr32.exe\" or sm_originalfilename = \"rundll32.exe\" or sm_originalfilename = \"WerMgr\" or sm_originalfilename = \"wmic.exe\" or sm_originalfilename = \"wscript.exe\"))) and (not ((sm_image != null and (sm_image ~= \"\"\"(?is)^.*\\\\x5ccertutil\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5ccmstp\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5ccscript\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cie4uinit\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cfinger\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cmshta\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cmsiexec\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cmsxsl\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cpowershell_ise\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cpowershell\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cpsexec\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cpsexec64\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cpsexec64a\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cPSEXESVC\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cpwsh\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5creg\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cregsvr32\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5crundll32\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cwermgr\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cwmic\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cwscript\\\\x2eexe$\"\"\")))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_renamed_binary_highly_relevant.yml | Autoria Matthew Green - @mgreen27, Florian Roth (Nextron Systems), frack113",
+    "alert_name": "CAT_WINDOWS_Potential Defense Evasion Via Rename Of Highly Relevant Binaries [22c609f0]",
+    "alert_category": "EVASION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Potential Defense Evasion Via Rename Of Highly Relevant Binaries. Endpoint $agent_hostname . Autoria da regra Sigma Matthew Green - @mgreen27, Florian Roth (Nextron Systems), frack113.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0005 - Stealth": [
+        "T1036.003 - Masquerading: Rename Legitimate Utilities"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

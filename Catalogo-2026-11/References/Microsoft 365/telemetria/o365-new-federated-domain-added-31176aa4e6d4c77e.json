@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "31176aa4e6d4c77e",
+  "titulo": "O365 New Federated Domain Added",
+  "origem": {
+    "id": "e155876a-6048-11eb-ae93-0242ac130002",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/o365_new_federated_domain_added.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Rod Soto, Mauricio Velazco Splunk"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

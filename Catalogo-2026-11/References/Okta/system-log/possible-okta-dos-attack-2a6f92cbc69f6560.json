@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2a6f92cbc69f6560",
+  "titulo": "Possible Okta DoS Attack",
+  "origem": {
+    "id": "e6e3ecff-03dd-48ec-acbd-54a04de10c68",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/okta/impact_possible_okta_dos_attack.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Okta",
+  "servico": "System Log",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Predicados keyword KQL sobre eventos okta. Confirmar dataset, capitalização e tipos de campos do payload original no tenant. Janela configurada no Query Center.",
+  "mitre": [
+    "T1498",
+    "T1499",
+    "T1499.002",
+    "T1499.003"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Potential Okta access limit breach",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/potential-okta-access-limit-breach.md",
+    "motivo": "A regra inclui avisos e violações de rate limit; o Analytics descreve usuário que ultrapassou o limite."
+  }
+}

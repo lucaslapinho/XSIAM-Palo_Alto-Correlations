@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4ab4b90c4bc91d97",
+  "titulo": "User Discovery via Environment Variables - PowerShell",
+  "origem": {
+    "id": "31066.55631",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/endpoint/user_discovery_via_environment_variables-powershell/user_discovery_via_environment_variables-powershell-splunk-powershell.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Avaliar dependências",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem."
+}

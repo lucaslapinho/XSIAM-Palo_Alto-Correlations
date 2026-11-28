@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ce252071b73feb72",
+  "titulo": "Dropbox Many Downloads",
+  "origem": {
+    "id": "Dropbox.BulkDownloads",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/dropbox_rules/dropbox_many_downloads.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Dropbox",
+  "servico": "TeamEvent",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Dropbox.TeamEvent e tradução de função rule(event), limiar 11 e dependências utilizadas.",
+  "mitre": [
+    "T1567"
+  ]
+}

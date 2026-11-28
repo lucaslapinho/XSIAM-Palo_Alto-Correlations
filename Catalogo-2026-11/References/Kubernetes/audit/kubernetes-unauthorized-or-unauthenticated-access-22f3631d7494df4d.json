@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "22f3631d7494df4d",
+  "titulo": "Kubernetes Unauthorized or Unauthenticated Access",
+  "origem": {
+    "id": "0d933542-1f1f-420d-97d4-21b2c3c492d9",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/kubernetes/audit/kubernetes_audit_unauthorized_unauthenticated_actions.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "kelnage"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "audit",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"kubernetes\",\"service\":\"audit\"} e os campos dos seletores no dataset XSIAM correspondente."
+}

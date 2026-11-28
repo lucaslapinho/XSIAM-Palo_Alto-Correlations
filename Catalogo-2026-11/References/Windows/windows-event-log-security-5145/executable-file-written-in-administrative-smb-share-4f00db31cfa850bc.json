@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4f00db31cfa850bc",
+  "titulo": "Executable File Written in Administrative SMB Share",
+  "origem": {
+    "id": "f63c34fe-a435-11eb-935a-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/executable_file_written_in_administrative_smb_share.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Mauricio Velazco, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Log Security 5145",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Estágio SPL adicional afeta a seleção ou a agregação: eval",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "An uncommon executable was remotely written over SMB to an uncommon destination",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-uncommon-executable-was-remotely-written-over-smb-to-an-uncommon-destination.md",
+    "motivo": "Termos do título: written, smb. Contexto: remotely."
+  }
+}

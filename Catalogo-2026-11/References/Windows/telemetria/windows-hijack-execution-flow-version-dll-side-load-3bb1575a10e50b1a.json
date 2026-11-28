@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3bb1575a10e50b1a",
+  "titulo": "Windows Hijack Execution Flow Version Dll Side Load",
+  "origem": {
+    "id": "8351340b-ac0e-41ec-8b07-dd01bf32d6ea",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_hijack_execution_flow_version_dll_side_load.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Unsigned DLL Side-Loading",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/unsigned-dll-side-loading.md",
+    "motivo": "Termos do título: side, load, dll. Contexto: unsigned."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0b65fe34643908b6",
+  "titulo": "Cisco ASA - User Account Lockout Threshold Exceeded",
+  "origem": {
+    "id": "3e8f9c2a-6d4b-4a7e-9c5f-1b8d7e3a9f2c",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/cisco_asa___user_account_lockout_threshold_exceeded.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Nasreddine Bencherchali, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Application",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

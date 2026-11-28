@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "fffe886dc2d4adef",
+  "titulo": "SimpleHelp Remote Access Tool Service Installation",
+  "origem": {
+    "id": "44542.87313",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/endpoint/simplehelp_remote_access_tool_service_installation/simplehelp_remote_access_tool_service_installation-splunk-winevent.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows event logs",
+  "status": "Avaliar dependências",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem."
+}

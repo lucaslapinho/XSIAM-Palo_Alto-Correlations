@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a362e318027b4d33",
+  "titulo": "Azure Storage Account Keys Accessed by Privileged User",
+  "origem": {
+    "id": "8b4d6c3a-2e9f-4b7c-9a5d-6f8e3c1b4d2a",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/credential_access_azure_storage_account_keys_accessed.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1555",
+    "T1555.006",
+    "T1078",
+    "T1078.004"
+  ]
+}

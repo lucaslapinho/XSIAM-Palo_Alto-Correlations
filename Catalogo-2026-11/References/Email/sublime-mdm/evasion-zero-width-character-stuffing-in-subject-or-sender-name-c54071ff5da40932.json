@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c54071ff5da40932",
+  "titulo": "Evasion: Zero-width character stuffing in subject or sender name",
+  "origem": {
+    "id": "9342c8f9-8384-5dfb-945f-4f4438e6f32d",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/evasion_zero_width_char_stuffing.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, headers.auth_summary, regex.icount, sender.display_name, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

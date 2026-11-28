@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4c2722dddea3e29e",
+  "titulo": "DEPRECATED - GitHub Web Hook Modified",
+  "origem": {
+    "id": "GitHub.Repo.HookModified",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/github_rules/github_repo_hook_modified.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "GIT",
+  "servico": "GitHub Audit Log",
+  "status": "Referência • regra descontinuada",
+  "motivo": "A fonte marca esta regra como descontinuada.",
+  "mitre": [
+    "T1020"
+  ]
+}

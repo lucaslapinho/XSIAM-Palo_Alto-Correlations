@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cff288aca90030e8",
+  "titulo": "Open redirect: obunsha.co.jp",
+  "origem": {
+    "id": "e972dacf-0316-57d0-b135-38517042b9e8",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/open_redirect_obunsha.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, headers.auth_summary, regex.icontains, sender.email, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

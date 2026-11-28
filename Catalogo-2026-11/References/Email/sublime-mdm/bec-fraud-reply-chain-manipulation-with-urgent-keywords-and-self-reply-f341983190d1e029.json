@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f341983190d1e029",
+  "titulo": "BEC/Fraud: Reply-chain manipulation with urgent keywords and self-reply",
+  "origem": {
+    "id": "1754260a-3ac4-5825-a04f-93062fe4c885",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/bec_fraud_self_reply_lure.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.previous_threads, regex.icontains, sender.display_name, sender.email, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

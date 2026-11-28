@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6bd9540f7b14281f",
+  "titulo": "Azure AD FullAccessAsApp Permission Assigned",
+  "origem": {
+    "id": "ae286126-f2ad-421c-b240-4ea83bd1c43a",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/azure_ad_fullaccessasapp_permission_assigned.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mauricio Velazco, Splunk"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

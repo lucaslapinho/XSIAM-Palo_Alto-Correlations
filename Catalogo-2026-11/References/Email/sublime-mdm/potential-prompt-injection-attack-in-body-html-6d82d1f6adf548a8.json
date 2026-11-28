@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6d82d1f6adf548a8",
+  "titulo": "Potential prompt injection attack in body HTML",
+  "origem": {
+    "id": "5fb24736-df8a-5a3a-84da-a2d5560d73d1",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/html_prompt_injection.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.html, headers.auth_summary, sender.email, strings.ilike.",
+  "mitre": [
+    "T1566"
+  ]
+}

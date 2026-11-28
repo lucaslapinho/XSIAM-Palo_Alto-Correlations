@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "602d36ae85bd96ff",
+  "titulo": "Suspicious Named Pipe Creation",
+  "origem": {
+    "id": "8167c5ae-3310-439a-8a58-be60f55023d2",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/execution_suspicious_mkfifo_execution.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1059",
+    "T1059.004",
+    "T1071"
+  ]
+}

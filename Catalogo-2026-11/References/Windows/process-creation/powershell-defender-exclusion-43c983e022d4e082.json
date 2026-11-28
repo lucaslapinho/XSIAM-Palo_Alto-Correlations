@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "43c983e022d4e082",
+  "titulo": "Powershell Defender Exclusion",
+  "origem": {
+    "id": "17769c90-230e-488b-a463-e05c08e9d48f",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_powershell_defender_exclusion.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows).",
+  "mitre": [
+    "T1685"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "New addition to Windows Defender exclusion list",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/new-addition-to-windows-defender-exclusion-list.md",
+    "motivo": "A fonte detecta comandos que tentam configurar exclusões. O detector do agente observa adição efetiva na lista do Defender pelo registro. Uma tentativa sem alteração pode satisfazer a origem."
+  }
+}

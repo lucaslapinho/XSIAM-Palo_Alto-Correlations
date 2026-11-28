@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b60a65271302f60d",
+  "titulo": "Kubernetes Pod Creation Using Common Debug or Base Images",
+  "origem": {
+    "id": "93120a05-caf5-47f6-a305-e8abee463fb9",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/kubernetes/execution_common_debug_or_base_image_pod_creation.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1609",
+    "T1610",
+    "T1612"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Kubernetes pod creation from unknown container image registry",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/kubernetes-pod-creation-from-unknown-container-image-registry.md",
+    "motivo": "Termos do título: image, pod, kubernete, create. Contexto: container. ATT&CK coincidente: T1610. Plataforma: k8s."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0da0611c68997123",
+  "titulo": "ProxyLogon MSExchange OabVirtualDirectory",
+  "origem": {
+    "id": "550d3350-bb8a-4ff3-9533-2ba533f4a1c0",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/msexchange/win_exchange_proxylogon_oabvirtualdir.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "msexchange-management",
+  "status": "Avaliar dependências",
+  "motivo": "Busca por palavra sem campo exige o evento original completo.",
+  "mitre": [
+    "T1587.001"
+  ]
+}

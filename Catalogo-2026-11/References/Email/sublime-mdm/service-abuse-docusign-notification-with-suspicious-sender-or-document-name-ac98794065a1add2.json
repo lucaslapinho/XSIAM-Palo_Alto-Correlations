@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ac98794065a1add2",
+  "titulo": "Service abuse: DocuSign notification with suspicious sender or document name",
+  "origem": {
+    "id": "5e4707cd-1953-5fe2-9a62-34e3026f0336",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/abuse_docusign_sus_names.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.profile, headers.auth_summary, headers.reply_to, regex.icontains, sender.display_name, sender.email, strings.icontains, strings.istarts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

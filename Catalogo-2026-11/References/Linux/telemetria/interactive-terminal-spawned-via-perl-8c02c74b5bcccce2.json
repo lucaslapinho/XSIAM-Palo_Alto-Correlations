@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8c02c74b5bcccce2",
+  "titulo": "Interactive Terminal Spawned via Perl",
+  "origem": {
+    "id": "05e5a668-7b51-4a67-93ab-e9af405c9ef3",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/execution_perl_tty_shell.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1059",
+    "T1059.004"
+  ]
+}

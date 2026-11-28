@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "00a6590ba7b296bf",
+  "titulo": "Impossible Travel",
+  "origem": {
+    "id": "b2572bf9-e20a-4594-b528-40bde666525a",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/identity_protection/azure_identity_protection_impossible_travel.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Mark Morowczynski '@markmorow', Gloria Lee, '@gleeiamglo'"
+  },
+  "plataforma": "Azure",
+  "servico": "riskdetection",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"riskdetection\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1078"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Impossible travel by a cloud identity",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/impossible-travel-by-a-cloud-identity.md",
+    "motivo": "Termos do título: travel, impossible. Plataforma: azure."
+  }
+}

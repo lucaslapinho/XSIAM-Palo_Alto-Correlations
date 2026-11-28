@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7d3d16a0e8b1edf6",
+  "titulo": "Web Server Potential Spike in Error Response Codes",
+  "origem": {
+    "id": "6fa3abe3-9cd8-41de-951b-51ed8f710523",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/reconnaissance_web_server_unusual_spike_in_error_response_codes.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Cross-Platform",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1595",
+    "T1595.002",
+    "T1595.003"
+  ]
+}

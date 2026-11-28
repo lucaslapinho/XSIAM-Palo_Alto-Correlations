@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2ebc883d752c356e",
+  "titulo": "Common Ransomware Extensions",
+  "origem": {
+    "id": "a9e5c5db-db11-43ca-86a8-c852d1b2c0ec",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/common_ransomware_extensions.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "David Dorsey, Michael Haag, Nasreddine Bencherchali, Splunk, Steven Dick"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

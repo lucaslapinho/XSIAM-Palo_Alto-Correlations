@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "11d4cbe809a77392",
+  "titulo": "Windows Unusual Count Of Users Remotely Failed To Auth From Host",
+  "origem": {
+    "id": "cf06a0ee-ffa9-4ed3-be77-0670ed9bab52",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_unusual_count_of_users_remotely_failed_to_auth_from_host.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mauricio Velazco, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Estágio SPL adicional afeta a seleção ou a agregação: bucket"
+}

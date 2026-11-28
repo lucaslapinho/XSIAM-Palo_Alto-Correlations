@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0b15cd2b288b16ed",
+  "titulo": "Publicly Accessible RDP Service",
+  "origem": {
+    "id": "1fc0809e-06bf-4de3-ad52-25e5263b7623",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/network/zeek/zeek_rdp_public_listener.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Josh Brower @DefensiveDepth"
+  },
+  "plataforma": "Zeek",
+  "servico": "rdp",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"zeek\",\"service\":\"rdp\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1021.001"
+  ]
+}

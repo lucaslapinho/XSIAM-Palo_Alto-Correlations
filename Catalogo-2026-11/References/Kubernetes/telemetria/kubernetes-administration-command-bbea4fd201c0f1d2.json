@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bbea4fd201c0f1d2",
+  "titulo": "Kubernetes Administration Command",
+  "origem": {
+    "id": "6839.8039",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/endpoint/kubernetes_administration_command/kubernetes_administration_command-splunk-api.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem."
+}

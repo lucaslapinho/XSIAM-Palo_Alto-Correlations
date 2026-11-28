@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4932c2215b6587e5",
+  "titulo": "Kubernetes Process Running From New Path",
+  "origem": {
+    "id": "454076fb-0e9e-4adf-b93a-da132621c5e6",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/kubernetes_process_running_from_new_path.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Matthew Moore, Splunk"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

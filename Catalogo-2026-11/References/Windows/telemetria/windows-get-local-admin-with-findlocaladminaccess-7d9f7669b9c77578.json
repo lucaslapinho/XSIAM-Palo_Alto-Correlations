@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7d9f7669b9c77578",
+  "titulo": "Windows Get Local Admin with FindLocalAdminAccess",
+  "origem": {
+    "id": "d2988160-3ce9-4310-b59d-905334920cdd",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_get_local_admin_with_findlocaladminaccess.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Gowthamaraj Rajendran, Mauricio Velazco, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

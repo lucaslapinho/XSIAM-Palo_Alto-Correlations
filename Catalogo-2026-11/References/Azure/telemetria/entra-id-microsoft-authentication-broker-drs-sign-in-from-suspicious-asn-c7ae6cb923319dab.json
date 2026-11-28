@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c7ae6cb923319dab",
+  "titulo": "Entra ID Microsoft Authentication Broker DRS Sign-In from Suspicious ASN",
+  "origem": {
+    "id": "3d086f43-5382-493d-a018-bce165c88f9f",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/persistence_entra_id_microsoft_auth_broker_drs_signin_from_suspicious_asn.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1098",
+    "T1098.005",
+    "T1566",
+    "T1566.002",
+    "T1550",
+    "T1550.001"
+  ]
+}

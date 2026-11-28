@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8d6011f47c885683",
+  "titulo": "Cisco ASA - Packet Capture Activity",
+  "origem": {
+    "id": "7e9c3f8a-4b2d-4c5e-9a1f-6d8e5b3c2a9f",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/cisco_asa___packet_capture_activity.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Nasreddine Bencherchali, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Application",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

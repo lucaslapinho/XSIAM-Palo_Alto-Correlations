@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "63acd39ab796265a",
+  "titulo": "MacOS Account Created",
+  "origem": {
+    "id": "491004ae-694f-453e-b1e0-fc1e65daeea1",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/macos_account_created.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Raven Tait, Splunk"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

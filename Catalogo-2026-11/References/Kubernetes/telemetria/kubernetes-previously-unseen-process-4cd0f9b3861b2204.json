@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4cd0f9b3861b2204",
+  "titulo": "Kubernetes Previously Unseen Process",
+  "origem": {
+    "id": "c8119b2f-d7f7-40be-940a-1c582870e8e2",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/kubernetes_previously_unseen_process.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Matthew Moore, Splunk"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c0ae5463e7007f48",
+  "titulo": "Auth0: Excessive Login Failures or Signups",
+  "origem": {
+    "id": "42910.83023",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/authentication/auth0_excessive_login_failures_or_signups/auth0_excessive_login_failures_or_signups-splunk-auth0.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Geral",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Excessive user account login failure due to lockout from a suspicious source",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/multiple-user-accounts-failed-login-due-to-account-lockouts.md",
+    "motivo": "Termos do título: excessive, fail, login. Contexto: due. Variante de Multiple user accounts failed login due to account lockouts."
+  }
+}

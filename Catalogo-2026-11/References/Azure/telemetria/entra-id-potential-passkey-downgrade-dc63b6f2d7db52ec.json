@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "dc63b6f2d7db52ec",
+  "titulo": "Entra ID Potential Passkey Downgrade",
+  "origem": {
+    "id": "df328357-ebe0-4e51-94df-3bda9fa990f7",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/credential_access_entra_id_potential_passkey_downgrade.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1557",
+    "T1556",
+    "T1556.006",
+    "T1078",
+    "T1078.004",
+    "T1550",
+    "T1550.004"
+  ]
+}

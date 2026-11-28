@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "75da3176c5505796",
+  "titulo": "Anthropic Magic Link Second Factor Disabled",
+  "origem": {
+    "id": "58ad16ae-4c96-424e-9cd2-c151ac79e8ea",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/anthropic/defense_evasion_anthropic_magic_link_second_factor_disabled.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Anthropic",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1556",
+    "T1556.006"
+  ]
+}

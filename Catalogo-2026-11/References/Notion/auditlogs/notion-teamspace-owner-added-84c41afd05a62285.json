@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "84c41afd05a62285",
+  "titulo": "Notion Teamspace Owner Added",
+  "origem": {
+    "id": "Notion.TeamspaceOwnerAdded",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/notion_rules/notion_teamspace_owner_added.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Notion",
+  "servico": "AuditLogs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Notion.AuditLogs e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Owner was added to Azure application",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/owner-was-added-to-azure-application.md",
+    "motivo": "Termos do título: owner, add."
+  }
+}

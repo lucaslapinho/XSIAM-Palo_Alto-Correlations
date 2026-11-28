@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7d4fec6d53926d89",
+  "titulo": "MITRE BZAR Indicators for Persistence",
+  "origem": {
+    "id": "53389db6-ba46-48e3-a94c-e0f2cefe1583",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/network/zeek/zeek_dce_rpc_mitre_bzar_persistence.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "@neu5ron, SOC Prime"
+  },
+  "plataforma": "Zeek",
+  "servico": "dce_rpc",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"zeek\",\"service\":\"dce_rpc\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1547.004"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e4c14b81c5cc137a",
+  "titulo": "Elevated Group Discovery With Wmic",
+  "origem": {
+    "id": "3f6bbf22-093e-4cb4-9641-83f47b8444b6",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/elevated_group_discovery_with_wmic.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mauricio Velazco, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Operador de origem sem tradutor.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Discovery of host users via WMIC",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/discovery-of-host-users-via-wmic.md",
+    "motivo": "Termos do título: wmic, enum. Predicado-fonte e ficha nativa contêm wmic.exe."
+  }
+}

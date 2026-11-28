@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2232fd4a908805df",
+  "titulo": "Base16 or Base32 Encoding/Decoding Activity",
+  "origem": {
+    "id": "debff20a-46bc-4a4d-bae5-5cdd14222795",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/defense_evasion_base16_or_base32_encoding_or_decoding_activity.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1027",
+    "T1140",
+    "T1132",
+    "T1132.001"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0738f0ffd32caed3",
+  "titulo": "Link: Suspicious URL with recipient targeting and special characters",
+  "origem": {
+    "id": "e808be3a-e00c-5565-87f7-d0ca0411650d",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_url_with_recipient_targeting_and_special_characters.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, regex.icontains, strings.count, strings.icontains, strings.scan_base64.",
+  "mitre": [
+    "T1566"
+  ]
+}

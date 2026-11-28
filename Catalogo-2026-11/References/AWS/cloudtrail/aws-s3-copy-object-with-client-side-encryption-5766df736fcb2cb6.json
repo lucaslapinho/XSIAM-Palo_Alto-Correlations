@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5766df736fcb2cb6",
+  "titulo": "AWS S3 Copy Object with Client-Side Encryption",
+  "origem": {
+    "id": "AWS.S3.CopyObjectWithClientSideEncryption",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_cloudtrail_rules/aws_s3_copy_object_with_client_side_encryption.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Avaliar dependências",
+  "motivo": "Regra Panther depende de limiar, pré-filtro ou detecção declarativa."
+}

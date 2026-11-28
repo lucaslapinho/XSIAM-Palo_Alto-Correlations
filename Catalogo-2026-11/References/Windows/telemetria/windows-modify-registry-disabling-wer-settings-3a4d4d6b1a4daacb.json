@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3a4d4d6b1a4daacb",
+  "titulo": "Windows Modify Registry Disabling WER Settings",
+  "origem": {
+    "id": "21cbcaf1-b51f-496d-a0c1-858ff3070452",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_modify_registry_disabling_wer_settings.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

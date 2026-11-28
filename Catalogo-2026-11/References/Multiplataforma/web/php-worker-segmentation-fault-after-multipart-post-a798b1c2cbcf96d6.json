@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a798b1c2cbcf96d6",
+  "titulo": "PHP Worker Segmentation Fault After Multipart POST",
+  "origem": {
+    "id": "0ace6522-ee55-4e5c-bd69-d6f0a8e69e6a",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/web/php_worker_segmentation_fault_after_multipart_post.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Onur Mustafa Erdogan, Raven Tait, Nasreddine Bencherchali, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Web",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

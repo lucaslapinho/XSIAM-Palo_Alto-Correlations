@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "67050849e224f776",
+  "titulo": "Potential Linux Hack Tool Launched",
+  "origem": {
+    "id": "1df1152b-610a-4f48-9d7a-504f6ee5d9da",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/execution_potential_hack_tool_executed.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Tipo de literal sem correspondência.",
+  "mitre": [
+    "T1110",
+    "T1110.001",
+    "T1110.002",
+    "T1046",
+    "T1057",
+    "T1082",
+    "T1190",
+    "T1595",
+    "T1595.002",
+    "T1595.003"
+  ]
+}

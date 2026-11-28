@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6da6fa65d710cf53",
+  "titulo": "Cisco Secure Firewall - Communication Over Suspicious Ports",
+  "origem": {
+    "id": "d85c05c8-42c0-4e4a-87e7-4e1bb3e844e3",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/network/cisco_secure_firewall___communication_over_suspicious_ports.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Nasreddine Bencherchali, Onur Mustafa Erdogan, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "SPL comentado ou com múltiplos estágios requer revisão."
+}

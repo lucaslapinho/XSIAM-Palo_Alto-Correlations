@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4b7f09676bfbefed",
+  "titulo": "Entra ID End-User Consent to Application with High-Risk Delegated Scopes",
+  "origem": {
+    "id": "e907ca08-45f2-4f8b-9854-c66be0e985dd",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/initial_access_entra_id_end_user_consent_high_risk_scopes.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic, Eduard Arbona"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1566",
+    "T1566.002",
+    "T1528"
+  ]
+}

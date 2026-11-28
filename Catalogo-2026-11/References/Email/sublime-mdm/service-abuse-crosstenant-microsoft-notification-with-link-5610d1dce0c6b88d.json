@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5610d1dce0c6b88d",
+  "titulo": "Service abuse: CrossTenant Microsoft notification with link",
+  "origem": {
+    "id": "45ba23f8-5ce2-5d2a-8dce-9c4cba0efe8e",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/service_abuse_microsoft_cross_tenant_link.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, headers.hops, sender.email, strings.ilike, strings.starts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

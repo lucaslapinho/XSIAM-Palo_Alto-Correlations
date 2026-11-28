@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "903fbcbdd8a295c6",
+  "titulo": "Powershell Sensitive File Discovery",
+  "origem": {
+    "id": "7d416556-6502-45b2-9bad-9d2f05f38997",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/powershell/powershell_script/posh_ps_sensitive_file_discovery.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "frack113"
+  },
+  "plataforma": "Windows",
+  "servico": "ps_script",
+  "status": "Avaliar dependências",
+  "motivo": "Regex exige validação de dialeto PCRE/RE2 para ev_scriptblocktext",
+  "mitre": [
+    "T1083"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7756e24dce41ea2f",
+  "titulo": "ESXi Multiple Logon Failures by User and Source",
+  "origem": {
+    "id": "0e8c4128-43b9-53ee-804d-a98657a30964",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/vsphere/credential_access_esxi_multiple_logon_failures.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Vsphere",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1110",
+    "T1110.001"
+  ]
+}

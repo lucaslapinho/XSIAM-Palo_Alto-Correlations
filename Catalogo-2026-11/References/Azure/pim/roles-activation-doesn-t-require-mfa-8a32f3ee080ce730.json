@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8a32f3ee080ce730",
+  "titulo": "Roles Activation Doesn't Require MFA",
+  "origem": {
+    "id": "94a66f46-5b64-46ce-80b2-75dcbe627cc0",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/privileged_identity_management/azure_pim_role_no_mfa_required.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Mark Morowczynski '@markmorow', Gloria Lee, '@gleeiamglo'"
+  },
+  "plataforma": "Azure",
+  "servico": "pim",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"pim\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1078"
+  ]
+}

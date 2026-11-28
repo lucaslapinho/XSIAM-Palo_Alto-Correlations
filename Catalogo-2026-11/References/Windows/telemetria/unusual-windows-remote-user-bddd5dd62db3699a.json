@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bddd5dd62db3699a",
+  "titulo": "Unusual Windows Remote User",
+  "origem": {
+    "id": "1781d055-5c66-4adf-9e93-fc0fa69550c9",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/ml/initial_access_ml_windows_rare_user_type10_remote_login.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "machine_learning: mapear a fonte ECS e preservar a semântica machine_learning no XSIAM.",
+  "mitre": [
+    "T1078",
+    "T1021",
+    "T1021.001"
+  ]
+}

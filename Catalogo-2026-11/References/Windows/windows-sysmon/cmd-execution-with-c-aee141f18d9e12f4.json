@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "aee141f18d9e12f4",
+  "titulo": "CMD execution with _c",
+  "origem": {
+    "id": "21846.38491",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/endpoint/cmd_execution_with__c/cmd_execution_with__c-splunk-sysmon.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Sysmon",
+  "status": "Avaliar dependências",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem."
+}

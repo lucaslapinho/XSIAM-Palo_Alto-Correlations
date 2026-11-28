@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cfa55e3892554622",
+  "titulo": "Link: PDF and financial display text to free file host",
+  "origem": {
+    "id": "b010740b-a462-5dcd-acf9-877783a84534",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_financial_pdf_to_free_file_host.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.html, body.links, body.previous_threads, regex.icontains, strings.icontains, strings.iends_with, strings.istarts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

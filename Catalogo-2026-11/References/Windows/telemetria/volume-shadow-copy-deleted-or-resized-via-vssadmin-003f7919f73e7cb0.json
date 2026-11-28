@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "003f7919f73e7cb0",
+  "titulo": "Volume Shadow Copy Deleted or Resized via VssAdmin",
+  "origem": {
+    "id": "b5ea4bfe-a1b2-421f-9d47-22a75a6f2921",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/impact_volume_shadow_copy_deletion_or_resized_via_vssadmin.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: ?process.pe.original_file_name",
+  "mitre": [
+    "T1490"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious dump of ntds.dit using Shadow Copy with ntdsutil/vssadmin",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/suspicious-dump-of-ntds-dit-using-shadow-copy-with-ntdsutil-vssadmin.md",
+    "motivo": "Termos do título: vssadmin, shadowcopy. Plataforma: windows."
+  }
+}

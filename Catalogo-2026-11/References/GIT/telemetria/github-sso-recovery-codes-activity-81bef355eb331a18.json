@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "81bef355eb331a18",
+  "titulo": "GitHub SSO Recovery Codes Activity",
+  "origem": {
+    "id": "76c4cafe-0da8-41ab-a9f5-ca95eb2e644e",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/github/credential_access_github_recovery_codes_activity.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "GIT",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1552",
+    "T1078",
+    "T1078.004"
+  ]
+}

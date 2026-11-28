@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c052b0d284eca7a0",
+  "titulo": "AWS IAM Role Created with External Trust",
+  "origem": {
+    "id": "6b7f646b-5ddc-48c9-baa3-fd66ac202c18",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/aws_iam_role_created_with_external_trust.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Maria Jose Erquiaga, Splunk"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "AWS IAM Role Created with Cross-Account Access",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-iam-role-created-with-cross-account-access.md",
+    "motivo": "A origem verifica o escopo externo da política e exclui confiança no próprio tenant. O Analytics documenta variação via CloudFormation; a extensão para os demais autores não ficou demonstrada."
+  }
+}

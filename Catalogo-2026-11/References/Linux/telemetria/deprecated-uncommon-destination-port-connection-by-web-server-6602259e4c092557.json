@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6602259e4c092557",
+  "titulo": "Deprecated - Uncommon Destination Port Connection by Web Server",
+  "origem": {
+    "id": "00546494-5bb0-49d6-9220-5f3b4c12f26a",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/_deprecated/persistence_web_server_sus_destination_port.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1505",
+    "T1505.003",
+    "T1059",
+    "T1059.004",
+    "T1071",
+    "T1571"
+  ]
+}

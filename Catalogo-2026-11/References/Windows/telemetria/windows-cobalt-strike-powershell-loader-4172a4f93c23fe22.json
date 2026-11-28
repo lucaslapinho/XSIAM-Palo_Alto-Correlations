@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4172a4f93c23fe22",
+  "titulo": "Windows Cobalt Strike PowerShell Loader",
+  "origem": {
+    "id": "a6351724-06dc-42dd-939f-679add826e76",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_cobalt_strike_powershell_loader.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Raven Tait, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

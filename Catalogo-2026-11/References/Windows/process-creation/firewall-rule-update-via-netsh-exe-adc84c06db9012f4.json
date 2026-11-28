@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "adc84c06db9012f4",
+  "titulo": "Firewall Rule Update Via Netsh.EXE",
+  "origem": {
+    "id": "a70dcb37-3bee-453a-99df-d0c683151be6",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_netsh_fw_set_rule.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "X__Junior (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Firewall rule manipulation via netsh advfirewall",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/abusable-command-line-activity-by-untrusted-causality-actor.md",
+    "motivo": "Termos do título: netsh, firewall, rule. Contexto: advfirewall. Variante de Abusable command-line activity by untrusted causality actor."
+  }
+}

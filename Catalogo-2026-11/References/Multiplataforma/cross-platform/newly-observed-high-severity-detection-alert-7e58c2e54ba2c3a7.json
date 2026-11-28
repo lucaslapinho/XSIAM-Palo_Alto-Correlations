@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7e58c2e54ba2c3a7",
+  "titulo": "Newly Observed High Severity Detection Alert",
+  "origem": {
+    "id": "1a3d5b36-b995-4ace-9b85-8a0af429ccf6",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/newly_observed_elastic_detection_rule.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Cross-Platform",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM."
+}

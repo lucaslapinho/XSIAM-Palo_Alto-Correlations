@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6807ed8ede993293",
+  "titulo": "Randomly Generated Scheduled Task Name",
+  "origem": {
+    "id": "9d22a780-5165-11ec-ad4f-3e22fbd008af",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/randomly_generated_scheduled_task_name.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mauricio Velazco, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Log Security 4698",
+  "status": "Avaliar dependências",
+  "motivo": "Estágio SPL adicional afeta a seleção ou a agregação: xmlkv"
+}

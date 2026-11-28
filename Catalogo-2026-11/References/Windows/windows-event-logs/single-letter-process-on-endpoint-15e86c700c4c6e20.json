@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "15e86c700c4c6e20",
+  "titulo": "Single Letter Process On Endpoint",
+  "origem": {
+    "id": "a4214f0b-e01c-41bc-8cc4-d2b71e3056b4",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/single_letter_process_on_endpoint.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "David Dorsey, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Avaliar dependências",
+  "motivo": "Lista contém função ou expressão não mapeada."
+}

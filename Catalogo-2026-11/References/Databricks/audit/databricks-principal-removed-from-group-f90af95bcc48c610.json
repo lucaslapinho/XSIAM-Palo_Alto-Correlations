@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f90af95bcc48c610",
+  "titulo": "Databricks Principal Removed From Group",
+  "origem": {
+    "id": "Databricks.Audit.PrincipalRemovedFromGroup",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/databricks_rules/databricks_principal_removed_from_group.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Databricks",
+  "servico": "Audit",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Databricks.Audit e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1098"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "A Service Principal was removed from Azure",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-service-principal-was-removed-from-azure.md",
+    "motivo": "Termos do título: principal, delete."
+  }
+}

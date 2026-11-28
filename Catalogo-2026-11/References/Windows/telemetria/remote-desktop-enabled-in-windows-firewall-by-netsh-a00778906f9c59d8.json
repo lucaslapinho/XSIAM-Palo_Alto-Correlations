@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a00778906f9c59d8",
+  "titulo": "Remote Desktop Enabled in Windows Firewall by Netsh",
+  "origem": {
+    "id": "074464f9-f30d-4029-8c03-0ed237fffec7",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_enable_inbound_rdp_with_netsh.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: ?process.pe.original_file_name",
+  "mitre": [
+    "T1562",
+    "T1562.004",
+    "T1021",
+    "T1021.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Legacy firewall state query via netsh",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/abusable-command-line-activity-by-untrusted-causality-actor.md",
+    "motivo": "Termos do título: netsh, firewall. Variante de Abusable command-line activity by untrusted causality actor."
+  }
+}

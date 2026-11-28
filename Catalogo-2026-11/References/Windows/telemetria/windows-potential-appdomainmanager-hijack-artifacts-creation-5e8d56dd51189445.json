@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5e8d56dd51189445",
+  "titulo": "Windows Potential AppDomainManager Hijack Artifacts Creation",
+  "origem": {
+    "id": "be19b369-fd0c-42be-ae97-c10b6c01638f",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_potential_appdomainmanager_hijack_artifacts_creation.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

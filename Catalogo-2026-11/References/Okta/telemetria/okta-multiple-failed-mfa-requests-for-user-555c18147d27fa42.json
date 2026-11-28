@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "555c18147d27fa42",
+  "titulo": "Okta Multiple Failed MFA Requests For User",
+  "origem": {
+    "id": "826dbaae-a1e6-4c8c-b384-d16898956e73",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/okta_multiple_failed_mfa_requests_for_user.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mauricio Velazco, Splunk"
+  },
+  "plataforma": "Okta",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Multiple Okta MFA requests sent to a user",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/multiple-okta-mfa-requests-sent-to-a-user.md",
+    "motivo": "Termos do título: mfa, okta, request. Plataforma: okta."
+  }
+}

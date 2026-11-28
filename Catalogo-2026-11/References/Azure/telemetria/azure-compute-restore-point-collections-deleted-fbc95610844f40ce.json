@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "fbc95610844f40ce",
+  "titulo": "Azure Compute Restore Point Collections Deleted",
+  "origem": {
+    "id": "d8f4e3b0-8a1b-11ef-9b4a-f661ea17fbce",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/impact_azure_compute_restore_point_collections_deleted.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica threshold no XSIAM.",
+  "mitre": [
+    "T1490"
+  ]
+}

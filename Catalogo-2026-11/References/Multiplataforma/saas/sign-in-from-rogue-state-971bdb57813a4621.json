@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "971bdb57813a4621",
+  "titulo": "Sign In from Rogue State",
+  "origem": {
+    "id": "Standard.SignInFromRogueState",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/standard_rules/sign_in_from_rogue_state.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "SaaS",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Asana.Audit, Atlassian.Audit, AWS.CloudTrail, Azure.Audit, Box.Event, Notion.AuditLogs, Okta.SystemLog, OneLogin.Events, OnePassword.SignInAttempt, Zendesk.Audit, Zoom.Activity e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1078.004"
+  ]
+}

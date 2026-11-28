@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1ab0388b5e6275c6",
+  "titulo": "Rare Process Execution",
+  "origem": {
+    "id": "5026.5077",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/endpoint/rare_process_execution/rare_process_execution-splunk-winevent.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows event logs",
+  "status": "Avaliar dependências",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem."
+}

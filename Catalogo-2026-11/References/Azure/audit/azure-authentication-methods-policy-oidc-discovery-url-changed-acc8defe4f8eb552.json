@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "acc8defe4f8eb552",
+  "titulo": "Azure Authentication Methods Policy OIDC Discovery URL Changed",
+  "origem": {
+    "id": "Azure.Audit.OIDC.Changed",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/azure_signin_rules/azure_auth_methods_policy_oidc_change.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Azure",
+  "servico": "Audit",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Azure.Audit e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1556",
+    "T1556.009"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Authentication method was added to Azure account",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/authentication-method-was-added-to-azure-account.md",
+    "motivo": "Termos do título: method, auth, azure. ATT&CK coincidente: T1556. Plataforma: azure."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "54afe2d9cdf2be8d",
+  "titulo": "Spam: Default Microsoft Exchange Online sender domain (onmicrosoft.com)",
+  "origem": {
+    "id": "3f2a64ce-28bf-505e-a366-204241610ff9",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/spam_onmicrosoft.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, headers.auth_summary, headers.hops, headers.in_reply_to, headers.message_id, headers.references, profile.by_sender, regex.imatch, sender.display_name, sender.email, strings.concat, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

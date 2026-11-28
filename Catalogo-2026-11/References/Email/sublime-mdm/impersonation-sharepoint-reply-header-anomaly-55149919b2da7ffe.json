@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "55149919b2da7ffe",
+  "titulo": "Impersonation: SharePoint reply header anomaly",
+  "origem": {
+    "id": "78875848-71ba-5685-ba1c-00c5269cad23",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/impersonation_sharepoint_reply_headers.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.html, body.plain, headers.in_reply_to, regex.icontains, sender.email, strings.ends_with, strings.icontains, strings.ilike, strings.istarts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a9f6d8cbac0ced71",
+  "titulo": "AWS SNS Rare Protocol Subscription by User",
+  "origem": {
+    "id": "3df49ff6-985d-11ef-88a1-f661ea17fbcd",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/exfiltration_sns_rare_protocol_subscription_by_user.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1567",
+    "T1530",
+    "T1496",
+    "T1496.004",
+    "T1102",
+    "T1102.003"
+  ]
+}

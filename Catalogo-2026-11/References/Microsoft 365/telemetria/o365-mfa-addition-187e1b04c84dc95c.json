@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "187e1b04c84dc95c",
+  "titulo": "O365 MFA Addition",
+  "origem": {
+    "id": "19081.32936",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/cloud/o365_mfa_addition/o365_mfa_addition-splunk-o365.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem."
+}

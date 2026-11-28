@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "613fd66c94409664",
+  "titulo": "Stop Windows Service Via Sc.EXE",
+  "origem": {
+    "id": "81bcb81b-5b1f-474b-b373-52c871aaa7b1",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_sc_stop_service.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Jakob Weinzettl, oscd.community, Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.",
+  "mitre": [
+    "T1489"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Service execution via sc.exe",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/service-execution-via-sc-exe.md",
+    "motivo": "Termos do título: sc, service. Predicado-fonte e ficha nativa contêm sc.exe."
+  }
+}

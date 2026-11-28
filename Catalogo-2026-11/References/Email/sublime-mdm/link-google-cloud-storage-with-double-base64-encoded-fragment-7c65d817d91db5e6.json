@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7c65d817d91db5e6",
+  "titulo": "Link: Google Cloud Storage with double base64 encoded fragment",
+  "origem": {
+    "id": "2853361b-d899-5258-a4ba-ba293aa8f66e",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_storage_google_double_base64_fragment.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, regex.match, strings.decode_base64.",
+  "mitre": [
+    "T1566"
+  ]
+}

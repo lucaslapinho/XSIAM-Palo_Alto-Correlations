@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9430724dc5843463",
+  "titulo": "Linux User Added to Privileged Group",
+  "origem": {
+    "id": "43d6ec12-2b1c-47b5-8f35-e9de65551d3b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_linux_user_added_to_privileged_group.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1098",
+    "T1098.007",
+    "T1136",
+    "T1136.001"
+  ]
+}

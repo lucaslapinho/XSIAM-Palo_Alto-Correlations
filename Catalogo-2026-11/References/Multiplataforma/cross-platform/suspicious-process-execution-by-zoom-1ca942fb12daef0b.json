@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1ca942fb12daef0b",
+  "titulo": "Suspicious Process Execution by Zoom",
+  "origem": {
+    "id": "84b81b96-58dd-4c0d-9b2e-35023ab5ee88",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/execution_suspicious_process_execution_by_zoom.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Cross-Platform",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1059",
+    "T1059.002",
+    "T1059.004",
+    "T1059.006",
+    "T1203"
+  ]
+}

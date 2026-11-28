@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "38d8a569cfa3156a",
+  "titulo": "Local Groups Discovery - MacOs",
+  "origem": {
+    "id": "89bb1f97-c7b9-40e8-b52b-7d6afbd67276",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/macos/process_creation/proc_creation_macos_local_groups.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Ömer Günal, Alejandro Ortuno, oscd.community"
+  },
+  "plataforma": "macOS",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (macos).",
+  "mitre": [
+    "T1069.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Local group enumeration via RPC",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/local-group-enumeration-via-rpc.md",
+    "motivo": "Termos do título: local, group, enum. ATT&CK coincidente: T1069.001."
+  }
+}

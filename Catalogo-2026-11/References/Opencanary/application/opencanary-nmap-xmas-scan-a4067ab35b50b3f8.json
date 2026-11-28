@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a4067ab35b50b3f8",
+  "titulo": "OpenCanary - NMAP XMAS Scan",
+  "origem": {
+    "id": "d7553d7b-f485-479c-b192-cdac6edd83a4",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/opencanary/opencanary_portscan_nmap_xmas_scan.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Marco Pedrinazzi (@pedrinazziM)"
+  },
+  "plataforma": "Opencanary",
+  "servico": "application",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"category\":\"application\",\"product\":\"opencanary\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1046"
+  ]
+}

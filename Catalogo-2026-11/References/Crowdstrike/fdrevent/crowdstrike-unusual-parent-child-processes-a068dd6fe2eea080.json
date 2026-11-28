@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a068dd6fe2eea080",
+  "titulo": "Crowdstrike Unusual Parent Child Processes",
+  "origem": {
+    "id": "Crowdstrike.Unusual.Parent.Child.Processes",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/crowdstrike_rules/crowdstrike_unusual_parent_child_processes.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Crowdstrike",
+  "servico": "FDREvent",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Crowdstrike.FDREvent e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

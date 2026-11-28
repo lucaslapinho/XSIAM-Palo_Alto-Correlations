@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "506cf8c198f86498",
+  "titulo": "Kerberoasting Activity - Initial Query",
+  "origem": {
+    "id": "d04ae2b8-ad54-4de0-bd87-4bc1da66aa59",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/win_security_kerberoasting_activity.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "@kostastsale"
+  },
+  "plataforma": "Windows",
+  "servico": "Security Events",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Security-Auditing no preset xdr_event_log, Event ID 4769. Campos EventData nomeados: ServiceName, Status, TargetUserName, TicketEncryptionType.",
+  "mitre": [
+    "T1558.003"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Possible Kerberoasting attack",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/possible-kerberoasting-attack.md",
+    "motivo": "A regra procura tickets de serviço com RC4 em 4769 e aplica filtros de serviço ou opções de ticket. O nativo correlaciona enumeração de SPNs e pedido de criptografia fraca em uma hora."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "21ef6fb1e008816a",
+  "titulo": "Link: chatbot.page platform abuse",
+  "origem": {
+    "id": "bfd6a076-2c63-59ae-95b6-2bb837c4bea2",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_chatbot_page_abuse.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, ml.link_analysis, ml.nlu_classifier, regex.extract, strings.icontains, strings.parse_json, strings.parse_url.",
+  "mitre": [
+    "T1566"
+  ]
+}

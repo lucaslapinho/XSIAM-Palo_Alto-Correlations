@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "728f16e074c68fae",
+  "titulo": "UAC Bypass With Fake DLL",
+  "origem": {
+    "id": "a5ea83a7-05a5-44c1-be2e-addccbbd8c03",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/image_load/image_load_uac_bypass_via_dism.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "oscd.community, Dmitry Uchakin"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 7. Campos EventData nomeados: Image, ImageLoaded.",
+  "mitre": [
+    "T1548.002",
+    "T1574.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Fodhelper.exe UAC bypass",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/fodhelper-exe-uac-bypass.md",
+    "motivo": "Termos do título: uac, bypass. ATT&CK coincidente: T1548.002."
+  }
+}

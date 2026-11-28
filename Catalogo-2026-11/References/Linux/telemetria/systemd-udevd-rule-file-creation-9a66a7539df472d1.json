@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9a66a7539df472d1",
+  "titulo": "Systemd-udevd Rule File Creation",
+  "origem": {
+    "id": "054db96b-fd34-43b3-9af2-587b3bd33964",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_udev_rule_creation.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1037",
+    "T1546",
+    "T1546.017"
+  ]
+}

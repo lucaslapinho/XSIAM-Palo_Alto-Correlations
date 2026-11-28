@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d434118e120a96f3",
+  "titulo": "First Time Seen Google Workspace OAuth Login from Third-Party Application",
+  "origem": {
+    "id": "21bafdf0-cf17-11ed-bd57-f661ea17fbcc",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/google_workspace/defense_evasion_google_workspace_new_oauth_login_from_third_party_application.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Google_Workspace",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1550",
+    "T1550.001",
+    "T1078",
+    "T1078.004"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Google Workspace third-party application's security settings were changed",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/google-workspace-third-party-application-s-security-settings-were-changed.md",
+    "motivo": "Termos do título: third, party, gworkspace, application. Plataforma: gws."
+  }
+}

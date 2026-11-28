@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "48483b36a61909e4",
+  "titulo": "Roshal Archive (RAR) or PowerShell File Downloaded from the Internet",
+  "origem": {
+    "id": "ff013cb4-274d-434a-96bb-fe15ddd3ae92",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/network/command_and_control_download_rar_powershell_from_internet.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1105"
+  ]
+}

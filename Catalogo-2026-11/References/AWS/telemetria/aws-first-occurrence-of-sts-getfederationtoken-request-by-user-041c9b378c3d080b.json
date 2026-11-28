@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "041c9b378c3d080b",
+  "titulo": "AWS First Occurrence of STS GetFederationToken Request by User",
+  "origem": {
+    "id": "7a5cc9a8-5ea3-11ef-beec-f661ea17fbce",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/defense_evasion_sts_get_federation_token.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1550",
+    "T1550.001",
+    "T1098",
+    "T1098.001"
+  ]
+}

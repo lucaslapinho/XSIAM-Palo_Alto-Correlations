@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2b47e9dcdd1a51e9",
+  "titulo": "GitHub Sha1-Hulud Malicious Repository Created",
+  "origem": {
+    "id": "GitHub.Webhook.Sha1HuludRepoCreated",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/github_rules/github_shai_hulud_repo_created.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "GIT",
+  "servico": "Webhook",
+  "status": "Avaliar dependências",
+  "motivo": "Requer GitHub.Webhook e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1195.002"
+  ]
+}

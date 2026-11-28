@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e07aa212c9e3cffb",
+  "titulo": "Windows EFI Bootloader File Modification",
+  "origem": {
+    "id": "28e1dbcd-9fd2-4de0-a637-f2b30db5dbb9",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_efi_bootloader_file_modification.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Raven Tait, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

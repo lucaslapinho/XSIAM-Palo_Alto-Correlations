@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d595b4c8dfb92f2e",
+  "titulo": "Potential Evasion via Filter Manager",
+  "origem": {
+    "id": "06dceabf-adca-48af-ac79-ffdf4c3b1e9a",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_via_filter_manager.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: process.args",
+  "mitre": [
+    "T1562",
+    "T1562.001"
+  ]
+}

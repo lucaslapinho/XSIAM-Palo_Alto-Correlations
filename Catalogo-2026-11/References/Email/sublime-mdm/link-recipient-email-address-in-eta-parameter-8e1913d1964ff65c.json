@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8e1913d1964ff65c",
+  "titulo": "Link: Recipient email address in 'eta' parameter",
+  "origem": {
+    "id": "d24e42a2-f8f3-55ca-b992-246e6b901b43",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_recipient_email_in_eta_param.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, strings.decode_base64, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

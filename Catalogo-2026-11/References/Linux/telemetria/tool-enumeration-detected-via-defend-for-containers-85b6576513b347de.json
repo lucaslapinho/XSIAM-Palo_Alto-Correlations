@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "85b6576513b347de",
+  "titulo": "Tool Enumeration Detected via Defend for Containers",
+  "origem": {
+    "id": "b84264aa-37a3-49f8-8bbc-60acbe9d4f86",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/cloud_defend/discovery_tool_enumeration.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1518",
+    "T1613"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "fbe68c129dd9d154",
+  "titulo": "Potential Privileged Escalation via SamAccountName Spoofing",
+  "origem": {
+    "id": "bdcf646b-08d4-492c-870a-6c04e3700034",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/privilege_escalation_samaccountname_spoofing_attack.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1068",
+    "T1078",
+    "T1078.002",
+    "T1098",
+    "T1036"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Suspicious sAMAccountName change",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/suspicious-samaccountname-change.md",
+    "motivo": "Ambos capturam a remoção do sufixo $ numa renomeação. A fonte infere máquina somente pelo nome antigo e não exige objeto de computador. A ficha nativa descreve uma conta de máquina; a variação média destaca o hostname de DC. O detector de severidade baixa não exige explicitamente esse hostname. Falta evidência de equivalência para todas as contas com sufixo $."
+  }
+}

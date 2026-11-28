@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c2f53274207bbd96",
+  "titulo": "AWS Successful Console Login Without MFA",
+  "origem": {
+    "id": "77caf516-34e5-4df9-b4db-20744fea0a60",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/aws/cloudtrail/aws_cloudtrail_console_login_success_without_mfa.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Thuya@Hacktilizer, Ivan Saakov"
+  },
+  "plataforma": "AWS",
+  "servico": "cloudtrail",
+  "status": "Ignorar • Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw conforme perfil histórico do projeto. Validar tipos, campos e coleta da ação no tenant atual.",
+  "mitre": [
+    "T1078.004"
+  ],
+  "analytics": {
+    "status": "Cobertura nativa documentada",
+    "detector": "AWS console login without MFA",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-console-login-without-mfa.md",
+    "motivo": "ConsoleLogin bem-sucedido com MFAUsed=No. O catálogo descreve login no console AWS sem MFA. A agregação da busca Splunk, quando presente, organiza as correspondências."
+  }
+}

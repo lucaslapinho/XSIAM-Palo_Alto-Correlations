@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d1790780de75b810",
+  "titulo": "SQL Injection with Long URLs",
+  "origem": {
+    "id": "e0aad4cf-0790-423b-8328-7564d0d938f9",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/web/sql_injection_with_long_urls.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Bhavin Patel, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Web",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

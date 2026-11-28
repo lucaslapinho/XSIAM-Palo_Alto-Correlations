@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2c27378d2d167e78",
+  "titulo": "Bitbucket User Details Export Attempt Detected",
+  "origem": {
+    "id": "5259cbf2-0a75-48bf-b57a-c54d6fabaef3",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/bitbucket/audit/bitbucket_audit_user_details_export_attempt_detected.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Muhammad Faisal (@faisalusuf)"
+  },
+  "plataforma": "Bitbucket",
+  "servico": "audit",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"bitbucket\",\"service\":\"audit\",\"definition\":\"Requirements: \\\"Advance\\\" log level is required to receive these audit events.\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1213",
+    "T1082",
+    "T1591.004"
+  ]
+}

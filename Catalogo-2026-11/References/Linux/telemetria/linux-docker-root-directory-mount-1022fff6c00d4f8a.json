@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1022fff6c00d4f8a",
+  "titulo": "Linux Docker Root Directory Mount",
+  "origem": {
+    "id": "aa049566-f76a-43b9-908c-3c27e079fd43",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/linux_docker_root_directory_mount.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Gowthamaraj Rajendran, Splunk, Emil Elsetrønning"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "081ab83c0ffcee6d",
+  "titulo": "Open redirect: easycamp.com",
+  "origem": {
+    "id": "f05d377d-b360-5cce-8239-6bdc70a462ef",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/open_redirect_easycamp.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, headers.auth_summary, regex.icontains, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

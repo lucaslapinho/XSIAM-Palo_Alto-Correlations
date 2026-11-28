@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "27f1fc53e98286d9",
+  "titulo": "Potential Active Directory Reconnaissance/Enumeration Via LDAP",
+  "origem": {
+    "id": "31d68132-4038-47c7-8f8e-635a39a7c174",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/ldap/win_ldap_recon.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Adeem Mawani"
+  },
+  "plataforma": "Windows",
+  "servico": "ldap",
+  "status": "Avaliar dependências",
+  "motivo": "Confirmar escopo de EventID nas alternativas da condição.",
+  "mitre": [
+    "T1069.002",
+    "T1087.002",
+    "T1482"
+  ]
+}

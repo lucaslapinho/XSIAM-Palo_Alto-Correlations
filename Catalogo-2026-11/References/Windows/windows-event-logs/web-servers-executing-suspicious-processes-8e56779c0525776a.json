@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8e56779c0525776a",
+  "titulo": "Web Servers Executing Suspicious Processes",
+  "origem": {
+    "id": "ec3b7601-689a-4463-94e0-c9f45638efb9",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/web_servers_executing_suspicious_processes.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "David Dorsey, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo CIM sem equivalência verificada: Processes.dest_category",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "An executable was written and executed by a web server",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-executable-was-written-and-executed-by-a-web-server.md",
+    "motivo": "Termos do título: web, server, execute."
+  }
+}

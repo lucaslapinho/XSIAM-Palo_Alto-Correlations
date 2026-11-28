@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c86f3e1fbacfc250",
+  "titulo": "Suspicious History File Operations - Linux",
+  "origem": {
+    "id": "eae8ce9f-bde9-47a6-8e79-f20d18419910",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/auditd/execve/lnx_auditd_susp_histfile_operations.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Mikhail Larin, oscd.community"
+  },
+  "plataforma": "Linux",
+  "servico": "auditd",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"linux\",\"service\":\"auditd\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1552.003"
+  ]
+}

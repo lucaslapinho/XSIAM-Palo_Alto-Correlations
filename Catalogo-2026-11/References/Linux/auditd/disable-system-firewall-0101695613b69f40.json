@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0101695613b69f40",
+  "titulo": "Disable System Firewall",
+  "origem": {
+    "id": "53059bc0-1472-438b-956a-7508a94a91f0",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/auditd/service_stop/lnx_auditd_disable_system_firewall.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Pawel Mazur"
+  },
+  "plataforma": "Linux",
+  "servico": "auditd",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"linux\",\"service\":\"auditd\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1686"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "The Linux system firewall was disabled",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/the-linux-system-firewall-was-disabled.md",
+    "motivo": "Termos do título: firewall, disable. ATT&CK coincidente: T1686. Plataforma: linux."
+  }
+}

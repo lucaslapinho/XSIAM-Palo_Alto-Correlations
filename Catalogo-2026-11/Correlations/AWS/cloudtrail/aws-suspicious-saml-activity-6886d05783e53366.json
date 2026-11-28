@@ -1,0 +1,48 @@
+[
+  {
+    "rule_id": 501036,
+    "name": "CAT_AWS_AWS Suspicious SAML Activity [6886d057]",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// CloudTrail em amazon_aws_raw conforme perfil histórico do projeto. Validar tipos, campos e coleta da ação no tenant atual.\nconfig case_sensitive = false\n| dataset = amazon_aws_raw\n| filter eventSource != null and eventName != null\n| filter (((eventSource != null and eventSource = \"sts.amazonaws.com\") and (eventName != null and eventName = \"AssumeRoleWithSAML\")) or ((eventSource != null and eventSource = \"iam.amazonaws.com\") and (eventName != null and eventName = \"UpdateSAMLProvider\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/aws/cloudtrail/aws_susp_saml_activity.yml | Autoria Austin Songer",
+    "alert_name": "CAT_AWS_AWS Suspicious SAML Activity [6886d057]",
+    "alert_category": "PERSISTENCE",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra AWS Suspicious SAML Activity. Operação $eventName . Autoria da regra Sigma Austin Songer.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0003 - Persistence": [
+        "T1078 - Valid Accounts"
+      ],
+      "TA0004 - Privilege Escalation": [
+        "T1078 - Valid Accounts",
+        "T1548 - Abuse Elevation Control Mechanism"
+      ],
+      "TA0001 - Initial Access": [
+        "T1078 - Valid Accounts"
+      ],
+      "TA0008 - Lateral Movement": [
+        "T1550 - Use Alternate Authentication Material",
+        "T1550.001 - Use Alternate Authentication Material: Application Access Token"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

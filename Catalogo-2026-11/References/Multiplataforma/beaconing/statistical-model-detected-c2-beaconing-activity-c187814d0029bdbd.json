@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c187814d0029bdbd",
+  "titulo": "Statistical Model Detected C2 Beaconing Activity",
+  "origem": {
+    "id": "5397080f-34e5-449b-8e9c-4c8083d7ccc6",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/beaconing/command_and_control_beaconing.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Beaconing",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1071",
+    "T1102",
+    "T1102.002"
+  ]
+}

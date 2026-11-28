@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d07e1f14d4b44e1d",
+  "titulo": "Linux Obfuscated Files or Information Base64 Decode",
+  "origem": {
+    "id": "303b38b2-c03f-44e2-8f41-4594606fcfc7",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/linux_obfuscated_files_or_information_base64_decode.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Splunk"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

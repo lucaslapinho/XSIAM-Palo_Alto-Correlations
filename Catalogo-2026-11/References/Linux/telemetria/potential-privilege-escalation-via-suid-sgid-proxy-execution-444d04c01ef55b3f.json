@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "444d04c01ef55b3f",
+  "titulo": "Potential Privilege Escalation via SUID/SGID Proxy Execution",
+  "origem": {
+    "id": "341c6e18-9ef1-437e-bf18-b513f3ae2130",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/privilege_escalation_potential_suid_sgid_proxy_execution.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Tipo de literal sem correspondência.",
+  "mitre": [
+    "T1068",
+    "T1548",
+    "T1548.001",
+    "T1218"
+  ]
+}

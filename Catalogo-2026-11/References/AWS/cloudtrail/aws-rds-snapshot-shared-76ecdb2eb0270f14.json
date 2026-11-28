@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "76ecdb2eb0270f14",
+  "titulo": "AWS RDS Snapshot Shared",
+  "origem": {
+    "id": "AWS.RDS.SnapshotShared",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_cloudtrail_rules/aws_rds_snapshot_shared.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Fluxo Python exige tradução de controle, listas, estado ou função auxiliar.",
+  "mitre": [
+    "T1537"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Cloud snapshot was shared with an unusual AWS account(s)",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/cloud-snapshot-created-or-modified.md",
+    "motivo": "Termos do título: snapshot, share, aws. Variante de Cloud snapshot created or modified. ATT&CK coincidente: T1537. Plataforma: aws."
+  }
+}

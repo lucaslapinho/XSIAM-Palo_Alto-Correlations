@@ -1,0 +1,29 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "661698a05cc120a2",
+  "titulo": "Unusual Execution from Kernel Thread (kthreadd) Parent",
+  "origem": {
+    "id": "656739a8-2786-402b-8ee1-22e0762b63ba",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/execution_unusual_kthreadd_execution.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1059",
+    "T1059.004",
+    "T1014",
+    "T1036",
+    "T1036.009"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "A contained executable was executed by the Linux kernel thread daemon",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-contained-executable-was-executed-by-an-unusual-process.md",
+    "motivo": "Termos do título: thread, kernel, execute. Variante de A contained executable was executed by an unusual process. Plataforma: linux."
+  }
+}

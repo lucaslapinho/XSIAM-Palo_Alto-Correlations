@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ff526ee8cf69cd1a",
+  "titulo": "Domain Added to Google Workspace Trusted Domains",
+  "origem": {
+    "id": "cf549724-c577-4fd6-8f9b-d1b8ec519ec0",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/google_workspace/defense_evasion_domain_added_to_google_workspace_trusted_domains.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Google_Workspace",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1484",
+    "T1484.002",
+    "T1562",
+    "T1562.007"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "A domain was added to the trusted domains list",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-domain-was-added-to-the-trusted-domains-list.md",
+    "motivo": "Termos do título: trusted, add, domain. Contexto: gworkspace. ATT&CK coincidente: T1484.002. Plataforma: gws."
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "df8cf14893a59697",
+  "titulo": "PIM Alert Setting Changes To Disabled",
+  "origem": {
+    "id": "aeaef14c-e5bf-4690-a9c8-835caad458bd",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/audit_logs/azure_pim_alerts_disabled.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Mark Morowczynski '@markmorow', Yochana Henderson, '@Yochana-H'"
+  },
+  "plataforma": "Azure",
+  "servico": "auditlogs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"auditlogs\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1078"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Azure AD PIM alert disabled",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/azure-ad-pim-alert-disabled.md",
+    "motivo": "A Sigma seleciona properties.message=Disable PIM Alert sem exigir o resultado da operação; o Analytics descreve um alerta PIM efetivamente desabilitado. Fonte requerida: AzureAD Audit Log."
+  }
+}

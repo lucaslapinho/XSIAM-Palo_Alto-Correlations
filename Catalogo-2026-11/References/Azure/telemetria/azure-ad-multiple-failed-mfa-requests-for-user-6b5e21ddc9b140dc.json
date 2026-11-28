@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6b5e21ddc9b140dc",
+  "titulo": "Azure AD Multiple Failed MFA Requests For User",
+  "origem": {
+    "id": "264ea131-ab1f-41b8-90e0-33ad1a1888ea",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/azure_ad_multiple_failed_mfa_requests_for_user.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mauricio Velazco, Gowthamaraj Rajendran, Splunk"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious MFA request reported by user in Entra ID",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/suspicious-mfa-request-reported-by-user-in-entra-id.md",
+    "motivo": "Termos do título: mfa, entra, request, azure. Plataforma: azure."
+  }
+}

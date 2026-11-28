@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9df74bdb39d4dc18",
+  "titulo": "Service abuse: Meetup.com redirect with brand impersonation",
+  "origem": {
+    "id": "83f6f162-ec75-5f0b-acd0-c566beda545a",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/abuse_meetup_with_brand_impersonation.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.html, body.links, headers.auth_summary, sender.email, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

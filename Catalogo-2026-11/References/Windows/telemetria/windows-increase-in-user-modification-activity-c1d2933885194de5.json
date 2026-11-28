@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c1d2933885194de5",
+  "titulo": "Windows Increase in User Modification Activity",
+  "origem": {
+    "id": "0995fca1-f346-432f-b0bf-a66d14e6b428",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_increase_in_user_modification_activity.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Dean Luxton"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Estágio SPL adicional afeta a seleção ou a agregação: bucket"
+}

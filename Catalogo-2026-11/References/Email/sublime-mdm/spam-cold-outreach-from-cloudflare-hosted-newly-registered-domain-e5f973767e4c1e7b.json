@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e5f973767e4c1e7b",
+  "titulo": "Spam: Cold outreach from Cloudflare-hosted newly registered domain",
+  "origem": {
+    "id": "ce0a2f77-7dbb-52d7-9e16-6c6ac854b783",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/spam_b2b_cloudflare_newly_registered_domain.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, ml.nlu_classifier, network.whois, sender.email, strings.iends_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

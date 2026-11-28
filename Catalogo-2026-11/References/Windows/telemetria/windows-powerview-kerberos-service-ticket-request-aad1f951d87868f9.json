@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "aad1f951d87868f9",
+  "titulo": "Windows PowerView Kerberos Service Ticket Request",
+  "origem": {
+    "id": "970455a1-4ac2-47e1-a9a5-9e75443ddcb9",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_powerview_kerberos_service_ticket_request.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Gowthamaraj Rajendran, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Service ticket request with a spoofed sAMAccountName",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/service-ticket-request-with-a-spoofed-samaccountname.md",
+    "motivo": "Termos do título: ticket, request, service. Contexto: kerberos. Plataforma: windows."
+  }
+}

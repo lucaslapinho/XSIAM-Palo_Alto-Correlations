@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "89de0dadc08c686d",
+  "titulo": "AWS.CloudTrail.UserAccessKeyAuth",
+  "origem": {
+    "id": "AWS.CloudTrail.UserAccessKeyAuth",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_cloudtrail_rules/aws_cloudtrail_useraccesskeyauth.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Regra Panther depende de limiar, pré-filtro ou detecção declarativa.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "AWS CloudTrail modification",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-cloudtrail-modification.md",
+    "motivo": "Termos do título: cloudtrail, aws. Plataforma: aws."
+  }
+}

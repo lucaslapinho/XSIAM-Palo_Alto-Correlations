@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "62546f7d17daefda",
+  "titulo": "Detect Windows DNS SIGRed via Zeek",
+  "origem": {
+    "id": "c5c622e4-d073-11ea-87d0-0242ac130003",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/network/detect_windows_dns_sigred_via_zeek.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Shannon Davis, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

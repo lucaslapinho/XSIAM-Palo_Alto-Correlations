@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "febac6577546d180",
+  "titulo": "Web Server Discovery or Fuzzing Activity",
+  "origem": {
+    "id": "8383a8d0-008b-47a5-94e5-496629dc3590",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/reconnaissance_web_server_discovery_or_fuzzing_activity.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Cross-Platform",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1595",
+    "T1595.002",
+    "T1595.003"
+  ]
+}

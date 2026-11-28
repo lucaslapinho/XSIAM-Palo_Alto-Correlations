@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "eb27ad603af45d69",
+  "titulo": "High Confidence Malicious GenAI Assistant Response",
+  "origem": {
+    "id": "a91d6e33-4c7b-4e18-9f02-6b5a8d3c7e14",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/security_ai/genai_assistant_response_high_confidence_malicious_content.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Security_Ai",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM."
+}

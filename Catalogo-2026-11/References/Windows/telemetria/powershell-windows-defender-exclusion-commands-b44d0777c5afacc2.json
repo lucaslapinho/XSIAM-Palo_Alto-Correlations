@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b44d0777c5afacc2",
+  "titulo": "Powershell Windows Defender Exclusion Commands",
+  "origem": {
+    "id": "907ac95c-4dd9-11ec-ba2c-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/powershell_windows_defender_exclusion_commands.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "New addition to Windows Defender exclusion list",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/new-addition-to-windows-defender-exclusion-list.md",
+    "motivo": "A fonte detecta comandos que tentam configurar exclusões. O detector do agente observa adição efetiva na lista do Defender pelo registro. Uma tentativa sem alteração pode satisfazer a origem."
+  }
+}

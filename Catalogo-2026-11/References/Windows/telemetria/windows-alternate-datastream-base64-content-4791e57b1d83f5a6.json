@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4791e57b1d83f5a6",
+  "titulo": "Windows Alternate DataStream - Base64 Content",
+  "origem": {
+    "id": "683f48de-982f-4a7e-9aac-9cec550da498",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_alternate_datastream___base64_content.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Steven Dick, Teoderick Contreras, Michael Haag, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

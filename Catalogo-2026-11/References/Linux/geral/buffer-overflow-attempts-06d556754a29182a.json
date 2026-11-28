@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "06d556754a29182a",
+  "titulo": "Buffer Overflow Attempts",
+  "origem": {
+    "id": "18b042f0-2ecd-4b6e-9f8d-aa7a7e7de781",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/builtin/lnx_buffer_overflows.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Linux",
+  "servico": "Geral",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"linux\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1068"
+  ]
+}

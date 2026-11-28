@@ -1,0 +1,30 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0956fb2eed8a0253",
+  "titulo": "Unusual Parent-Child Relationship",
+  "origem": {
+    "id": "35df0dd8-092d-4a83-88c1-5151a804f31b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/privilege_escalation_unusual_parentchild_relationship.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Operador de origem sem tradutor.",
+  "mitre": [
+    "T1055",
+    "T1055.012",
+    "T1036",
+    "T1036.009",
+    "T1134",
+    "T1134.004"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious SearchProtocolHost.exe parent process",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/suspicious-searchprotocolhost-exe-parent-process.md",
+    "motivo": "Termos do título: parent. Predicado-fonte e ficha nativa contêm searchindexer.exe, searchprotocolhost.exe."
+  }
+}

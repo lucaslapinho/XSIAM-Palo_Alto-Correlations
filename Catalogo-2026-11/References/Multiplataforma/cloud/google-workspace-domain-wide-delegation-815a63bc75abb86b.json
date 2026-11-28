@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "815a63bc75abb86b",
+  "titulo": "Google Workspace Domain Wide Delegation",
+  "origem": {
+    "id": "24797.45812",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/cloud/google_workspace_domain_wide_delegation/google_workspace_domain_wide_delegation-splunk-google.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Cloud",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "A GCP service account was delegated domain-wide authority in Google Workspace",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-gcp-service-account-was-delegated-domain-wide-authority-in-google-workspace.md",
+    "motivo": "Termos do título: wide, gworkspace, domain. Contexto: authority, delegation. Plataforma: gws."
+  }
+}

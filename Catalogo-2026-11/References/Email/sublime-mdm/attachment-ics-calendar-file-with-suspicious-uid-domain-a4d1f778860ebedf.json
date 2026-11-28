@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a4d1f778860ebedf",
+  "titulo": "Attachment: ICS calendar file with suspicious UID domain",
+  "origem": {
+    "id": "cbe06f4f-f041-501b-bfc0-957cd545cd83",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_ics_sus_uid_domain.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.file, regex.imatch, strings.iends_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d8e7c574ab2a90e6",
+  "titulo": "Kubernetes Creation or Modification of Sensitive Role",
+  "origem": {
+    "id": "0fb25791-d8d4-42ab-8fc7-4954642de85f",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/kubernetes/persistence_sensitive_role_creation_or_modification.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1098",
+    "T1098.006"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "A Kubernetes cluster role was created",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-kubernetes-cluster-role-was-created.md",
+    "motivo": "Termos do título: role, kubernete, create. Contexto: cluster. ATT&CK coincidente: T1098.006. Plataforma: k8s."
+  }
+}

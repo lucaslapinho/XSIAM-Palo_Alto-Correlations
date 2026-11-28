@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "52bd0443db2f5209",
+  "titulo": "Azure Modify Storage Settings",
+  "origem": {
+    "id": "6207.6887",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/cloud/azure_modify_storage_settings/azure_modify_storage_settings-splunk-azure.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem."
+}

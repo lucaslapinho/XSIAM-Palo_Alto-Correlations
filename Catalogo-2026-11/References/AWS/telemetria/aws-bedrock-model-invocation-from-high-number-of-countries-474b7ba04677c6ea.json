@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "474b7ba04677c6ea",
+  "titulo": "AWS Bedrock Model Invocation From High Number of Countries",
+  "origem": {
+    "id": "a81fdc25-58a0-4306-a73d-850e9f7fe9eb",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/credential_access_bedrock_invocation_high_number_of_countries.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1528",
+    "T1078",
+    "T1078.004"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "AWS Bedrock model invocation logging deletion",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-bedrock-model-invocation-logging-deletion.md",
+    "motivo": "Termos do título: model, invocation, bedrock, aws. Plataforma: aws."
+  }
+}

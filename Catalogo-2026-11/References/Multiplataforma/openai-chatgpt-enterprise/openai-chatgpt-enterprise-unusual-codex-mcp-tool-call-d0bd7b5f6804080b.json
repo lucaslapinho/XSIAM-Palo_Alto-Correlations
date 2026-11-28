@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d0bd7b5f6804080b",
+  "titulo": "OpenAI ChatGPT Enterprise Unusual Codex MCP Tool Call",
+  "origem": {
+    "id": "2b284f6d-5307-4f42-968a-0769005c740e",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/openai_chatgpt_enterprise/collection_openai_chatgpt_enterprise_codex_mcp_tool_call.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Openai_Chatgpt_Enterprise",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1213"
+  ]
+}

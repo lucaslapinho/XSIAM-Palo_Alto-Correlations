@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5c0bda4f62581b64",
+  "titulo": "AWS ECR Repository or Registry Policy Granted Public Access",
+  "origem": {
+    "id": "699fdfb9-8430-4dcb-b5a9-da67dae64808",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/exfiltration_ecr_repository_policy_granted_public_access.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1537"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a2f06dec33f574ac",
+  "titulo": "AWS IAM Create User via Assumed Role on EC2 Instance",
+  "origem": {
+    "id": "f7a1c536-9ac0-11ef-9911-f661ea17fbcd",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/persistence_iam_create_user_via_assumed_role_on_ec2_instance.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1136",
+    "T1136.003"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "AWS user creation",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-user-creation.md",
+    "motivo": "O catálogo inclui criação de usuário e uma variante para IP desconhecido. A lógica-fonte tem cobertura ou qualificação própria; a documentação não estabelece que toda criação dispare."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0ce6e398878a93c4",
+  "titulo": "Cisco Secure Firewall - Potential Data Exfiltration",
+  "origem": {
+    "id": "3d8536b6-52b4-4c3e-b695-3f2e90bb22be",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/network/cisco_secure_firewall___potential_data_exfiltration.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Nasreddine Bencherchali, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

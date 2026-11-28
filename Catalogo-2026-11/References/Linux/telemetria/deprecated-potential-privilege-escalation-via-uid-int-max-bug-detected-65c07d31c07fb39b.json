@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "65c07d31c07fb39b",
+  "titulo": "Deprecated - Potential Privilege Escalation via UID INT_MAX Bug Detected",
+  "origem": {
+    "id": "d55436a8-719c-445f-92c4-c113ff2f9ba5",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/_deprecated/privilege_escalation_linux_uid_int_max_bug.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Operador de origem sem tradutor.",
+  "mitre": [
+    "T1068"
+  ]
+}

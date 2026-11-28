@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "19386e164f190976",
+  "titulo": "Suspicious User-Agents Related To Recon Tools",
+  "origem": {
+    "id": "19aa4f58-94ca-45ff-bc34-92e533c0994a",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/web/webserver_generic/web_susp_useragents.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems), Tim Shelton"
+  },
+  "plataforma": "Webserver",
+  "servico": "webserver",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"category\":\"webserver\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1190"
+  ]
+}

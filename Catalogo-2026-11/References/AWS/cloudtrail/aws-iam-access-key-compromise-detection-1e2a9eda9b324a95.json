@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1e2a9eda9b324a95",
+  "titulo": "AWS IAM Access Key Compromise Detection",
+  "origem": {
+    "id": "AWS.IAM.AccessKeyCompromised",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_cloudtrail_rules/aws_key_compromised.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Avaliar dependências",
+  "motivo": "Campo CloudTrail sem equivalência escalar validada: requestParameters",
+  "mitre": [
+    "T1552"
+  ]
+}

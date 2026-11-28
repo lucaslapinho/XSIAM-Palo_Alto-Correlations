@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6e4b25e05d2b43c3",
+  "titulo": "O365 New Management Role Assignment",
+  "origem": {
+    "id": "6498.7277",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/cloud/o365_new_management_role_assignment/o365_new_management_role_assignment-splunk-o365.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious Azure AD Administrator Role assignment",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/identity-assigned-an-azure-ad-administrator-role.md",
+    "motivo": "Termos do título: assignment, role. Variante de Identity assigned an Azure AD Administrator Role."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6d4695f0bdb488c2",
+  "titulo": "Potential WIREFIRE Web Shell",
+  "origem": {
+    "id": "27652.50276",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/web/potential_wirefire_web_shell/potential_wirefire_web_shell-snowflake-cloudflare_waf.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Web",
+  "status": "Avaliar dependências",
+  "motivo": "Dataset, janela temporal ou SQL fora dos perfis CloudTrail e criação de processo."
+}

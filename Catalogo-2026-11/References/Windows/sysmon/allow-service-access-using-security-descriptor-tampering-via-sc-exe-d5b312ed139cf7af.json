@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d5b312ed139cf7af",
+  "titulo": "Allow Service Access Using Security Descriptor Tampering Via Sc.EXE",
+  "origem": {
+    "id": "6c8fbee5-dee8-49bc-851d-c3142d02aa47",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_sc_sdset_allow_service_changes.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: CommandLine, Image, OriginalFileName, ParentImage.",
+  "mitre": [
+    "T1543.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Service execution via sc.exe",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/service-execution-via-sc-exe.md",
+    "motivo": "Termos do título: sc, service. Predicado-fonte e ficha nativa contêm sc.exe."
+  }
+}

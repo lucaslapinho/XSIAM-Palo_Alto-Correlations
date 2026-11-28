@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d8cae7bd38cda500",
+  "titulo": "Service abuse: Self-service platform redirecting to newly registered suspicious domain",
+  "origem": {
+    "id": "c4c38bbe-9d77-5040-9e78-92f2d50b3806",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/service_abuse_self_service_platform_new_domain.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, ml.link_analysis, network.whois, regex.iextract, strings.parse_domain.",
+  "mitre": [
+    "T1566"
+  ]
+}

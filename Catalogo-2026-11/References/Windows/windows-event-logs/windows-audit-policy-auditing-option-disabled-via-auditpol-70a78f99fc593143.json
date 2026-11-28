@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "70a78f99fc593143",
+  "titulo": "Windows Audit Policy Auditing Option Disabled via Auditpol",
+  "origem": {
+    "id": "663a7a50-b752-4c84-975b-8325ca3f6f9e",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_audit_policy_auditing_option_disabled_via_auditpol.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Nasreddine Bencherchali, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Avaliar dependências",
+  "motivo": "Agregação, datamodel ou medidas do tstats requerem tradução específica."
+}

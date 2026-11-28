@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "229d42e62861a77d",
+  "titulo": "Failed Logon From Public IP",
+  "origem": {
+    "id": "f88e112a-21aa-44bd-9b01-6ee2a2bbbed1",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/account_management/win_security_susp_failed_logon_source.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "NVISO"
+  },
+  "plataforma": "Windows",
+  "servico": "security",
+  "status": "Avaliar dependências",
+  "motivo": "Modificador Sigma exige revisão: IpAddress|cidr",
+  "mitre": [
+    "T1078",
+    "T1190",
+    "T1133"
+  ]
+}

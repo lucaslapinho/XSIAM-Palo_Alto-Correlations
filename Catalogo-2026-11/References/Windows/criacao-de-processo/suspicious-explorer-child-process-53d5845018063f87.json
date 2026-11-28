@@ -1,0 +1,31 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "53d5845018063f87",
+  "titulo": "Suspicious Explorer Child Process",
+  "origem": {
+    "id": "9a5b4e31-6cde-4295-9ff7-6be1b8567e1b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/initial_access_via_explorer_suspicious_child_parent_args.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: ?process.pe.original_file_name",
+  "mitre": [
+    "T1566",
+    "T1566.001",
+    "T1566.002",
+    "T1059",
+    "T1059.001",
+    "T1059.003",
+    "T1059.005",
+    "T1559",
+    "T1559.001",
+    "T1218",
+    "T1218.005",
+    "T1218.010",
+    "T1218.011"
+  ]
+}

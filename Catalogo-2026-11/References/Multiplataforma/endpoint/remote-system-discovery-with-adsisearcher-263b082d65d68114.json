@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "263b082d65d68114",
+  "titulo": "Remote System Discovery with Adsisearcher",
+  "origem": {
+    "id": "70803451-0047-4e12-9d63-77fa7eb8649c",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/remote_system_discovery_with_adsisearcher.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mauricio Velazco, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

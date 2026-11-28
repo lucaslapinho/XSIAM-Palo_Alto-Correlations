@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cb6ac0dd5b41eae9",
+  "titulo": "Execution from Startup Folder",
+  "origem": {
+    "id": "5997.14611",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/endpoint/execution_from_startup_folder/execution_from_startup_folder-snowflake-crowdstrikefdr_process.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Operador, escape de literal SQL ou construção fora do perfil.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "An uncommon file was created in the startup folder",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-uncommon-file-was-created-in-the-startup-folder.md",
+    "motivo": "Termos do título: startup, folder."
+  }
+}

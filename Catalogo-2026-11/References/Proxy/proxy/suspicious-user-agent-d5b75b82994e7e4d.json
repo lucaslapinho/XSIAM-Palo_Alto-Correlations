@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d5b75b82994e7e4d",
+  "titulo": "Suspicious User Agent",
+  "origem": {
+    "id": "7195a772-4b3f-43a4-a210-6a003d65caa1",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/web/proxy_generic/proxy_ua_susp.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Proxy",
+  "servico": "proxy",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"category\":\"proxy\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1071.001"
+  ]
+}

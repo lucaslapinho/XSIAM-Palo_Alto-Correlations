@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "50c51ed631360d79",
+  "titulo": "PowerShell Download Via Net.WebClient - PowerShell Classic",
+  "origem": {
+    "id": "3236fcd0-b7e3-4433-b4f8-86ad61a9af2d",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/powershell/powershell_classic/posh_pc_download_via_webclient.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "ps_classic_start",
+  "status": "Avaliar dependências",
+  "motivo": "Canal, provedor ou categoria Windows sem mapeamento de esquema validado.",
+  "mitre": [
+    "T1059.001",
+    "T1105"
+  ]
+}

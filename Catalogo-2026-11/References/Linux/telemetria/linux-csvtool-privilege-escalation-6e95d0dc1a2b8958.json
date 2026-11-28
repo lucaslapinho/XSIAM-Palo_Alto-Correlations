@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6e95d0dc1a2b8958",
+  "titulo": "Linux Csvtool Privilege Escalation",
+  "origem": {
+    "id": "f8384f9e-1a5c-4c3a-96d6-8a7e5a38a8b8",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/linux_csvtool_privilege_escalation.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Gowthamaraj Rajendran, Splunk"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

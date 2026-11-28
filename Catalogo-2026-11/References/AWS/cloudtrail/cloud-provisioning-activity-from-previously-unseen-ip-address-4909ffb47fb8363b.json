@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4909ffb47fb8363b",
+  "titulo": "Cloud Provisioning Activity From Previously Unseen IP Address",
+  "origem": {
+    "id": "f86a8ec9-b042-45eb-92f4-e9ed1d781078",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/cloud_provisioning_activity_from_previously_unseen_ip_address.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Rico Valdez, Splunk"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

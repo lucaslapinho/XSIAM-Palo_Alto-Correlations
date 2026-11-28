@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6271988b722a446d",
+  "titulo": "AWS CreateAccessKey",
+  "origem": {
+    "id": "2a9b80d3-6340-4345-11ad-212bf3d0d111",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/aws_createaccesskey.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Bhavin Patel, Radka Viskova, Splunk"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5211677cab856f09",
+  "titulo": "User Risk and MFA Registration Policy Updated",
+  "origem": {
+    "id": "d4c7758e-9417-4f2e-9109-6125d66dabef",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/audit_logs/azure_update_risk_and_mfa_registration_policy.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Harjot Singh (@cyb3rjy0t)"
+  },
+  "plataforma": "Azure",
+  "servico": "auditlogs",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"auditlogs\"} e os campos dos seletores no dataset XSIAM correspondente."
+}

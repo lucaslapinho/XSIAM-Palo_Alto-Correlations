@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "136cd2e1f1d9267a",
+  "titulo": "Roles Are Not Being Used",
+  "origem": {
+    "id": "8c6ec464-4ae4-43ac-936a-291da66ed13d",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/privileged_identity_management/azure_pim_role_not_used.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Mark Morowczynski '@markmorow', Gloria Lee, '@gleeiamglo'"
+  },
+  "plataforma": "Azure",
+  "servico": "pim",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"pim\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1078"
+  ]
+}

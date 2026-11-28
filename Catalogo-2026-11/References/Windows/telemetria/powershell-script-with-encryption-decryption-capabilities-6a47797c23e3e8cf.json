@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6a47797c23e3e8cf",
+  "titulo": "PowerShell Script with Encryption/Decryption Capabilities",
+  "origem": {
+    "id": "1d9aeb0b-9549-46f6-a32d-05e2a001b7fd",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_posh_encryption.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1027",
+    "T1027.013",
+    "T1140",
+    "T1486"
+  ]
+}

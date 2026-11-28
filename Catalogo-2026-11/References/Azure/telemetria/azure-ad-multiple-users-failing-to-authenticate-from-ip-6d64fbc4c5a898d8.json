@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6d64fbc4c5a898d8",
+  "titulo": "Azure AD Multiple Users Failing To Authenticate From Ip",
+  "origem": {
+    "id": "94481a6a-8f59-4c86-957f-55a71e3612a6",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/azure_ad_multiple_users_failing_to_authenticate_from_ip.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mauricio Velazco, Gowthamaraj Rajendran, Splunk"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

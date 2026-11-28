@@ -1,0 +1,29 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "beb857f65fa135eb",
+  "titulo": "Potential Machine Account Relay Attack via SMB",
+  "origem": {
+    "id": "d84a11c0-eb12-4e7d-8a0a-718e38351e29",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/credential_access_machine_account_smb_relay.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1187",
+    "T1557",
+    "T1557.001",
+    "T1021",
+    "T1021.002"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Potential NTLM Relay Attack",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/potential-ntlm-relay-attack.md",
+    "motivo": "Termos do título: relay, attack. ATT&CK coincidente: T1557.001."
+  }
+}

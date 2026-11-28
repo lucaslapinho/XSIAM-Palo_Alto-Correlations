@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "275146134f92ccd3",
+  "titulo": "Attachment: PowerShell content",
+  "origem": {
+    "id": "c12566db-83af-506a-b9be-adbc01755999",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_powershell_content.yml",
+    "licenca": "MIT",
+    "autoria": "{'twitter': 'ajpc500'}"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: file.explode.",
+  "mitre": [
+    "T1566"
+  ]
+}

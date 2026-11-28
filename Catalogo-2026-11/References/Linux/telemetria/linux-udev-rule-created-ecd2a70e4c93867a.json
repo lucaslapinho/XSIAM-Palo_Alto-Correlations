@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ecd2a70e4c93867a",
+  "titulo": "Linux UDEV Rule Created",
+  "origem": {
+    "id": "94d0e307-beae-4f85-8150-69c169b979c1",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/linux_udev_rule_created.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Raven Tait, Splunk"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

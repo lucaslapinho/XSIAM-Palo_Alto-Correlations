@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d76a87c1d855b072",
+  "titulo": "Remote Event Log Recon",
+  "origem": {
+    "id": "2053961f-44c7-4a64-b62d-f6e72800af0d",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/rpc_firewall/rpc_firewall_eventlog_recon.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Sagie Dulce, Dekel Paz"
+  },
+  "plataforma": "Rpc_Firewall",
+  "servico": "application",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"rpc_firewall\",\"category\":\"application\",\"definition\":\"Requirements: install and apply the RPC Firewall to all processes with \\\"audit:true action:block uuid:82273fdc-e32a-18c3-3f78-827929dc23ea and uuid:f6beaff7-1e19-4fbb-9f8f-b89e2018337c\\\"\"} e os campos dos seletores no dataset XSIAM correspondente."
+}

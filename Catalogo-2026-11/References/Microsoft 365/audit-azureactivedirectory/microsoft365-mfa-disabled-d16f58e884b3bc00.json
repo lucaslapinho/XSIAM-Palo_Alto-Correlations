@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d16f58e884b3bc00",
+  "titulo": "Microsoft365 MFA Disabled",
+  "origem": {
+    "id": "Microsoft365.MFA.Disabled",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/microsoft_rules/microsoft365_mfa_disabled.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Audit.AzureActiveDirectory",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Microsoft365.Audit.AzureActiveDirectory e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1556"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "MFA Disabled for Google Workspace",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/mfa-disabled-for-google-workspace.md",
+    "motivo": "Termos do título: mfa, disable. ATT&CK coincidente: T1556."
+  }
+}

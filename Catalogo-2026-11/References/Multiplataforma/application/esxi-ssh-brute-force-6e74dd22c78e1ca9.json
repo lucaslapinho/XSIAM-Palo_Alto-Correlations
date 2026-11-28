@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6e74dd22c78e1ca9",
+  "titulo": "ESXi SSH Brute Force",
+  "origem": {
+    "id": "68fe4efa-bbbb-44ee-9f09-d07d2f0f346b",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/esxi_ssh_brute_force.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Raven Tait, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Application",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Possible SSH Brute Force",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/ssh-authentication-brute-force-attempts.md",
+    "motivo": "Termos do título: bruteforce, ssh. Variante de SSH authentication brute force attempts."
+  }
+}

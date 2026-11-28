@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9d6c1a6e8b9ed8f2",
+  "titulo": "Local System Accounts Discovery Attempt - Linux",
+  "origem": {
+    "id": "b45e3d6f-42c6-47d8-a478-df6bd6cf534c",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/process_creation/proc_creation_lnx_local_account.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Alejandro Ortuno, oscd.community, CheraghiMilad"
+  },
+  "plataforma": "Linux",
+  "servico": "process_creation",
+  "status": "Avaliar dependências",
+  "motivo": "Campos sem equivalência nativa verificada: ParentCommandLine",
+  "mitre": [
+    "T1087.001"
+  ]
+}

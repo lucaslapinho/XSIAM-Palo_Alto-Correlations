@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5309a9de2e00413d",
+  "titulo": "DNS Query Length With High Standard Deviation",
+  "origem": {
+    "id": "1a67f15a-f4ff-4170-84e9-08cf6f75d6f5",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/network/dns_query_length_with_high_standard_deviation.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Bhavin Patel, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious DNS traffic with a globally rare DNS query length",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/suspicious-dns-traffic.md",
+    "motivo": "Termos do título: length, dns, query. Variante de Suspicious DNS traffic."
+  }
+}

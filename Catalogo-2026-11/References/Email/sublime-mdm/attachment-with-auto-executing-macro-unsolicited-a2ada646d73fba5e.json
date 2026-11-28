@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a2ada646d73fba5e",
+  "titulo": "Attachment with auto-executing macro (unsolicited)",
+  "origem": {
+    "id": "af6624c3-2a28-5fbb-8936-fb29e55dd29d",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_vba_macro_auto_exec_unsolicited.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: file.oletools, headers.in_reply_to, headers.references, profile.by_sender.",
+  "mitre": [
+    "T1566"
+  ]
+}

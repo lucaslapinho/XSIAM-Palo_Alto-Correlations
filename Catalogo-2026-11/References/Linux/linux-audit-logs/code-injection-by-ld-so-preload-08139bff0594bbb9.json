@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "08139bff0594bbb9",
+  "titulo": "Code Injection by ld.so.preload",
+  "origem": {
+    "id": "38038.68399",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/endpoint/code_injection_by_ldsopreload/code_injection_by_ldsopreload-splunk-unix.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Linux",
+  "servico": "Linux audit logs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Unusual process access to ld.so.preload file",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/unusual-process-access-to-ld-so-preload-file.md",
+    "motivo": "A regra seleciona o caminho/configuração ld.so.preload; o Analytics acrescenta a condição de acesso atípico pelo processo."
+  }
+}

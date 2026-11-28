@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "25af721e87819cfc",
+  "titulo": "GCP Virtual Private Cloud Route Creation",
+  "origem": {
+    "id": "9180ffdf-f3d0-4db3-bf66-7a14bcff71b8",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/gcp/defense_evasion_gcp_virtual_private_cloud_route_created.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "GCP",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1562",
+    "T1562.007",
+    "T1578",
+    "T1578.005"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "GCP Virtual Private Network Route Creation",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/gcp-virtual-private-network-route-creation.md",
+    "motivo": "Termos do título: route, private, virtual, gcp, create. Plataforma: gcp."
+  }
+}

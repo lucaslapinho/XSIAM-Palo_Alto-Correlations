@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "466f20bb384cf137",
+  "titulo": "First Seen Network Flow Exporter Followed by Suspicious Source Activity",
+  "origem": {
+    "id": "882c8edc-1e39-4a60-80b2-485491b6c91c",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/defense_evasion_first_seen_network_flow_exporter_followed_by_suspicious_source_activity.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Cross-Platform",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1562"
+  ]
+}

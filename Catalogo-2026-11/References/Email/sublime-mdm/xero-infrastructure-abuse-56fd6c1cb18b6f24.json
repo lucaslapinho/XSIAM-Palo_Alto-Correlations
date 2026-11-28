@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "56fd6c1cb18b6f24",
+  "titulo": "Xero infrastructure abuse",
+  "origem": {
+    "id": "918c4bd3-987f-5f69-bb46-9465a0b87837",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/xero_infra_abuse.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.scan_base64, body.current_thread, body.links, file.message_screenshot, headers.hops, ml.link_analysis, ml.logo_detect, ml.nlu_classifier, network.whois, regex.icontains, sender.display_name, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

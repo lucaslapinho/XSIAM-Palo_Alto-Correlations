@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "65e1f0a681bb474b",
+  "titulo": "Permission Theft - Detected - Elastic Endgame",
+  "origem": {
+    "id": "c3167e1b-f73c-41be-b60b-87f4df707fe3",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/promotions/privilege_escalation_endgame_permission_theft_detected.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Promotions",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1134",
+    "T1134.001"
+  ]
+}

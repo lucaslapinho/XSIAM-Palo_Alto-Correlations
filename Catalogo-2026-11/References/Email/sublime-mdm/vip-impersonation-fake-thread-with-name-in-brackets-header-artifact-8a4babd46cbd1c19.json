@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8a4babd46cbd1c19",
+  "titulo": "VIP impersonation: Fake thread with name-in-brackets header artifact",
+  "origem": {
+    "id": "815a49c5-173f-5b0d-868d-37a9a258f645",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/vip_impersonation_prev_thread_name_in_brackets.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.previous_threads, headers.auth_summary, regex.extract, sender.display_name, sender.email, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

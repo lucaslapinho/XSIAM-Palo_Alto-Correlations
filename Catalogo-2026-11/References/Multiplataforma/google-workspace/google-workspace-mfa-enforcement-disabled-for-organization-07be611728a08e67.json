@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "07be611728a08e67",
+  "titulo": "Google Workspace MFA Enforcement Disabled For Organization",
+  "origem": {
+    "id": "cad4500a-abd7-4ef3-b5d3-95524de7cfe1",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/google_workspace/impact_google_workspace_mfa_enforcement_disabled.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Google_Workspace",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1531",
+    "T1556",
+    "T1556.006"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "MFA Disabled for Google Workspace",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/mfa-disabled-for-google-workspace.md",
+    "motivo": "A origem inclui desligamento da obrigatoriedade ou permissão de uso da MFA na organização. A ficha não especifica a cobertura distinta de ENFORCE_STRONG_AUTHENTICATION e ALLOW_STRONG_AUTHENTICATION. Fonte requerida: Google Workspace Audit Logs."
+  }
+}

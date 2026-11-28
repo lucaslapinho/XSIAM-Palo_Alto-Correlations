@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5c6ab78240137509",
+  "titulo": "FortiGate Administrator Login from Multiple IP Addresses",
+  "origem": {
+    "id": "8a556117-3f05-430e-b2eb-7df0100b4e3b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/network/initial_access_fortigate_admin_login_multi_srcip.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1078"
+  ]
+}

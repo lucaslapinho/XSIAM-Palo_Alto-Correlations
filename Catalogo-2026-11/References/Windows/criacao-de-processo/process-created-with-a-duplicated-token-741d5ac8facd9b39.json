@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "741d5ac8facd9b39",
+  "titulo": "Process Created with a Duplicated Token",
+  "origem": {
+    "id": "1b0b4818-5655-409b-9c73-341cac4bb73f",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/privilege_escalation_create_process_with_token_unpriv.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1134",
+    "T1134.001",
+    "T1134.002"
+  ]
+}

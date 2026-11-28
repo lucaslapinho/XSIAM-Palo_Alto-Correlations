@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a3d1f0275935832b",
+  "titulo": "Link: Mamba 2FA phishing kit",
+  "origem": {
+    "id": "8d527c0f-9dc8-5d96-ac85-13f67147cc9c",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_mamba_2fa_phishing_kit.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.links, ml.link_analysis, ml.nlu_classifier, regex.contains, regex.icontains, sender.email, strings.contains, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

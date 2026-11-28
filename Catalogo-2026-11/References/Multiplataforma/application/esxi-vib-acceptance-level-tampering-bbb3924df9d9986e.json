@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bbb3924df9d9986e",
+  "titulo": "ESXi VIB Acceptance Level Tampering",
+  "origem": {
+    "id": "d051d94f-c792-445e-b5d2-0b904f93ac09",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/esxi_vib_acceptance_level_tampering.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Raven Tait, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Application",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon VIB or acceptance level reconnaissance on an ESXi host",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-esxcli-software-management-command.md",
+    "motivo": "Termos do título: acceptance, vib, level, esxi. Variante de Uncommon esxcli software management command."
+  }
+}

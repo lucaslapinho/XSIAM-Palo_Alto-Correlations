@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c0027a87468619b6",
+  "titulo": "AWS IAM Customer Managed Policy Version Created or Default Version Set",
+  "origem": {
+    "id": "d4e8f0a1-2b3c-4d5e-a6f7-8b9c0d1e2f3a",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/privilege_escalation_iam_customer_managed_policy_version_created_or_set_default.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo ECS requer mapeamento adicional: aws.cloudtrail.user_identity.arn",
+  "mitre": [
+    "T1098",
+    "T1548",
+    "T1548.005"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "IAM policy version was created",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/iam-policy-version-was-created.md",
+    "motivo": "A origem verifica versão de política com restrições sobre cliente, versão padrão ou permissões. A documentação não revela predicado equivalente."
+  }
+}

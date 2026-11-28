@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "974653e62d65a322",
+  "titulo": "Anthropic Sensitive Claude Project Role Assigned to User",
+  "origem": {
+    "id": "28a17de8-c18e-4672-8953-2c2716a3f7b4",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/anthropic/persistence_anthropic_sensitive_project_role_assigned_to_user.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Anthropic",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1098",
+    "T1098.003"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c206fef10bb0819e",
+  "titulo": "Attachment: PDF file with link to fake Bitcoin exchange",
+  "origem": {
+    "id": "47601cb7-5278-58b1-b503-0456c235a18d",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_pdf_file_fraudulent_cryptocurrency_exchange.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: file.explode, regex.icontains, regex.match, sender.email, strings.strings.",
+  "mitre": [
+    "T1566"
+  ]
+}

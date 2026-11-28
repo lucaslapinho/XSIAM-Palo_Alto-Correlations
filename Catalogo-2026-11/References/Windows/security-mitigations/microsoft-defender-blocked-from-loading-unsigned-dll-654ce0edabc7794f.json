@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "654ce0edabc7794f",
+  "titulo": "Microsoft Defender Blocked from Loading Unsigned DLL",
+  "origem": {
+    "id": "0b0ea3cc-99c8-4730-9c53-45deee2a4c86",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security_mitigations/win_security_mitigations_defender_load_unsigned_dll.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Bhabesh Raj"
+  },
+  "plataforma": "Windows",
+  "servico": "Security-Mitigations",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Security-Mitigations no preset xdr_event_log, Event ID 11, 12. Campos EventData nomeados: ProcessPath.",
+  "mitre": [
+    "T1574.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Unsigned DLL Side-Loading to a signed Microsoft process",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/unsigned-dll-side-loading.md",
+    "motivo": "Termos do título: unsigned, load, microsoft, dll. Variante de Unsigned DLL Side-Loading. ATT&CK coincidente: T1574.001."
+  }
+}

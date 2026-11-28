@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e93b32d3be207106",
+  "titulo": "Microsoft IIS Connection Strings Decryption",
+  "origem": {
+    "id": "c25e9c87-95e1-4368-bfab-9fd34cf867ec",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/credential_access_iis_connectionstrings_dumping.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: ?process.pe.original_file_name",
+  "mitre": [
+    "T1003",
+    "T1552",
+    "T1552.001"
+  ]
+}

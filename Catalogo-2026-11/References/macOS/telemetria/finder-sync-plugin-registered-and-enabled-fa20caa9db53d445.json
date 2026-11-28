@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "fa20caa9db53d445",
+  "titulo": "Finder Sync Plugin Registered and Enabled",
+  "origem": {
+    "id": "37f638ea-909d-4f94-9248-edd21e4a9906",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/persistence_finder_sync_plugin_pluginkit.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic, Massimo Bertocchi"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Tipo de literal sem correspondência.",
+  "mitre": [
+    "T1543"
+  ]
+}

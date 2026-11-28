@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1e5281928c4fd5c4",
+  "titulo": "Link: Google Cloud Storage link with index.php in URL",
+  "origem": {
+    "id": "d0ecb49a-6251-51b2-850e-b3503dd3d02f",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_storage_google_indexphp.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, regex.icontains, strings.iends_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

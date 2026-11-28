@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2fc1e39a389018dc",
+  "titulo": "Potential Malicious AppX Package Installation Attempts",
+  "origem": {
+    "id": "09d3b48b-be17-47f5-bf4e-94e7e75d09ce",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/appxdeployment_server/win_appxdeployment_server_mal_appx_names.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "appxdeployment-server",
+  "status": "Avaliar dependências",
+  "motivo": "Canal, provedor ou categoria Windows sem mapeamento de esquema validado."
+}

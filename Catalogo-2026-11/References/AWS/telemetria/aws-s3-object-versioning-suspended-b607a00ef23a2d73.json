@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b607a00ef23a2d73",
+  "titulo": "AWS S3 Object Versioning Suspended",
+  "origem": {
+    "id": "30b5bb96-c7db-492c-80e9-1eab00db580b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/impact_s3_object_versioning_disabled.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1490"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Object versioning was disabled",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/object-versioning-was-disabled.md",
+    "motivo": "As variantes publicadas exigem estado anterior em conformidade ou identidade incomum. A regra externa exige somente chamada bem-sucedida pedindo Suspended e suas exclusões de automação. Fonte requerida: AWS Audit Log."
+  }
+}

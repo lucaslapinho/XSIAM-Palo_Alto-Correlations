@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c404a00d2ed9c120",
+  "titulo": "System Shutdown or Reboot",
+  "origem": {
+    "id": "8106.10012",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/endpoint/system_shutdown_or_reboot/system_shutdown_or_reboot-splunk-winevent.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows event logs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "System shutdown or reboot",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/system-shutdown-or-reboot.md",
+    "motivo": "Termos do título: reboot, shutdown."
+  }
+}

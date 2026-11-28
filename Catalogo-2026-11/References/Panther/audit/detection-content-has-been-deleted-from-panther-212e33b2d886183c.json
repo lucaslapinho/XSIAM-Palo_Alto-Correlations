@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "212e33b2d886183c",
+  "titulo": "Detection content has been deleted from Panther",
+  "origem": {
+    "id": "Panther.Detection.Deleted",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/panther_audit_rules/panther_detection_deleted.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Panther",
+  "servico": "Audit",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Panther.Audit e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1562"
+  ]
+}

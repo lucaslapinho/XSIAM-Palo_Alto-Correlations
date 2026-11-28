@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6db5cdac694a3752",
+  "titulo": "RDP Port Forwarding Rule Added Via Netsh.EXE",
+  "origem": {
+    "id": "782d6f3e-4c5d-4b8c-92a3-1d05fed72e63",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_netsh_port_forwarding_3389.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems), oscd.community"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.",
+  "mitre": [
+    "T1090"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "An uncommon iptables port forwarding rule",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/iptables-configuration-command-was-executed.md",
+    "motivo": "Termos do título: forwarding, port, rule. Variante de Iptables configuration command was executed."
+  }
+}

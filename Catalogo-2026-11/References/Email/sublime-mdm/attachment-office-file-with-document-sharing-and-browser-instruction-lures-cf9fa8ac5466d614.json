@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cf9fa8ac5466d614",
+  "titulo": "Attachment: Office file with document sharing and browser instruction lures",
+  "origem": {
+    "id": "b1250a4b-fd4d-5c52-af60-83800eedac10",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_office_sharing_sus_ocr.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: file.explode, regex.icontains, strings.ends_with, strings.icontains, strings.raw.",
+  "mitre": [
+    "T1566"
+  ]
+}

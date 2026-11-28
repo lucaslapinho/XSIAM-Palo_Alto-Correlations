@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b3778f139ef73cf2",
+  "titulo": "Unusual Windows Path Activity",
+  "origem": {
+    "id": "445a342e-03fb-42d0-8656-0367eb2dead5",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/ml/persistence_ml_windows_anomalous_path_activity.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "machine_learning: mapear a fonte ECS e preservar a semântica machine_learning no XSIAM.",
+  "mitre": [
+    "T1543",
+    "T1543.003",
+    "T1204",
+    "T1204.002"
+  ]
+}

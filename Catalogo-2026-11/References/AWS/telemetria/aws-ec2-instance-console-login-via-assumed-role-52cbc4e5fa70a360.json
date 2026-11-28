@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "52cbc4e5fa70a360",
+  "titulo": "AWS EC2 Instance Console Login via Assumed Role",
+  "origem": {
+    "id": "d1e5e410-3e34-412e-9b1f-dd500b3b55cd",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/lateral_movement_ec2_instance_console_login.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1021",
+    "T1021.007",
+    "T1550",
+    "T1550.001",
+    "T1078",
+    "T1078.004",
+    "T1552",
+    "T1552.005"
+  ]
+}

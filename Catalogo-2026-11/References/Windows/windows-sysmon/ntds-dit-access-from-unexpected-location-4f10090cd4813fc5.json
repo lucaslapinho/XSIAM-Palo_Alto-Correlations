@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4f10090cd4813fc5",
+  "titulo": "ntds.dit Access from Unexpected Location",
+  "origem": {
+    "id": "20634.36831",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/endpoint/ntds_access_from_unexpected_location/ntds_access_from_unexpected_location-splunk-sysmon.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "NTDS.dit file written by an uncommon executable",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/ntds-dit-file-written-by-an-uncommon-executable.md",
+    "motivo": "Termos do título: dit, ntds. Contexto: location. Plataforma: windows."
+  }
+}

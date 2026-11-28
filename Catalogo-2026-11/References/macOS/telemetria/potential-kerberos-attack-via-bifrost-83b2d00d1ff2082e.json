@@ -1,0 +1,32 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "83b2d00d1ff2082e",
+  "titulo": "Potential Kerberos Attack via Bifrost",
+  "origem": {
+    "id": "16904215-2c95-4ac8-bf5c-12354e047192",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/lateral_movement_credential_access_kerberos_bifrostconsole.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1550",
+    "T1550.002",
+    "T1550.003",
+    "T1552",
+    "T1552.001",
+    "T1558",
+    "T1558.003",
+    "T1558.005"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Kerberos Pre-Auth Failures by User and Host",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/kerberos-pre-auth-failures-by-user-and-host.md",
+    "motivo": "Termos do título: kerberos. Contexto: attack."
+  }
+}

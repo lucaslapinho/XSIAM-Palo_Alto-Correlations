@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "292046a7477a0c07",
+  "titulo": "Kubectl Network Configuration Modification",
+  "origem": {
+    "id": "877cc04a-3320-411d-bbe9-53266fa5e107",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/command_and_control_kubectl_networking_modification.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1090",
+    "T1572"
+  ]
+}

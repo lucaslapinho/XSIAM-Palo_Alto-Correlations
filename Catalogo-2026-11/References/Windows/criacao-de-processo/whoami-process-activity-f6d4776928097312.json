@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f6d4776928097312",
+  "titulo": "Whoami Process Activity",
+  "origem": {
+    "id": "ef862985-3f13-4262-a686-5f357bbb9bc2",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/discovery_whoami_command_activity.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: ?process.Ext.token.integrity_level_name",
+  "mitre": [
+    "T1033",
+    "T1069"
+  ]
+}

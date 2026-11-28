@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "58d2a982d666f449",
+  "titulo": "SSFileCopyReceiver Writing to Common Persistence Locations",
+  "origem": {
+    "id": "5773cef4-11a5-4d51-a40b-0e0a79d68432",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/persistence_ssfilecopyreceiver_file_writes.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1543",
+    "T1543.001",
+    "T1543.004",
+    "T1546",
+    "T1546.004",
+    "T1098",
+    "T1098.004"
+  ]
+}

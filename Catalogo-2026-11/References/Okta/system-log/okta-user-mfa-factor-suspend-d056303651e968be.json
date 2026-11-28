@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d056303651e968be",
+  "titulo": "Okta User MFA Factor Suspend",
+  "origem": {
+    "id": "Okta.User.MFA.Factor.Suspend",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/okta_rules/okta_user_mfa_factor_suspend.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Okta",
+  "servico": "System Log",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Okta.SystemLog em okta_sso_raw. Predicado de evento conferido com 2 fixtures Panther. Deduplicação e destino do alerta dependem da implantação.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "A user modified an Okta MFA factor",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-user-modified-an-okta-mfa-factor.md",
+    "motivo": "Termos do título: factor, mfa, okta. Plataforma: okta."
+  }
+}

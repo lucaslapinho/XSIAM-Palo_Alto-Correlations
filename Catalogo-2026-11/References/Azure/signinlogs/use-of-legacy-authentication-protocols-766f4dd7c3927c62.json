@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "766f4dd7c3927c62",
+  "titulo": "Use of Legacy Authentication Protocols",
+  "origem": {
+    "id": "60f6535a-760f-42a9-be3f-c9a0a025906e",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/signin_logs/azure_legacy_authentication_protocols.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Yochana Henderson, '@Yochana-H'"
+  },
+  "plataforma": "Azure",
+  "servico": "signinlogs",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"signinlogs\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1078.004",
+    "T1110"
+  ]
+}

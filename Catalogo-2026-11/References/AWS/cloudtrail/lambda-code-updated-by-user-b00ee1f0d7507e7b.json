@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b00ee1f0d7507e7b",
+  "titulo": "Lambda Code Updated by User",
+  "origem": {
+    "id": "AWS.Lambda.UpdateFunctionCode",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_cloudtrail_rules/aws_overwrite_lambda_code.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Panther usa enriquecimento, função auxiliar, transformação ou campo dinâmico.",
+  "mitre": [
+    "T1078"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "An AWS Lambda function was modified",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-aws-lambda-function-was-modified.md",
+    "motivo": "O Analytics descreve alteração de Lambda, sem explicitar predicados de camada, versão, identidade e APIs de cada regra-fonte."
+  }
+}

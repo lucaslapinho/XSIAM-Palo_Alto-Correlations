@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4ec92c7eaab8795c",
+  "titulo": "Entra ID OAuth Flow by Microsoft Authentication Broker to Device Registration Service (DRS)",
+  "origem": {
+    "id": "375132c6-25d5-11f0-8745-f661ea17fbcd",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/initial_access_entra_id_suspicious_oauth_flow_via_auth_broker_to_drs.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1078",
+    "T1078.004",
+    "T1566",
+    "T1566.002",
+    "T1528",
+    "T1550",
+    "T1550.001"
+  ]
+}

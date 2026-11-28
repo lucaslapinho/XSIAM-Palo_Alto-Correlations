@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ded6a672ca7bd552",
+  "titulo": "Cisco Disabling Logging",
+  "origem": {
+    "id": "9e8f6035-88bf-4a63-96b6-b17c0508257e",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/network/cisco/aaa/cisco_cli_disable_logging.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Clark"
+  },
+  "plataforma": "Cisco",
+  "servico": "aaa",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"cisco\",\"service\":\"aaa\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1685"
+  ]
+}

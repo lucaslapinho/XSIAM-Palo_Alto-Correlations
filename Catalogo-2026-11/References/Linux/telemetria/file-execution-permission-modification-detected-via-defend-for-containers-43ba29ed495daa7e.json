@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "43ba29ed495daa7e",
+  "titulo": "File Execution Permission Modification Detected via Defend for Containers",
+  "origem": {
+    "id": "ec604672-bed9-43e1-8871-cf591c052550",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/cloud_defend/execution_suspicious_file_made_executable_via_chmod_inside_a_container.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1059",
+    "T1222",
+    "T1222.002",
+    "T1548",
+    "T1548.001"
+  ]
+}

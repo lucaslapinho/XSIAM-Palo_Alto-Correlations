@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "831d0c1abdbdcfec",
+  "titulo": "Suspicious Browser Child Process - MacOS",
+  "origem": {
+    "id": "0250638a-2b28-4541-86fc-ea4c558fa0c6",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/macos/process_creation/proc_creation_macos_susp_browser_child_process.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Sohan G (D4rkCiph3r)"
+  },
+  "plataforma": "macOS",
+  "servico": "process_creation",
+  "status": "Avaliar dependências",
+  "motivo": "Campos sem equivalência nativa verificada: ParentImage",
+  "mitre": [
+    "T1189",
+    "T1203",
+    "T1059"
+  ]
+}

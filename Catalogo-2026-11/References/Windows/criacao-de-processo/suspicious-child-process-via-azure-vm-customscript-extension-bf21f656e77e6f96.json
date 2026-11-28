@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bf21f656e77e6f96",
+  "titulo": "Suspicious Child Process via Azure VM CustomScript Extension",
+  "origem": {
+    "id": "b4d4f0fb-908e-4cd1-ac8f-795c0433db0a",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/execution_azure_customscript_extension_suspicious_descendant.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1651",
+    "T1059",
+    "T1059.001",
+    "T1059.003",
+    "T1218"
+  ]
+}

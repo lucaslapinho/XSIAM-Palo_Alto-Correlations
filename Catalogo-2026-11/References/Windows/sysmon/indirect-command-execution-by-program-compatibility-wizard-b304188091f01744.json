@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b304188091f01744",
+  "titulo": "Indirect Command Execution By Program Compatibility Wizard",
+  "origem": {
+    "id": "b97cd4b1-30b8-4a9d-bd72-6293928d52bc",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_lolbin_pcwrun.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "A. Sungurov , oscd.community"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: ParentImage.",
+  "mitre": [
+    "T1218"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Indirect command execution using the Program Compatibility Assistant",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/indirect-command-execution-using-the-program-compatibility-assistant.md",
+    "motivo": "Termos do título: compatibility, indirect, program, command, execute. Contexto: assistant."
+  }
+}

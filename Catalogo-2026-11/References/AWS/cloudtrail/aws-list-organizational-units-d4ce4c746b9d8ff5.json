@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d4ce4c746b9d8ff5",
+  "titulo": "AWS List Organizational Units",
+  "origem": {
+    "id": "20699.36872",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/cloud/aws_list_organizational_units/aws_list_organizational_units-splunk-awscloudtrail.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Google Workspace organizational unit was modified",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/google-workspace-organizational-unit-was-modified.md",
+    "motivo": "Termos do título: unit, organizational."
+  }
+}

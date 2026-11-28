@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ea3af5bf58f2d021",
+  "titulo": "AWS EC2 Manual Security Group Change",
+  "origem": {
+    "id": "AWS.EC2.ManualSecurityGroupChange",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_cloudtrail_rules/aws_ec2_manual_security_group_changes.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Avaliar dependências",
+  "motivo": "malformed node or string on line 32: <ast.Call object at 0x7ff768bc9a90>",
+  "mitre": [
+    "T1562"
+  ]
+}

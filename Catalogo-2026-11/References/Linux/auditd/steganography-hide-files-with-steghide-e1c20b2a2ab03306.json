@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e1c20b2a2ab03306",
+  "titulo": "Steganography Hide Files with Steghide",
+  "origem": {
+    "id": "ce446a9e-30b9-4483-8e38-d2c9ad0a2280",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/auditd/execve/lnx_auditd_steghide_embed_steganography.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Pawel Mazur"
+  },
+  "plataforma": "Linux",
+  "servico": "auditd",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"linux\",\"service\":\"auditd\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1027.003"
+  ]
+}

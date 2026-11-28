@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "df145460429a28cf",
+  "titulo": "Scheduled Task Execution at Scale via GPO",
+  "origem": {
+    "id": "15a8ba77-1c13-4274-88fe-6bd14133861e",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/privilege_escalation_group_policy_scheduled_task.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1053",
+    "T1053.005",
+    "T1484",
+    "T1484.001",
+    "T1570"
+  ]
+}

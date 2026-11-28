@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "448920df631b39e2",
+  "titulo": "Remote File Download via Script Interpreter",
+  "origem": {
+    "id": "1d276579-3380-4095-ad38-e596a01bc64f",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/command_and_control_remote_file_copy_scripts.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1105",
+    "T1059",
+    "T1059.005",
+    "T1059.007"
+  ]
+}

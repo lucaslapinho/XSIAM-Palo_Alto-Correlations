@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7f441724a0b82307",
+  "titulo": "Communication To LocaltoNet Tunneling Service Initiated - Linux",
+  "origem": {
+    "id": "c4568f5d-131f-4e78-83d4-45b2da0ec4f1",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/network_connection/net_connection_lnx_domain_localtonet_tunnel.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Andreas Braathen (mnemonic.io)"
+  },
+  "plataforma": "Linux",
+  "servico": "network_connection",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"category\":\"network_connection\",\"product\":\"linux\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1572",
+    "T1090",
+    "T1102"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon communication from an npm package to an external host via a tunneling service",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-communication-from-an-npm-package-to-an-external-host.md",
+    "motivo": "Termos do título: tunneling, communication, service. Contexto: initiated. Variante de Uncommon communication from an npm package to an external host. ATT&CK coincidente: T1572."
+  }
+}

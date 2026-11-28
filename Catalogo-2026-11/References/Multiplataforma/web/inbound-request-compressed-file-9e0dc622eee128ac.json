@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9e0dc622eee128ac",
+  "titulo": "Inbound Request Compressed File",
+  "origem": {
+    "id": "5537.22093",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/web/inbound_request_compressed_file/inbound_request_compressed_file-snowflake-cloudflare_waf.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Web",
+  "status": "Avaliar dependências",
+  "motivo": "Dataset, janela temporal ou SQL fora dos perfis CloudTrail e criação de processo."
+}

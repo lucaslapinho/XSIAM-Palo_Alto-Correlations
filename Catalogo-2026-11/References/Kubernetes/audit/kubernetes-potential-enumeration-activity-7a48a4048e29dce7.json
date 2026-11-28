@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7a48a4048e29dce7",
+  "titulo": "Kubernetes Potential Enumeration Activity",
+  "origem": {
+    "id": "597a7e84-187d-458b-9e4f-2f5a0e676711",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/kubernetes/audit/kubernetes_audit_potential_enumeration_activity.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "uniqu3-us3r"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "audit",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"kubernetes\",\"service\":\"audit\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1609",
+    "T1613"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Kubernetes enumeration activity",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/kubernetes-enumeration-activity.md",
+    "motivo": "Termos do título: kubernete, enum. ATT&CK coincidente: T1613. Plataforma: k8s."
+  }
+}

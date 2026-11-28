@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "be41ff13643d905e",
+  "titulo": "Service abuse: Apple callback scam",
+  "origem": {
+    "id": "0cddb6d4-6c72-59ad-8d99-272c99c36fa4",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/service_abuse_apple_noreply.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, headers.reply_to, ml.nlu_classifier, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

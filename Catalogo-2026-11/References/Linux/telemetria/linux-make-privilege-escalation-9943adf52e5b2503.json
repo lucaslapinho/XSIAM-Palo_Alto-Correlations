@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9943adf52e5b2503",
+  "titulo": "Linux Make Privilege Escalation",
+  "origem": {
+    "id": "80b22836-5091-4944-80ee-f733ac443f4f",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/linux_make_privilege_escalation.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Gowthamaraj Rajendran, Splunk"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

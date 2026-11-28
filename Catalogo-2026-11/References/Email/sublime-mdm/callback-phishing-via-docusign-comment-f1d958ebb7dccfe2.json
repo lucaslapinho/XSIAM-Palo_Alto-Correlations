@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f1d958ebb7dccfe2",
+  "titulo": "Callback phishing via DocuSign comment",
+  "origem": {
+    "id": "48aec918-d1bb-511e-8eba-8c34a663f28c",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/callback_phishing_docusign_comment.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, file.message_screenshot, headers.auth_summary, ml.logo_detect, regex.icontains, sender.email, strings.ilike.",
+  "mitre": [
+    "T1566"
+  ]
+}

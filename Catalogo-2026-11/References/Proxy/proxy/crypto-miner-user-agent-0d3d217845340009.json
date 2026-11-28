@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0d3d217845340009",
+  "titulo": "Crypto Miner User Agent",
+  "origem": {
+    "id": "fa935401-513b-467b-81f4-f9e77aa0dd78",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/web/proxy_generic/proxy_ua_cryptominer.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Proxy",
+  "servico": "proxy",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"category\":\"proxy\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1071.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "A Possible crypto miner was detected on a host",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-possible-crypto-miner-was-detected-on-a-host.md",
+    "motivo": "Termos do título: miner, crypto."
+  }
+}

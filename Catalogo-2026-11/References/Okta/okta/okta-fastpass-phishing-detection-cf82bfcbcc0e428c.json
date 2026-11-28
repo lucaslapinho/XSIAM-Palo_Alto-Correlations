@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cf82bfcbcc0e428c",
+  "titulo": "Okta FastPass Phishing Detection",
+  "origem": {
+    "id": "ee39a9f7-5a79-4b0a-9815-d36b3cf28d3e",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/identity/okta/okta_fastpass_phishing_detection.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Songer @austinsonger"
+  },
+  "plataforma": "Okta",
+  "servico": "okta",
+  "status": "Ignorar • Analytics",
+  "motivo": "Mapear a origem {\"product\":\"okta\",\"service\":\"okta\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1566"
+  ],
+  "analytics": {
+    "status": "Cobertura nativa documentada",
+    "detector": "Okta FastPass reported phishing attack suspected",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/okta-fastpass-reported-phishing-attack-suspected.md",
+    "motivo": "A fonte verifica a autenticação MFA recusada pelo FastPass por phishing. O Analytics usa a mesma notificação de suspeita do FastPass no audit log do Okta, por evento."
+  }
+}

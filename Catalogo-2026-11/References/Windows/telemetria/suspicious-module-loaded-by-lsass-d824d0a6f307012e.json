@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d824d0a6f307012e",
+  "titulo": "Suspicious Module Loaded by LSASS",
+  "origem": {
+    "id": "3a6001a0-0939-4bbe-86f4-47d8faeb7b97",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/credential_access_lsass_loaded_susp_dll.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1003",
+    "T1003.001",
+    "T1547",
+    "T1547.005"
+  ]
+}

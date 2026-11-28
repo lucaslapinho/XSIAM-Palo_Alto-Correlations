@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ab861506dabe2416",
+  "titulo": "NtdllPipe Like Activity Execution",
+  "origem": {
+    "id": "bbc865e4-7fcd-45a6-8ff1-95ced28ec5b2",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_cmd_ntdllpipe_redirect.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows).",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon SQL like command line executed by an uncommon CGO",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-sql-like-command-line.md",
+    "motivo": "Termos do título: like, execute. Variante de Uncommon SQL like command line."
+  }
+}

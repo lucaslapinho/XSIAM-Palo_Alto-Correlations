@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "31112f7ce591afb2",
+  "titulo": "Potential Persistence Via Microsoft Office Add-In",
+  "origem": {
+    "id": "8e1cb247-6cf6-42fa-b440-3f27d57e9936",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/file/file_event/file_event_win_office_addin_persistence.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "NVISO"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 11. Campos EventData nomeados: TargetFilename.",
+  "mitre": [
+    "T1137.006"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Microsoft Office adds a value to autostart Registry key",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/microsoft-office-adds-a-value-to-autostart-registry-key.md",
+    "motivo": "Termos do título: office, microsoft, add. Contexto: persistence."
+  }
+}

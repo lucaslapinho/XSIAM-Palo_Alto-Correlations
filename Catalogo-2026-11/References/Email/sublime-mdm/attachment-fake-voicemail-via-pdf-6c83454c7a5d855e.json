@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6c83454c7a5d855e",
+  "titulo": "Attachment: Fake voicemail via PDF",
+  "origem": {
+    "id": "d3587209-a8e6-5209-8dfc-35646b6ccd23",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_fake_vm_pdf.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.ocr, body.current_thread, file.explode, headers.auth_summary, ml.nlu_classifier, sender.email, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

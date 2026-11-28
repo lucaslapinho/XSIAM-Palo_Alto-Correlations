@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7e904420650eac12",
+  "titulo": "Keychain CommandLine Interaction via Unsigned or Untrusted Process",
+  "origem": {
+    "id": "96e90768-c3b7-4df6-b5d9-6237f8bc36a8",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/credential_access_credentials_keychains.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "macOS",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Tipo de literal sem correspondência.",
+  "mitre": [
+    "T1555",
+    "T1555.001"
+  ]
+}

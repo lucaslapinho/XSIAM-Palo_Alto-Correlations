@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d0114231c09044b8",
+  "titulo": "Potential Persistence via Login Hook",
+  "origem": {
+    "id": "ac412404-57a5-476f-858f-4e8fbb4f48d8",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/persistence_loginwindow_plist_modification.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1037",
+    "T1037.002",
+    "T1547",
+    "T1647"
+  ]
+}

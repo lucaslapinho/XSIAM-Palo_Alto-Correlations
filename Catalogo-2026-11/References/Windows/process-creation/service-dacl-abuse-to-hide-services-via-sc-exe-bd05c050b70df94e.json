@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bd05c050b70df94e",
+  "titulo": "Service DACL Abuse To Hide Services Via Sc.EXE",
+  "origem": {
+    "id": "a537cfc3-4297-4789-92b5-345bfd845ad0",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_sc_sdset_hide_sevices.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Andreas Hunkeler (@Karneades)"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.",
+  "mitre": [
+    "T1574.011"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Service execution via sc.exe",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/service-execution-via-sc-exe.md",
+    "motivo": "Termos do título: sc, service. Predicado-fonte e ficha nativa contêm sc.exe. Contexto: abuse."
+  }
+}

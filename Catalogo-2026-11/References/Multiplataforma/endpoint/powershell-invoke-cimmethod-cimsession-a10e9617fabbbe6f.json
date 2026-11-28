@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a10e9617fabbbe6f",
+  "titulo": "PowerShell Invoke CIMMethod CIMSession",
+  "origem": {
+    "id": "651ee958-a433-471c-b264-39725b788b83",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/powershell_invoke_cimmethod_cimsession.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

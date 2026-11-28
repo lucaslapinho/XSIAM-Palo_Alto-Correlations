@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7fc46f1237caed14",
+  "titulo": "AWS IAM Delete Policy",
+  "origem": {
+    "id": "ec3a9362-92fe-11eb-99d0-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/aws_iam_delete_policy.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Splunk"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "AWS IAM resource group deletion",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-iam-resource-group-deletion.md",
+    "motivo": "Termos do título: iam, delete, aws. Plataforma: aws."
+  }
+}

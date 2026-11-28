@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7214c680602daac0",
+  "titulo": "AWS Bedrock Model Invocation GuardRail Intervened",
+  "origem": {
+    "id": "AWS.BedrockModelInvocation.GuardRailIntervened",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_bedrockmodelinvocation_rules/aws_bedrockmodelinvocation_guardrailintervened.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "BedrockModelInvocation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer AWS.BedrockModelInvocation e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T0018.000"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "AWS Bedrock model invocation logging deletion",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-bedrock-model-invocation-logging-deletion.md",
+    "motivo": "Termos do título: model, invocation, bedrock, aws. Plataforma: aws."
+  }
+}

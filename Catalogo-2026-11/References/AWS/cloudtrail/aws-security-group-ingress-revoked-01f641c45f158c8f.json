@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "01f641c45f158c8f",
+  "titulo": "AWS Security Group Ingress Revoked",
+  "origem": {
+    "id": "20715.36905",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/cloud/aws_security_group_ingress_revoked/aws_security_group_ingress_revoked-splunk-awscloudtrail.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Avaliar dependências",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem."
+}

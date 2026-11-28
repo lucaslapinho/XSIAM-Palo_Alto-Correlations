@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f26be9927fc3adf5",
+  "titulo": "Zoom Rare Video Devices",
+  "origem": {
+    "id": "9b2b819d-c76b-4dc6-bd3d-148edb8de83e",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/zoom_rare_video_devices.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Marissa Bower, Raven Tait"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Application",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

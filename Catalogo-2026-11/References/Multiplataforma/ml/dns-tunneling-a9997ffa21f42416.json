@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a9997ffa21f42416",
+  "titulo": "DNS Tunneling",
+  "origem": {
+    "id": "91f02f01-969f-4167-8f66-07827ac3bdd9",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/ml/command_and_control_ml_dns_tunneling.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Ml",
+  "status": "Reter • revisar Analytics",
+  "motivo": "machine_learning: mapear a fonte ECS e preservar a semântica machine_learning no XSIAM.",
+  "mitre": [
+    "T1071",
+    "T1071.004",
+    "T1572",
+    "T1041"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "DNS Tunneling",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/dns-tunneling.md",
+    "motivo": "Termos do título: tunneling, dns. ATT&CK coincidente: T1071."
+  }
+}

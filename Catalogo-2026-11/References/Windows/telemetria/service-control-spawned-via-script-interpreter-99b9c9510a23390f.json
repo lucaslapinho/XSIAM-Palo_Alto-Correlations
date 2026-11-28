@@ -1,0 +1,37 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "99b9c9510a23390f",
+  "titulo": "Service Control Spawned via Script Interpreter",
+  "origem": {
+    "id": "e8571d5f-bea1-46c2-9f56-998de2d3ed95",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/privilege_escalation_service_control_spawned_script_int.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1543",
+    "T1543.003",
+    "T1047",
+    "T1059",
+    "T1059.001",
+    "T1059.003",
+    "T1059.005",
+    "T1569",
+    "T1569.002",
+    "T1218",
+    "T1218.005",
+    "T1218.010",
+    "T1218.011"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Mshta.exe spawns from a browser process that executes a script from a URL",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/mshta-exe-spawns-from-a-browser-process.md",
+    "motivo": "Termos do título: spawn, script. Predicado-fonte e ficha nativa contêm mshta.exe. Variante de Mshta.exe spawns from a browser process. ATT&CK coincidente: T1218.005."
+  }
+}

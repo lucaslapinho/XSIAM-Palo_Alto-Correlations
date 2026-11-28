@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0314eeb21edd4d80",
+  "titulo": "Attachment: Fake research internship offer",
+  "origem": {
+    "id": "4c8e81b8-9a2f-52fd-b25e-95c9123091b9",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_fake_research_internship.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, file.explode, regex.icontains, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

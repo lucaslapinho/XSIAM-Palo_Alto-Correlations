@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "955ae86d3073a2c6",
+  "titulo": "Hack Tool User Agent",
+  "origem": {
+    "id": "c42a3073-30fb-48ae-8c99-c23ada84b103",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/web/proxy_generic/proxy_ua_hacktool.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Proxy",
+  "servico": "proxy",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"category\":\"proxy\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1190",
+    "T1110"
+  ]
+}

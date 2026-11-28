@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c59b6f9b65e0a368",
+  "titulo": "AWS Bedrock Model Invocation Logging Disabled or Modified",
+  "origem": {
+    "id": "fa830742-fd41-4b12-a287-2c57bdf079ef",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/defense_evasion_bedrock_model_invocation_logging_disabled_or_modified.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw; confirmar projeção de campos e tipos do JSON. Semântica de event.outcome segundo o pipeline aws.cloudtrail da Elastic; aplicar intervalo original no Query Center.",
+  "mitre": [
+    "T1562",
+    "T1562.008"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "AWS Bedrock model invocation logging deletion",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-bedrock-model-invocation-logging-deletion.md",
+    "motivo": "A exclusão de logging do Bedrock é coberta. A regra também inclui outras operações, como alteração da configuração de logging."
+  }
+}

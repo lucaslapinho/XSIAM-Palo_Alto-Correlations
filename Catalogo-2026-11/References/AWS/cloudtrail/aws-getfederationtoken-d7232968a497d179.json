@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d7232968a497d179",
+  "titulo": "AWS GetFederationToken",
+  "origem": {
+    "id": "44956.90090",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/cloud/aws_getfederationtoken/aws_getfederationtoken-splunk-awscloudtrail.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Avaliar dependências",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem."
+}

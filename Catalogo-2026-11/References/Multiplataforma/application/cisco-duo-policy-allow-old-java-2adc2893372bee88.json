@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2adc2893372bee88",
+  "titulo": "Cisco Duo Policy Allow Old Java",
+  "origem": {
+    "id": "ff56d843-57de-4a87-b726-13b145f6bf96",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/cisco_duo_policy_allow_old_java.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Patrick Bareiss, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Application",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

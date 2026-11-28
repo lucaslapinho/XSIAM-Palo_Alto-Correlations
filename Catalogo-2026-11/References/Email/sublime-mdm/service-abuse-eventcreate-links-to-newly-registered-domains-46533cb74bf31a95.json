@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "46533cb74bf31a95",
+  "titulo": "Service abuse: EventCreate links to newly registered domains",
+  "origem": {
+    "id": "4800b169-b40b-5664-b763-98f21661ba46",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/service_abuse_event_create_new_domain.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, ml.link_analysis, network.whois.",
+  "mitre": [
+    "T1566"
+  ]
+}

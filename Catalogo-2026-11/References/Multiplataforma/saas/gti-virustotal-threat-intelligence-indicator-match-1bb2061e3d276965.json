@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1bb2061e3d276965",
+  "titulo": "GTI/VirusTotal Threat Intelligence Indicator Match",
+  "origem": {
+    "id": "Standard.GTI.MaliciousIndicator",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/standard_rules/gti_malicious_indicator.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "SaaS",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Amazon.EKS.Audit, Asana.Audit, Atlassian.Audit, AWS.ALB, AWS.CloudTrail, AWS.VPCFlow, Azure.Audit, Azure.MonitorActivity, Box.Event, Cloudflare.Firewall, Cloudflare.HttpRequest, Crowdstrike.FDREvent, GCP.AuditLog, GSuite.ActivityEvent, Notion.AuditLogs, Okta.SystemLog, OneLogin.Events, OnePassword.SignInAttempt, Zendesk.Audit, Zoom.Activity e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1595.001"
+  ]
+}

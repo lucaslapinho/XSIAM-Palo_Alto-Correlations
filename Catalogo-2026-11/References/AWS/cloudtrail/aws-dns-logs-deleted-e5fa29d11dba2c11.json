@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e5fa29d11dba2c11",
+  "titulo": "AWS DNS Logs Deleted",
+  "origem": {
+    "id": "AWS.CloudTrail.DNSLogsDeleted",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_cloudtrail_rules/aws_dns_logs_deleted.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw. 1 testes Panther reproduzidos em avaliador local do predicado. Validar coleta da ação no tenant. Configurações de alerta/deduplicação pertencem ao agendamento.",
+  "mitre": [
+    "T1562.008"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "AWS Route53 DNS Resolver query logging configuration deletion",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-route53-dns-resolver-query-logging-configuration-deletion.md",
+    "motivo": "A exclusão de configuração DNS Resolver coincide, mas a variante publicada especifica identidade não administrativa. A fonte também aceita administradores."
+  }
+}

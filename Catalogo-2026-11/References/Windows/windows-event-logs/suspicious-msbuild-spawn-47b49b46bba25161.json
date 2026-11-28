@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "47b49b46bba25161",
+  "titulo": "Suspicious MSBuild Spawn",
+  "origem": {
+    "id": "a115fba6-5514-11eb-ae93-0242ac130002",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/suspicious_msbuild_spawn.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Avaliar dependências",
+  "motivo": "Agregação, datamodel ou medidas do tstats requerem tradução específica."
+}

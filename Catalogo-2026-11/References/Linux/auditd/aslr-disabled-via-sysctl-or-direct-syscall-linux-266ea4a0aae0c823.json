@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "266ea4a0aae0c823",
+  "titulo": "ASLR Disabled Via Sysctl or Direct Syscall - Linux",
+  "origem": {
+    "id": "e497a24e-9345-4a62-9803-b06d7d7cb132",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/auditd/lnx_auditd_disable_aslr_protection.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Milad Cheraghi"
+  },
+  "plataforma": "Linux",
+  "servico": "auditd",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"linux\",\"service\":\"auditd\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1685",
+    "T1055.009"
+  ]
+}

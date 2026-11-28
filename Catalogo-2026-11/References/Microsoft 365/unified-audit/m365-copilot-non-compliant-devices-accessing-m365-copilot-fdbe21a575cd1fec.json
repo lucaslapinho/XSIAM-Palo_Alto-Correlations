@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "fdbe21a575cd1fec",
+  "titulo": "M365 Copilot Non Compliant Devices Accessing M365 Copilot",
+  "origem": {
+    "id": "e26bc52d-9cbc-4743-9745-e8781d935042",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/m365_copilot_non_compliant_devices_accessing_m365_copilot.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Rod Soto"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Unified Audit",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

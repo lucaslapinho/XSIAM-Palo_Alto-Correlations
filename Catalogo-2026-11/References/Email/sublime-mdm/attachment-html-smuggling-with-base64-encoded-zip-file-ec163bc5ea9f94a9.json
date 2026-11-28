@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ec163bc5ea9f94a9",
+  "titulo": "Attachment: HTML smuggling with base64 encoded ZIP file",
+  "origem": {
+    "id": "47e388de-08f8-5261-8571-99dbf73a352d",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_html_smuggling_b64_zip.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: file.parse_text, regex.contains, strings.contains, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

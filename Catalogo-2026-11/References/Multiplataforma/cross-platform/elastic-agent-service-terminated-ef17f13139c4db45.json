@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ef17f13139c4db45",
+  "titulo": "Elastic Agent Service Terminated",
+  "origem": {
+    "id": "b627cd12-dac4-11ec-9582-f661ea17fbcd",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/defense_evasion_elastic_agent_service_terminated.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Cross-Platform",
+  "status": "Avaliar dependências",
+  "motivo": "Tipo de literal sem correspondência.",
+  "mitre": [
+    "T1562",
+    "T1562.001",
+    "T1489"
+  ]
+}

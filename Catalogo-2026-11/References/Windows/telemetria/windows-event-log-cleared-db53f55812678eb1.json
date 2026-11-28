@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "db53f55812678eb1",
+  "titulo": "Windows Event Log Cleared",
+  "origem": {
+    "id": "ad517544-aff9-4c96-bd99-d6eb43bfbb6a",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_event_log_cleared.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Rico Valdez, Michael Haag, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Windows Event Log was cleared using wevtutil.exe",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/windows-event-log-was-cleared-using-wevtutil-exe.md",
+    "motivo": "A origem observa o evento de log já limpo, independente da ferramenta. O detector oficial observa limpeza por wevtutil.exe através do agente; outros mecanismos podem produzir os mesmos eventos de auditoria."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4ea387cb821f2973",
+  "titulo": "System Information Discovery Detection",
+  "origem": {
+    "id": "8e99f89e-ae58-4ebc-bf52-ae0b1a277e72",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/system_information_discovery_detection.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Patrick Bareiss, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Avaliar dependências",
+  "motivo": "Estágio SPL adicional afeta a seleção ou a agregação: eventstats"
+}

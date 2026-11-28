@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2713a3b80e99847d",
+  "titulo": "Okta: API Token Created_Deleted",
+  "origem": {
+    "id": "10788.17830",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/application/okta_api_token_created_deleted/okta_api_token_created_deleted-splunk-okta.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Okta",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Okta API Token Created",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/okta-api-token-created.md",
+    "motivo": "A fonte consulta criação e revogação. O Analytics documenta apenas criação."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a337eecc7b31a723",
+  "titulo": "Kubernetes Anonymous Request Authorized by Unusual User Agent",
+  "origem": {
+    "id": "63c057cc-339a-11ed-a261-0242ac120002",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/kubernetes/initial_access_anonymous_request_authorized.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1078",
+    "T1078.001"
+  ]
+}

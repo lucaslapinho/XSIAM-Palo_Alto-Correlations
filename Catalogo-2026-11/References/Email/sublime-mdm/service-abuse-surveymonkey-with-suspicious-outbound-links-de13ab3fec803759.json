@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "de13ab3fec803759",
+  "titulo": "Service abuse: SurveyMonkey with suspicious outbound links",
+  "origem": {
+    "id": "f183bd14-d8f0-5a69-9cce-9a9eee855bf7",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/service_abuse_surveymonkey_suspicious_outbound.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.html, sender.email, strings.icontains, strings.parse_domain.",
+  "mitre": [
+    "T1566"
+  ]
+}

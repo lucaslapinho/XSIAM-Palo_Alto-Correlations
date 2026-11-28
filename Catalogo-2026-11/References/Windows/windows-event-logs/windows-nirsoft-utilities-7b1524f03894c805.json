@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7b1524f03894c805",
+  "titulo": "Windows NirSoft Utilities",
+  "origem": {
+    "id": "5b2f4596-7d4c-11ec-88a7-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_nirsoft_utilities.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Avaliar dependências",
+  "motivo": "Estágio SPL adicional afeta a seleção ou a agregação: `drop_dm_object_name(\"Processes\")`"
+}

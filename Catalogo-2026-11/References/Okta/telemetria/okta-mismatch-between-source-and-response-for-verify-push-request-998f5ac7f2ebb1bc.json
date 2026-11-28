@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "998f5ac7f2ebb1bc",
+  "titulo": "Okta Mismatch Between Source and Response for Verify Push Request",
+  "origem": {
+    "id": "8085b79b-9b85-4e67-ad63-351c9e9a5e9a",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/okta_mismatch_between_source_and_response_for_verify_push_request.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "John Murphy and Jordan Ruocco, Okta, Michael Haag, Bhavin Patel, Splunk"
+  },
+  "plataforma": "Okta",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

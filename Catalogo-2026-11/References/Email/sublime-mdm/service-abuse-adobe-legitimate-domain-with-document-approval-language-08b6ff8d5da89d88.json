@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "08b6ff8d5da89d88",
+  "titulo": "Service abuse: Adobe legitimate domain with document approval language",
+  "origem": {
+    "id": "237f4da4-f95c-5965-9e29-106620ee2fff",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/service_abuse_adobe_document_approval.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, regex.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

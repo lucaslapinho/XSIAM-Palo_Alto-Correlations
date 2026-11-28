@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7b00e9f6ea6aefd7",
+  "titulo": "Process Discovery via Tasklist",
+  "origem": {
+    "id": "cc16f774-59f9-462d-8b98-d27ccd4519ec",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/_deprecated/discovery_process_discovery_via_tasklist_command.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "_Deprecated",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1057"
+  ]
+}

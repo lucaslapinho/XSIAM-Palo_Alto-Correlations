@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d54075d0a07764b0",
+  "titulo": "Windows Command Shell DCRat ForkBomb Payload",
+  "origem": {
+    "id": "2bb1a362-7aa8-444a-92ed-1987e8da83e1",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_command_shell_dcrat_forkbomb_payload.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Avaliar dependências",
+  "motivo": "Agregação, datamodel ou medidas do tstats requerem tradução específica."
+}

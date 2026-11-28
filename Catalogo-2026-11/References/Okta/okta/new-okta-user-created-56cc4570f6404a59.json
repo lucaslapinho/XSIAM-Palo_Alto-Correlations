@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "56cc4570f6404a59",
+  "titulo": "New Okta User Created",
+  "origem": {
+    "id": "b6c718dd-8f53-4b9f-98d8-93fdca966969",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/identity/okta/okta_user_created.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Okta",
+  "servico": "okta",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"service\":\"okta\",\"product\":\"okta\"} e os campos dos seletores no dataset XSIAM correspondente."
+}

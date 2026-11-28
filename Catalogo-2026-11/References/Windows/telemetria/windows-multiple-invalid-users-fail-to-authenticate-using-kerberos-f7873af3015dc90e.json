@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f7873af3015dc90e",
+  "titulo": "Windows Multiple Invalid Users Fail To Authenticate Using Kerberos",
+  "origem": {
+    "id": "001266a6-9d5b-11eb-829b-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_multiple_invalid_users_fail_to_authenticate_using_kerberos.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mauricio Velazco, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Estágio SPL adicional afeta a seleção ou a agregação: bucket",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Kerberos Pre-Auth Failures by User and Host",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/kerberos-pre-auth-failures-by-user-and-host.md",
+    "motivo": "Termos do título: kerberos, fail, auth."
+  }
+}

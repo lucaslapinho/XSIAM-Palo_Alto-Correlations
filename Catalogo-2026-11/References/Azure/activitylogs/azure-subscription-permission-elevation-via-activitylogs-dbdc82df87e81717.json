@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "dbdc82df87e81717",
+  "titulo": "Azure Subscription Permission Elevation Via ActivityLogs",
+  "origem": {
+    "id": "09438caa-07b1-4870-8405-1dbafe3dad95",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/activity_logs/azure_subscription_permissions_elevation_via_activitylogs.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Songer @austinsonger"
+  },
+  "plataforma": "Azure",
+  "servico": "activitylogs",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"activitylogs\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1078.004"
+  ]
+}

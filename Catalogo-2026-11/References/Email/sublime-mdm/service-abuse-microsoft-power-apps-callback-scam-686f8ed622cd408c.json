@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "686f8ed622cd408c",
+  "titulo": "Service abuse: Microsoft Power Apps callback scam",
+  "origem": {
+    "id": "ec6faebb-ecf3-5fd3-9bed-aa6d0ffefa2b",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/service_abuse_power_apps_callback.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, ml.nlu_classifier, regex.icontains, sender.email, strings.ilike.",
+  "mitre": [
+    "T1566"
+  ]
+}

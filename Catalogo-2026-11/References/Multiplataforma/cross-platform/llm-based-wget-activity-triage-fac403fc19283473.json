@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "fac403fc19283473",
+  "titulo": "LLM-Based Wget Activity Triage",
+  "origem": {
+    "id": "2fc14da3-03d1-4d8e-b42b-942566bf69b4",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/command_and_control_wget_activity_llm_triage.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Cross-Platform",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1105",
+    "T1048",
+    "T1005"
+  ]
+}

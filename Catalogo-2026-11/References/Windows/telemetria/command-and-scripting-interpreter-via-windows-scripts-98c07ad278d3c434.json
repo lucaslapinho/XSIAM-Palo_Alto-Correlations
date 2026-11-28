@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "98c07ad278d3c434",
+  "titulo": "Command and Scripting Interpreter via Windows Scripts",
+  "origem": {
+    "id": "2d62889e-e758-4c5e-b57e-c735914ee32a",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/execution_powershell_susp_args_via_winscript.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: ?process.pe.original_file_name",
+  "mitre": [
+    "T1059",
+    "T1059.001",
+    "T1059.003",
+    "T1059.005",
+    "T1059.007",
+    "T1218",
+    "T1218.005"
+  ]
+}

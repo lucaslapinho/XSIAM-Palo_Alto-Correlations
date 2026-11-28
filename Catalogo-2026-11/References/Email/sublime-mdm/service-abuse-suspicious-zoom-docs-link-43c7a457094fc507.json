@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "43c7a457094fc507",
+  "titulo": "Service abuse: Suspicious Zoom Docs link",
+  "origem": {
+    "id": "064b2594-d24d-5857-8571-43ff2e8267c9",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/abuse_zoom_docs_unsolicited_sender.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.html, body.links, ml.link_analysis, network.whois, regex.icontains, regex.iextract, sender.display_name, sender.email, strings.ends_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

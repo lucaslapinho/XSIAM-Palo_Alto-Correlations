@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "fdb22524e61dc603",
+  "titulo": "Manual Memory Dumping via Proc Filesystem",
+  "origem": {
+    "id": "6505e02e-28dd-41cd-b18f-64e649caa4e2",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/credential_access_manual_memory_dumping.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1003",
+    "T1003.007",
+    "T1212",
+    "T1005"
+  ]
+}

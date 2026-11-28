@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b7ea668049b0f25e",
+  "titulo": "AWS Console Login",
+  "origem": {
+    "id": "AWS.Console.Login",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_cloudtrail_rules/aws_console_login.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Panther sem Test.Log para conferir o predicado traduzido.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "A user logged in to the AWS console for the first time",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-user-logged-in-to-the-aws-console-for-the-first-time.md",
+    "motivo": "Termos do título: console, login, aws. Plataforma: aws."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7d2c2fe229243915",
+  "titulo": "O365 SharePoint Suspicious Search Behavior",
+  "origem": {
+    "id": "6ca919db-52f3-4c95-a4e9-7b189e8a043d",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/o365_sharepoint_suspicious_search_behavior.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Steven Dick"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

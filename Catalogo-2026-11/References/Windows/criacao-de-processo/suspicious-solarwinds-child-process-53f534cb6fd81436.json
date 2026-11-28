@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "53f534cb6fd81436",
+  "titulo": "Suspicious SolarWinds Child Process",
+  "origem": {
+    "id": "93b22c0a-06a0-4131-b830-b10d5e166ff4",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/execution_apt_solarwinds_backdoor_unusual_child_processes.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Tipo de literal sem correspondência.",
+  "mitre": [
+    "T1106",
+    "T1195",
+    "T1195.002"
+  ]
+}

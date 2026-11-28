@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d43cb3c87166a4e6",
+  "titulo": "OneLogin User Account Locked",
+  "origem": {
+    "id": "a717c561-d117-437e-b2d9-0118a7035d01",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/identity/onelogin/onelogin_user_account_locked.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Songer @austinsonger"
+  },
+  "plataforma": "OneLogin",
+  "servico": "onelogin.events",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"onelogin\",\"service\":\"onelogin.events\"} e os campos dos seletores no dataset XSIAM correspondente."
+}

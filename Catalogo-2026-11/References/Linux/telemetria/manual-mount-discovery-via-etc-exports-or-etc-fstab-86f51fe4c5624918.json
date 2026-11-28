@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "86f51fe4c5624918",
+  "titulo": "Manual Mount Discovery via /etc/exports or /etc/fstab",
+  "origem": {
+    "id": "bd18f4a3-c4c6-43b9-a1e4-b05e09998110",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/discovery_manual_mount_discovery_via_exports_or_fstab.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1082",
+    "T1135"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon attempt at discovering /etc/hosts",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-attempt-at-discovering-a-sensitive-file.md",
+    "motivo": "Termos do título: etc, enum. Variante de Uncommon attempt at discovering a sensitive file. ATT&CK coincidente: T1082."
+  }
+}

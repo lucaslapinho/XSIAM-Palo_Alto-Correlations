@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "28bbaff7ef2d62c9",
+  "titulo": "Link: Suspicious SharePoint document name",
+  "origem": {
+    "id": "f95fee6e-8127-5888-a9a9-4bbeabfe33a3",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_sharepoint_sus_name.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.html, body.links, ml.nlu_classifier, profile.by_sender, regex.icontains, regex.imatch, regex.match, sender.email, strings.concat, strings.icontains, strings.ilike.",
+  "mitre": [
+    "T1566"
+  ]
+}

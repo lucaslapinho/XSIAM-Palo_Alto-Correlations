@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4655197007727b93",
+  "titulo": "AWS GuardDuty Detector Deleted Or Updated",
+  "origem": {
+    "id": "d2656e78-c069-4571-8220-9e0ab5913f19",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/aws/cloudtrail/aws_cloudtrail_guardduty_detector_deleted_or_updated.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "suktech24"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw conforme perfil histórico do projeto. Validar tipos, campos e coleta da ação no tenant atual.",
+  "mitre": [
+    "T1685",
+    "T1685.002"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "AWS Guard-Duty detector deletion",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-guard-duty-detector-deletion.md",
+    "motivo": "A origem também detecta UpdateDetector com enable=false. O Analytics descreve exclusão de detector."
+  }
+}

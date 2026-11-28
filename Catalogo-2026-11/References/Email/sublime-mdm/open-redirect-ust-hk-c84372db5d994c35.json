@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c84372db5d994c35",
+  "titulo": "Open redirect: ust.hk",
+  "origem": {
+    "id": "700a19fb-638b-5e75-a70e-16fca265ada5",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/open_redirect_usthk.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, headers.auth_summary, regex.icontains, sender.email, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

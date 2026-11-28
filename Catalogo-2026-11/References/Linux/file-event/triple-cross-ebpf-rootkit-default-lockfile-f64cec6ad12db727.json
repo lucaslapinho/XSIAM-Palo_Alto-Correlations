@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f64cec6ad12db727",
+  "titulo": "Triple Cross eBPF Rootkit Default LockFile",
+  "origem": {
+    "id": "c0239255-822c-4630-b7f1-35362bcb8f44",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/file_event/file_event_lnx_triple_cross_rootkit_lock_file.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Linux",
+  "servico": "file_event",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"linux\",\"category\":\"file_event\"} e os campos dos seletores no dataset XSIAM correspondente."
+}

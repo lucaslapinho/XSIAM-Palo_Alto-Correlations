@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8d2d55b7f8be282d",
+  "titulo": "Google Workspace Object Copied from External Drive with App Consent",
+  "origem": {
+    "id": "f33e68a4-bd19-11ed-b02f-f661ea17fbcc",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/google_workspace/initial_access_object_copied_to_external_drive_with_app_consent.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Google_Workspace",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1566",
+    "T1566.002",
+    "T1204",
+    "T1204.001",
+    "T1098",
+    "T1098.001"
+  ]
+}

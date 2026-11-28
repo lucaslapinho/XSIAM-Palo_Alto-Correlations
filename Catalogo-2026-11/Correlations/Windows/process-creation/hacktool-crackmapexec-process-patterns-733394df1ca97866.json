@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 501119,
+    "name": "CAT_WINDOWS_HackTool - CrackMapExec Process Patterns [733394df]",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Telemetria de início de processo Cortex EDR (windows).\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter agent_os_type = ENUM.AGENT_OS_WINDOWS\n| filter event_type = ENUM.PROCESS and event_sub_type = ENUM.PROCESS_START\n| filter (((action_process_image_command_line != null and (action_process_image_command_line contains \"tasklist /fi \" and action_process_image_command_line contains \"Imagename eq lsass.exe\")) and (action_process_image_command_line != null and (action_process_image_command_line contains \"cmd.exe /c \" or action_process_image_command_line contains \"cmd.exe /r \" or action_process_image_command_line contains \"cmd.exe /k \" or action_process_image_command_line contains \"cmd /c \" or action_process_image_command_line contains \"cmd /r \" or action_process_image_command_line contains \"cmd /k \")) and (action_process_username != null and (action_process_username contains \"AUTHORI\" or action_process_username contains \"AUTORI\"))) or (action_process_image_command_line != null and (action_process_image_command_line ~= \"\"\"(?is)^.*do rundll32\\\\x2eexe C:\\\\x5cwindows\\\\x5cSystem32\\\\x5ccomsvcs\\\\x2edll, MiniDump.*$\"\"\" and action_process_image_command_line ~= \"\"\"(?is)^.*\\\\x5cWindows\\\\x5cTemp\\\\x5c.*$\"\"\" and action_process_image_command_line contains \" full\" and action_process_image_command_line contains \"%%B\")) or (action_process_image_command_line != null and (action_process_image_command_line contains \"tasklist /v /fo csv\" and action_process_image_command_line ~= \"\"\"(?is)^.*findstr /i \\\\x22lsass\\\\x22.*$\"\"\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_hktl_crackmapexec_patterns.yml | Autoria Florian Roth (Nextron Systems)",
+    "alert_name": "CAT_WINDOWS_HackTool - CrackMapExec Process Patterns [733394df]",
+    "alert_category": "CREDENTIAL_ACCESS",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra HackTool - CrackMapExec Process Patterns. Endpoint $agent_hostname . Autoria da regra Sigma Florian Roth (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0006 - Credential Access": [
+        "T1003.001 - OS Credential Dumping: LSASS Memory"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

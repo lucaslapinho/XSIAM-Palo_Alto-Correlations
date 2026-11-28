@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6bbd2ed79161ca85",
+  "titulo": "Remote Printing Abuse for Lateral Movement",
+  "origem": {
+    "id": "bc3a4b0c-e167-48e1-aa88-b3020950e560",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/rpc_firewall/rpc_firewall_printing_lateral_movement.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Sagie Dulce, Dekel Paz"
+  },
+  "plataforma": "Rpc_Firewall",
+  "servico": "application",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"rpc_firewall\",\"category\":\"application\",\"definition\":\"Requirements: install and apply the RPC Firewall to all processes with \\\"audit:true action:block uuid:12345678-1234-abcd-ef00-0123456789ab or 76f03f96-cdfd-44fc-a22c-64950a001209 or ae33069b-a2a8-46ee-a235-ddfd339be281 or 0b6edbfa-4a24-4fc6-8a23-942b1eca65d1\"} e os campos dos seletores no dataset XSIAM correspondente."
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b14d3c889f7da56e",
+  "titulo": "SharpHound Recon Sessions",
+  "origem": {
+    "id": "6d580420-ff3f-4e0e-b6b0-41b90c787e28",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/rpc_firewall/rpc_firewall_sharphound_recon_sessions.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Sagie Dulce, Dekel Paz"
+  },
+  "plataforma": "Rpc_Firewall",
+  "servico": "application",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"rpc_firewall\",\"category\":\"application\",\"definition\":\"Requirements: install and apply the RPC Firewall to all processes with \\\"audit:true action:block uuid:4b324fc8-1670-01d3-1278-5a47bf6ee188 opnum:12\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1033"
+  ]
+}

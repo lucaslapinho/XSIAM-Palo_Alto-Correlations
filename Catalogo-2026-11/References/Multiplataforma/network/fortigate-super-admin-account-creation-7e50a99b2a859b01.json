@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7e50a99b2a859b01",
+  "titulo": "FortiGate Super Admin Account Creation",
+  "origem": {
+    "id": "cbbe0523-33f3-4420-b88d-5c940d9e72c1",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/network/persistence_fortigate_super_admin_account_creation.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1136",
+    "T1136.001"
+  ]
+}

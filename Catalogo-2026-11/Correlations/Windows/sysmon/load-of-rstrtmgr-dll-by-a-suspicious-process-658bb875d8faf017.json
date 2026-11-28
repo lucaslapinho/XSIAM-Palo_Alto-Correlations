@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 501008,
+    "name": "CAT_WINDOWS_Load Of RstrtMgr.DLL By A Suspicious Process [658bb875]",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 7. Campos EventData nomeados: Image, ImageLoaded, OriginalFileName.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 7\n| alter ev_image = json_extract_scalar(action_evtlog_data_fields, \"$.Image\")\n| alter ev_imageloaded = json_extract_scalar(action_evtlog_data_fields, \"$.ImageLoaded\")\n| alter ev_originalfilename = json_extract_scalar(action_evtlog_data_fields, \"$.OriginalFileName\")\n| filter (((ev_imageloaded != null and ev_imageloaded ~= \"\"\"(?is)^.*\\\\x5cRstrtMgr\\\\x2edll$\"\"\") or (ev_originalfilename != null and ev_originalfilename = \"RstrtMgr.dll\")) and ((ev_image != null and (ev_image ~= \"\"\"(?is)^.*:\\\\x5cPerflogs\\\\x5c.*$\"\"\" or ev_image ~= \"\"\"(?is)^.*:\\\\x5cUsers\\\\x5cPublic\\\\x5c.*$\"\"\" or ev_image ~= \"\"\"(?is)^.*\\\\x5cTemporary Internet.*$\"\"\")) or ((ev_image != null and (ev_image ~= \"\"\"(?is)^.*:\\\\x5cUsers\\\\x5c.*$\"\"\" and ev_image ~= \"\"\"(?is)^.*\\\\x5cFavorites\\\\x5c.*$\"\"\")) or (ev_image != null and (ev_image ~= \"\"\"(?is)^.*:\\\\x5cUsers\\\\x5c.*$\"\"\" and ev_image ~= \"\"\"(?is)^.*\\\\x5cFavourites\\\\x5c.*$\"\"\")) or (ev_image != null and (ev_image ~= \"\"\"(?is)^.*:\\\\x5cUsers\\\\x5c.*$\"\"\" and ev_image ~= \"\"\"(?is)^.*\\\\x5cContacts\\\\x5c.*$\"\"\")))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/image_load/image_load_dll_rstrtmgr_suspicious_load.yml | Autoria Luc Génaux",
+    "alert_name": "CAT_WINDOWS_Load Of RstrtMgr.DLL By A Suspicious Process [658bb875]",
+    "alert_category": "OTHER",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Load Of RstrtMgr.DLL By A Suspicious Process. Endpoint $agent_hostname . Autoria da regra Sigma Luc Génaux.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0040 - Impact": [
+        "T1486 - Data Encrypted for Impact"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

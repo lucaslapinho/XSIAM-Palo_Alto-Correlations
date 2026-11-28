@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3f8f473afd0ab0eb",
+  "titulo": "Lambda Configuration Updated with Layers by User",
+  "origem": {
+    "id": "AWS.Lambda.UpdateFunctionConfiguration",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_cloudtrail_rules/aws_add_malicious_lambda_extension.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Avaliar dependências",
+  "motivo": "Campo CloudTrail sem equivalência escalar validada: responseElements.layers",
+  "mitre": [
+    "T1078"
+  ]
+}

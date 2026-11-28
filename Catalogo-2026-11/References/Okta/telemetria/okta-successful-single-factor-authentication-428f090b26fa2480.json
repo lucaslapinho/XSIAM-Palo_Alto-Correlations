@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "428f090b26fa2480",
+  "titulo": "Okta Successful Single Factor Authentication",
+  "origem": {
+    "id": "98f6ad4f-4325-4096-9d69-45dc8e638e82",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/okta_successful_single_factor_authentication.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Bhavin Patel, Splunk"
+  },
+  "plataforma": "Okta",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Abnormal Okta MFA Factor Authentication Modification",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-user-modified-an-okta-mfa-factor.md",
+    "motivo": "Termos do título: factor, okta, auth. Contexto: mfa. Variante de A user modified an Okta MFA factor. Plataforma: okta."
+  }
+}

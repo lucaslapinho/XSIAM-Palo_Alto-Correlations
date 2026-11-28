@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0fa095c7f2f58469",
+  "titulo": "Spam: URL shortener with short body content and emojis",
+  "origem": {
+    "id": "b7797e4c-f2d7-5330-8a16-7123fe9bb6a8",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/spam_url_shortener_emojis.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, body.plain, profile.by_sender, regex.contains, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

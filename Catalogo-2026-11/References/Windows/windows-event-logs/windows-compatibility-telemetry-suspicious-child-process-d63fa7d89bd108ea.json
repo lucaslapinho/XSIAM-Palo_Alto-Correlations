@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d63fa7d89bd108ea",
+  "titulo": "Windows Compatibility Telemetry Suspicious Child Process",
+  "origem": {
+    "id": "56fe46ca-ffef-46fe-8f0e-5cd4b7b4cc0c",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_compatibility_telemetry_suspicious_child_process.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Steven Dick"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Avaliar dependências",
+  "motivo": "Agregação, datamodel ou medidas do tstats requerem tradução específica."
+}

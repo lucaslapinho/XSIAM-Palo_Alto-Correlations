@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5f114f89453410d3",
+  "titulo": "DNS request to denylisted domain",
+  "origem": {
+    "id": "Crowdstrike.DNS.Request",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/crowdstrike_rules/crowdstrike_dns_request.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "SaaS",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Crowdstrike.DNSRequest, Crowdstrike.FDREvent e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1566",
+    "T1071.004",
+    "T1567"
+  ]
+}

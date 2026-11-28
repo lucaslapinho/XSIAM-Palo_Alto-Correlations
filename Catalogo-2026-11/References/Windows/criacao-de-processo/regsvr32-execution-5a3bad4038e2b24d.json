@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5a3bad4038e2b24d",
+  "titulo": "regsvr32 Execution",
+  "origem": {
+    "id": "5977.14606",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/endpoint/regsvr32_execution/regsvr32_execution-snowflake-crowdstrikefdr_process.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Adaptação de criação de processo FDR para Cortex EDR. Homologar equivalência de coleta de imagem, argumentos e população de endpoints. Janela móvel original de duas horas.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Signed binary proxy execution via regsvr32",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/abusable-command-line-activity-by-untrusted-causality-actor.md",
+    "motivo": "Termos do título: regsvr32, execute. Variante de Abusable command-line activity by untrusted causality actor."
+  }
+}

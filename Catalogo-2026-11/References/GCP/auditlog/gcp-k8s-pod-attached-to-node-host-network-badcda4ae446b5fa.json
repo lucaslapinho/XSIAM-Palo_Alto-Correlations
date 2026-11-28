@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "badcda4ae446b5fa",
+  "titulo": "GCP K8s Pod Attached To Node Host Network",
+  "origem": {
+    "id": "GCP.K8s.Pod.Attached.To.Node.Host.Network",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/gcp_k8s_rules/gcp_k8s_pod_attached_to_node_host_network.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "GCP",
+  "servico": "AuditLog",
+  "status": "Avaliar dependências",
+  "motivo": "Requer GCP.AuditLog e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1611"
+  ]
+}

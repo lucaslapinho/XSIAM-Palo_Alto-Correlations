@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "323819102b7b66db",
+  "titulo": "Windows Registry Modification for Safe Mode Persistence",
+  "origem": {
+    "id": "c6149154-c9d8-11eb-9da7-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_registry_modification_for_safe_mode_persistence.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Michael Haag, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

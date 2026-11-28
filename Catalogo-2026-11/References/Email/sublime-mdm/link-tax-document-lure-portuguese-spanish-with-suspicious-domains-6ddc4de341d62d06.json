@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6ddc4de341d62d06",
+  "titulo": "Link: Tax document lure Portuguese/Spanish with suspicious domains",
+  "origem": {
+    "id": "e132beb2-1112-5204-89d7-56cec0835b87",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_spanish_tax_document_lure_with_suspicious_domains.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.links, headers.auth_summary, network.whois, regex.icontains, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2add0954a1ed6810",
+  "titulo": "Cisco Dot1x Disabled",
+  "origem": {
+    "id": "ef0ff092-a24a-4fbc-beea-06c08d53e085",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/network/cisco/aaa/cisco_cli_dot1x_disabled.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Luc Génaux"
+  },
+  "plataforma": "Cisco",
+  "servico": "aaa",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"cisco\",\"service\":\"aaa\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1685",
+    "T1556.004"
+  ]
+}

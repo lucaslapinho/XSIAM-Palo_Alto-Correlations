@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 500846,
+    "name": "CAT_WINDOWS_HackTool - Defendnot Execution [57707c35]",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: CommandLine, Hashes, Image.\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter event_type = ENUM.EVENT_LOG\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 1\n| alter sm_commandline = json_extract_scalar(action_evtlog_data_fields, \"$.CommandLine\")\n| alter sm_hashes = json_extract_scalar(action_evtlog_data_fields, \"$.Hashes\")\n| alter sm_image = json_extract_scalar(action_evtlog_data_fields, \"$.Image\")\n| filter ((sm_image != null and sm_image contains \"defendnot\") or (sm_commandline != null and (sm_commandline contains \"defendnot\" or sm_commandline contains \"https://dnot.sh/\")) or (sm_hashes != null and (sm_hashes contains \"IMPHASH=1FAAED26690A9455A795E2215661726F\" or sm_hashes contains \"IMPHASH=304786466DE25780347A9DCFAF381EF7\" or sm_hashes contains \"IMPHASH=55B10396EA722770E51BC288E62179DB\" or sm_hashes contains \"IMPHASH=59D65F5EFACBDB1AA2A6CF745B07C058\" or sm_hashes contains \"IMPHASH=6CEDEC3562FEF2DC2F959A1D0BF54DB8\" or sm_hashes contains \"IMPHASH=75002197E0D24AAF0B8C6A1BF68513D6\" or sm_hashes contains \"IMPHASH=7EC4023C85149450AB388F0837192FE0\" or sm_hashes contains \"IMPHASH=CA4A3E08E9410A6AEF018424C64C2641\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_hktl_defendnot_execution.yml | Autoria Swachchhanda Shrawan Poudel (Nextron Systems)",
+    "alert_name": "CAT_WINDOWS_HackTool - Defendnot Execution [57707c35]",
+    "alert_category": "TAMPERING",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra HackTool - Defendnot Execution. Endpoint $agent_hostname . Autoria da regra Sigma Swachchhanda Shrawan Poudel (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0112 - Defense Impairment": [
+        "T1685 - Disable or Modify Tools"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

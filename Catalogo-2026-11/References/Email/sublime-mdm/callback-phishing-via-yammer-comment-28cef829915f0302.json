@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "28cef829915f0302",
+  "titulo": "Callback phishing via Yammer comment",
+  "origem": {
+    "id": "66650e2b-b944-5e5e-89ef-790a941f534a",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/callback_phishing_yammer_comment.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, ml.nlu_classifier, regex.icontains, sender.email, strings.ilike.",
+  "mitre": [
+    "T1566"
+  ]
+}

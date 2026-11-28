@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "54ae39dec3a9c96e",
+  "titulo": "Potential Data Exfiltration Through Curl",
+  "origem": {
+    "id": "be70614d-4295-473c-a953-582aef41c865",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/exfiltration_potential_curl_data_exfiltration.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Cross-Platform",
+  "status": "Avaliar dependências",
+  "motivo": "Operador de origem sem tradutor.",
+  "mitre": [
+    "T1048",
+    "T1048.001",
+    "T1048.003"
+  ]
+}

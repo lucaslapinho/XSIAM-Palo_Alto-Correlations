@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4e4bc1d36d35f631",
+  "titulo": "PowerShell Called from an Executable Version Mismatch",
+  "origem": {
+    "id": "c70e019b-1479-4b65-b0cc-cd0c6093a599",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/powershell/powershell_classic/posh_pc_exe_calling_ps.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Sean Metcalf (source), Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "ps_classic_start",
+  "status": "Avaliar dependências",
+  "motivo": "Canal, provedor ou categoria Windows sem mapeamento de esquema validado.",
+  "mitre": [
+    "T1059.001"
+  ]
+}

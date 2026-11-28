@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8a65ec99a690bf34",
+  "titulo": "Systemd Timer Created",
+  "origem": {
+    "id": "7fb500fa-8e24-4bd1-9480-2a819352602c",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_systemd_scheduled_timer_created.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1053",
+    "T1053.006"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious systemd timer activity",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/suspicious-systemd-timer-activity.md",
+    "motivo": "Termos do título: timer, systemd. ATT&CK coincidente: T1053.006. Plataforma: linux."
+  }
+}

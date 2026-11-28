@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "07b6eed026c639ee",
+  "titulo": "M365 SharePoint Site Sharing Policy Weakened",
+  "origem": {
+    "id": "632906c6-ba8f-44c0-8386-ec0bbc8518bf",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/o365/defense_evasion_sharepoint_sharing_policy_weakened.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic, Austin Songer"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "SharePoint",
+  "status": "Avaliar dependências",
+  "motivo": "Expressão booleana KQL requer revisão.",
+  "mitre": [
+    "T1484",
+    "T1562",
+    "T1562.001"
+  ]
+}

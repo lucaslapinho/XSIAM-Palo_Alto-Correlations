@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "525aef72404008b2",
+  "titulo": "Windows Defender Disabled Detection",
+  "origem": {
+    "id": "1044.1071",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/endpoint/windows_defender_disabled_detection/windows_defender_disabled_detection-splunk-sysmon.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Disable Microsoft Defender Antivirus via registry",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/disable-microsoft-defender-antivirus-via-registry.md",
+    "motivo": "O Analytics usa o registro para detectar desativação do antivírus. Comparar o componente afetado e o método efetivo da regra externa."
+  }
+}

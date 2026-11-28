@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e1edc8cd6e9d3b8a",
+  "titulo": "Google Workspace Government Attack Warning",
+  "origem": {
+    "id": "eafe6f2b-cfec-4612-aec2-49563c33a087",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/gcp/gworkspace/login/gcp_gworkspace_govattack.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Tom Kluter"
+  },
+  "plataforma": "GCP",
+  "servico": "google_workspace.login",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"gcp\",\"service\":\"google_workspace.login\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1078"
+  ]
+}

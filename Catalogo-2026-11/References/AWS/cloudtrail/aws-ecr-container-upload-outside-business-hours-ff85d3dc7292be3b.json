@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ff85d3dc7292be3b",
+  "titulo": "AWS ECR Container Upload Outside Business Hours",
+  "origem": {
+    "id": "d4c4d4eb-3994-41ca-a25e-a82d64e125bb",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/aws_ecr_container_upload_outside_business_hours.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Patrick Bareiss, Splunk"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

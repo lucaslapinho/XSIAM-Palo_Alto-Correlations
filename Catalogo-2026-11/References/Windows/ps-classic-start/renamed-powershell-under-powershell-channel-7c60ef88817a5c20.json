@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7c60ef88817a5c20",
+  "titulo": "Renamed Powershell Under Powershell Channel",
+  "origem": {
+    "id": "30a8cb77-8eb3-4cfb-8e79-ad457c5a4592",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/powershell/powershell_classic/posh_pc_renamed_powershell.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Harish Segar, frack113"
+  },
+  "plataforma": "Windows",
+  "servico": "ps_classic_start",
+  "status": "Avaliar dependências",
+  "motivo": "Canal, provedor ou categoria Windows sem mapeamento de esquema validado.",
+  "mitre": [
+    "T1059.001",
+    "T1036.003"
+  ]
+}

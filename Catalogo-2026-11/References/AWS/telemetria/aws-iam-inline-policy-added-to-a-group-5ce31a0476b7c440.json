@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5ce31a0476b7c440",
+  "titulo": "AWS IAM Inline Policy Added to a Group",
+  "origem": {
+    "id": "87f8141e-4275-4d49-9e76-d215b4614a0b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/privilege_escalation_iam_inline_policy_added_to_group.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Ignorar • Analytics",
+  "motivo": "Campo ECS requer mapeamento adicional: aws.cloudtrail.user_identity.arn",
+  "mitre": [
+    "T1098",
+    "T1098.003"
+  ],
+  "analytics": {
+    "status": "Cobertura nativa documentada",
+    "detector": "IAM inline policy was added to group",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/iam-inline-policy-was-added-to-group.md",
+    "motivo": "PutGroupPolicy bem-sucedido adiciona ou grava a política inline de grupo IAM. A origem exige essa ação no serviço IAM."
+  }
+}

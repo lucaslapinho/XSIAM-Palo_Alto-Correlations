@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7578df83926e923e",
+  "titulo": "Attachment: QR code with userinfo portion",
+  "origem": {
+    "id": "9d62cc5c-787c-5f57-93be-0ee96dc73d3e",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_userinfo_qr.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: file.explode, regex.icontains, sender.email, strings.parse_email.",
+  "mitre": [
+    "T1566"
+  ]
+}

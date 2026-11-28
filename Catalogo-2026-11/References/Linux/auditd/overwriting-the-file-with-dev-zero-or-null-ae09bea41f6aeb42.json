@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ae09bea41f6aeb42",
+  "titulo": "Overwriting the File with Dev Zero or Null",
+  "origem": {
+    "id": "37222991-11e9-4b6d-8bdf-60fbe48f753e",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/auditd/execve/lnx_auditd_dd_delete_file.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Jakob Weinzettl, oscd.community"
+  },
+  "plataforma": "Linux",
+  "servico": "auditd",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"linux\",\"service\":\"auditd\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1485"
+  ]
+}

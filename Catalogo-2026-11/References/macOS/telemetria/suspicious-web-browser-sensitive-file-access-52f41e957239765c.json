@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "52f41e957239765c",
+  "titulo": "Suspicious Web Browser Sensitive File Access",
+  "origem": {
+    "id": "20457e4f-d1de-4b92-ae69-142e27a4342a",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/credential_access_suspicious_web_browser_sensitive_file_access.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic, Massimo Bertocchi"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1539",
+    "T1555",
+    "T1555.003",
+    "T1005"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Unusual process accessed web browser credentials",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/unusual-process-accessed-web-browser-credentials.md",
+    "motivo": "Termos do título: browser, web, access. ATT&CK coincidente: T1555.003."
+  }
+}

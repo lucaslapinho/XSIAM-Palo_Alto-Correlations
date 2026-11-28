@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3a5dec64e0f4c79a",
+  "titulo": "Potential Protocol Tunneling via EarthWorm",
+  "origem": {
+    "id": "9f1c4ca3-44b5-481d-ba42-32dc215a2769",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/command_and_control_tunneling_via_earthworm.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1090",
+    "T1572"
+  ]
+}

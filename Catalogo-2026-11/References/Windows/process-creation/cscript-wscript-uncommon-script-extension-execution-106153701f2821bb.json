@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "106153701f2821bb",
+  "titulo": "Cscript/Wscript Uncommon Script Extension Execution",
+  "origem": {
+    "id": "99b7460d-c9f1-40d7-a316-1f36f61d52ee",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_wscript_cscript_uncommon_extension_exec.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.",
+  "mitre": [
+    "T1059.005",
+    "T1059.007"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Wscript/Cscript loads .NET DLLs",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/wscript-cscript-loads-net-dlls.md",
+    "motivo": "Termos do título: cscript, wscript."
+  }
+}

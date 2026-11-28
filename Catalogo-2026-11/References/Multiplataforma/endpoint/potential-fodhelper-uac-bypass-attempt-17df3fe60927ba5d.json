@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "17df3fe60927ba5d",
+  "titulo": "Potential fodhelper UAC Bypass Attempt",
+  "origem": {
+    "id": "20217.35897",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/endpoint/potential_fodhelper_uac_bypass_attempt/potential_fodhelper_uac_bypass_attempt-splunk-powershell.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Fodhelper.exe UAC bypass",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/fodhelper-exe-uac-bypass.md",
+    "motivo": "Termos do título: fodhelper, uac, bypass."
+  }
+}

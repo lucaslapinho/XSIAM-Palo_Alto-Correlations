@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "16ae5c332b297e59",
+  "titulo": "DNS TXT Answer with Possible Execution Strings",
+  "origem": {
+    "id": "8ae51330-899c-4641-8125-e39f2e07da72",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/network/dns/net_dns_susp_txt_exec_strings.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Markus Neis"
+  },
+  "plataforma": "Dns",
+  "servico": "dns",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"category\":\"dns\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1071.004"
+  ]
+}

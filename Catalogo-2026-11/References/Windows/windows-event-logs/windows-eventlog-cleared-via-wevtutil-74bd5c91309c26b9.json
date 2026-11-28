@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "74bd5c91309c26b9",
+  "titulo": "Windows Eventlog Cleared Via Wevtutil",
+  "origem": {
+    "id": "fdb829a8-db84-4832-b64b-3e964cd44f01",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_eventlog_cleared_via_wevtutil.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Nasreddine Bencherchali, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL comentado ou com múltiplos estágios requer revisão.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Windows Event Log was cleared using wevtutil.exe",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/windows-event-log-was-cleared-using-wevtutil-exe.md",
+    "motivo": "O nativo trata limpeza via wevtutil e a fonte filtra cl/clear-log no processo. O SPL contém exclusões de canais e gera agregações próprias; a documentação não confirma critérios idênticos."
+  }
+}

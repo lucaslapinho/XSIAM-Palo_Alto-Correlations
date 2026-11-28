@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9eb966b2c203378a",
+  "titulo": "Advanced IP Scanner Execution",
+  "origem": {
+    "id": "20033.35683",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/endpoint/advanced_ip_scanner_execution/advanced_ip_scanner_execution-snowflake-crowdstrikefdr_process.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Avaliar dependências",
+  "motivo": "OR no nível da janela temporal exige preservar precedência SQL."
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f122439561257582",
+  "titulo": "Enumerate All Information With Whoami.EXE",
+  "origem": {
+    "id": "c248c896-e412-4279-8c15-1c558067b6fa",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_whoami_all_execution.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems), Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.",
+  "mitre": [
+    "T1033"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Current user identity discovery via whoami",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/abusable-command-line-activity-by-untrusted-causality-actor.md",
+    "motivo": "Termos do título: whoami, enum. Variante de Abusable command-line activity by untrusted causality actor. ATT&CK coincidente: T1033."
+  }
+}

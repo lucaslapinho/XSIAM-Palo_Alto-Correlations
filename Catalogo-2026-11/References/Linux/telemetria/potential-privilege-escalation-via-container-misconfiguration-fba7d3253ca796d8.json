@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "fba7d3253ca796d8",
+  "titulo": "Potential Privilege Escalation via Container Misconfiguration",
+  "origem": {
+    "id": "afe6b0eb-dd9d-4922-b08a-1910124d524d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/privilege_escalation_container_util_misconfiguration.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Tipo de literal sem correspondência.",
+  "mitre": [
+    "T1611",
+    "T1610"
+  ]
+}

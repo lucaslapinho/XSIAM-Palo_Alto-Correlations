@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bb27034564886320",
+  "titulo": "Unusual Parent Process for cmd.exe",
+  "origem": {
+    "id": "3b47900d-e793-49e8-968f-c90dc3526aa1",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/execution_command_shell_started_by_unusual_process.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: process.parent.args",
+  "mitre": [
+    "T1059"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious SearchProtocolHost.exe parent process",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/suspicious-searchprotocolhost-exe-parent-process.md",
+    "motivo": "Termos do título: parent. Predicado-fonte e ficha nativa contêm searchindexer.exe, searchprotocolhost.exe."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "aa23284e4defe654",
+  "titulo": "Link: URL path containing /moni/index",
+  "origem": {
+    "id": "9d8aa316-64c8-5d48-89be-06cc56eaa1f8",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_url_moni.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, regex.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

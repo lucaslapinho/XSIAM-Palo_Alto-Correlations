@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e93a288573151411",
+  "titulo": "Entra ID Managed Device Client Sign-In to Graph Enumeration",
+  "origem": {
+    "id": "8d5d35b3-8c52-4229-964f-df3bab3e2cb5",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/discovery_entra_managed_device_client_signin_graph_enumeration.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1087",
+    "T1087.004",
+    "T1526",
+    "T1550",
+    "T1550.001"
+  ]
+}

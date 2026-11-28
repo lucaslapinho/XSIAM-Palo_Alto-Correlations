@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d771eabe15781657",
+  "titulo": "First Time Seen Account Performing DCSync",
+  "origem": {
+    "id": "5c6f4c58-b381-452a-8976-f1b1c6aa0def",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/credential_access_dcsync_newterm_subjectuser.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1003",
+    "T1003.006",
+    "T1078",
+    "T1078.002"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Potential DCSync by an unusual user",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/potential-dcsync-by-an-unusual-user.md",
+    "motivo": "A regra Elastic usa new_terms no 4662 para direitos de replicação e exclusões de contas. Identity Analytics avalia replicação por usuário incomum sem documentar os mesmos grupos de novidade, GUIDs e exceções."
+  }
+}

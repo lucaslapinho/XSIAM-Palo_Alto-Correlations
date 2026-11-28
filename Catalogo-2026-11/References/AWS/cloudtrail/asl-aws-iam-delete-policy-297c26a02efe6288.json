@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "297c26a02efe6288",
+  "titulo": "ASL AWS IAM Delete Policy",
+  "origem": {
+    "id": "609ced68-d420-4ff7-8164-ae98b4b4018c",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/asl_aws_iam_delete_policy.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Patrick Bareiss, Splunk"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

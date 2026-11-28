@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2e95c5f7e36cd763",
+  "titulo": "Remove Exported Mailbox from Exchange Webserver",
+  "origem": {
+    "id": "09570ae5-889e-43ea-aac0-0e1221fb3d95",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/msexchange/win_exchange_proxyshell_remove_mailbox_export.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Christian Burkard (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "msexchange-management",
+  "status": "Avaliar dependências",
+  "motivo": "Canal, provedor ou categoria Windows sem mapeamento de esquema validado.",
+  "mitre": [
+    "T1070"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "69673c797f4e5a70",
+  "titulo": "Link: Invoice or receipt from freemail sender with customer service number",
+  "origem": {
+    "id": "3825232d-be75-5ad1-ba7f-a3ec97d23960",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_invoice_fake_customer_service_freemail_sender.yml",
+    "licenca": "MIT",
+    "autoria": "{'twitter': 'vector_sec'}"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, sender.email, strings.ilike.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 502340,
+    "name": "CAT_WINDOWS_Potential HackTool - Defendnot Security Center AV Registry Modification [efa07240]",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 13. Campos EventData nomeados: Details, Image, TargetObject.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 13\n| alter ev_details = json_extract_scalar(action_evtlog_data_fields, \"$.Details\")\n| alter ev_image = json_extract_scalar(action_evtlog_data_fields, \"$.Image\")\n| alter ev_targetobject = json_extract_scalar(action_evtlog_data_fields, \"$.TargetObject\")\n| filter (((ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cSoftware\\\\x5cMicrosoft\\\\x5cSecurity Center\\\\x5cProvider\\\\x5cAv\\\\x5c.*$\"\"\") and (ev_targetobject != null and (ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cProductEXE$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cDisplayName$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cReportingExe$\"\"\"))) and (not (((ev_image != null and ev_image ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSystem32\\\\x5csvchost\\\\x2eexe$\"\"\") and (ev_details != null and (ev_details contains \"Avira\" or ev_details contains \"Windows Defender\" or ev_details contains \"Microsoft Defender\" or ev_details contains \"Sophos\" or ev_details contains \"Kaspersky\" or ev_details contains \"ESET\" or ev_details contains \"Bitdefender\" or ev_details contains \"Trend Micro\" or ev_details contains \"McAfee\" or ev_details contains \"Symantec\" or ev_details contains \"CrowdStrike\" or ev_details contains \"SentinelOne\" or ev_details contains \"Carbon Black\" or ev_details contains \"Elastic\" or ev_details contains \"Cortex\" or ev_details contains \"AVG\" or ev_details contains \"Avast\" or ev_details contains \"Malwarebytes\"))))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/registry/registry_set/registry_set_security_center_av_registry_modification.yml | Autoria Swachchhanda Shrawan Poudel (Nextron Systems)",
+    "alert_name": "CAT_WINDOWS_Potential HackTool - Defendnot Security Center AV Registry Modification [efa07240]",
+    "alert_category": "TAMPERING",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Potential HackTool - Defendnot Security Center AV Registry Modification. Endpoint $agent_hostname . Autoria da regra Sigma Swachchhanda Shrawan Poudel (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0112 - Defense Impairment": [
+        "T1685 - Disable or Modify Tools"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

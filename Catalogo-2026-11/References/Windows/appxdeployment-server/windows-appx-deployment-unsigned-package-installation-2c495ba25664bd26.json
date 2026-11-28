@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2c495ba25664bd26",
+  "titulo": "Windows AppX Deployment Unsigned Package Installation",
+  "origem": {
+    "id": "9a025188-6f2d-42f8-bb2f-d3a83d24a5af",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/appxdeployment_server/win_appxdeployment_server_unsigned_package_installation.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Michael Haag, Swachchhanda Shrawan Poudel (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "appxdeployment-server",
+  "status": "Avaliar dependências",
+  "motivo": "Canal, provedor ou categoria Windows sem mapeamento de esquema validado.",
+  "mitre": [
+    "T1204.002",
+    "T1553.005"
+  ]
+}

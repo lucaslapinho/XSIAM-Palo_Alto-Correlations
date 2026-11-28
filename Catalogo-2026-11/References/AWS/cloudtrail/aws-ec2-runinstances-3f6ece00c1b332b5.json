@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3f6ece00c1b332b5",
+  "titulo": "AWS EC2 RunInstances",
+  "origem": {
+    "id": "23576.43031",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/cloud/aws_ec2_runinstances/aws_ec2_runinstances-snowflake-awscloudtrail.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ou função sem contrato comprovado: cloud_service"
+}

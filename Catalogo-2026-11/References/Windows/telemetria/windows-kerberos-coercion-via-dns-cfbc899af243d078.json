@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cfbc899af243d078",
+  "titulo": "Windows Kerberos Coercion via DNS",
+  "origem": {
+    "id": "9029b575-6f6b-4ab1-b660-67b24b7e9c3d",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_kerberos_coercion_via_dns.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Raven Tait, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Estágio SPL adicional afeta a seleção ou a agregação: eval",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Possible Kerberos relay attack",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/possible-kerberos-relay-attack.md",
+    "motivo": "Termos do título: kerberos. Contexto: attack. Plataforma: windows."
+  }
+}

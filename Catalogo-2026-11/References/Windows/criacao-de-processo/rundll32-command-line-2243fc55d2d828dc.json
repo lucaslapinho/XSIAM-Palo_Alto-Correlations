@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2243fc55d2d828dc",
+  "titulo": "Rundll32 Command Line",
+  "origem": {
+    "id": "5851.14601",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/endpoint/rundll32_command_line/rundll32_command_line-snowflake-crowdstrikefdr_process.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Adaptação de criação de processo FDR para Cortex EDR. Homologar equivalência de coleta de imagem, argumentos e população de endpoints. Janela móvel original de duas horas.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Rundll32.exe running with no command-line arguments",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/rundll32-exe-running-with-no-command-line-arguments.md",
+    "motivo": "Termos do título: rundll32. Contexto: argument."
+  }
+}

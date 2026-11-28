@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "51afc4b89f767d47",
+  "titulo": "AWS Detect Users with KMS keys performing encryption S3",
+  "origem": {
+    "id": "884a5f59-eec7-4f4a-948b-dbde18225fdc",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/aws_detect_users_with_kms_keys_performing_encryption_s3.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Rod Soto, Patrick Bareiss Splunk"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

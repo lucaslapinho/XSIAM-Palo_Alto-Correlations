@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8f846f2d35790a8f",
+  "titulo": "SharePoint OTP for filename matching org name",
+  "origem": {
+    "id": "89911cbd-8865-5781-be99-04aa28660c0c",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/sharepoint_opt_filename_org.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "SharePoint",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, headers.hops, headers.message_id, regex.iextract, sender.email, strings.icontains, strings.iends_with, strings.istarts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

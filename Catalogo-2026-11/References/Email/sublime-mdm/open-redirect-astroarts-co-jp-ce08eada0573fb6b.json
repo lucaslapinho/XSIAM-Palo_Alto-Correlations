@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ce08eada0573fb6b",
+  "titulo": "Open redirect: astroarts.co.jp",
+  "origem": {
+    "id": "6dd617af-09a1-5d1f-a061-90bf2d01e952",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/open_redirect_astroarts.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, headers.auth_summary, regex.icontains, sender.email, strings.icontains, strings.istarts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

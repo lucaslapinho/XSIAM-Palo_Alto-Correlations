@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b0dddb229cb8f033",
+  "titulo": "Service abuse: Dropbox share from an unsolicited reply-to address",
+  "origem": {
+    "id": "50a1499f-bb59-5ee0-b4f4-e3cc84a5c41e",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/abuse_dropbox_unsolicited_reply-to.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.profile, headers.auth_summary, sender.email, strings.ends_with, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

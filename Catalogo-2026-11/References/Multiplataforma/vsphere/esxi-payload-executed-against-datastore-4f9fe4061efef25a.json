@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4f9fe4061efef25a",
+  "titulo": "ESXi Payload Executed Against Datastore",
+  "origem": {
+    "id": "4bfd7545-987a-5a19-a3c9-c3fba2858f29",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/vsphere/execution_esxi_payload_executed_against_datastore.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Vsphere",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1059",
+    "T1059.004",
+    "T1486"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon NFS datastore management command executed on an ESXi host",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-nfs-datastore-management-command-executed-on-an-esxi-host.md",
+    "motivo": "Termos do título: datastore, esxi, execute. ATT&CK coincidente: T1059."
+  }
+}

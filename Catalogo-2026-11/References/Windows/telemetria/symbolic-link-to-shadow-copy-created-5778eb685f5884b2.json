@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5778eb685f5884b2",
+  "titulo": "Symbolic Link to Shadow Copy Created",
+  "origem": {
+    "id": "d117cbb4-7d56-41b4-b999-bdf8c25648a0",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/credential_access_symbolic_link_to_shadow_copy_created.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic, Austin Songer"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: ?process.pe.original_file_name",
+  "mitre": [
+    "T1003",
+    "T1003.002",
+    "T1003.003",
+    "T1006"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon creation or access operation of sensitive shadow copy",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-creation-or-access-operation-of-sensitive-shadow-copy.md",
+    "motivo": "Termos do título: shadowcopy, create. ATT&CK coincidente: T1003."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0fac45bc2cb888fb",
+  "titulo": "Windows Special Privileged Logon On Multiple Hosts",
+  "origem": {
+    "id": "4c461f5a-c2cc-4e86-b132-c262fc9edca7",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_special_privileged_logon_on_multiple_hosts.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mauricio Velazco, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Estágio SPL adicional afeta a seleção ou a agregação: bucket"
+}

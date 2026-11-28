@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1240b7603648b57d",
+  "titulo": "GKE Pod Exec with Curl or Wget to HTTPS",
+  "origem": {
+    "id": "3a68325b-6169-44c1-a5f0-0102ef82b6f1",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/gcp/execution_gcp_gke_pod_exec_curl_wget_https.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1609",
+    "T1105"
+  ]
+}

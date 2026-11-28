@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "37679e79d6d2fb63",
+  "titulo": "Regsvr32 Execution From Potential Suspicious Location",
+  "origem": {
+    "id": "9525dc73-0327-438c-8c04-13c0e037e9da",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_regsvr32_susp_exec_path_1.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems), Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.",
+  "mitre": [
+    "T1218.010"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Signed binary proxy execution via regsvr32",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/abusable-command-line-activity-by-untrusted-causality-actor.md",
+    "motivo": "Termos do título: regsvr32, execute. Variante de Abusable command-line activity by untrusted causality actor. ATT&CK coincidente: T1218.010."
+  }
+}

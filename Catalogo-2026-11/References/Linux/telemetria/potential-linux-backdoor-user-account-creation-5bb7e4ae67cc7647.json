@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5bb7e4ae67cc7647",
+  "titulo": "Potential Linux Backdoor User Account Creation",
+  "origem": {
+    "id": "494ebba4-ecb7-4be4-8c6f-654c686549ad",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_linux_backdoor_user_creation.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1098",
+    "T1136",
+    "T1136.001"
+  ]
+}

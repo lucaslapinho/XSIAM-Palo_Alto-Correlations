@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a88e71ce833a6496",
+  "titulo": "O365 Email Reported By Admin Found Malicious",
+  "origem": {
+    "id": "94396c3e-7728-422a-9956-e4b77b53dbdf",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/o365_email_reported_by_admin_found_malicious.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Steven Dick"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

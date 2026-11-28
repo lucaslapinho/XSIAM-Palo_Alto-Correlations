@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 500364,
+    "name": "CAT_WINDOWS_Registry Persistence via Service in Safe Mode [27437a4e]",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 13. Campos EventData nomeados: Details, Image, TargetObject.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 13\n| alter ev_details = json_extract_scalar(action_evtlog_data_fields, \"$.Details\")\n| alter ev_image = json_extract_scalar(action_evtlog_data_fields, \"$.Image\")\n| alter ev_targetobject = json_extract_scalar(action_evtlog_data_fields, \"$.TargetObject\")\n| filter (((ev_targetobject != null and (ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cControl\\\\x5cSafeBoot\\\\x5cMinimal\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cControl\\\\x5cSafeBoot\\\\x5cNetwork\\\\x5c.*$\"\"\")) and (ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5c\\\\x28Default\\\\x29$\"\"\") and (ev_details != null and ev_details = \"Service\")) and (not ((((ev_image != null and ev_image ~= \"\"\"(?is)^C:\\\\x5cWINDOWS\\\\x5csystem32\\\\x5cmsiexec\\\\x2eexe$\"\"\") and (ev_targetobject != null and (ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cControl\\\\x5cSafeBoot\\\\x5cMinimal\\\\x5cSAVService\\\\x5c\\\\x28Default\\\\x29$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cControl\\\\x5cSafeBoot\\\\x5cNetwork\\\\x5cSAVService\\\\x5c\\\\x28Default\\\\x29$\"\"\"))) or ((ev_image != null and ev_image ~= \"\"\"(?is)^.*\\\\x5cMBAMInstallerService\\\\x2eexe$\"\"\") and (ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cMBAMService\\\\x5c\\\\x28Default\\\\x29$\"\"\") and (ev_details != null and ev_details = \"Service\")) or ((ev_image != null and ev_image ~= \"\"\"(?is)^C:\\\\x5cHexnode\\\\x5cHexnode Agent\\\\x5cCurrent\\\\x5cHexnodeAgent\\\\x2eexe$\"\"\") and (ev_targetobject != null and (ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cControl\\\\x5cSafeBoot\\\\x5cMinimal\\\\x5cHexnode Updater\\\\x5c\\\\x28Default\\\\x29$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cControl\\\\x5cSafeBoot\\\\x5cNetwork\\\\x5cHexnode Updater\\\\x5c\\\\x28Default\\\\x29$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cControl\\\\x5cSafeBoot\\\\x5cMinimal\\\\x5cHexnode Agent\\\\x5c\\\\x28Default\\\\x29$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cControl\\\\x5cSafeBoot\\\\x5cNetwork\\\\x5cHexnode Agent\\\\x5c\\\\x28Default\\\\x29$\"\"\")) and (ev_details != null and ev_details = \"Service\"))))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/registry/registry_set/registry_set_add_load_service_in_safe_mode.yml | Autoria frack113",
+    "alert_name": "CAT_WINDOWS_Registry Persistence via Service in Safe Mode [27437a4e]",
+    "alert_category": "EVASION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Registry Persistence via Service in Safe Mode. Endpoint $agent_hostname . Autoria da regra Sigma frack113.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0005 - Stealth": [
+        "T1564.001 - Hide Artifacts: Hidden Files and Directories"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

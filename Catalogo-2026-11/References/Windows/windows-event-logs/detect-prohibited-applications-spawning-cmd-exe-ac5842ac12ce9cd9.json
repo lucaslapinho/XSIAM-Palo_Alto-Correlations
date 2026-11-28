@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ac5842ac12ce9cd9",
+  "titulo": "Detect Prohibited Applications Spawning cmd exe",
+  "origem": {
+    "id": "dcfd6b40-42f9-469d-a433-2e53f7486664",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/detect_prohibited_applications_spawning_cmd_exe.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Bhavin Patel, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Agregação, datamodel ou medidas do tstats requerem tradução específica.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Microsoft HTML Application Host spawns from CMD or PowerShell",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/microsoft-html-application-host-spawns-from-cmd-or-powershell.md",
+    "motivo": "Termos do título: cmd, spawn, application."
+  }
+}

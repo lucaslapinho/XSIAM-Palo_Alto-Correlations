@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "53a65ff996c6aadb",
+  "titulo": "Potential SharpRDP Behavior",
+  "origem": {
+    "id": "8c81e506-6e82-4884-9b9a-75d3d252f967",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/lateral_movement_rdp_sharprdp_target.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1021",
+    "T1021.001",
+    "T1059",
+    "T1059.001",
+    "T1059.003"
+  ]
+}

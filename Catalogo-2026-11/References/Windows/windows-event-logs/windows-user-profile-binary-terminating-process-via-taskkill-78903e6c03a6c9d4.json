@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "78903e6c03a6c9d4",
+  "titulo": "Windows User Profile Binary Terminating Process Via Taskkill",
+  "origem": {
+    "id": "9bb17e12-719b-4158-adec-e002879f42aa",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_user_profile_binary_terminating_process_via_taskkill.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Onur Mustafa Erdogan, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Avaliar dependências",
+  "motivo": "Estágio SPL adicional afeta a seleção ou a agregação: regex"
+}

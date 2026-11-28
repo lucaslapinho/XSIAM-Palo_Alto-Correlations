@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "80e7b90d069b611d",
+  "titulo": "Attachment: JPEG with gd-jpeg creator and suspicious file name",
+  "origem": {
+    "id": "76870456-a2e7-5745-98e9-3d9db87da296",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_jpg_gd-jpeg_names.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.parse_exif, strings.count, strings.icontains, strings.istarts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

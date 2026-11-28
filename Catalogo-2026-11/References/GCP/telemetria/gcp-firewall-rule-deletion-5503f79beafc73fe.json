@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5503f79beafc73fe",
+  "titulo": "GCP Firewall Rule Deletion",
+  "origem": {
+    "id": "ff9b571e-61d6-4f6c-9561-eb4cca3bafe1",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/gcp/defense_evasion_gcp_firewall_rule_deleted.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "GCP",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1562",
+    "T1562.007"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "GCP Firewall Rule Modification",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/gcp-firewall-rule-modification.md",
+    "motivo": "Termos do título: firewall, rule, gcp. Plataforma: gcp."
+  }
+}

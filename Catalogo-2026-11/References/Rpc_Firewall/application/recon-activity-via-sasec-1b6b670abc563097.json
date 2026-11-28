@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1b6b670abc563097",
+  "titulo": "Recon Activity via SASec",
+  "origem": {
+    "id": "0a3ff354-93fc-4273-8a03-1078782de5b7",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/rpc_firewall/rpc_firewall_sasec_recon.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Sagie Dulce, Dekel Paz"
+  },
+  "plataforma": "Rpc_Firewall",
+  "servico": "application",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"rpc_firewall\",\"category\":\"application\",\"definition\":\"Requirements: install and apply the RPC Firewall to all processes with \\\"audit:true action:block uuid:378e52b0-c0a9-11cf-822d-00aa0051e40f\\\"\"} e os campos dos seletores no dataset XSIAM correspondente."
+}

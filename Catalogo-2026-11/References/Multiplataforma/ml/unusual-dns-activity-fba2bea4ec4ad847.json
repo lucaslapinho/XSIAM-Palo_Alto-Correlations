@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "fba2bea4ec4ad847",
+  "titulo": "Unusual DNS Activity",
+  "origem": {
+    "id": "746edc4c-c54c-49c6-97a1-651223819448",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/ml/command_and_control_ml_rare_dns_question.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Ml",
+  "status": "Avaliar dependências",
+  "motivo": "machine_learning: mapear a fonte ECS e preservar a semântica machine_learning no XSIAM.",
+  "mitre": [
+    "T1071",
+    "T1071.004",
+    "T1568",
+    "T1048",
+    "T1566"
+  ]
+}

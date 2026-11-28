@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "dd90d557c781bd82",
+  "titulo": "COVID-19 themed fraud with sender and reply-to mismatch or compensation award",
+  "origem": {
+    "id": "a16480ef-07b8-5962-933a-9dbdfc5560d6",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/body_bec_covid_international_org_scam.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, headers.auth_summary, headers.reply_to, ml.nlu_classifier, regex.icontains, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

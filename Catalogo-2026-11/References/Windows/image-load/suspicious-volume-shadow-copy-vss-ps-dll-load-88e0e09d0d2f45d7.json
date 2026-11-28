@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "88e0e09d0d2f45d7",
+  "titulo": "Suspicious Volume Shadow Copy VSS_PS.dll Load",
+  "origem": {
+    "id": "333cdbe8-27bb-4246-bf82-b41a0dca4b70",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/image_load/image_load_dll_vss_ps_susp_load.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Markus Neis, @markus_neis"
+  },
+  "plataforma": "Windows",
+  "servico": "image_load",
+  "status": "Avaliar dependências",
+  "motivo": "Campos sem equivalência no manifesto de sysmon / 7: CommandLine",
+  "mitre": [
+    "T1490"
+  ]
+}

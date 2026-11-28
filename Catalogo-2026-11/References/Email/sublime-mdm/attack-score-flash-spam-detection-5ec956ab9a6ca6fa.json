@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5ec956ab9a6ca6fa",
+  "titulo": "Attack Score Flash: Spam Detection",
+  "origem": {
+    "id": "8923b274-b91c-4b18-9cff-f9926cd484fa",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attack_score_flash_spam_rule.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: ml.attack_score_flash."
+}

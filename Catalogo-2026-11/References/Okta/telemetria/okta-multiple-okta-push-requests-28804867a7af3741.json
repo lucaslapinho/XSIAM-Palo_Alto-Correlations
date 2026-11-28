@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "28804867a7af3741",
+  "titulo": "Okta: Multiple OKTA push requests",
+  "origem": {
+    "id": "13044.18765",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/application/okta_multiple_okta_push_requests/okta_multiple_okta_push_requests-splunk-okta.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Okta",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem."
+}

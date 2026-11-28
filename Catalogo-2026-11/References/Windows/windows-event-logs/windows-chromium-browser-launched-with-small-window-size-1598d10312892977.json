@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1598d10312892977",
+  "titulo": "Windows Chromium Browser Launched with Small Window Size",
+  "origem": {
+    "id": "88103f56-8f5c-411f-a87f-71bee776f140",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_chromium_browser_launched_with_small_window_size.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Avaliar dependências",
+  "motivo": "Agregação, datamodel ou medidas do tstats requerem tradução específica."
+}

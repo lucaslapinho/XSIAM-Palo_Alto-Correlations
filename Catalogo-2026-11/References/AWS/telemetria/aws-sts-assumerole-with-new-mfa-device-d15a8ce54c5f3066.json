@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d15a8ce54c5f3066",
+  "titulo": "AWS STS AssumeRole with New MFA Device",
+  "origem": {
+    "id": "a22f566b-5b23-4412-880d-c6c957acd321",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/persistence_sts_assume_role_with_new_mfa.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1078",
+    "T1078.004",
+    "T1556",
+    "T1556.006",
+    "T1548",
+    "T1550",
+    "T1550.001"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1d2c5b51eaab2494",
+  "titulo": "Suspicious Ticket Granting Ticket Request",
+  "origem": {
+    "id": "d77d349e-6269-11ec-9cfe-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/suspicious_ticket_granting_ticket_request.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mauricio Velazco, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Log Security 4768",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Estágio SPL adicional afeta a seleção ou a agregação: eval",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "TGT request with a spoofed sAMAccountName - Event log",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/tgt-request-with-a-spoofed-samaccountname-event-log.md",
+    "motivo": "O SPL encadeia 4781 e 4768 pelo nome da conta e calcula o intervalo entre eles. A ficha descreve um TGT para sAMAccountName forjado sem documentar a mesma transação ou janela."
+  }
+}

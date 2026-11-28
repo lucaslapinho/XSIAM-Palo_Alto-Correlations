@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "af55e89f32608bdf",
+  "titulo": "Slack Information Barrier Modified",
+  "origem": {
+    "id": "Slack.AuditLogs.InformationBarrierModified",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/slack_rules/slack_information_barrier_modified.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Slack",
+  "servico": "AuditLogs",
+  "status": "Avaliar dependências",
+  "motivo": "A função Panther usa lógica além das comparações estáticas de campos do audit log.",
+  "mitre": [
+    "T1562.001"
+  ]
+}

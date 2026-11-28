@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7db3857c0223e622",
+  "titulo": "Azure Kubernetes CronJob",
+  "origem": {
+    "id": "1c71e254-6655-42c1-b2d6-5e4718d7fc0a",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/activity_logs/azure_kubernetes_cronjob.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Songer @austinsonger"
+  },
+  "plataforma": "Azure",
+  "servico": "activitylogs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"activitylogs\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1053.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "A Kubernetes Cronjob was created",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-kubernetes-cronjob-was-created.md",
+    "motivo": "Termos do título: cronjob, kubernete. Plataforma: azure, k8s."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "266b98b0f2d4441b",
+  "titulo": "Brand impersonation: Apple",
+  "origem": {
+    "id": "0b17f2c2-e100-5d51-b53e-ee3da0431f1d",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/impersonation_apple.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: sender.display_name, sender.email, strings.ilevenshtein.",
+  "mitre": [
+    "T1566"
+  ]
+}

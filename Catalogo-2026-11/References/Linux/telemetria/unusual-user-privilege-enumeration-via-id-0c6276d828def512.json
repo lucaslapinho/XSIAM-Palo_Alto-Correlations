@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0c6276d828def512",
+  "titulo": "Unusual User Privilege Enumeration via id",
+  "origem": {
+    "id": "afa135c0-a365-43ab-aa35-fd86df314a47",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/discovery_unusual_user_enumeration_via_id.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1033",
+    "T1069",
+    "T1069.001",
+    "T1087",
+    "T1087.001"
+  ]
+}

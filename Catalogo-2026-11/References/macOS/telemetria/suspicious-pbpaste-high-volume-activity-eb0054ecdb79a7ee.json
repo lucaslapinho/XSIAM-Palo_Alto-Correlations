@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "eb0054ecdb79a7ee",
+  "titulo": "Suspicious pbpaste High Volume Activity",
+  "origem": {
+    "id": "e29599ee-d6ad-46a9-9c6a-dc39f361890d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/credential_access_high_volume_of_pbpaste.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Thijs Xhaflaire"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1056",
+    "T1115"
+  ]
+}

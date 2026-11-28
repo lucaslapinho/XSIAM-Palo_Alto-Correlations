@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0ba8844e35ab1ad9",
+  "titulo": "Adobe ColdFusion Unauthenticated Arbitrary File Read",
+  "origem": {
+    "id": "695aceae-21db-4e7f-93ac-a52e39d02b93",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/web/adobe_coldfusion_unauthenticated_arbitrary_file_read.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Web",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

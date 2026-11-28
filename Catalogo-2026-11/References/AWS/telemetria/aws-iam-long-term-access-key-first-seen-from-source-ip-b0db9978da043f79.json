@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b0db9978da043f79",
+  "titulo": "AWS IAM Long-Term Access Key First Seen from Source IP",
+  "origem": {
+    "id": "9f8e3c5e-f72e-4e91-93f6-e98a4fae3e4f",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/credential_access_iam_long_term_access_key_first_seen_from_source_ip.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1552",
+    "T1078",
+    "T1078.004"
+  ]
+}

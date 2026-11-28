@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "972085df4a796e9a",
+  "titulo": "Network Connection Initiated by Suspicious SSHD Child Process",
+  "origem": {
+    "id": "63431796-f813-43af-820b-492ee2efec8e",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_ssh_netcon.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1546",
+    "T1546.004",
+    "T1021",
+    "T1021.004",
+    "T1563",
+    "T1563.001",
+    "T1095"
+  ]
+}

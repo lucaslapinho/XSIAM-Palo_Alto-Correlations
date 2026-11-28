@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "05e8b71c42f2345f",
+  "titulo": "Ollama Possible Memory Exhaustion Resource Abuse",
+  "origem": {
+    "id": "ca96297f-e82e-4749-8cc9-d1ab555abb57",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/ollama_possible_memory_exhaustion_resource_abuse.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Rod Soto, Nasreddine Bencherchali, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Application",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

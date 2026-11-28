@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9950a153870fb2e1",
+  "titulo": "Linux Network Service Scanning - Auditd",
+  "origem": {
+    "id": "3761e026-f259-44e6-8826-719ed8079408",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/auditd/syscall/lnx_auditd_network_service_scanning.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Alejandro Ortuno, oscd.community"
+  },
+  "plataforma": "Linux",
+  "servico": "auditd",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"linux\",\"service\":\"auditd\",\"definition\":\"Configure these rules https://github.com/Neo23x0/auditd/blob/e181243a7c708e9d579557d6f80e0ed3d3483b89/audit.rules#L182-L183\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1046"
+  ]
+}

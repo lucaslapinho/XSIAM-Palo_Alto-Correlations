@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "117172fba6a66800",
+  "titulo": "Zoom Sign In Method Modified",
+  "origem": {
+    "id": "Zoom.Sign.In.Method.Modified",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/zoom_operation_rules/zoom_sign_in_method_modified.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Zoom",
+  "servico": "Operation",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Zoom.Operation e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

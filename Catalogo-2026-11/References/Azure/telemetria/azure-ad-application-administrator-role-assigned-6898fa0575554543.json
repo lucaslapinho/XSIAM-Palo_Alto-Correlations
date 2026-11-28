@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6898fa0575554543",
+  "titulo": "Azure AD Application Administrator Role Assigned",
+  "origem": {
+    "id": "eac4de87-7a56-4538-a21b-277897af6d8d",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/azure_ad_application_administrator_role_assigned.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mauricio Velazco, Gowthamaraj Rajendran, Splunk"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Identity assigned an Azure AD Administrator Role by an Application",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/identity-assigned-an-azure-ad-administrator-role.md",
+    "motivo": "Termos do título: assigned, role, entra, application, admin. Variante de Identity assigned an Azure AD Administrator Role. Plataforma: azure."
+  }
+}

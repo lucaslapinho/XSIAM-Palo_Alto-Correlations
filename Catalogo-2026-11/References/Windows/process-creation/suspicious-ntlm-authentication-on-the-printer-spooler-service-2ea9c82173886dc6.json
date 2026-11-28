@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2ea9c82173886dc6",
+  "titulo": "Suspicious NTLM Authentication on the Printer Spooler Service",
+  "origem": {
+    "id": "bb76d96b-821c-47cf-944b-7ce377864492",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_rundll32_ntlmrelay.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Elastic (idea), Tobias Michalski (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.",
+  "mitre": [
+    "T1212"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious NTLM authentication with machine account",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/suspicious-ntlm-authentication-with-machine-account.md",
+    "motivo": "Termos do título: ntlm, auth."
+  }
+}

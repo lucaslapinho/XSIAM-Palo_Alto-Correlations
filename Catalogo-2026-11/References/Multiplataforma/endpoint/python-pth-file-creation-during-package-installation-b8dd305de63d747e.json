@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b8dd305de63d747e",
+  "titulo": "Python PTH File Creation During Package Installation",
+  "origem": {
+    "id": "bf581b86-39cd-48b7-9312-d9affb48a8bc",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/python_pth_file_creation_during_package_installation.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Onur Mustafa Erdogan, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

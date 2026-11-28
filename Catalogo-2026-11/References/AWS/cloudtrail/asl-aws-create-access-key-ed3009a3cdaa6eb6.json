@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ed3009a3cdaa6eb6",
+  "titulo": "ASL AWS Create Access Key",
+  "origem": {
+    "id": "81a9f2fe-1697-473c-af1d-086b0d8b63c8",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/asl_aws_create_access_key.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Patrick Bareiss, Splunk"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

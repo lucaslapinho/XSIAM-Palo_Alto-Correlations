@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "409ebfafe513b074",
+  "titulo": "QR code to auto-download of a suspicious file type (unsolicited)",
+  "origem": {
+    "id": "eed87ea2-fc48-523c-a08a-b1febf53f25b",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/qr_code_auto_download_suspicious_file.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.scan_qr, file.explode, file.message_screenshot, headers.auth_summary, ml.link_analysis, profile.by_sender, sender.email, strings.ilike.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b675cd9735473550",
+  "titulo": "Spam: Campaign with excessive display-text and keywords found",
+  "origem": {
+    "id": "140e46a1-c8a6-530a-ad88-21b7e4b4b02f",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/spam_campaign_excessive_display_text_with_keywords.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, profile.by_sender, regex.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

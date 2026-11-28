@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f7fc2f226ebfd26f",
+  "titulo": "Kubernetes Events Deleted",
+  "origem": {
+    "id": "3132570d-cab2-4561-9ea6-1743644b2290",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/kubernetes/audit/kubernetes_audit_events_deleted.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Leo Tsaousis (@laripping)"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "audit",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"category\":\"application\",\"product\":\"kubernetes\",\"service\":\"audit\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1070"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Azure Kubernetes events were deleted",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/azure-kubernetes-events-were-deleted.md",
+    "motivo": "Termos do título: kubernete, delete. Plataforma: k8s."
+  }
+}

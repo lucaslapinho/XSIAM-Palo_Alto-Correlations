@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1e3d5fa2490f2e58",
+  "titulo": "Attachment with macro calling executable",
+  "origem": {
+    "id": "5ee6a197-eea0-505a-a4d9-24addaf23d3c",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_vba_macro_calling_executable.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: file.explode, strings.ilike.",
+  "mitre": [
+    "T1566"
+  ]
+}

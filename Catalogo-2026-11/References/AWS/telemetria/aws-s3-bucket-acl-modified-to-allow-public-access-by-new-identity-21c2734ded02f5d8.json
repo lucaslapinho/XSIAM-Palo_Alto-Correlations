@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "21c2734ded02f5d8",
+  "titulo": "AWS S3 Bucket ACL Modified to Allow Public Access by New Identity",
+  "origem": {
+    "id": "3e7c1b84-9f52-4d63-8a17-6b0e4c2f9d31",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/collection_s3_bucket_acl_public_access_new_identity.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1530"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "AWS S3 bucket was exposed to public access by admin cloud identity",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-s3-bucket-or-object-was-exposed-to-public-access.md",
+    "motivo": "Termos do título: public, s3, bucket, identity, access. Variante de AWS S3 bucket or object was exposed to public access. Plataforma: aws."
+  }
+}

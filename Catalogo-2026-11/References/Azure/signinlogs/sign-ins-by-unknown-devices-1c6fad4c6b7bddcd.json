@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1c6fad4c6b7bddcd",
+  "titulo": "Sign-ins by Unknown Devices",
+  "origem": {
+    "id": "4d136857-6a1a-432a-82fc-5dd497ee5e7c",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/signin_logs/azure_ad_sign_ins_from_unknown_devices.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Michael Epping, '@mepples21'"
+  },
+  "plataforma": "Azure",
+  "servico": "signinlogs",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"signinlogs\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1078.004"
+  ]
+}

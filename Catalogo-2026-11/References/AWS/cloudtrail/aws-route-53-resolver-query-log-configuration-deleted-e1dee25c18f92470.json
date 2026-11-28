@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e1dee25c18f92470",
+  "titulo": "AWS Route 53 Resolver Query Log Configuration Deleted",
+  "origem": {
+    "id": "453183fa-f903-11ee-8e88-f661ea17fbce",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/defense_evasion_route53_dns_query_resolver_config_deletion.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw; confirmar projeção de campos e tipos do JSON. Semântica de event.outcome segundo o pipeline aws.cloudtrail da Elastic; aplicar intervalo original no Query Center.",
+  "mitre": [
+    "T1562",
+    "T1562.008"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "AWS Route53 DNS Resolver query logging configuration deletion",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-route53-dns-resolver-query-logging-configuration-deletion.md",
+    "motivo": "A exclusão de configuração DNS Resolver coincide, mas a variante publicada especifica identidade não administrativa. A fonte também aceita administradores."
+  }
+}

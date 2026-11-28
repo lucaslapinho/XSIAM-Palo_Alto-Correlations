@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f028be67a026b647",
+  "titulo": "Loadable Kernel Module Configuration File Creation",
+  "origem": {
+    "id": "6e2355cc-c60a-4d92-a80c-e54a45ad2400",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_lkm_configuration_file_creation.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1547",
+    "T1547.006",
+    "T1014"
+  ]
+}

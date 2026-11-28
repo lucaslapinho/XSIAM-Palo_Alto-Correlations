@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "948111008d0c92ee",
+  "titulo": "Attachment: Credit card application with WhatsApp contact",
+  "origem": {
+    "id": "95b08315-93a6-5005-8f38-ff597eb9f947",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_creditcard_application_with_whatsapp.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, file.explode, file.message_screenshot, ml.nlu_classifier, regex.icontains, strings.raw.",
+  "mitre": [
+    "T1566"
+  ]
+}

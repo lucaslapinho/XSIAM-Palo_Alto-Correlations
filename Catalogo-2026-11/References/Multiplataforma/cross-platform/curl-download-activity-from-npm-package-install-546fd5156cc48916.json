@@ -1,0 +1,29 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "546fd5156cc48916",
+  "titulo": "Curl Download Activity from npm Package Install",
+  "origem": {
+    "id": "7a3c9e21-5d84-4b16-9f02-1e8c6a4d0b73",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/command_and_control_curl_download_from_npm_install.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Cross-Platform",
+  "status": "Reter • revisar Analytics",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1105",
+    "T1059",
+    "T1059.004",
+    "T1195",
+    "T1195.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon Node.js package process execution using curl or wget",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-node-js-package-process-execution.md",
+    "motivo": "Termos do título: curl, package. Contexto: npm, js, node. Variante de Uncommon Node.js package process execution. ATT&CK coincidente: T1059, T1105."
+  }
+}

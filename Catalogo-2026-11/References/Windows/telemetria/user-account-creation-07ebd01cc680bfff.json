@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "07ebd01cc680bfff",
+  "titulo": "User Account Creation",
+  "origem": {
+    "id": "1aa9181a-492b-4c01-8b16-fa0735786b2b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/persistence_user_account_creation.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: process.args",
+  "mitre": [
+    "T1136",
+    "T1136.001",
+    "T1136.002"
+  ]
+}

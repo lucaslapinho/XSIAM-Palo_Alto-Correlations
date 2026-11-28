@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1d84c86da79ecbd1",
+  "titulo": "Browser Process Spawned from an Unusual Parent",
+  "origem": {
+    "id": "46b01bb5-cff2-4a00-9f87-c041d9eab554",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/credential_access_browsers_unusual_parent.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: process.args",
+  "mitre": [
+    "T1539",
+    "T1555",
+    "T1555.003",
+    "T1185"
+  ]
+}

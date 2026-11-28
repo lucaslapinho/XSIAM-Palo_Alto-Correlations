@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d7de92438beaed31",
+  "titulo": "Remote Computer Account DnsHostName Update",
+  "origem": {
+    "id": "6bed021a-0afb-461c-acbe-ffdb9574d3f3",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/privilege_escalation_suspicious_dnshostname_update.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1068",
+    "T1078",
+    "T1078.002"
+  ]
+}

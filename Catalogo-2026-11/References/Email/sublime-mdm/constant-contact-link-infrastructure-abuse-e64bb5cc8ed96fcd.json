@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e64bb5cc8ed96fcd",
+  "titulo": "Constant Contact link infrastructure abuse",
+  "origem": {
+    "id": "8c5e8e4c-c610-5ece-b82a-214c637cba09",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/cc_infra_abuse.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.parse_exif, beta.scan_qr, body.links, file.message_screenshot, headers.auth_summary, headers.hops, headers.in_reply_to, headers.references, profile.by_sender, regex.imatch, sender.email, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

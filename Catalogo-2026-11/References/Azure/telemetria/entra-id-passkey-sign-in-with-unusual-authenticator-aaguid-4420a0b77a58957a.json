@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4420a0b77a58957a",
+  "titulo": "Entra ID Passkey Sign-In with Unusual Authenticator AAGUID",
+  "origem": {
+    "id": "369fad3d-6abd-4f98-a20f-07dc444fde6e",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/persistence_entra_id_passkey_signin_unusual_aaguid.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1098",
+    "T1098.001"
+  ]
+}

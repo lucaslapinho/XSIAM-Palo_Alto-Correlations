@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0e81b393702b7967",
+  "titulo": "Azure Application Gateway Modified or Deleted",
+  "origem": {
+    "id": "ad87d14e-7599-4633-ba81-aeb60cfe8cd6",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/activity_logs/azure_application_gateway_modified_or_deleted.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Songer"
+  },
+  "plataforma": "Azure",
+  "servico": "activitylogs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"activitylogs\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Modification or Deletion of an Azure Application Gateway Detected",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/modification-or-deletion-of-an-azure-application-gateway-detected.md",
+    "motivo": "Termos do título: gateway, application, azure, delete, change. Plataforma: azure."
+  }
+}

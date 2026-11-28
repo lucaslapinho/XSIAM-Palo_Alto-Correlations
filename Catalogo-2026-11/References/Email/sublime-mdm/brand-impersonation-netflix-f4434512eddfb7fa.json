@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f4434512eddfb7fa",
+  "titulo": "Brand impersonation: Netflix",
+  "origem": {
+    "id": "9f39eea5-2edf-524d-b68b-d8d0bdb74273",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/impersonation_netflix.yml",
+    "licenca": "MIT",
+    "autoria": "min0k"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.ocr, body.current_thread, body.links, file.message_screenshot, headers.auth_summary, ml.link_analysis, ml.logo_detect, ml.nlu_classifier, profile.by_sender_email, regex.icontains, sender.display_name, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

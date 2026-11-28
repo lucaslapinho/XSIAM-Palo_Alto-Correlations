@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "424822e9d4fbde90",
+  "titulo": "System Shutdown/Reboot - MacOs",
+  "origem": {
+    "id": "40b1fbe2-18ea-4ee7-be47-0294285811de",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/macos/process_creation/proc_creation_macos_system_shutdown_reboot.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Igor Fits, Mikhail Larin, oscd.community"
+  },
+  "plataforma": "macOS",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (macos).",
+  "mitre": [
+    "T1529"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "System shutdown or reboot",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/system-shutdown-or-reboot.md",
+    "motivo": "Termos do título: reboot, shutdown. ATT&CK coincidente: T1529."
+  }
+}

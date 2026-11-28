@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3b7bfcf5af5a033b",
+  "titulo": "Service abuse: Oracle Cloud Workflow callback scam",
+  "origem": {
+    "id": "873f523d-20a9-534d-b05c-69d740b6e155",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/service_abuse_oracle_workflow_callback.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.html, ml.nlu_classifier, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

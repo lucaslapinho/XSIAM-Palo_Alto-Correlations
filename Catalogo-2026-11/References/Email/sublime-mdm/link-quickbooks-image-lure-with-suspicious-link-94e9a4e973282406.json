@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "94e9a4e973282406",
+  "titulo": "Link: QuickBooks image lure with suspicious link",
+  "origem": {
+    "id": "3826a923-865e-5d87-82e4-0c1f8434efc0",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_quickbooks_image_lure_suspicious_link.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.links, headers.auth_summary, ml.logo_detect, regex.icontains, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5fafb747af29eedc",
+  "titulo": "AWS CreateUser",
+  "origem": {
+    "id": "6387.7135",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/cloud/aws_createuser/aws_createuser-splunk-awscloudtrail.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "AWS user creation",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-user-creation.md",
+    "motivo": "O catálogo inclui criação de usuário e uma variante para IP desconhecido. A lógica-fonte tem cobertura ou qualificação própria; a documentação não estabelece que toda criação dispare."
+  }
+}

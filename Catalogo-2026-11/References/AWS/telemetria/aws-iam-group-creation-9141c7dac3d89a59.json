@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9141c7dac3d89a59",
+  "titulo": "AWS IAM Group Creation",
+  "origem": {
+    "id": "169f3a93-efc7-4df2-94d6-0d9438c310d1",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/persistence_iam_group_creation.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Ignorar • Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw; confirmar projeção de campos e tipos do JSON. Semântica de event.outcome segundo o pipeline aws.cloudtrail da Elastic; aplicar intervalo original no Query Center.",
+  "mitre": [
+    "T1136",
+    "T1136.003"
+  ],
+  "analytics": {
+    "status": "Cobertura nativa documentada",
+    "detector": "An IAM group was created",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-iam-group-was-created.md",
+    "motivo": "CreateGroup bem-sucedido corresponde à criação de grupo IAM descrita como evento único."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2f81e4c9003ca2d6",
+  "titulo": "HTML: Template placeholders or recipient email in element class attributes",
+  "origem": {
+    "id": "e7d0fb39-7a12-5a14-8041-245cc74a9320",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/body_html_class_name_placeholder_rcpt.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.html, regex.icontains, strings.concat, strings.contains.",
+  "mitre": [
+    "T1566"
+  ]
+}

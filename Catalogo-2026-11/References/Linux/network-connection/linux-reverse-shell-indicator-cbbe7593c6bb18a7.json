@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cbbe7593c6bb18a7",
+  "titulo": "Linux Reverse Shell Indicator",
+  "origem": {
+    "id": "83dcd9f6-9ca8-4af7-a16e-a1c7a6b51871",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/network_connection/net_connection_lnx_back_connect_shell_dev.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Linux",
+  "servico": "network_connection",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"linux\",\"category\":\"network_connection\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1059.004"
+  ]
+}

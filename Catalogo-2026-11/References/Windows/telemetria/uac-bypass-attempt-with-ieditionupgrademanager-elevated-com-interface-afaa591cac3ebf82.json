@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "afaa591cac3ebf82",
+  "titulo": "UAC Bypass Attempt with IEditionUpgradeManager Elevated COM Interface",
+  "origem": {
+    "id": "b90cdde7-7e0d-4359-8bf0-2c112ce2008a",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/privilege_escalation_uac_bypass_com_clipup.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: process.parent.args",
+  "mitre": [
+    "T1548",
+    "T1548.002",
+    "T1559",
+    "T1559.001"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "29a157f3eefb5cf5",
+  "titulo": "AWS Backup Vault Deleted or Vault Lock Removed",
+  "origem": {
+    "id": "4ddac6c1-e4be-4e2b-95b5-0654cb8d423c",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/impact_backup_vault_deleted_or_lock_removed.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw; confirmar projeção de campos e tipos do JSON. Semântica de event.outcome segundo o pipeline aws.cloudtrail da Elastic; aplicar intervalo original no Query Center.",
+  "mitre": [
+    "T1490",
+    "T1562"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "AWS Backup vault was deleted",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-backup-vault-was-deleted.md",
+    "motivo": "A origem aceita excluir o cofre ou remover o bloqueio. O Analytics descreve exclusão de cofre e variantes com ambiente/identidade."
+  }
+}

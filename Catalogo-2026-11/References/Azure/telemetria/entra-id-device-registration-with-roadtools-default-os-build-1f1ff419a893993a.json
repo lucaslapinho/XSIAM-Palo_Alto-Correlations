@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1f1ff419a893993a",
+  "titulo": "Entra ID Device Registration with ROADtools Default OS Build",
+  "origem": {
+    "id": "db1271cd-f574-4173-b4e5-7369f3c03d44",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/persistence_entra_id_roadtools_default_device_registration.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1098",
+    "T1098.005"
+  ]
+}

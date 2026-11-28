@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ce684e4d5b1f564e",
+  "titulo": "Windows Shell or Script Execution From IIS Directory",
+  "origem": {
+    "id": "f058f7f9-d5cf-4a79-a720-24e93e87c8bf",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_shell_or_script_execution_from_iis_directory.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Raven Tait, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Avaliar dependências",
+  "motivo": "Campo CIM sem equivalência verificada: Processes.process_current_directory"
+}

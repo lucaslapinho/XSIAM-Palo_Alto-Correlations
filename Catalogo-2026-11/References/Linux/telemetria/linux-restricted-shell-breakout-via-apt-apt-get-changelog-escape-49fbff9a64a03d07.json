@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "49fbff9a64a03d07",
+  "titulo": "Linux Restricted Shell Breakout via  apt/apt-get Changelog Escape",
+  "origem": {
+    "id": "8fed8450-847e-43bd-874c-3bbf0cd425f3",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/_deprecated/execution_apt_binary.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1059",
+    "T1059.004"
+  ]
+}

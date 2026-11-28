@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0c24099ff83d40b2",
+  "titulo": "Attempt to Disable IPTables or Firewall",
+  "origem": {
+    "id": "83e9c2b3-24ef-4c1d-a8cd-5ebafb5dfa2f",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/defense_evasion_attempt_to_disable_iptables_or_firewall.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Tipo de literal sem correspondência.",
+  "mitre": [
+    "T1562",
+    "T1562.001",
+    "T1562.004",
+    "T1489"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "An uncommon iptables firewall rule deletion",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/iptables-configuration-command-was-executed.md",
+    "motivo": "Termos do título: iptable, firewall. Variante de Iptables configuration command was executed."
+  }
+}

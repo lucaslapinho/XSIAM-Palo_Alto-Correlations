@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "92dced851fe9bf41",
+  "titulo": "Previously Installed IIS Module Was Removed",
+  "origem": {
+    "id": "9e1a1fdf-ee58-40ce-8e15-b66ca5a80e1f",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/iis-configuration/win_iis_module_removed.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali"
+  },
+  "plataforma": "Windows",
+  "servico": "iis-configuration",
+  "status": "Avaliar dependências",
+  "motivo": "Canal, provedor ou categoria Windows sem mapeamento de esquema validado.",
+  "mitre": [
+    "T1685.001",
+    "T1505.004"
+  ]
+}

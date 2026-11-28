@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f6244d816bd61b1c",
+  "titulo": "Azure Create Modify Virtual Machine",
+  "origem": {
+    "id": "6212.6838",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/cloud/azure_create_modify_virtual_machine/azure_create_modify_virtual_machine-splunk-azure.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "An Azure virtual network Device was modified",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-azure-virtual-network-device-was-modified.md",
+    "motivo": "Termos do título: virtual, azure, change. Plataforma: azure."
+  }
+}

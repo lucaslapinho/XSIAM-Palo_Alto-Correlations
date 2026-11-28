@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "19c92b804cdb5dbd",
+  "titulo": "HackTool - Impacket File Indicators",
+  "origem": {
+    "id": "03f4ca17-de95-428d-a75a-4ee78b047256",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/file/file_event/file_event_win_impacket_file_indicators.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "The DFIR Report, IrishDeath"
+  },
+  "plataforma": "Windows",
+  "servico": "file_event",
+  "status": "Avaliar dependências",
+  "motivo": "Regex exige validação de dialeto PCRE/RE2 para ev_targetfilename",
+  "mitre": [
+    "T1003.001"
+  ]
+}

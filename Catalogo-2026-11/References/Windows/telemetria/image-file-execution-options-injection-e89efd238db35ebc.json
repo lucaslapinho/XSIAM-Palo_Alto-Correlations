@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e89efd238db35ebc",
+  "titulo": "Image File Execution Options Injection",
+  "origem": {
+    "id": "6839c821-011d-43bd-bd5b-acff00257226",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/persistence_evasion_registry_ifeo_injection.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1546",
+    "T1546.012",
+    "T1112"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Image file execution options (IFEO) registry key set",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/image-file-execution-options-ifeo-registry-key-set.md",
+    "motivo": "Termos do título: option, image, file, execute. ATT&CK coincidente: T1546.012."
+  }
+}

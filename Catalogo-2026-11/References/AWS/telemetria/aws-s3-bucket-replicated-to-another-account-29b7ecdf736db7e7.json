@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "29b7ecdf736db7e7",
+  "titulo": "AWS S3 Bucket Replicated to Another Account",
+  "origem": {
+    "id": "d488f026-7907-4f56-ad51-742feb3db01c",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/exfiltration_s3_bucket_replicated_to_external_account.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1537",
+    "T1567",
+    "T1567.002"
+  ]
+}

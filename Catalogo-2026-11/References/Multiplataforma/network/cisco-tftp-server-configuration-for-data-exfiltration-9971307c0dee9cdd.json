@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9971307c0dee9cdd",
+  "titulo": "Cisco TFTP Server Configuration for Data Exfiltration",
+  "origem": {
+    "id": "1abce487-f480-4d5f-a551-01de0bece0bd",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/network/cisco_tftp_server_configuration_for_data_exfiltration.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Bhavin Patel, Michael Haag, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

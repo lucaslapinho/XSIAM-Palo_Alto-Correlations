@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "38418cd8438d254a",
+  "titulo": "A Rule Has Been Deleted From The Windows Firewall Exception List",
+  "origem": {
+    "id": "c187c075-bb3e-4c62-b4fa-beae0ffc211f",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/firewall_as/win_firewall_as_delete_rule.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "frack113"
+  },
+  "plataforma": "Windows",
+  "servico": "firewall-as",
+  "status": "Avaliar dependências",
+  "motivo": "EventID de firewall-as ausente no manifesto verificado: 2052",
+  "mitre": [
+    "T1686.003"
+  ]
+}

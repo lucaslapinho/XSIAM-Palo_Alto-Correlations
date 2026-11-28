@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f731f62628007a9b",
+  "titulo": "GenAI Prompt Contains Cryptographic Hash String",
+  "origem": {
+    "id": "aa3daae8-d479-46ce-a63f-6a695a8e28e5",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/security_ai/credential_access_genai_prompt_hash_string_detected.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Security_Ai",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1110",
+    "T1110.002"
+  ]
+}

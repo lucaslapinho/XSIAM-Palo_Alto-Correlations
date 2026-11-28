@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3ef85b461ce953ec",
+  "titulo": "Open redirect: Diesel.az",
+  "origem": {
+    "id": "49dfbf9d-2f4e-50dd-ad49-71b40aaad26f",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/open_redirect_dieselaz.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, headers.auth_summary, sender.email, strings.istarts_with, strings.parse_url.",
+  "mitre": [
+    "T1566"
+  ]
+}

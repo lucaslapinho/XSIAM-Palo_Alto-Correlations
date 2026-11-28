@@ -1,0 +1,44 @@
+[
+  {
+    "rule_id": 501798,
+    "name": "CAT_WINDOWS_Outlook Macro Execution Without Warning Setting Enabled [b9353e5f]",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 13. Campos EventData nomeados: Details, TargetObject.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 13\n| alter ev_details = json_extract_scalar(action_evtlog_data_fields, \"$.Details\")\n| alter ev_targetobject = json_extract_scalar(action_evtlog_data_fields, \"$.TargetObject\")\n| filter ((ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cOutlook\\\\x5cSecurity\\\\x5cLevel$\"\"\") and (ev_details != null and ev_details contains \"0x00000001\"))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/registry/registry_set/registry_set_office_outlook_enable_macro_execution.yml | Autoria @ScoubiMtl",
+    "alert_name": "CAT_WINDOWS_Outlook Macro Execution Without Warning Setting Enabled [b9353e5f]",
+    "alert_category": "PERSISTENCE",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Outlook Macro Execution Without Warning Setting Enabled. Endpoint $agent_hostname . Autoria da regra Sigma @ScoubiMtl.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0003 - Persistence": [
+        "T1137 - Office Application Startup",
+        "T1546 - Event Triggered Execution"
+      ],
+      "TA0011 - Command and Control": [
+        "T1008 - Fallback Channels"
+      ],
+      "TA0004 - Privilege Escalation": [
+        "T1546 - Event Triggered Execution"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

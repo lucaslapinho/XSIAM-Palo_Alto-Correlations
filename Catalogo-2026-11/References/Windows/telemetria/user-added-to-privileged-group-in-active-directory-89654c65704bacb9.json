@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "89654c65704bacb9",
+  "titulo": "User Added to Privileged Group in Active Directory",
+  "origem": {
+    "id": "5cd8e1f7-0050-4afc-b2df-904e40b2f5ae",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/persistence_user_account_added_to_privileged_group_ad.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic, Skoetting"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1098",
+    "T1098.007"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "User added to a privileged group and removed",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/user-added-to-a-group-and-removed.md",
+    "motivo": "Termos do título: privileged, group, add. Contexto: activedirectory. Variante de User added to a group and removed. ATT&CK coincidente: T1098. Plataforma: windows."
+  }
+}

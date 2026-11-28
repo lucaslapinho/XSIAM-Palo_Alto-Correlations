@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "879448fdeadf5338",
+  "titulo": "HybridConnectionManager Service Running",
+  "origem": {
+    "id": "b55d23e5-6821-44ff-8a6e-67218891e49f",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/servicebus/win_hybridconnectionmgr_svc_running.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Roberto Rodriguez (Cyb3rWard0g), OTR (Open Threat Research)"
+  },
+  "plataforma": "Windows",
+  "servico": "microsoft-servicebus-client",
+  "status": "Avaliar dependências",
+  "motivo": "Busca por palavra sem campo exige o evento original completo.",
+  "mitre": [
+    "T1554"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ce8e2ad49c01eca8",
+  "titulo": "Attachment: MS Office or RTF file with Shell.Explorer.1 com object with embedded LNK",
+  "origem": {
+    "id": "53a29f61-3841-575d-baee-80900a92c679",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_shellexplorer1.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: file.explode, strings.starts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

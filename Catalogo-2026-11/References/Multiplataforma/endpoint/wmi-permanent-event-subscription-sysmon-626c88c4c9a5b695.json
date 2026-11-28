@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "626c88c4c9a5b695",
+  "titulo": "WMI Permanent Event Subscription - Sysmon",
+  "origem": {
+    "id": "ad05aae6-3b2a-4f73-af97-57bd26cee3b9",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/wmi_permanent_event_subscription___sysmon.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Rico Valdez, Michael Haag, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

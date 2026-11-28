@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "59ea25d2f233f259",
+  "titulo": "GSuite Device Suspicious Activity",
+  "origem": {
+    "id": "GSuite.DeviceSuspiciousActivity",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/gsuite_activityevent_rules/gsuite_mobile_device_suspicious_activity.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Google Workspace",
+  "servico": "ActivityEvent",
+  "status": "Avaliar dependências",
+  "motivo": "Requer GSuite.ActivityEvent e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d3329cb8896bb26d",
+  "titulo": "Spam: Item giveaway spam template",
+  "origem": {
+    "id": "06a5f93b-dff1-583a-a3b4-dd0182c11bb7",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/spam_item_giveaway.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.html, headers.auth_summary, profile.by_sender, regex.icontains, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

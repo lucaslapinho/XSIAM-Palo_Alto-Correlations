@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3d16f06c694ba023",
+  "titulo": "GCP.Privilege.Escalation.By.Deployments.Create",
+  "origem": {
+    "id": "GCP.Privilege.Escalation.By.Deployments.Create",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/gcp_audit_rules/gcp_privilege_escalation_by_deployments_create.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "GCP",
+  "servico": "AuditLog",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer GCP.AuditLog e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1548"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "A Kubernetes deployment was created",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-kubernetes-deployment-was-created.md",
+    "motivo": "Termos do título: deployment, create. Plataforma: gcp."
+  }
+}

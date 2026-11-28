@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "00794ce329c21f4a",
+  "titulo": "MsiExec Service Child Process With Network Connection",
+  "origem": {
+    "id": "65432f4a-e716-4cc1-ab11-931c4966da2d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_msiexec_child_proc_netcon.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1218",
+    "T1218.007"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Msiexec execution of an executable from an uncommon remote location",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/msiexec-execution-of-an-executable-from-an-uncommon-remote-location.md",
+    "motivo": "Termos do título: msiexec. Predicado-fonte e ficha nativa contêm msiexec.exe. ATT&CK coincidente: T1218.007."
+  }
+}

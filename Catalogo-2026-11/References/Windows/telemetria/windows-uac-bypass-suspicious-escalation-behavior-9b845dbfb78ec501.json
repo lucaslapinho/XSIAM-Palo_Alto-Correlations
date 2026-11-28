@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9b845dbfb78ec501",
+  "titulo": "Windows UAC Bypass Suspicious Escalation Behavior",
+  "origem": {
+    "id": "00d050d3-a5b4-4565-a6a5-a31f69681dc3",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_uac_bypass_suspicious_escalation_behavior.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Steven Dick"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

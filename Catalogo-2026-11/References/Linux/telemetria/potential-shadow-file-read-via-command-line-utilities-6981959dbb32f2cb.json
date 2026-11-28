@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6981959dbb32f2cb",
+  "titulo": "Potential Shadow File Read via Command Line Utilities",
+  "origem": {
+    "id": "9a3a3689-8ed1-4cdb-83fb-9506db54c61f",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/privilege_escalation_shadow_file_read.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1068",
+    "T1003",
+    "T1003.008"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Suspicious access to shadow file",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/suspicious-access-to-shadow-file.md",
+    "motivo": "A fonte usa argumentos ou eventos de arquivo relativos a /etc/shadow; o Analytics exige processo impopular que efetivamente acessou o arquivo."
+  }
+}

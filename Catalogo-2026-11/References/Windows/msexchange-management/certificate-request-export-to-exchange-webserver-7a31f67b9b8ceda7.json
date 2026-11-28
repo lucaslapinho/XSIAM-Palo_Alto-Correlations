@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7a31f67b9b8ceda7",
+  "titulo": "Certificate Request Export to Exchange Webserver",
+  "origem": {
+    "id": "b7bc7038-638b-4ffd-880c-292c692209ef",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/msexchange/win_exchange_proxyshell_certificate_generation.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Max Altgelt (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "msexchange-management",
+  "status": "Avaliar dependências",
+  "motivo": "Busca por palavra sem campo exige o evento original completo.",
+  "mitre": [
+    "T1505.003"
+  ]
+}

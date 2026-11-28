@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c35f87c80a0f3fd0",
+  "titulo": "Inbound Connection to an Unsecure Elasticsearch Node",
+  "origem": {
+    "id": "31295df3-277b-4c56-a1fb-84e31b4222a9",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/network/initial_access_unsecure_elasticsearch_node.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1190",
+    "T1595"
+  ]
+}

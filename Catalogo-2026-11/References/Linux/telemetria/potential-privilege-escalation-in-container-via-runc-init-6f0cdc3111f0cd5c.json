@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6f0cdc3111f0cd5c",
+  "titulo": "Potential Privilege Escalation in Container via Runc Init",
+  "origem": {
+    "id": "f2a8c4d1-6b3e-4a9f-8c2d-1e5f7a9b0c4d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/privilege_escalation_container_runc_init_effective_root_auditd.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1611"
+  ]
+}

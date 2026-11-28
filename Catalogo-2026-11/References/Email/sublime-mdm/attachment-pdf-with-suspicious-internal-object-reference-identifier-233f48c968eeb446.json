@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "233f48c968eeb446",
+  "titulo": "Attachment: PDF with suspicious internal object reference identifier",
+  "origem": {
+    "id": "f515376e-30f5-56df-86ac-403a0c892466",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_pdf_susp_id_value.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: file.explode, strings.contains, strings.strings.",
+  "mitre": [
+    "T1566"
+  ]
+}

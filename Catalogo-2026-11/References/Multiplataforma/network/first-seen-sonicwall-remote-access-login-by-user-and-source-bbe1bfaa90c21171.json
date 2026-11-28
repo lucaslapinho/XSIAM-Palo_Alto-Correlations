@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bbe1bfaa90c21171",
+  "titulo": "First Seen SonicWall Remote Access Login by User and Source",
+  "origem": {
+    "id": "7df97e5b-1722-4305-80c7-7a203f2ff36e",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/network/initial_access_first_seen_sonicwall_remote_access_identity_source.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1078",
+    "T1133"
+  ]
+}

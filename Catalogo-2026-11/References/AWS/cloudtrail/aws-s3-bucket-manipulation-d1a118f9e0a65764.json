@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d1a118f9e0a65764",
+  "titulo": "AWS S3 Bucket Manipulation",
+  "origem": {
+    "id": "5466.13659",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/cloud/aws_s3_bucket_manipulation/aws_s3_bucket_manipulation-snowflake-awscloudtrail.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail AWS em amazon_aws_raw, com _time = eventTime e campos originais em camelCase. Janela móvel original de duas horas.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "AWS S3 Buckets enumeration activity",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-s3-buckets-enumeration-activity.md",
+    "motivo": "Termos do título: s3, bucket, aws. Plataforma: aws."
+  }
+}

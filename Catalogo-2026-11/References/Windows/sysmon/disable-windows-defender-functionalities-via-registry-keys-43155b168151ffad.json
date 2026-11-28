@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "43155b168151ffad",
+  "titulo": "Disable Windows Defender Functionalities Via Registry Keys",
+  "origem": {
+    "id": "0eb46774-f1ab-4a74-8238-1155855f2263",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/registry/registry_set/registry_set_windows_defender_tamper.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "AlertIQ, Ján Trenčanský, frack113, Nasreddine Bencherchali, Swachchhanda Shrawan Poudel"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 13. Campos EventData nomeados: Details, Image, TargetObject.",
+  "mitre": [
+    "T1685"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Disable Microsoft Defender Antivirus via registry",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/disable-microsoft-defender-antivirus-via-registry.md",
+    "motivo": "Ambos tratam desativação pelo registro. A regra lista nomes de valores, tipos e/ou dados exigidos. A ficha oficial não discrimina as chaves e os valores cobertos, por isso a equivalência integral permanece pendente."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e69c1049d9bf38d1",
+  "titulo": "Entra ID OAuth Device Code Flow with Concurrent Sign-ins",
+  "origem": {
+    "id": "3db029b3-fbb7-4697-ad07-33cbfd5bd080",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/credential_access_azure_entra_susp_device_code_signin.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1528",
+    "T1078",
+    "T1078.004",
+    "T1566",
+    "T1566.002"
+  ]
+}

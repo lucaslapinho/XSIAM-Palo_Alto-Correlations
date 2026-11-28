@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9a114934f54c4ad9",
+  "titulo": "Deprecated - AWS EC2 Snapshot Activity",
+  "origem": {
+    "id": "98fd7407-0bd5-5817-cda0-3fcc33113a56",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/_deprecated/exfiltration_ec2_snapshot_change_activity.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw; confirmar projeção de campos e tipos do JSON. Semântica de event.outcome segundo o pipeline aws.cloudtrail da Elastic; aplicar intervalo original no Query Center.",
+  "mitre": [
+    "T1537"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "A cloud snapshot of AWS database or storage was modified or shared",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-cloud-snapshot-of-aws-database-or-storage-was-modified-or-shared.md",
+    "motivo": "Há modificações ou compartilhamentos de snapshot. A origem possui condições de conta, ACL, API, resultado ou sequência diferentes da descrição publicada."
+  }
+}

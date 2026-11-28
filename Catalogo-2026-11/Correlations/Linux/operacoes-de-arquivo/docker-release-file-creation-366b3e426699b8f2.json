@@ -1,0 +1,41 @@
+[
+  {
+    "rule_id": 500525,
+    "name": "CAT_LINUX_Docker Release File Creation [366b3e42]",
+    "severity": "SEV_020_LOW",
+    "xql_query": "// Criação/exclusão de arquivo no xdr_data com operação explícita. Processo mapeado ao ator da operação de arquivo. Confirmar cobertura de auditoria, ações registradas e retenção no tenant.\nconfig case_sensitive = true\n| dataset = xdr_data\n| filter event_type = ENUM.FILE\n| filter ((((agent_os_type = ENUM.AGENT_OS_LINUX) and (event_sub_type = ENUM.FILE_CREATE_NEW)) and (action_file_name = \"release_agent\" or action_file_name = \"notify_on_release\")) and (not (actor_process_image_path = \"/usr/bin/podman\" or actor_process_image_path = \"/sbin/sos\" or actor_process_image_path = \"/sbin/sosreport\" or actor_process_image_path = \"/usr/bin/git\")))\n| fields _time, agent_hostname, agent_os_type, event_sub_type, action_file_name, action_file_path, actor_process_image_name, actor_process_image_path, actor_process_command_line",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Elastic Detection Rules (Elastic-2.0). Origem https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/privilege_escalation_docker_release_file_creation.toml | Autoria Elastic",
+    "alert_name": "CAT_LINUX_Docker Release File Creation [366b3e42]",
+    "alert_category": "PRIVILEGE_ESCALATION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Docker Release File Creation.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0004 - Privilege Escalation": [
+        "T1546 - Event Triggered Execution",
+        "T1611 - Escape to Host"
+      ],
+      "TA0003 - Persistence": [
+        "T1546 - Event Triggered Execution"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

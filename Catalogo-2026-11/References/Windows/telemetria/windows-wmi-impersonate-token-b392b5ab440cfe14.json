@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b392b5ab440cfe14",
+  "titulo": "Windows WMI Impersonate Token",
+  "origem": {
+    "id": "cf192860-2d94-40db-9a51-c04a2e8a8f8b",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_wmi_impersonate_token.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "SPL comentado ou com múltiplos estágios requer revisão."
+}

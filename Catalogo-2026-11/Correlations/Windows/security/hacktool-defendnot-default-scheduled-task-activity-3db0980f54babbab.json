@@ -1,0 +1,43 @@
+[
+  {
+    "rule_id": 500598,
+    "name": "CAT_WINDOWS_HackTool - Defendnot Default Scheduled Task Activity [3db0980f]",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer o dataset microsoft_windows_raw e ingestão do canal Security com event_id e provider_name. Conferir chaves do payload em event_data/user_data: TaskContent, TaskName.\nconfig case_sensitive = false\n| dataset = microsoft_windows_raw\n| filter channel = \"Security\"\n| alter ev_id = to_integer(event_id)\n| alter ev_taskcontent = to_string(coalesce(event_data -> TaskContent, user_data -> TaskContent))\n| alter ev_taskname = to_string(coalesce(event_data -> TaskName, user_data -> TaskName))\n| filter ((ev_id != null and (ev_id = 4698 or ev_id = 4702)) and ((ev_taskname != null and ev_taskname ~= \"\"\"(?is)^\\\\x5cdefendnot$\"\"\") or (ev_taskcontent != null and (ev_taskcontent contains \"defendnot\" or ev_taskcontent contains \"<Arguments>--from-autorun</Arguments>\"))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/win_security_hktl_defendnot_default_scheduled_task_activity.yml | Autoria Swachchhanda Shrawan Poudel (Nextron Systems)",
+    "alert_name": "CAT_WINDOWS_HackTool - Defendnot Default Scheduled Task Activity [3db0980f]",
+    "alert_category": "EXECUTION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra HackTool - Defendnot Default Scheduled Task Activity. Autoria da regra Sigma Swachchhanda Shrawan Poudel (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0002 - Execution": [
+        "T1053.005 - Scheduled Task/Job: Scheduled Task"
+      ],
+      "TA0003 - Persistence": [
+        "T1053.005 - Scheduled Task/Job: Scheduled Task"
+      ],
+      "TA0004 - Privilege Escalation": [
+        "T1053.005 - Scheduled Task/Job: Scheduled Task"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

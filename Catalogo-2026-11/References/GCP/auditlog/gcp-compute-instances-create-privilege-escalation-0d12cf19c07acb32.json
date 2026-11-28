@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0d12cf19c07acb32",
+  "titulo": "GCP compute.instances.create Privilege Escalation",
+  "origem": {
+    "id": "GCP.compute.instances.create.Privilege.Escalation",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/gcp_audit_rules/gcp_computeinstances_create_privilege_escalation.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "GCP",
+  "servico": "AuditLog",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer GCP.AuditLog e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1548"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "A cloud compute instance was created in a dormant region",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/compute-activity-in-dormant-cloud-region.md",
+    "motivo": "Termos do título: compute, instance, create. Variante de Compute activity in dormant cloud region. Plataforma: gcp."
+  }
+}

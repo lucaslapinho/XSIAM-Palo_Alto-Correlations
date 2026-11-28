@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "be6d8408432eb1d8",
+  "titulo": "Spam: Attendee list solicitation",
+  "origem": {
+    "id": "69715b62-7747-5f85-a399-dc72c3f8cb7d",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/spam_attendee_list_solicitation.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.html, body.links, body.plain, body.previous_threads, ml.nlu_classifier, profile.by_sender, regex.icontains, regex.icount, sender.display_name, sender.email, strings.concat.",
+  "mitre": [
+    "T1566"
+  ]
+}

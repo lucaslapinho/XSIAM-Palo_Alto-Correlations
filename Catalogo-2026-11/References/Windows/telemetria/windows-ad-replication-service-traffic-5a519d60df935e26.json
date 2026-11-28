@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5a519d60df935e26",
+  "titulo": "Windows AD Replication Service Traffic",
+  "origem": {
+    "id": "c6e24183-a5f4-4b2a-ad01-2eb456d09b67",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/network/windows_ad_replication_service_traffic.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Steven Dick"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

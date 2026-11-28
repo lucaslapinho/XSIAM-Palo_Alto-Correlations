@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "128fdb9ab31ccaf7",
+  "titulo": "Simple HTTP Web Server Connection",
+  "origem": {
+    "id": "183f3cd2-4cc6-44c0-917c-c5d29ecdcf74",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_simple_web_server_connection_accepted.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1505",
+    "T1505.003",
+    "T1059",
+    "T1059.004",
+    "T1059.006",
+    "T1071",
+    "T1071.001"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "52daf28b29ffe48e",
+  "titulo": "Antivirus - Hacktool Signature",
+  "origem": {
+    "id": "fa0c05b6-8ad3-468d-8231-c1cbccb64fba",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/category/antivirus/av_hacktool.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems), Arnim Rupp"
+  },
+  "plataforma": "Antivirus",
+  "servico": "antivirus",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"category\":\"antivirus\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1204"
+  ]
+}

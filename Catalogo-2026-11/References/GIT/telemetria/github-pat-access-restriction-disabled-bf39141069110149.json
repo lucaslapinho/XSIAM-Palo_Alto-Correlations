@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bf39141069110149",
+  "titulo": "GitHub PAT Access Restriction Disabled",
+  "origem": {
+    "id": "71e26fdd-145c-4df3-88c4-b1aa6817732a",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/github/defense_evasion_github_pat_access_restriction_disabled.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "GIT",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1562",
+    "T1562.001",
+    "T1484",
+    "T1098"
+  ]
+}

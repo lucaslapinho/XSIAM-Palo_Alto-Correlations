@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "200187b77ee823b2",
+  "titulo": "GCP: New Image Created",
+  "origem": {
+    "id": "5384.5728",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/cloud/gcp_new_image_created/gcp_new_image_created-splunk-gcpaudit.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "GCP",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem."
+}

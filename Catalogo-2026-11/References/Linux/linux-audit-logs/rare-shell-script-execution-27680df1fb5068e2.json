@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "27680df1fb5068e2",
+  "titulo": "Rare shell script execution",
+  "origem": {
+    "id": "8398.10541",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/endpoint/rare_shell_script_execution/rare_shell_script_execution-splunk-unix.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Linux",
+  "servico": "Linux audit logs",
+  "status": "Avaliar dependências",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem."
+}

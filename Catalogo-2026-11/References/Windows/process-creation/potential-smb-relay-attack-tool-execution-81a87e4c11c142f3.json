@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "81a87e4c11c142f3",
+  "titulo": "Potential SMB Relay Attack Tool Execution",
+  "origem": {
+    "id": "5589ab4f-a767-433c-961d-c91f3f704db1",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_hktl_relay_attacks_tools.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows).",
+  "mitre": [
+    "T1557.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Potential NTLM Relay Attack",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/potential-ntlm-relay-attack.md",
+    "motivo": "Termos do título: relay, attack. ATT&CK coincidente: T1557.001."
+  }
+}

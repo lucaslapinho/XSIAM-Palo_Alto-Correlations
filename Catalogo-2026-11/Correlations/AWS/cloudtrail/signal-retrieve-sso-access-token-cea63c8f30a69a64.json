@@ -1,0 +1,33 @@
+[
+  {
+    "rule_id": 501974,
+    "name": "CAT_AWS_SIGNAL - Retrieve SSO access token [cea63c8f]",
+    "severity": "SEV_020_LOW",
+    "xql_query": "// CloudTrail em amazon_aws_raw. 1 testes Panther reproduzidos em avaliador local do predicado. Validar coleta da ação no tenant. Configurações de alerta/deduplicação pertencem ao agendamento.\nconfig case_sensitive = true\n| dataset = amazon_aws_raw\n| filter eventSource != null and eventName != null\n| filter (((eventSource != null and (eventSource = \"sso.amazonaws.com\"))) and ((eventName != null and (eventName = \"CreateToken\"))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Panther Rules (Apache-2.0). Origem https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_cloudtrail_rules/retrieve_sso_access_token.yml",
+    "alert_name": "CAT_AWS_SIGNAL - Retrieve SSO access token [cea63c8f]",
+    "alert_category": "OTHER",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra SIGNAL - Retrieve SSO access token. Operação $eventName .",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {},
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

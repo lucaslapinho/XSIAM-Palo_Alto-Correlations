@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1931c5f7d3b81aa7",
+  "titulo": "Potential RemoteMonologue Attack",
+  "origem": {
+    "id": "c18975f5-676c-4091-b626-81e8938aa2ee",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_regmod_remotemonologue.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1112",
+    "T1562",
+    "T1546",
+    "T1546.015"
+  ]
+}

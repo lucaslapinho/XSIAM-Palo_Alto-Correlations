@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "fb2dd19747c30756",
+  "titulo": "Attachment: Canva PDF with susupicious author metadata",
+  "origem": {
+    "id": "12ec1122-d090-52d0-b1ac-3f135e45dbc7",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_pdf_canva_from_sus_email.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.parse_exif, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

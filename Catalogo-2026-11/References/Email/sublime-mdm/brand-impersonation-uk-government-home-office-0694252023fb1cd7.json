@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0694252023fb1cd7",
+  "titulo": "Brand impersonation: UK government Home Office",
+  "origem": {
+    "id": "f35d846a-5a72-56a7-9ee7-14cc8899ddff",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/brand_impersonation_uk_home_office.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.html, body.links, body.previous_threads, headers.auth_summary, headers.references, ml.nlu_classifier, regex.icontains, sender.display_name, sender.email, strings.icontains, strings.ilike.",
+  "mitre": [
+    "T1566"
+  ]
+}

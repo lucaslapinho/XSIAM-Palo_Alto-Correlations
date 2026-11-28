@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bb542632985c4711",
+  "titulo": "Splunk Secure Application Alerts for Runtime Security",
+  "origem": {
+    "id": "37365336-e8af-42b1-b9d5-a5183d7b7e73",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/splunk_secure_application_alerts_for_runtime_security.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Ryan Long, Bhavin Patel, Bryan Pluta, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Application",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

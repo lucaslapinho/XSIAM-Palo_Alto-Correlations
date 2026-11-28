@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b3b053d9fb69d101",
+  "titulo": "Entra ID OAuth Device Code Phishing via AiTM",
+  "origem": {
+    "id": "e5420ced-bc42-4783-a8df-99320567e090",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/initial_access_entra_id_oauth_device_code_phishing_tycoon_aitm.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1566",
+    "T1566.002",
+    "T1078",
+    "T1078.004",
+    "T1550",
+    "T1550.001"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "17e2f434fc90a713",
+  "titulo": "Execution via Regsvcs/Regasm",
+  "origem": {
+    "id": "47f09343-8d1f-4bb5-8bb0-00c9d18f5010",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/_deprecated/execution_via_net_com_assemblies.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "_Deprecated",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1218",
+    "T1218.009"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "AI-determined combination of risky alerts under the same causality: rundll32 loads a known abused dll, execution of regsvcs regasm with uncommon paths",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/ai-determined-combination-of-risky-alerts-under-the-same-causality.md",
+    "motivo": "Termos do título: regsvcs, regasm, execute. Variante de AI-determined combination of risky alerts under the same causality."
+  }
+}

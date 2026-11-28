@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ccff3b3ac3bd7bc4",
+  "titulo": "Service abuse: Microsoft Power Automate callback scam impersonation",
+  "origem": {
+    "id": "18d1c18b-ce21-5c53-b993-195ce8fdbe11",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/service_abuse_microsoft_flow_noreply.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, ml.nlu_classifier, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

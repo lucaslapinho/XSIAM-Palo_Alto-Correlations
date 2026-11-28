@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4eb3113696871d0e",
+  "titulo": "OSQuery Reports Application Firewall Disabled",
+  "origem": {
+    "id": "Osquery.Mac.AutoUpdateEnabled",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/osquery_rules/osquery_mac_enable_auto_update.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Osquery",
+  "servico": "Differential",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Osquery.Differential e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1562"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "The Linux system firewall was disabled",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/the-linux-system-firewall-was-disabled.md",
+    "motivo": "Termos do título: firewall, disable."
+  }
+}

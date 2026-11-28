@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e46267b6389512c7",
+  "titulo": "Wmiexec Default Output File",
+  "origem": {
+    "id": "8d5aca11-22b3-4f22-b7ba-90e60533e1fb",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/file/file_event/file_event_win_wmiexec_default_filename.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "file_event",
+  "status": "Avaliar dependências",
+  "motivo": "Regex exige validação de dialeto PCRE/RE2 para ev_targetfilename",
+  "mitre": [
+    "T1047"
+  ]
+}

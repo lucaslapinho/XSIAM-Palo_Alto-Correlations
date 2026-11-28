@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3b43d117a722f0b7",
+  "titulo": "Potential Windows Session Hijacking via CcmExec",
+  "origem": {
+    "id": "e7357fec-6e9c-41b9-b93d-6e4fc40c7d47",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_sccm_scnotification_dll.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1574",
+    "T1574.001"
+  ]
+}

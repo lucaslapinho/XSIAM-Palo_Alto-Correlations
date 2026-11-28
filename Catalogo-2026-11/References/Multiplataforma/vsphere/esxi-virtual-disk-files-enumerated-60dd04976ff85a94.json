@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "60dd04976ff85a94",
+  "titulo": "ESXi Virtual Disk Files Enumerated",
+  "origem": {
+    "id": "60f469cf-9adb-59c1-814d-39b78bc702ad",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/vsphere/discovery_esxi_virtual_disk_enumeration.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Vsphere",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1083"
+  ]
+}

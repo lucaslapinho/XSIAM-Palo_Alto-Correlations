@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8cd2594e46b24850",
+  "titulo": "Suspicious Curl File Upload - Linux",
+  "origem": {
+    "id": "00b90cc1-17ec-402c-96ad-3a8117d7a582",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/process_creation/proc_creation_lnx_susp_curl_fileupload.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems), Cedric MAURUGEON (Update)"
+  },
+  "plataforma": "Linux",
+  "servico": "process_creation",
+  "status": "Avaliar dependências",
+  "motivo": "Regex exige validação de dialeto PCRE/RE2 para action_process_image_command_line",
+  "mitre": [
+    "T1567",
+    "T1105"
+  ]
+}

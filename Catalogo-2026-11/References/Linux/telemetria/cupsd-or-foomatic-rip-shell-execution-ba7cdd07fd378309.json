@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ba7cdd07fd378309",
+  "titulo": "Cupsd or Foomatic-rip Shell Execution",
+  "origem": {
+    "id": "476267ff-e44f-476e-99c1-04c78cb3769d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/execution_cupsd_foomatic_rip_shell_execution.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1059",
+    "T1059.004",
+    "T1203"
+  ]
+}

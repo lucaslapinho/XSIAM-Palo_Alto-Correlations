@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "925ea9cc867e720e",
+  "titulo": "Command Obfuscation via Unicode Modifier Letters",
+  "origem": {
+    "id": "37148ae6-c6ec-4fe4-88b1-02f40aed93a9",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_obf_args_unicode_modified_letters.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Operador de origem sem tradutor.",
+  "mitre": [
+    "T1027",
+    "T1027.010"
+  ]
+}

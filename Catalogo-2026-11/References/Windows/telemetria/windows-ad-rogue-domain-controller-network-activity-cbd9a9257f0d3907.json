@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cbd9a9257f0d3907",
+  "titulo": "Windows AD Rogue Domain Controller Network Activity",
+  "origem": {
+    "id": "c4aeeeef-da7f-4338-b3ba-553cbcbe2138",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/network/windows_ad_rogue_domain_controller_network_activity.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Dean Luxton"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

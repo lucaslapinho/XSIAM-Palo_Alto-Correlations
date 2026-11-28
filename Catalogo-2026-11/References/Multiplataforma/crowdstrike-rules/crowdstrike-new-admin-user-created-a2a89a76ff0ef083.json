@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a2a89a76ff0ef083",
+  "titulo": "Crowdstrike New Admin User Created",
+  "origem": {
+    "id": "Crowdstrike.NewAdminUserCreated",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/crowdstrike_rules/event_stream_rules/crowdstrike_new_admin_user_created.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Crowdstrike_Rules",
+  "status": "Avaliar dependências",
+  "motivo": "Reproduzir consulta agendada ou sequência, parâmetros de tempo e chaves conservados em configuracao_origem_json.",
+  "mitre": [
+    "T1136.003",
+    "T1098.003"
+  ]
+}

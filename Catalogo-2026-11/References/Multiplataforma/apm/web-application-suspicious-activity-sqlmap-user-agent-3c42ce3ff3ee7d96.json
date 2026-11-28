@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3c42ce3ff3ee7d96",
+  "titulo": "Web Application Suspicious Activity: sqlmap User Agent",
+  "origem": {
+    "id": "d49cc73f-7a16-4def-89ce-9fc7127d7820",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/apm/apm_sqlmap_user_agent.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Apm",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM."
+}

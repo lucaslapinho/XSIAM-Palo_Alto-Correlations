@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "70b8e055a07dc4ab",
+  "titulo": "End User Consent Blocked",
+  "origem": {
+    "id": "7091372f-623c-4293-bc37-20c32b3492be",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/audit_logs/azure_app_end_user_consent_blocked.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Bailey Bercik '@baileybercik', Mark Morowczynski '@markmorow'"
+  },
+  "plataforma": "Azure",
+  "servico": "auditlogs",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"auditlogs\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1528"
+  ]
+}

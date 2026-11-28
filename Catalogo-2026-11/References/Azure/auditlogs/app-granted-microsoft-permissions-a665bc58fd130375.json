@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a665bc58fd130375",
+  "titulo": "App Granted Microsoft Permissions",
+  "origem": {
+    "id": "c1d147ae-a951-48e5-8b41-dcd0170c7213",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/audit_logs/azure_app_permissions_msft.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Bailey Bercik '@baileybercik', Mark Morowczynski '@markmorow'"
+  },
+  "plataforma": "Azure",
+  "servico": "auditlogs",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"auditlogs\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1528"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "af0af08b0c012add",
+  "titulo": "Potential Lateral Tool Transfer via SMB Share",
+  "origem": {
+    "id": "58bc134c-e8d2-4291-a552-b4b3e537c60b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/lateral_movement_executable_tool_transfer_smb.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1021",
+    "T1021.002",
+    "T1570"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Rare file transfer over SMB protocol",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/rare-file-transfer-over-smb-protocol.md",
+    "motivo": "Termos do título: transfer, smb. ATT&CK coincidente: T1021."
+  }
+}

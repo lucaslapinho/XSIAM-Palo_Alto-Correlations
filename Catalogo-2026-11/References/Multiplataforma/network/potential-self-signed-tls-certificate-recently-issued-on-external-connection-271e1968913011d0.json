@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "271e1968913011d0",
+  "titulo": "Potential Self-Signed TLS Certificate Recently Issued on External Connection",
+  "origem": {
+    "id": "869fe008-5dd4-4f07-9c2e-aa90c3926fd9",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/network/command_and_control_tls_self_signed_recent_external_connection.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1071",
+    "T1573",
+    "T1573.002"
+  ]
+}

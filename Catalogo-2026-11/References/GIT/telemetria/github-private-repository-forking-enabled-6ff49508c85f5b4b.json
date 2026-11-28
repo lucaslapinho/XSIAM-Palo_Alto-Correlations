@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6ff49508c85f5b4b",
+  "titulo": "GitHub Private Repository Forking Enabled",
+  "origem": {
+    "id": "fa2a3164-4e7e-4760-8831-f717e85e1088",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/github/collection_github_private_repo_forking_enabled.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "GIT",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1213",
+    "T1213.003",
+    "T1484"
+  ]
+}

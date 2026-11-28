@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "da4b21512907a4c6",
+  "titulo": "Potential Direct Syscall of NtOpenProcess",
+  "origem": {
+    "id": "3f3f3506-1895-401b-9cc3-e86b16e630d0",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_access/proc_access_win_susp_direct_ntopenprocess_call.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Christian Burkard (Nextron Systems), Tim Shelton (FP)"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 10. Campos EventData nomeados: CallTrace, GrantedAccess, SourceImage, TargetImage.",
+  "mitre": [
+    "T1106"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "A suspicious direct syscall was executed",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-suspicious-direct-syscall-was-executed.md",
+    "motivo": "Termos do título: syscall, direct. ATT&CK coincidente: T1106."
+  }
+}

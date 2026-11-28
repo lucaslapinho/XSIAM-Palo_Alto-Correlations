@@ -1,0 +1,3 @@
+id_catalogo,titulo,fonte,status,arquivo,licenca,autoria,url_origem
+2a56c3ae24c82926,Spring Framework Exceptions,Sigma Rules,Avaliar dependências,References/Spring/application/spring-framework-exceptions-2a56c3ae24c82926.json,DRL-1.1,Thomas Patzke,https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/spring/spring_application_exceptions.yml
+c1fee0ab661d4cd6,Potential SpEL Injection In Spring Framework,Sigma Rules,Avaliar dependências,References/Spring/application/potential-spel-injection-in-spring-framework-c1fee0ab661d4cd6.json,DRL-1.1,Moti Harmats,https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/spring/spring_spel_injection.yml

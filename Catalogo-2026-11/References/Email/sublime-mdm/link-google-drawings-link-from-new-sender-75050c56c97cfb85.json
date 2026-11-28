@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "75050c56c97cfb85",
+  "titulo": "Link: Google Drawings link from new sender",
+  "origem": {
+    "id": "fb91c892-c511-53ad-bc46-58ef23db95fb",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_google_drawings_new_sender.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, ml.nlu_classifier, profile.by_sender_email, strings.icontains, strings.istarts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

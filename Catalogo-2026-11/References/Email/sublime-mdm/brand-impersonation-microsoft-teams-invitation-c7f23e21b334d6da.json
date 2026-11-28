@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c7f23e21b334d6da",
+  "titulo": "Brand impersonation: Microsoft Teams invitation",
+  "origem": {
+    "id": "46410ad8-3465-505f-a78e-f77704910a91",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/impersonation_ms_teams_invite.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.html, body.links, headers.auth_summary, headers.in_reply_to, headers.references, ml.nlu_classifier, network.whois, regex.iextract, sender.display, sender.display_name, sender.email.",
+  "mitre": [
+    "T1566"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "An external user sent a link via Microsoft Teams with suspicious parameters",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/external-user-added-a-link-to-a-microsoft-teams-chat.md",
+    "motivo": "Termos do título: teams, microsoft. Contexto: link. Variante de External user added a link to a Microsoft Teams chat. ATT&CK coincidente: T1566."
+  }
+}

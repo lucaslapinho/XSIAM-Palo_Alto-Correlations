@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "60d9cf17d5754f4e",
+  "titulo": "Potential SSH Brute Force Detected via macOS Security Events",
+  "origem": {
+    "id": "3751cc17-6e7e-4356-86d5-c8f44aab9a28",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/macos/credential_access_potential_macos_ssh_bruteforce_via_security_events.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1110",
+    "T1110.001",
+    "T1110.003",
+    "T1133"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Possible SSH Brute Force",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/ssh-authentication-brute-force-attempts.md",
+    "motivo": "Termos do título: bruteforce, ssh. Variante de SSH authentication brute force attempts. ATT&CK coincidente: T1110."
+  }
+}

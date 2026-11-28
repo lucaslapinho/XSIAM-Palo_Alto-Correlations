@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a207b86949442dd1",
+  "titulo": "Service abuse: Dropbox share with suspicious sender or document name",
+  "origem": {
+    "id": "27007c9f-e738-584f-8b49-74710f9ef9a6",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/abuse_dropbox_sus_names.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: headers.auth_summary, headers.reply_to, regex.contains, regex.icontains, sender.email, strings.ends_with, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

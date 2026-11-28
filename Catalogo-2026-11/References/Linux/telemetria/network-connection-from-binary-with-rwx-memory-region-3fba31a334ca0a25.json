@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3fba31a334ca0a25",
+  "titulo": "Network Connection from Binary with RWX Memory Region",
+  "origem": {
+    "id": "32300431-c2d5-432d-8ec8-0e03f9924756",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/execution_netcon_from_rwx_mem_region_binary.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1059",
+    "T1059.004",
+    "T1106",
+    "T1071",
+    "T1620"
+  ]
+}

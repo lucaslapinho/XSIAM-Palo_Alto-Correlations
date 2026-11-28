@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "91a4e3d6e472db88",
+  "titulo": "Suspicious Outbound Network Connection via Unsigned Binary",
+  "origem": {
+    "id": "e7e0588b-2b55-4f88-afd1-cf98e95e0f58",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/command_and_control_suspicious_outbound_network_via_unsigned_binary.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1571",
+    "T1553",
+    "T1553.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon network connection from an unsigned process under an untrusted causality actor",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-network-connection-under-an-untrusted-causality-actor.md",
+    "motivo": "Termos do título: unsigned, connect, network. Contexto: untrusted. Variante de Uncommon network connection under an untrusted causality actor."
+  }
+}

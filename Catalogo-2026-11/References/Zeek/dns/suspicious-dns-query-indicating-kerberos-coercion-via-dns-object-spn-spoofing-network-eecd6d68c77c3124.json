@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "eecd6d68c77c3124",
+  "titulo": "Suspicious DNS Query Indicating Kerberos Coercion via DNS Object SPN Spoofing - Network",
+  "origem": {
+    "id": "5588576c-5898-4fac-bcdd-7475a60e8f43",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/network/zeek/zeek_dns_kerberos_coercion_via_dns_object_spn_spoofing.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Swachchhanda Shrawan Poudel (Nextron Systems)"
+  },
+  "plataforma": "Zeek",
+  "servico": "dns",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"zeek\",\"service\":\"dns\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1557.001",
+    "T1187"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "14a833b810790ef0",
+  "titulo": "Network-Level Authentication (NLA) Disabled",
+  "origem": {
+    "id": "db65f5ba-d1ef-4944-b9e8-7e51060c2b42",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_disable_nla.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1112",
+    "T1562",
+    "T1562.010",
+    "T1021",
+    "T1021.001"
+  ]
+}

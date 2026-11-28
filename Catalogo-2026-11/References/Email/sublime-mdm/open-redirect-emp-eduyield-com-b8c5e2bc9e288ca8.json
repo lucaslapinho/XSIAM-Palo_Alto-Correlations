@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b8c5e2bc9e288ca8",
+  "titulo": "Open redirect: emp.eduyield.com",
+  "origem": {
+    "id": "860e1381-a99a-5b6e-bfed-ef0931e06fc7",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/open_redirect_emp-eduyield.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, headers.auth_summary, profile.by_sender, regex.icontains, sender.email, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

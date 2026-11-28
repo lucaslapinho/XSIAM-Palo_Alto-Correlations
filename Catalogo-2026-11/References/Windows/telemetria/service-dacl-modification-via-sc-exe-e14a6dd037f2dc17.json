@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e14a6dd037f2dc17",
+  "titulo": "Service DACL Modification via sc.exe",
+  "origem": {
+    "id": "5188c68e-d3de-4e96-994d-9e242269446f",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_sc_sdset.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: ?process.pe.original_file_name",
+  "mitre": [
+    "T1564",
+    "T1543",
+    "T1543.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Windows service configuration modification via sc config",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/abusable-command-line-activity-by-untrusted-causality-actor.md",
+    "motivo": "Termos do título: sc, service, change. Variante de Abusable command-line activity by untrusted causality actor. ATT&CK coincidente: T1543.003. Plataforma: windows."
+  }
+}

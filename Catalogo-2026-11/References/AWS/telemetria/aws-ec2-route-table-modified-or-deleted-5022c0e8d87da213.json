@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5022c0e8d87da213",
+  "titulo": "AWS EC2 Route Table Modified or Deleted",
+  "origem": {
+    "id": "e7cd5982-17c8-4959-874c-633acde7d426",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/persistence_ec2_route_table_modified_or_deleted.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic, Austin Songer"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1578",
+    "T1578.005"
+  ]
+}

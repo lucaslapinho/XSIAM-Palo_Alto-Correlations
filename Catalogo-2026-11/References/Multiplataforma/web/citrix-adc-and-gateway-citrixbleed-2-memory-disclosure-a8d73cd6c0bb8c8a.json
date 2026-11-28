@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a8d73cd6c0bb8c8a",
+  "titulo": "Citrix ADC and Gateway CitrixBleed 2 Memory Disclosure",
+  "origem": {
+    "id": "bef92f3f-7dc8-413a-8989-50581039e250",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/web/citrix_adc_and_gateway_citrixbleed_2_memory_disclosure.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Web",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

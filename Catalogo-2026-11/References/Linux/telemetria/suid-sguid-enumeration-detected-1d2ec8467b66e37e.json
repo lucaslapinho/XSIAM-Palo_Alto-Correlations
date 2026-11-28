@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1d2ec8467b66e37e",
+  "titulo": "SUID/SGUID Enumeration Detected",
+  "origem": {
+    "id": "5b06a27f-ad72-4499-91db-0c69667bffa5",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/discovery_suid_sguid_enumeration.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Operador de origem sem tradutor.",
+  "mitre": [
+    "T1083",
+    "T1548",
+    "T1548.001"
+  ]
+}

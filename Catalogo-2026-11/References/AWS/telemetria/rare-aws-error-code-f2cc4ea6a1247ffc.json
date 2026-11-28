@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f2cc4ea6a1247ffc",
+  "titulo": "Rare AWS Error Code",
+  "origem": {
+    "id": "19de8096-e2b0-4bd8-80c9-34a820813fff",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/ml_cloudtrail_rare_error_code.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "machine_learning: mapear a fonte ECS e preservar a semântica machine_learning no XSIAM.",
+  "mitre": [
+    "T1526",
+    "T1580"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "98ca04c6b14fa9f0",
+  "titulo": "Service abuse: Google Groups callback scam",
+  "origem": {
+    "id": "e74a05b8-6e63-5921-bd42-6abe2c7a3e0e",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/service_abuse_google_groups_callback.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, ml.nlu_classifier, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

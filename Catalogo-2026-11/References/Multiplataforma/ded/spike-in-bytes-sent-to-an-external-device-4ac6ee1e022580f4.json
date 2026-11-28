@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4ac6ee1e022580f4",
+  "titulo": "Spike in Bytes Sent to an External Device",
+  "origem": {
+    "id": "35a3b253-eea8-46f0-abd3-68bdd47e6e3d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/ded/exfiltration_ml_high_bytes_written_to_external_device.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Ded",
+  "status": "Avaliar dependências",
+  "motivo": "machine_learning: mapear a fonte ECS e preservar a semântica machine_learning no XSIAM.",
+  "mitre": [
+    "T1052",
+    "T1052.001"
+  ]
+}

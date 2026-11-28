@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a445ba64a9eedcf2",
+  "titulo": "Granting Of Permissions To An Account",
+  "origem": {
+    "id": "a622fcd2-4b5a-436a-b8a2-a4171161833c",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/activity_logs/azure_granting_permission_detection.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "sawwinnnaung"
+  },
+  "plataforma": "Azure",
+  "servico": "activitylogs",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"activitylogs\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1098.003"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "28103e61ab9a7db2",
+  "titulo": "Clearing Windows Event Logs",
+  "origem": {
+    "id": "d331bbe2-6db4-4941-80a5-8270db72eb61",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_clearing_windows_event_logs.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: ?process.pe.original_file_name",
+  "mitre": [
+    "T1070",
+    "T1070.001",
+    "T1562",
+    "T1562.002"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Windows Event Log was cleared using wevtutil.exe",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/windows-event-log-was-cleared-using-wevtutil-exe.md",
+    "motivo": "A regra também admite alteração da configuração ou via PowerShell. A ficha indicada documenta limpeza por wevtutil.exe. A cobertura de limpeza por PowerShell aparece em outra ficha, com pré-requisito XTH."
+  }
+}

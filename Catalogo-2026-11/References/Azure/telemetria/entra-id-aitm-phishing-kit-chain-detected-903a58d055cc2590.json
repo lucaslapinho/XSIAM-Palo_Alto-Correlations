@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "903a58d055cc2590",
+  "titulo": "Entra ID AiTM Phishing-Kit Chain Detected",
+  "origem": {
+    "id": "d2c02b2b-bd01-4d4a-a17a-8df8f357b015",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/persistence_entra_id_device_registration_to_prt_chain.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1078",
+    "T1078.004",
+    "T1098",
+    "T1098.005",
+    "T1550",
+    "T1550.001",
+    "T1528"
+  ]
+}

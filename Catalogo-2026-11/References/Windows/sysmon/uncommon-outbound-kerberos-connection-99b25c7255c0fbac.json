@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "99b25c7255c0fbac",
+  "titulo": "Uncommon Outbound Kerberos Connection",
+  "origem": {
+    "id": "e54979bd-c5f9-4d6c-967b-a04b19ac4c74",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/network_connection/net_connection_win_susp_outbound_kerberos_connection.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Ilyas Ochkov, oscd.community"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 3. Campos EventData nomeados: DestinationPort, Image, Initiated.",
+  "mitre": [
+    "T1558",
+    "T1550.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "A new machine attempted Kerberos delegation",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-new-machine-attempted-kerberos-delegation.md",
+    "motivo": "Termos do título: kerberos. Contexto: delegation. Plataforma: windows."
+  }
+}

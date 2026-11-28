@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "22c54ee77971e309",
+  "titulo": "Suspicious link to Looker Studio (lookerstudio.google.com) from a new and unsolicited sender",
+  "origem": {
+    "id": "dbb50cb4-171f-532b-b820-906be09d03d6",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_suspicious_lookerstudio_new_unsolicited_sender.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.links, headers.auth_summary, profile.by_sender, regex.icontains, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

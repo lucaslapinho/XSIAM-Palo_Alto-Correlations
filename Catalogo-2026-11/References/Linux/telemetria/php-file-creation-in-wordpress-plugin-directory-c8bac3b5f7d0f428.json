@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c8bac3b5f7d0f428",
+  "titulo": "PHP File Creation in WordPress Plugin Directory",
+  "origem": {
+    "id": "fb76c80b-3eb2-4c56-9ed1-e4c529425d0f",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_webserver_php_file_creation_in_wordpress_plugin_dir.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1505",
+    "T1505.003",
+    "T1190",
+    "T1059"
+  ]
+}

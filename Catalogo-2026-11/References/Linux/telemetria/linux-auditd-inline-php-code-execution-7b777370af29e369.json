@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7b777370af29e369",
+  "titulo": "Linux Auditd Inline PHP Code Execution",
+  "origem": {
+    "id": "6c2f98e2-9ded-4f86-ae7a-5a59a6a28301",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/linux_auditd_inline_php_code_execution.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Raven Tait, Nasreddine Bencherchali, Onur Mustafa Erdogan, Splunk"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

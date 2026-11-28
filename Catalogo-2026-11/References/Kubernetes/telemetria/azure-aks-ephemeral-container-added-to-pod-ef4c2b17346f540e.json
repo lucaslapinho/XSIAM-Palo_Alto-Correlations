@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ef4c2b17346f540e",
+  "titulo": "Azure AKS Ephemeral Container Added to Pod",
+  "origem": {
+    "id": "d4209683-ee18-439f-b816-1bbe6ee6bbc8",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/execution_azure_aks_ephemeral_container_added.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1610"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "A Kubernetes ephemeral container was created",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-kubernetes-ephemeral-container-was-created.md",
+    "motivo": "Termos do título: ephemeral, container. Contexto: kubernete. ATT&CK coincidente: T1610. Plataforma: azure, k8s."
+  }
+}

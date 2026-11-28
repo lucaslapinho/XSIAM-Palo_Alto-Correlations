@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e97952f72bed09df",
+  "titulo": "Azure Firewall Rule Configuration Modified or Deleted",
+  "origem": {
+    "id": "2a7d64cf-81fa-4daf-ab1b-ab80b789c067",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/activity_logs/azure_network_firewall_rule_modified_or_deleted.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Songer @austinsonger"
+  },
+  "plataforma": "Azure",
+  "servico": "activitylogs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"activitylogs\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "An Azure firewall rule group was modified",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-azure-firewall-rule-group-was-modified.md",
+    "motivo": "Termos do título: firewall, rule, azure, change. Plataforma: azure."
+  }
+}

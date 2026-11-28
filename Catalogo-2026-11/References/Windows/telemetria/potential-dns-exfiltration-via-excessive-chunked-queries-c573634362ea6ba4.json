@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c573634362ea6ba4",
+  "titulo": "Potential DNS Exfiltration via Excessive Chunked Queries",
+  "origem": {
+    "id": "882a39ad-a404-45e3-b5d4-bc11d2b09818",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/exfiltration_excessive_dns_queries_by_process.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1048",
+    "T1048.003",
+    "T1572"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "dcd35d44f90310df",
+  "titulo": "File Creation in World-Writable Directory by Unusual Process",
+  "origem": {
+    "id": "1f56f548-94ec-4678-b1ed-b1a14cca4e3a",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/defense_evasion_file_creation_world_writeable_dir_by_unusual_process.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Criacao de Processo",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1222",
+    "T1222.002"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon attempt at discovering a sensitive file from temporary or world writable directories",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-attempt-at-discovering-a-sensitive-file.md",
+    "motivo": "Termos do título: world, writable, file. Contexto: directorie, temporary. Variante de Uncommon attempt at discovering a sensitive file."
+  }
+}

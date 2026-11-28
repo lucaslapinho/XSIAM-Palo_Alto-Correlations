@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "13c40b975e12dd4e",
+  "titulo": "AWS Bedrock High-Frequency Single-Model Inference API Probing",
+  "origem": {
+    "id": "56312ef5-656c-4bf7-ad9a-affed052b102",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/exfiltration_bedrock_high_frequency_inference_api_probing.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM."
+}

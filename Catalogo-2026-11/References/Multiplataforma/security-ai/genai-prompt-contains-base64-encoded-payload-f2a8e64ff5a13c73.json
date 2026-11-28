@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f2a8e64ff5a13c73",
+  "titulo": "GenAI Prompt Contains Base64-Encoded Payload",
+  "origem": {
+    "id": "781c9c2e-f42c-42b2-8a86-0de4e32b06cf",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/security_ai/defense_evasion_genai_prompt_base64_encoded_content.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Security_Ai",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1027"
+  ]
+}

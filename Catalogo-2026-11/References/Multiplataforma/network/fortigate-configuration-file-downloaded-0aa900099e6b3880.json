@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0aa900099e6b3880",
+  "titulo": "FortiGate Configuration File Downloaded",
+  "origem": {
+    "id": "b7e2a04d-4f8a-4e12-8c9a-1d5e6f7a8b9c",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/network/collection_fortigate_config_download.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1602",
+    "T1602.002",
+    "T1552",
+    "T1552.001"
+  ]
+}

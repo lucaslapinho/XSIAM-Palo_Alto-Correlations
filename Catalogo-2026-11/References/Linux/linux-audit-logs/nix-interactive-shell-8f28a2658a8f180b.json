@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8f28a2658a8f180b",
+  "titulo": "NIX Interactive Shell",
+  "origem": {
+    "id": "23818.43812",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/endpoint/nix_interactive_shell/nix_interactive_shell-splunk-unix.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Linux",
+  "servico": "Linux audit logs",
+  "status": "Avaliar dependências",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem."
+}

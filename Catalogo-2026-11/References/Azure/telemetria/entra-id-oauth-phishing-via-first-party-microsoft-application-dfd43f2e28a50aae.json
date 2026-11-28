@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "dfd43f2e28a50aae",
+  "titulo": "Entra ID OAuth Phishing via First-Party Microsoft Application",
+  "origem": {
+    "id": "14fa0285-fe78-4843-ac8e-f4b481f49da9",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/initial_access_entra_id_oauth_phishing_via_first_party_microsoft_application.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1078",
+    "T1078.004",
+    "T1566",
+    "T1566.002",
+    "T1199",
+    "T1528",
+    "T1550",
+    "T1550.001"
+  ]
+}

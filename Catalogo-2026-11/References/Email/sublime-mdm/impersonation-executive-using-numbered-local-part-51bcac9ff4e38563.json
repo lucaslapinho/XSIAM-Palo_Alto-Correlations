@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "51bcac9ff4e38563",
+  "titulo": "Impersonation: Executive using numbered local part",
+  "origem": {
+    "id": "8e005a22-5946-5614-a77d-89cef4ee754a",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/impersonation_free_email_masquerade_vip.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: regex.icontains, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

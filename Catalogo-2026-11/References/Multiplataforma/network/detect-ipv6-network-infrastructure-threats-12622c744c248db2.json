@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "12622c744c248db2",
+  "titulo": "Detect IPv6 Network Infrastructure Threats",
+  "origem": {
+    "id": "c3be767e-7959-44c5-8976-0e9c12a91ad2",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/network/detect_ipv6_network_infrastructure_threats.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mikael Bjerkeland, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

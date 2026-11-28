@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1f5500d63aadde5e",
+  "titulo": "LSASS Dump Keyword In CommandLine",
+  "origem": {
+    "id": "ffa6861c-4461-4f59-8a41-578c39f3f23e",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_susp_lsass_dmp_cli_keywords.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "E.M. Anhaus, Tony Lambert, oscd.community, Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows).",
+  "mitre": [
+    "T1003.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "LSASS dump file written to disk",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/lsass-dump-file-written-to-disk.md",
+    "motivo": "Termos do título: lsass, dump. Plataforma: windows."
+  }
+}

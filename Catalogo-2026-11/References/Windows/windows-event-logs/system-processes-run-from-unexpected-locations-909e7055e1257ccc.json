@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "909e7055e1257ccc",
+  "titulo": "System Processes Run From Unexpected Locations",
+  "origem": {
+    "id": "a34aae96-ccf8-4aef-952c-3ea21444444d",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/system_processes_run_from_unexpected_locations.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "David Dorsey, Michael Haag, Nasreddine Bencherchali, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Avaliar dependências",
+  "motivo": "Estágio SPL adicional afeta a seleção ou a agregação: `drop_dm_object_name(\"Processes\")`"
+}

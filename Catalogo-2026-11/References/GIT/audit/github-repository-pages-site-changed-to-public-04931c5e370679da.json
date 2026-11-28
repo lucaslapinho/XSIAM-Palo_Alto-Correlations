@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "04931c5e370679da",
+  "titulo": "GitHub Repository Pages Site Changed to Public",
+  "origem": {
+    "id": "0c46d4f4-a2bf-4104-9597-8d653fc2bb55",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/github/audit/github_pages_site_changed_to_public.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Ivan Saakov"
+  },
+  "plataforma": "GIT",
+  "servico": "audit",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"github\",\"service\":\"audit\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1567.001"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "228f9815957c5a66",
+  "titulo": "Multiple RMM Vendors Queried by a Single DNS Client",
+  "origem": {
+    "id": "72ba47c8-7b4f-452f-b60a-ecaa7f8b5cca",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/network/command_and_control_multiple_rmm_vendors_network.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1219",
+    "T1219.002"
+  ]
+}

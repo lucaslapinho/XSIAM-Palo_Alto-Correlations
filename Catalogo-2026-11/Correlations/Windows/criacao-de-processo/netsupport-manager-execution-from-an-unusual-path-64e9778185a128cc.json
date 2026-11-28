@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 501001,
+    "name": "CAT_WINDOWS_NetSupport Manager Execution from an Unusual Path [64e97781]",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Criação de processo em xdr_data. O pai corresponde ao processo pai registrado pelo SO. Validar cobertura do agente, campos nulos, escopo dos índices Elastic e intervalo original no Query Center.\nconfig case_sensitive = true\n| dataset = xdr_data\n| filter event_type = ENUM.PROCESS and event_sub_type = ENUM.PROCESS_START\n| alter pe_original_name = json_extract_scalar(action_process_file_info, \"$.original_name\")\n| filter (((agent_os_type = ENUM.AGENT_OS_WINDOWS) and (((action_process_image_name ~= \"\"\"(?is)\\\\Aclient32\\\\.exe\\\\z\"\"\") or (pe_original_name = \"client32.exe\")) or (os_actor_process_image_name ~= \"\"\"(?is)\\\\Aclient32\\\\.exe\\\\z\"\"\"))) and ((action_process_image_path ~= \"\"\"(?is)\\\\A.:\\\\\\\\Users\\\\\\\\.*\\\\.exe\\\\z\"\"\" or action_process_image_path ~= \"\"\"(?is)\\\\A.:\\\\\\\\ProgramData\\\\\\\\.*\\\\.exe\\\\z\"\"\" or action_process_image_path ~= \"\"\"(?is)\\\\A\\\\\\\\Device\\\\\\\\HarddiskVolume.*\\\\\\\\Users\\\\\\\\.*\\\\.exe\\\\z\"\"\" or action_process_image_path ~= \"\"\"(?is)\\\\A\\\\\\\\Device\\\\\\\\HarddiskVolume.*\\\\\\\\ProgramData\\\\\\\\.*\\\\.exe\\\\z\"\"\") or (os_actor_process_image_path ~= \"\"\"(?is)\\\\A.:\\\\\\\\Users\\\\\\\\.*\\\\\\\\client32\\\\.exe\\\\z\"\"\" or os_actor_process_image_path ~= \"\"\"(?is)\\\\A.:\\\\\\\\ProgramData\\\\\\\\.*\\\\\\\\client32\\\\.exe\\\\z\"\"\")))\n| fields _time, agent_hostname, agent_os_type, action_process_image_name, action_process_image_path, action_process_image_command_line, os_actor_process_image_name, os_actor_process_image_path, os_actor_process_command_line",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Elastic Detection Rules (Elastic-2.0). Origem https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/command_and_control_rmm_netsupport_susp_path.toml | Autoria Elastic",
+    "alert_name": "CAT_WINDOWS_NetSupport Manager Execution from an Unusual Path [64e97781]",
+    "alert_category": "OTHER",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra NetSupport Manager Execution from an Unusual Path.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0011 - Command and Control": [
+        "T1219 - Remote Access Tools"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

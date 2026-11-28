@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "140eb420569e0621",
+  "titulo": "GenAI Process Performing Encoding/Chunking Prior to Network Activity",
+  "origem": {
+    "id": "c3d4e5f6-a7b8-9012-cdef-123456789abc",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/defense_evasion_genai_process_encoding_prior_to_network_activity.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Cross-Platform",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1027",
+    "T1560",
+    "T1560.001",
+    "T1560.002",
+    "T1030"
+  ]
+}

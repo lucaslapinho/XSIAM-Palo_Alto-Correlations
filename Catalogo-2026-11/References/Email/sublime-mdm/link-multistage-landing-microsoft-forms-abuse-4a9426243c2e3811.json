@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4a9426243c2e3811",
+  "titulo": "Link: Multistage landing - Microsoft Forms abuse",
+  "origem": {
+    "id": "85a2cd12-af74-5451-8bfb-4f36f71eecb7",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_multistage_microsoft_forms.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, ml.link_analysis, network.whois, profile.by_sender, regex.icontains, sender.email, strings.contains, strings.icontains, strings.icount, strings.ilike, strings.replace_confusables.",
+  "mitre": [
+    "T1566"
+  ]
+}

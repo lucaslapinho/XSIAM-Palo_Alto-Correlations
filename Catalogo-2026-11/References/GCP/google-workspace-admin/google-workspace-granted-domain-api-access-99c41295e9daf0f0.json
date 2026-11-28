@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "99c41295e9daf0f0",
+  "titulo": "Google Workspace Granted Domain API Access",
+  "origem": {
+    "id": "04e2a23a-9b29-4a5c-be3a-3542e3f982ba",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/gcp/gworkspace/admin/gcp_gworkspace_granted_domain_api_access.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Songer"
+  },
+  "plataforma": "GCP",
+  "servico": "google_workspace.admin",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"gcp\",\"service\":\"google_workspace.admin\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1098"
+  ]
+}

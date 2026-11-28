@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "dec9c61ab8810706",
+  "titulo": "Callback phishing via Google Meet",
+  "origem": {
+    "id": "70e01845-b815-5be5-87ac-11ae7477367e",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/callback_phishing_google_meet.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.links, regex.icontains, strings.ilike, strings.starts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

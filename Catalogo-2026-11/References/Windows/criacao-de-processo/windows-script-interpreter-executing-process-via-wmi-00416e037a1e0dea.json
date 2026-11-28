@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "00416e037a1e0dea",
+  "titulo": "Windows Script Interpreter Executing Process via WMI",
+  "origem": {
+    "id": "b64b183e-1a76-422d-9179-7b389513e74d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/initial_access_scripts_process_started_via_wmi.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1566",
+    "T1566.001",
+    "T1047",
+    "T1059",
+    "T1059.005",
+    "T1059.007"
+  ]
+}

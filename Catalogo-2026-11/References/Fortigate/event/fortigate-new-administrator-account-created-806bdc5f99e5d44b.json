@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "806bdc5f99e5d44b",
+  "titulo": "FortiGate - New Administrator Account Created",
+  "origem": {
+    "id": "cd0a4943-0edd-42cf-b50c-06f77a10d4c1",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/network/fortinet/fortigate/fortinet_fortigate_new_admin_account_created.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Marco Pedrinazzi (@pedrinazziM) (InTheCyber)"
+  },
+  "plataforma": "Fortigate",
+  "servico": "event",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"fortigate\",\"service\":\"event\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1136.001"
+  ]
+}

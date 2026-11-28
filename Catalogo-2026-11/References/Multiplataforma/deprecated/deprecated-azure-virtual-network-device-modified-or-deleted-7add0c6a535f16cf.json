@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7add0c6a535f16cf",
+  "titulo": "Deprecated - Azure Virtual Network Device Modified or Deleted",
+  "origem": {
+    "id": "573f6e7a-7acf-4bcd-ad42-c4969124d3c0",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/_deprecated/impact_virtual_network_device_modified.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Austin Songer"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "_Deprecated",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "An Azure virtual network Device was modified",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-azure-virtual-network-device-was-modified.md",
+    "motivo": "Termos do título: virtual, network, azure, change. Plataforma: azure."
+  }
+}

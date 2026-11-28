@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a670ae751d657b95",
+  "titulo": "PowerShell Suspicious Script with Clipboard Retrieval Capabilities",
+  "origem": {
+    "id": "92984446-aefb-4d5e-ad12-598042ca80ba",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/collection_posh_clipboard_capture.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Filtros ou exceções adicionais externos à query.",
+  "mitre": [
+    "T1115",
+    "T1059",
+    "T1059.001"
+  ]
+}

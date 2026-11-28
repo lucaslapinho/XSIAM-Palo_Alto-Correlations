@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a0ed4f6c666cd39d",
+  "titulo": "Binary Padding - Linux",
+  "origem": {
+    "id": "c52a914f-3d8b-4b2a-bb75-b3991e75f8ba",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/auditd/execve/lnx_auditd_binary_padding.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Igor Fits, oscd.community"
+  },
+  "plataforma": "Linux",
+  "servico": "auditd",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"linux\",\"service\":\"auditd\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1027.001"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "da05ebe8df0f95cd",
+  "titulo": "Suspicious HTML File Creation",
+  "origem": {
+    "id": "f0493cb4-9b15-43a9-9359-68c23a7f2cf3",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/initial_access_evasion_suspicious_htm_file_creation.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1566",
+    "T1566.001",
+    "T1566.002",
+    "T1027",
+    "T1027.006",
+    "T1204",
+    "T1204.002"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5aad253d2fd59193",
+  "titulo": "Windows Disable Notification Center",
+  "origem": {
+    "id": "1cd983c8-8fd6-11ec-a09d-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_disable_notification_center.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Splunk, Steven Dick"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f1b4624ef8072b8b",
+  "titulo": "Flash Player Update from Suspicious Location",
+  "origem": {
+    "id": "4922a5dd-6743-4fc2-8e81-144374280997",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/web/proxy_generic/proxy_susp_flash_download_loc.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Proxy",
+  "servico": "proxy",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"category\":\"proxy\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1189",
+    "T1204.002",
+    "T1036.005"
+  ]
+}

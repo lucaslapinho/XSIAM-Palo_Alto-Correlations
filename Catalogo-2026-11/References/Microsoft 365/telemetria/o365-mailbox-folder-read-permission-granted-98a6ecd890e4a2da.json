@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "98a6ecd890e4a2da",
+  "titulo": "O365 Mailbox Folder Read Permission Granted",
+  "origem": {
+    "id": "cd15c0a8-470e-4b12-9517-046e4927db30",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/o365_mailbox_folder_read_permission_granted.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mauricio Velazco, Splunk"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Exchange mailbox folder permission modification",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/exchange-mailbox-folder-permission-modification.md",
+    "motivo": "Alteração de permissão na pasta é comum às duas lógicas; a fonte também distingue novos acessos e direitos de leitura; operações exatas precisam ser comparadas."
+  }
+}

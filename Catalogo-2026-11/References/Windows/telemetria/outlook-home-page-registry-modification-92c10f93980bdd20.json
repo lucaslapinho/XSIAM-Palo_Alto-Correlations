@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "92c10f93980bdd20",
+  "titulo": "Outlook Home Page Registry Modification",
+  "origem": {
+    "id": "ac5a2759-5c34-440a-b0c4-51fe674611d6",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/command_and_control_outlook_home_page.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1071",
+    "T1071.001",
+    "T1112",
+    "T1137",
+    "T1137.004"
+  ]
+}

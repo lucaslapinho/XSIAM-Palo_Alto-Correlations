@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0a6adcd465600657",
+  "titulo": "Brand impersonation: Figma with malicious document access overlay",
+  "origem": {
+    "id": "fcc7be2c-d4ca-5b66-8e45-c2b5d56ee312",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/brand_impersonation_figma_doc_access_overlay.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.ocr, body.html, file.message_screenshot, sender.email, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

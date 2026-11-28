@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "04d771ce55b2757d",
+  "titulo": "Suspicious SYSTEM User Process Creation",
+  "origem": {
+    "id": "2617e7ed-adb7-40ba-b0f3-8f9945fe6c09",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_susp_system_user_anomaly.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems), David ANDRE (additional keywords)"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Avaliar dependências",
+  "motivo": "Regex exige validação de dialeto PCRE/RE2 para sm_commandline",
+  "mitre": [
+    "T1134",
+    "T1003",
+    "T1027"
+  ]
+}

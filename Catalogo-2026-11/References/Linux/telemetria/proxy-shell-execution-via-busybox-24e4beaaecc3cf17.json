@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "24e4beaaecc3cf17",
+  "titulo": "Proxy Shell Execution via Busybox",
+  "origem": {
+    "id": "5134be90-42c1-4ac7-859c-4d82caaddbec",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/defense_evasion_busybox_indirect_shell_spawn.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1218",
+    "T1059",
+    "T1059.004"
+  ]
+}

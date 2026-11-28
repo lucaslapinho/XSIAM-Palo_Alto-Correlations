@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a2c7044d38856f9f",
+  "titulo": "Microsoft Teams Sensitive File Access By Uncommon Applications",
+  "origem": {
+    "id": "65744385-8541-44a6-8630-ffc824d7d4cc",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/file/file_access/file_access_win_teams_sensitive_files.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "@SerkinValery"
+  },
+  "plataforma": "Windows",
+  "servico": "file_access",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Canal, provedor ou categoria Windows sem mapeamento de esquema validado.",
+  "mitre": [
+    "T1528"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon access to Microsoft Teams credential files",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-access-to-microsoft-teams-credential-files.md",
+    "motivo": "Termos do título: teams, microsoft, access, file."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d5f441d824c4cb6d",
+  "titulo": "Potential Escalation via Vulnerable MSI Repair",
+  "origem": {
+    "id": "043d80a3-c49e-43ef-9c72-1088f0c7b278",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/privilege_escalation_msi_repair_via_mshelp_link.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: user.domain",
+  "mitre": [
+    "T1068",
+    "T1218",
+    "T1218.007"
+  ]
+}

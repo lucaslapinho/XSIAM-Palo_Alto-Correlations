@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f9bd340f14b3d5eb",
+  "titulo": "Command Execution via ForFiles",
+  "origem": {
+    "id": "3f7bd5ac-9711-44b4-82c1-fa246d829f15",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_indirect_exec_forfiles.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: user.id",
+  "mitre": [
+    "T1202"
+  ]
+}

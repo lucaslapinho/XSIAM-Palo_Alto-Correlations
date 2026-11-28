@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d7a3edb3529fb123",
+  "titulo": "Axonius Webhook Created",
+  "origem": {
+    "id": "Axonius.WebhookCreated",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/axonius_rules/axonius_webhook_created.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Axonius",
+  "servico": "Activity",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Axonius.Activity e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Azure Automation Webhook creation",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/azure-automation-webhook-creation.md",
+    "motivo": "Termos do título: webhook, create."
+  }
+}

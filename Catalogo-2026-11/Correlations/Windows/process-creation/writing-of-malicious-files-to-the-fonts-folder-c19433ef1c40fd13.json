@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 501865,
+    "name": "CAT_WINDOWS_Writing Of Malicious Files To The Fonts Folder [c19433ef]",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Telemetria de início de processo Cortex EDR (windows).\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter agent_os_type = ENUM.AGENT_OS_WINDOWS\n| filter event_type = ENUM.PROCESS and event_sub_type = ENUM.PROCESS_START\n| filter ((action_process_image_command_line != null and (action_process_image_command_line contains \"echo\" or action_process_image_command_line contains \"copy\" or action_process_image_command_line contains \"type\" or action_process_image_command_line contains \"file createnew\" or action_process_image_command_line contains \"cacls\")) and (action_process_image_command_line != null and action_process_image_command_line ~= \"\"\"(?is)^.*C:\\\\x5cWindows\\\\x5cFonts\\\\x5c.*$\"\"\") and (action_process_image_command_line != null and (action_process_image_command_line contains \".sh\" or action_process_image_command_line contains \".exe\" or action_process_image_command_line contains \".dll\" or action_process_image_command_line contains \".bin\" or action_process_image_command_line contains \".bat\" or action_process_image_command_line contains \".cmd\" or action_process_image_command_line contains \".js\" or action_process_image_command_line contains \".msh\" or action_process_image_command_line contains \".reg\" or action_process_image_command_line contains \".scr\" or action_process_image_command_line contains \".ps\" or action_process_image_command_line contains \".vb\" or action_process_image_command_line contains \".jar\" or action_process_image_command_line contains \".pl\" or action_process_image_command_line contains \".inf\" or action_process_image_command_line contains \".cpl\" or action_process_image_command_line contains \".hta\" or action_process_image_command_line contains \".msi\" or action_process_image_command_line contains \".vbs\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_susp_hiding_malware_in_fonts_folder.yml | Autoria Sreeman",
+    "alert_name": "CAT_WINDOWS_Writing Of Malicious Files To The Fonts Folder [c19433ef]",
+    "alert_category": "EXECUTION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Writing Of Malicious Files To The Fonts Folder. Endpoint $agent_hostname . Autoria da regra Sigma Sreeman.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0002 - Execution": [
+        "T1059 - Command and Scripting Interpreter"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

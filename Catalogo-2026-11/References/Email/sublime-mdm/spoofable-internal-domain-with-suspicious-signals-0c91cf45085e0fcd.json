@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0c91cf45085e0fcd",
+  "titulo": "Spoofable internal domain with suspicious signals",
+  "origem": {
+    "id": "40089d69-9150-5270-97f1-9f68e4ca9a5a",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/spoofable_internal_domain_suspicious_signals.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.links, headers.domains, headers.hops, ml.nlu_classifier, sender.display_name, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d57f87f901b80353",
+  "titulo": "Incoming Execution via WinRM Remote Shell",
+  "origem": {
+    "id": "1cd01db9-be24-4bef-8e7c-e923f0ff78ab",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/lateral_movement_incoming_winrm_shell_execution.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1021",
+    "T1021.006"
+  ]
+}

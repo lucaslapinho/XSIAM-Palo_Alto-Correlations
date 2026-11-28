@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5a745fd30ff14c34",
+  "titulo": "OpenCanary - MySQL Login Attempt",
+  "origem": {
+    "id": "e7d79a1b-25ed-4956-bd56-bd344fa8fd06",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/opencanary/opencanary_mysql_login_attempt.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Security Onion Solutions"
+  },
+  "plataforma": "Opencanary",
+  "servico": "application",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"category\":\"application\",\"product\":\"opencanary\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1003",
+    "T1213"
+  ]
+}

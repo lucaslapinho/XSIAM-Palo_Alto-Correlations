@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "50bb5eca276ecd6c",
+  "titulo": "Suspicious writes to windows Recycle Bin",
+  "origem": {
+    "id": "b5541828-8ffd-4070-9d95-b3da4de924cb",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/suspicious_writes_to_windows_recycle_bin.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Rico Valdez, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

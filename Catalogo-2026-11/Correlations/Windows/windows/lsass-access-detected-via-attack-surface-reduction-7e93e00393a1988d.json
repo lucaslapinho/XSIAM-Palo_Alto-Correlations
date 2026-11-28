@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 501231,
+    "name": "CAT_WINDOWS_LSASS Access Detected via Attack Surface Reduction [7e93e003]",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Windows Defender no preset xdr_event_log, Event ID 1121. Campos EventData nomeados: Path, ProcessName.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Windows Defender\"\n| alter ev_path = json_extract_scalar(action_evtlog_data_fields, \"$.Path\")\n| alter ev_processname = coalesce(json_extract_scalar(action_evtlog_data_fields, \"$.ProcessName\"), to_string(action_evtlog_data_fields -> [\"Process Name\"]))\n| filter (((action_evtlog_event_id != null and action_evtlog_event_id = 1121) and (ev_path != null and ev_path ~= \"\"\"(?is)^.*\\\\x5clsass\\\\x2eexe$\"\"\")) and (not ((((ev_processname != null and ev_processname ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cTemp\\\\x5casgard2-agent\\\\x5c.*$\"\"\") and (ev_processname != null and (ev_processname ~= \"\"\"(?is)^.*\\\\x5cthor64\\\\x2eexe$\"\"\" or ev_processname ~= \"\"\"(?is)^.*\\\\x5cthor\\\\x2eexe$\"\"\"))) or (ev_processname != null and (ev_processname ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSystem32\\\\x5catiesrxx\\\\x2eexe$\"\"\" or ev_processname ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSystem32\\\\x5cCompatTelRunner\\\\x2eexe$\"\"\" or ev_processname ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSystem32\\\\x5cmsiexec\\\\x2eexe$\"\"\" or ev_processname ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSystem32\\\\x5cnvwmi64\\\\x2eexe$\"\"\" or ev_processname ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSystem32\\\\x5csvchost\\\\x2eexe$\"\"\" or ev_processname ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSystem32\\\\x5cTaskmgr\\\\x2eexe$\"\"\" or ev_processname ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSystem32\\\\x5cwbem\\\\x5cWmiPrvSE\\\\x2eexe$\"\"\" or ev_processname ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSysWOW64\\\\x5cmsiexec\\\\x2eexe$\"\"\")) or (ev_processname != null and (ev_processname ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSystem32\\\\x5cDriverStore\\\\x5c.*$\"\"\" or ev_processname ~= \"\"\"(?is)^C:\\\\x5cWINDOWS\\\\x5cInstaller\\\\x5c.*$\"\"\" or ev_processname ~= \"\"\"(?is)^C:\\\\x5cProgram Files\\\\x5c.*$\"\"\" or ev_processname ~= \"\"\"(?is)^C:\\\\x5cProgram Files \\\\x28x86\\\\x29\\\\x5c.*$\"\"\"))))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/windefend/win_defender_asr_lsass_access.yml | Autoria Markus Neis",
+    "alert_name": "CAT_WINDOWS_LSASS Access Detected via Attack Surface Reduction [7e93e003]",
+    "alert_category": "CREDENTIAL_ACCESS",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra LSASS Access Detected via Attack Surface Reduction. Endpoint $agent_hostname . Autoria da regra Sigma Markus Neis.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0006 - Credential Access": [
+        "T1003.001 - OS Credential Dumping: LSASS Memory"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

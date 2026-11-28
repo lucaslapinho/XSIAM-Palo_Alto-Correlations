@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "af6922912b409561",
+  "titulo": "M365 Identity Unusual SSO Authentication Errors for User",
+  "origem": {
+    "id": "2de10e77-c144-4e69-afb7-344e7127abd0",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/o365/initial_access_identity_unusual_sso_errors_for_user.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic, Austin Songer"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Unified Audit",
+  "status": "Avaliar dependências",
+  "motivo": "KQL exige tipo query simples sem filtros externos.",
+  "mitre": [
+    "T1078",
+    "T1078.004",
+    "T1566",
+    "T1528",
+    "T1606",
+    "T1606.002"
+  ]
+}

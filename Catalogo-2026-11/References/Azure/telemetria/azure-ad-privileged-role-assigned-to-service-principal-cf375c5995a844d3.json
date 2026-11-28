@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cf375c5995a844d3",
+  "titulo": "Azure AD Privileged Role Assigned to Service Principal",
+  "origem": {
+    "id": "5dfaa3d3-e2e4-4053-8252-16d9ee528c41",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/azure_ad_privileged_role_assigned_to_service_principal.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mauricio Velazco, Splunk"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Removal of an Azure AD privileged user from an Application or Service Principal",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/removal-of-an-azure-owner-from-an-application-or-service-principal.md",
+    "motivo": "Termos do título: principal, privileged, entra, azure, service. Variante de Removal of an Azure Owner from an Application or Service Principal. Plataforma: azure."
+  }
+}

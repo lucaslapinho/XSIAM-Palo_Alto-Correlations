@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a81c624052a5846a",
+  "titulo": "GitHub Cross-Fork Workflow Run",
+  "origem": {
+    "id": "GitHub.CrossFork.Workflow.Run",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/github_rules/github_crossfork_workflow_run.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "GIT",
+  "servico": "Webhook",
+  "status": "Avaliar dependências",
+  "motivo": "Requer GitHub.Webhook e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1195.002",
+    "T1072",
+    "T1134"
+  ]
+}

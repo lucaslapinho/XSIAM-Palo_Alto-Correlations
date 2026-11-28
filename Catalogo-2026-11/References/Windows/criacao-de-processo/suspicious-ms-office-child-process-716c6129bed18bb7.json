@@ -1,0 +1,39 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "716c6129bed18bb7",
+  "titulo": "Suspicious MS Office Child Process",
+  "origem": {
+    "id": "a624863f-a70d-417f-a7d2-7a404638d47f",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/initial_access_suspicious_ms_office_child_process.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: process.args",
+  "mitre": [
+    "T1566",
+    "T1566.001",
+    "T1059",
+    "T1059.001",
+    "T1059.003",
+    "T1203",
+    "T1218",
+    "T1218.001",
+    "T1218.002",
+    "T1218.003",
+    "T1218.004",
+    "T1218.005",
+    "T1218.008",
+    "T1218.009",
+    "T1218.010",
+    "T1218.011",
+    "T1016",
+    "T1033",
+    "T1049",
+    "T1057",
+    "T1082"
+  ]
+}

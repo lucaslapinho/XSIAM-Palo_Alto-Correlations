@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e013c928bdec7740",
+  "titulo": "Okta ThreatInsight Threat Suspected Promotion",
+  "origem": {
+    "id": "6885d2ae-e008-4762-b98a-e8e1cd3a81e9",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/okta/okta_threatinsight_threat_suspected_promotion.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Okta",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Expressão booleana KQL requer revisão.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Okta Reported Threat Detected",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/okta-reported-threat-detected.md",
+    "motivo": "O sinal original é o evento de ameaça detectada no Okta. O Analytics documenta uma janela de três horas e variação por repetição no IP; equivalência de emissão individual pendente."
+  }
+}

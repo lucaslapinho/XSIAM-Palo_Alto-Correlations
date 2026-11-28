@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2a0ac3689ff9070f",
+  "titulo": "AWS Backup Resource Enumeration via Long-Term Access Key",
+  "origem": {
+    "id": "e71ae602-bf44-4834-a4ea-b5c87047d426",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/discovery_backup_enumeration_via_long_term_access_key.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS requer mapeamento adicional: aws.cloudtrail.user_identity.access_key_id",
+  "mitre": [
+    "T1526"
+  ]
+}

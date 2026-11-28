@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "750ce389e8d847cc",
+  "titulo": "Spam: Fake dating profile notification",
+  "origem": {
+    "id": "0f33fea2-1508-5ae8-a31b-9d498dfcadba",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/spam_fake_dating_profile.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.links, headers.references, ml.link_analysis, ml.nlu_classifier, regex.icontains, sender.email, strings.ilike, strings.parse_email.",
+  "mitre": [
+    "T1566"
+  ]
+}

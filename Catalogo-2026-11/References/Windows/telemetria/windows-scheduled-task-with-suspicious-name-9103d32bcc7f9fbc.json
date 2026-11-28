@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9103d32bcc7f9fbc",
+  "titulo": "Windows Scheduled Task with Suspicious Name",
+  "origem": {
+    "id": "9e9ab4e3-c9d0-4967-a197-6d755e8a7e6e",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_scheduled_task_with_suspicious_name.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Steven Dick"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Estágio SPL adicional afeta a seleção ou a agregação: eval"
+}

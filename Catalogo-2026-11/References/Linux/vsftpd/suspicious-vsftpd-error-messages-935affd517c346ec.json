@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "935affd517c346ec",
+  "titulo": "Suspicious VSFTPD Error Messages",
+  "origem": {
+    "id": "377f33a1-4b36-4ee1-acee-1dbe4b43cfbe",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/builtin/vsftpd/lnx_vsftpd_susp_error_messages.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Linux",
+  "servico": "vsftpd",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"linux\",\"service\":\"vsftpd\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1190"
+  ]
+}

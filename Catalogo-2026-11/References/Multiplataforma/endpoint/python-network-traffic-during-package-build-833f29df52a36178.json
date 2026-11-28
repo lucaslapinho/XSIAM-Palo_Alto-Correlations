@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "833f29df52a36178",
+  "titulo": "Python Network Traffic During Package Build",
+  "origem": {
+    "id": "03c9c504-2294-44da-8180-beefe1ca8ba8",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/python_network_traffic_during_package_build.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Onur Mustafa Erdogan, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

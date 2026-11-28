@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 500349,
+    "name": "CAT_WINDOWS_NetNTLM Downgrade Attack [256f4bd9]",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Security-Auditing no preset xdr_event_log, Event ID 4657. Campos EventData nomeados: ObjectName, ObjectValueName.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Security-Auditing\"\n| alter ev_objectname = json_extract_scalar(action_evtlog_data_fields, \"$.ObjectName\")\n| alter ev_objectvaluename = json_extract_scalar(action_evtlog_data_fields, \"$.ObjectValueName\")\n| filter ((action_evtlog_event_id != null and action_evtlog_event_id = 4657) and (ev_objectname != null and (ev_objectname ~= \"\"\"(?is)^.*\\\\x5cREGISTRY\\\\x5cMACHINE\\\\x5cSYSTEM.*$\"\"\" and ev_objectname contains \"ControlSet\" and ev_objectname ~= \"\"\"(?is)^.*\\\\x5cControl\\\\x5cLsa.*$\"\"\")) and (ev_objectvaluename != null and (ev_objectvaluename = \"LmCompatibilityLevel\" or ev_objectvaluename = \"NtlmMinClientSec\" or ev_objectvaluename = \"RestrictSendingNTLMTraffic\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/win_security_net_ntlm_downgrade.yml | Autoria Florian Roth (Nextron Systems), wagga",
+    "alert_name": "CAT_WINDOWS_NetNTLM Downgrade Attack [256f4bd9]",
+    "alert_category": "PERSISTENCE",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra NetNTLM Downgrade Attack. Endpoint $agent_hostname . Autoria da regra Sigma Florian Roth (Nextron Systems), wagga.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0003 - Persistence": [
+        "T1112 - Modify Registry"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

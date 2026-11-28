@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "43ff14a5b573fc7a",
+  "titulo": "Observed IOC: Malicious reply-to email addresses",
+  "origem": {
+    "id": "d9e0f1a2-b3c4-4d5e-8f6a-b7c8d9e0f1a2",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/observed_malicious_reply_to_emails.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: campos de mensagem, funções ou listas da regra.",
+  "mitre": [
+    "T1566"
+  ]
+}

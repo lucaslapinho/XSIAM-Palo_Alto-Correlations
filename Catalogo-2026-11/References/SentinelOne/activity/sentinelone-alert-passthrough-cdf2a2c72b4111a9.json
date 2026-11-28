@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cdf2a2c72b4111a9",
+  "titulo": "SentinelOne Alert Passthrough",
+  "origem": {
+    "id": "SentinelOne.Alert.Passthrough",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/sentinelone_rules/sentinelone_alert_passthrough.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "SentinelOne",
+  "servico": "Activity",
+  "status": "Avaliar dependências",
+  "motivo": "Requer SentinelOne.Activity e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

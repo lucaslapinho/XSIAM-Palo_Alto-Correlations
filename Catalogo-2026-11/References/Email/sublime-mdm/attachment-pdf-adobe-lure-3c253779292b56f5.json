@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3c253779292b56f5",
+  "titulo": "Attachment: PDF Adobe lure",
+  "origem": {
+    "id": "119a4574-9bad-52fb-9033-277ec5c9ee0f",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_pdf_adobe_lure_yara.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: file.explode.",
+  "mitre": [
+    "T1566"
+  ]
+}

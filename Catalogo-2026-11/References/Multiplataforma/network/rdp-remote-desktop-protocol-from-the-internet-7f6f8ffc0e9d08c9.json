@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7f6f8ffc0e9d08c9",
+  "titulo": "RDP (Remote Desktop Protocol) from the Internet",
+  "origem": {
+    "id": "8c1bdde8-4204-45c0-9e0c-c85ca3902488",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/network/command_and_control_rdp_remote_desktop_protocol_from_the_internet.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1021",
+    "T1021.001",
+    "T1133",
+    "T1190"
+  ]
+}

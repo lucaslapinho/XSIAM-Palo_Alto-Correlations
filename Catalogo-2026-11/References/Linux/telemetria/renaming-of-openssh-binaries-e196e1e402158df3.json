@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e196e1e402158df3",
+  "titulo": "Renaming of OpenSSH Binaries",
+  "origem": {
+    "id": "0415f22a-2336-45fa-ba07-618a5942e22c",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_credential_access_modify_ssh_binaries.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1543",
+    "T1554",
+    "T1556",
+    "T1021",
+    "T1021.004",
+    "T1563",
+    "T1563.001"
+  ]
+}

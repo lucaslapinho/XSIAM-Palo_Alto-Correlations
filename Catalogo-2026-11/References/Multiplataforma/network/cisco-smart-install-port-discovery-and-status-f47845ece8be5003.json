@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f47845ece8be5003",
+  "titulo": "Cisco Smart Install Port Discovery and Status",
+  "origem": {
+    "id": "ded9f9d7-edb8-48cf-8b72-1b459eee6785",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/network/cisco_smart_install_port_discovery_and_status.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Bhavin Patel, Michael Haag, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

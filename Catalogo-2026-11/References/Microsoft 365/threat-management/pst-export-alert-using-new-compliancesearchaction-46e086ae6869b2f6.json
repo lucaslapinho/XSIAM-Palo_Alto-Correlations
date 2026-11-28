@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "46e086ae6869b2f6",
+  "titulo": "PST Export Alert Using New-ComplianceSearchAction",
+  "origem": {
+    "id": "6897cd82-6664-11ed-9022-0242ac120002",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/m365/threat_management/microsoft365_pst_export_alert_using_new_compliancesearchaction.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nikita Khalimonenkov"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "threat_management",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"service\":\"threat_management\",\"product\":\"m365\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1114"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bc61bbc7687077ef",
+  "titulo": "Entra ID App Permission Grant by Rare User",
+  "origem": {
+    "id": "84234d81-a716-4641-9cce-802a5e6c2ca1",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/persistence_entra_app_permission_grant_by_rare_user.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1098",
+    "T1098.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Azure permission delegation granted by an Azure AD privileged user",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/azure-permission-delegation-granted.md",
+    "motivo": "Termos do título: grant, permission, entra, azure. Variante de Azure permission delegation granted. ATT&CK coincidente: T1098. Plataforma: azure."
+  }
+}

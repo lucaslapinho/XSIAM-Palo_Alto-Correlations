@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b5a8de5f2a12b8d8",
+  "titulo": "Detection Alert on a Process Exhibiting CPU Spike",
+  "origem": {
+    "id": "df9c0e92-5dee-4f1d-a760-3a5c039e4382",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/impact_alert_from_a_process_with_cpu_spike.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Cross-Platform",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM."
+}

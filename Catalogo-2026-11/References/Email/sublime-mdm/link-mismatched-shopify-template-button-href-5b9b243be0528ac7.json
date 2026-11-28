@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5b9b243be0528ac7",
+  "titulo": "Link: Mismatched Shopify template button href",
+  "origem": {
+    "id": "a8bfb89e-976e-5437-b8c7-a6db1c73a82b",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_mismatch_shopify_template.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.html, headers.auth_summary, regex.iextract, sender.display_name, sender.email, strings.icontains, strings.istarts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

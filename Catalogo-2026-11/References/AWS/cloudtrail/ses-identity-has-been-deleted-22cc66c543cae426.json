@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "22cc66c543cae426",
+  "titulo": "SES Identity Has Been Deleted",
+  "origem": {
+    "id": "20f754db-d025-4a8f-9d74-e0037e999a9a",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/aws/cloudtrail/aws_delete_identity.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Janantha Marasinghe"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw conforme perfil histórico do projeto. Validar tipos, campos e coleta da ação no tenant atual.",
+  "mitre": [
+    "T1070"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "An AWS SES identity was deleted",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-aws-ses-identity-was-deleted.md",
+    "motivo": "Sobrepõe a exclusão de identidade SES. A fonte usa sequência de verificação ou inclui chamadas sem exigir resultado de sucesso."
+  }
+}

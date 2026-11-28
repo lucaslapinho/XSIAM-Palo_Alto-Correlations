@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "90e5ba0ec12fba71",
+  "titulo": "New Root Certificate Authority Added",
+  "origem": {
+    "id": "4bb80281-3756-4ec8-a88e-523c5a6fda9e",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/audit_logs/azure_ad_new_root_ca_added.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Harjot Shah Singh, '@cyb3rjy0t'"
+  },
+  "plataforma": "Azure",
+  "servico": "auditlogs",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"auditlogs\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1556"
+  ]
+}

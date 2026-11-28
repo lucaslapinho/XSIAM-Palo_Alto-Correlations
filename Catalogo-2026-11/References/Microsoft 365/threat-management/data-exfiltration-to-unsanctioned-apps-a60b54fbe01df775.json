@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a60b54fbe01df775",
+  "titulo": "Data Exfiltration to Unsanctioned Apps",
+  "origem": {
+    "id": "2b669496-d215-47d8-bd9a-f4a45bf07cda",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/m365/threat_management/microsoft365_data_exfiltration_to_unsanctioned_app.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Songer @austinsonger"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "threat_management",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"service\":\"threat_management\",\"product\":\"m365\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1537"
+  ]
+}

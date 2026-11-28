@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a753a93b625214d1",
+  "titulo": "Anthropic Magic String in HTML",
+  "origem": {
+    "id": "d860c6a8-9834-5bc1-96c1-f3f7e1217f40",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/anthropic_magic_string.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.html, body.plain, file.explode, strings.icontains, strings.raw.",
+  "mitre": [
+    "T1566"
+  ]
+}

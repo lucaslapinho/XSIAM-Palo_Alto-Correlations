@@ -1,0 +1,33 @@
+[
+  {
+    "rule_id": 502302,
+    "name": "CAT_WINDOWS_AADInternals PowerShell Cmdlets Execution - ProccessCreation [ec74a067]",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter agent_os_type = ENUM.AGENT_OS_WINDOWS\n| filter event_type = ENUM.PROCESS and event_sub_type = ENUM.PROCESS_START\n| alter pe_original_name = action_process_file_info -> original_name\n| filter (((action_process_image_path != null and (action_process_image_path ~= \"\"\"(?is)^.*\\\\x5cpowershell\\\\x2eexe$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*\\\\x5cpowershell_ise\\\\x2eexe$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*\\\\x5cpwsh\\\\x2eexe$\"\"\")) or (pe_original_name != null and (pe_original_name = \"PowerShell.Exe\" or pe_original_name = \"pwsh.dll\"))) and (action_process_image_command_line != null and (action_process_image_command_line contains \"Add-AADInt\" or action_process_image_command_line contains \"ConvertTo-AADInt\" or action_process_image_command_line contains \"Disable-AADInt\" or action_process_image_command_line contains \"Enable-AADInt\" or action_process_image_command_line contains \"Export-AADInt\" or action_process_image_command_line contains \"Find-AADInt\" or action_process_image_command_line contains \"Get-AADInt\" or action_process_image_command_line contains \"Grant-AADInt\" or action_process_image_command_line contains \"Initialize-AADInt\" or action_process_image_command_line contains \"Install-AADInt\" or action_process_image_command_line contains \"Invoke-AADInt\" or action_process_image_command_line contains \"Join-AADInt\" or action_process_image_command_line contains \"New-AADInt\" or action_process_image_command_line contains \"Open-AADInt\" or action_process_image_command_line contains \"Read-AADInt\" or action_process_image_command_line contains \"Register-AADInt\" or action_process_image_command_line contains \"Remove-AADInt\" or action_process_image_command_line contains \"Reset-AADInt\" or action_process_image_command_line contains \"Resolve-AADInt\" or action_process_image_command_line contains \"Restore-AADInt\" or action_process_image_command_line contains \"Save-AADInt\" or action_process_image_command_line contains \"Search-AADInt\" or action_process_image_command_line contains \"Send-AADInt\" or action_process_image_command_line contains \"Set-AADInt\" or action_process_image_command_line contains \"Start-AADInt\" or action_process_image_command_line contains \"Unprotect-AADInt\" or action_process_image_command_line contains \"Update-AADInt\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_powershell_aadinternals_cmdlets_execution.yml | Autoria Austin Songer (@austinsonger), Nasreddine Bencherchali (Nextron Systems), Swachchhanda Shrawan Poudel (Nextron Systems)",
+    "alert_name": "CAT_WINDOWS_AADInternals PowerShell Cmdlets Execution - ProccessCreation [ec74a067]",
+    "alert_category": "OTHER",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra AADInternals PowerShell Cmdlets Execution - ProccessCreation. Endpoint $agent_hostname . Autoria da regra Sigma Austin Songer (@austinsonger), Nasreddine Bencherchali (Nextron Systems), Swachchhanda Shrawan Poudel (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {},
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

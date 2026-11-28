@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1d163c409d6c65c4",
+  "titulo": "WMI Persistence",
+  "origem": {
+    "id": "0b7889b4-5577-4521-a60a-3376ee7f9f7b",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/wmi/win_wmi_persistence.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems), Gleb Sukhodolskiy, Timur Zinniatullin oscd.community"
+  },
+  "plataforma": "Windows",
+  "servico": "wmi",
+  "status": "Avaliar dependências",
+  "motivo": "Busca por palavra sem campo exige o evento original completo.",
+  "mitre": [
+    "T1546.003"
+  ]
+}

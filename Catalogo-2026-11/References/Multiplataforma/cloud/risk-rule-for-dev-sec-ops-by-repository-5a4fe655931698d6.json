@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5a4fe655931698d6",
+  "titulo": "Risk Rule for Dev Sec Ops by Repository",
+  "origem": {
+    "id": "161bc0ca-4651-4c13-9c27-27770660cf67",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/risk_rule_for_dev_sec_ops_by_repository.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Bhavin Patel"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Cloud",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

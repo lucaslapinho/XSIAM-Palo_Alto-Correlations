@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "22e68ebdbc560359",
+  "titulo": "Direct Interactive Kubernetes API Request by Unusual Utilities",
+  "origem": {
+    "id": "02275e05-57a1-46ab-a443-7fb444da6b28",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/execution_d4c_k8s_mda_kubernetes_api_activity_by_unusual_utilities.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1059",
+    "T1059.004",
+    "T1609",
+    "T1610",
+    "T1069",
+    "T1087",
+    "T1613"
+  ]
+}

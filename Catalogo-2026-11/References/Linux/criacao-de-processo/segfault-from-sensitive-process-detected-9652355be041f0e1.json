@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9652355be041f0e1",
+  "titulo": "Segfault from Sensitive Process Detected",
+  "origem": {
+    "id": "01e244f0-fef9-4102-903f-9788052b2c91",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/credential_access_segfault_from_sensitive_process.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1003",
+    "T1212",
+    "T1203"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "19b57cf80d078454",
+  "titulo": "Disabling Multi Factor Authentication",
+  "origem": {
+    "id": "60de9b57-dc4d-48b9-a6a0-b39e0469f876",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/m365/audit/microsoft365_disabling_mfa.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Splunk Threat Research Team (original rule), Harjot Singh @cyb3rjy0t (sigma rule)"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "audit",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"service\":\"audit\",\"product\":\"m365\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1556.006"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious MFA was disabled for an Azure identity",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/mfa-was-disabled-for-an-azure-identity.md",
+    "motivo": "Termos do título: mfa, disable. Variante de MFA was disabled for an Azure identity. ATT&CK coincidente: T1556.006."
+  }
+}

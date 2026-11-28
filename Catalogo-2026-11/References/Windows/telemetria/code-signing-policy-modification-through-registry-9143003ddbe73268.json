@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9143003ddbe73268",
+  "titulo": "Code Signing Policy Modification Through Registry",
+  "origem": {
+    "id": "da7733b1-fe08-487e-b536-0a04c6d8b0cd",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_code_signing_policy_modification_registry.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1112",
+    "T1553",
+    "T1553.006"
+  ]
+}

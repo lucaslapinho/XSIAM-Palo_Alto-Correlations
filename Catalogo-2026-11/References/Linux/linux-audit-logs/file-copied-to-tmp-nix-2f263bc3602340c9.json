@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2f263bc3602340c9",
+  "titulo": "File Copied to _tmp - *nix",
+  "origem": {
+    "id": "15181.22654",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/endpoint/file_copied_to__tmp-nix/file_copied_to__tmp-nix-splunk-unix.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Linux",
+  "servico": "Linux audit logs",
+  "status": "Avaliar dependências",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem."
+}

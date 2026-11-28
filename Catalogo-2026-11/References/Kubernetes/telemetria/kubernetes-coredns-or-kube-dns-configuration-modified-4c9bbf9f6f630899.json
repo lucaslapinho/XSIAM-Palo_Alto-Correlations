@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4c9bbf9f6f630899",
+  "titulo": "Kubernetes CoreDNS or Kube-DNS Configuration Modified",
+  "origem": {
+    "id": "a643e6b8-ba2a-45f1-8d71-d265bfe2ae43",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/kubernetes/impact_kubernetes_coredns_or_kube_dns_configuration_modified.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1565",
+    "T1565.001"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2e04fad5f14e588f",
+  "titulo": "Masquerading Space After Filename",
+  "origem": {
+    "id": "f5fb4598-4f10-11ed-bdc3-0242ac120002",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/defense_evasion_masquerading_space_after_filename.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Cross-Platform",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Operador de origem sem tradutor.",
+  "mitre": [
+    "T1036",
+    "T1036.006",
+    "T1204",
+    "T1204.002"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Space after filename",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/space-after-filename.md",
+    "motivo": "Termos do título: space, filename. ATT&CK coincidente: T1036.006."
+  }
+}

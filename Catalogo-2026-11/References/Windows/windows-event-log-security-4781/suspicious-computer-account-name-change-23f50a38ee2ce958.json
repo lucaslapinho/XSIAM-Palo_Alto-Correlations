@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "23f50a38ee2ce958",
+  "titulo": "Suspicious Computer Account Name Change",
+  "origem": {
+    "id": "35a61ed8-61c4-11ec-bc1e-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/suspicious_computer_account_name_change.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mauricio Velazco, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Log Security 4781",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Estágio SPL adicional afeta a seleção ou a agregação: table",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Suspicious sAMAccountName change",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/suspicious-samaccountname-change.md",
+    "motivo": "Ambos capturam a remoção do sufixo $ numa renomeação. A fonte infere máquina somente pelo nome antigo e não exige objeto de computador. A ficha nativa descreve uma conta de máquina; a variação média destaca o hostname de DC. O detector de severidade baixa não exige explicitamente esse hostname. Falta evidência de equivalência para todas as contas com sufixo $."
+  }
+}

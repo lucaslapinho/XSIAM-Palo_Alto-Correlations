@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "99eb6dc2e6b56bd5",
+  "titulo": "System Binary Symlink to Suspicious Location",
+  "origem": {
+    "id": "d19a2399-f8e2-4b10-80d8-a561ce9d24d1",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/defense_evasion_symlink_binary_to_writable_dir.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1202",
+    "T1564",
+    "T1574"
+  ]
+}

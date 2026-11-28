@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c80de883988ca452",
+  "titulo": "Modification of ld.so.preload",
+  "origem": {
+    "id": "4b3cb710-5e83-4715-8c45-8b2b5b3e5751",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/auditd/path/lnx_auditd_ld_so_preload_mod.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "E.M. Anhaus (originally from Atomic Blue Detections, Tony Lambert), oscd.community"
+  },
+  "plataforma": "Linux",
+  "servico": "auditd",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"linux\",\"service\":\"auditd\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1574.006"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Unusual process access to ld.so.preload file",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/unusual-process-access-to-ld-so-preload-file.md",
+    "motivo": "A regra seleciona o caminho/configuração ld.so.preload; o Analytics acrescenta a condição de acesso atípico pelo processo."
+  }
+}

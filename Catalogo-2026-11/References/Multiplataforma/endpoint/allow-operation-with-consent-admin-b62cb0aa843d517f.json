@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b62cb0aa843d517f",
+  "titulo": "Allow Operation with Consent Admin",
+  "origem": {
+    "id": "7de17d7a-c9d8-11eb-a812-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/allow_operation_with_consent_admin.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Splunk, Steven Dick"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "78bce8c121a26dbc",
+  "titulo": "AWS EKS Pod Exec with Curl or Wget to HTTPS",
+  "origem": {
+    "id": "7a12c6d0-720a-5763-a1f7-39ae37727f22",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/execution_kubernetes_pod_exec_curl_wget_https_aws_eks.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1609",
+    "T1105"
+  ]
+}

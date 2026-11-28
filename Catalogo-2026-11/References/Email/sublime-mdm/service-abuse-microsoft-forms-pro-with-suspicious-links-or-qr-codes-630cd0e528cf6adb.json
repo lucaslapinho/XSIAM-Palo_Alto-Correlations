@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "630cd0e528cf6adb",
+  "titulo": "Service abuse: Microsoft Forms Pro with suspicious links or QR codes",
+  "origem": {
+    "id": "a5dcd463-ab7b-5592-84f3-445340286354",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/service_abuse_microsoft_forms_pro.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, file.explode, file.message_screenshot, network.whois, sender.email, strings.icontains, strings.starts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

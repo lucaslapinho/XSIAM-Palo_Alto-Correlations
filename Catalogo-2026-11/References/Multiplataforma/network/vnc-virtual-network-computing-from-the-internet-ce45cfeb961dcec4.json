@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ce45cfeb961dcec4",
+  "titulo": "VNC (Virtual Network Computing) from the Internet",
+  "origem": {
+    "id": "5700cb81-df44-46aa-a5d7-337798f53eb8",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/network/command_and_control_vnc_virtual_network_computing_from_the_internet.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1219",
+    "T1133",
+    "T1190"
+  ]
+}

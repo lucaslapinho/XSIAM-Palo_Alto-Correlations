@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1994c8c721072375",
+  "titulo": "Windows Process Injection into Commonly Abused Processes",
+  "origem": {
+    "id": "1e1dedc6-f6f3-41a0-9dd7-a1245904fe75",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_process_injection_into_commonly_abused_processes.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "0xC0FFEEEE, Github Community"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL comentado ou com múltiplos estágios requer revisão.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Unsigned and unpopular process performed injection into a commonly abused process",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/unsigned-and-unpopular-process-performed-an-injection.md",
+    "motivo": "Termos do título: commonly, abused, inject. Variante de Unsigned and unpopular process performed an injection."
+  }
+}

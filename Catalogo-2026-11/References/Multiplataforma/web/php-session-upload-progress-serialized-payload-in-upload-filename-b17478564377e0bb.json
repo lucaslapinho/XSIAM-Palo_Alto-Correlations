@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b17478564377e0bb",
+  "titulo": "PHP Session Upload Progress Serialized Payload in Upload Filename",
+  "origem": {
+    "id": "47b3ff26-c4cc-4413-9bf3-f44dbac36785",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/web/php_session_upload_progress_serialized_payload_in_upload_filename.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Raven Tait, Onur Mustafa Erdogan, Nasreddine Bencherchali, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Web",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

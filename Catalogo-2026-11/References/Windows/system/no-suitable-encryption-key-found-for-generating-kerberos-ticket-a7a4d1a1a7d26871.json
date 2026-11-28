@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a7a4d1a1a7d26871",
+  "titulo": "No Suitable Encryption Key Found For Generating Kerberos Ticket",
+  "origem": {
+    "id": "b1e0b3f5-b62e-41be-886a-daffde446ad4",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/system/microsoft_windows_kerberos_key_distribution_center/win_system_kdcsvc_tgs_no_suitable_encryption_key_found.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "@SerkinValery"
+  },
+  "plataforma": "Windows",
+  "servico": "System",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer o dataset microsoft_windows_raw e ingestão do canal System com event_id e provider_name.",
+  "mitre": [
+    "T1558.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Multiple Weakly-Encrypted Kerberos Tickets Received",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/multiple-weakly-encrypted-kerberos-tickets-received.md",
+    "motivo": "Termos do título: ticket, kerberos. Contexto: generating, encryption. ATT&CK coincidente: T1558.003."
+  }
+}

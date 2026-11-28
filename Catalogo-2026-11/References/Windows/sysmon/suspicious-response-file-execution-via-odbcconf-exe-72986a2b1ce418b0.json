@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "72986a2b1ce418b0",
+  "titulo": "Suspicious Response File Execution Via Odbcconf.EXE",
+  "origem": {
+    "id": "2d32dd6f-3196-4093-b9eb-1ad8ab088ca5",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_odbcconf_response_file_susp.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: CommandLine, Image, OriginalFileName, ParentImage.",
+  "mitre": [
+    "T1218.008"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon execution of ODBCConf",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-execution-of-odbcconf.md",
+    "motivo": "Termos do título: odbcconf, execute. Predicado-fonte e ficha nativa contêm odbcconf.exe. ATT&CK coincidente: T1218.008."
+  }
+}

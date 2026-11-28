@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "833575134351a6d9",
+  "titulo": "Cisco IOS XE Guestshell Activation and Destroy",
+  "origem": {
+    "id": "ff82a536-8fde-4963-a801-815826fcdf75",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/cisco_ios_xe_guestshell_activation_and_destroy.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Nasreddine Bencherchali"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Application",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

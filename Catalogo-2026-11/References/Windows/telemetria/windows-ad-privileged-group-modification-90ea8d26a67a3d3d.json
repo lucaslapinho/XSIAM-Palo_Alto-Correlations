@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "90ea8d26a67a3d3d",
+  "titulo": "Windows AD Privileged Group Modification",
+  "origem": {
+    "id": "187bf937-c436-4c65-bbcb-7539ffe02da1",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_ad_privileged_group_modification.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Dean Luxton"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Estágio SPL adicional afeta a seleção ou a agregação: stats"
+}

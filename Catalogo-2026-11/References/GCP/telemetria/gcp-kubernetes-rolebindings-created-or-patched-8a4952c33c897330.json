@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8a4952c33c897330",
+  "titulo": "GCP Kubernetes Rolebindings Created or Patched",
+  "origem": {
+    "id": "2f0bae2d-bf20-4465-be86-1311addebaa3",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/_deprecated/privilege_escalation_gcp_kubernetes_rolebindings_created_or_patched.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic, Austin Songer"
+  },
+  "plataforma": "GCP",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM."
+}

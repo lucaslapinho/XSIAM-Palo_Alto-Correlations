@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "edafa30db39d3920",
+  "titulo": "Possible Lateral Movement PowerShell Spawn",
+  "origem": {
+    "id": "cb909b3e-512b-11ec-aa31-3e22fbd008af",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/possible_lateral_movement_powershell_spawn.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mauricio Velazco, Michael Haag, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Avaliar dependências",
+  "motivo": "SPL comentado ou com múltiplos estágios requer revisão."
+}

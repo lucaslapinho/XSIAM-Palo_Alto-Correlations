@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "55ce16c6b6723e75",
+  "titulo": "Suspicious Execution Of Renamed Sysinternals Tools - Registry",
+  "origem": {
+    "id": "f50f3c09-557d-492d-81db-9064a8d4e211",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/registry/registry_set/registry_set_pua_sysinternals_renamed_execution_via_eula.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 13. Campos EventData nomeados: Image, TargetObject.",
+  "mitre": [
+    "T1588.002"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Execution of renamed lolbin",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/execution-of-renamed-lolbin.md",
+    "motivo": "Termos do título: renamed, execute."
+  }
+}

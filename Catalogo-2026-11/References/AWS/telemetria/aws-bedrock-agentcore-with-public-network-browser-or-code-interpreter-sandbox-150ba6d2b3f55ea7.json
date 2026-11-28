@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "150ba6d2b3f55ea7",
+  "titulo": "AWS Bedrock AgentCore with Public Network Browser or Code Interpreter Sandbox",
+  "origem": {
+    "id": "86be0b1b-3984-4b26-bde6-46d33fe7bab1",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/privilege_escalation_bedrock_agentcore_public_network_execution_role.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS requer mapeamento adicional: aws.cloudtrail.flattened.request_parameters.networkConfiguration.networkMode",
+  "mitre": [
+    "T1078",
+    "T1078.004",
+    "T1098"
+  ]
+}

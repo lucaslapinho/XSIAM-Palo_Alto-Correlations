@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cca5e7462de48aaf",
+  "titulo": "Suspicious Execution via macOS Script Editor",
+  "origem": {
+    "id": "6e4dcdd1-e48b-42f7-b2d8-3b413fc58cb4",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/macos/process_creation/proc_creation_macos_susp_execution_macos_script_editor.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Tim Rauch (rule), Elastic (idea)"
+  },
+  "plataforma": "macOS",
+  "servico": "process_creation",
+  "status": "Avaliar dependências",
+  "motivo": "Campos sem equivalência nativa verificada: ParentImage",
+  "mitre": [
+    "T1566",
+    "T1566.002",
+    "T1059",
+    "T1059.002",
+    "T1204",
+    "T1204.001",
+    "T1553"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5d0da579a225d95f",
+  "titulo": "M365 Exchange Inbox Phishing Evasion Rule Created",
+  "origem": {
+    "id": "40fe11c2-376e-11f0-9a82-f661ea17fbcd",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/o365/defense_evasion_exchange_new_inbox_rule_delete_or_move.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic, Jamie Lee, Marco Pedrinazzi"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Exchange",
+  "status": "Reter • revisar Analytics",
+  "motivo": "KQL exige tipo query simples sem filtros externos.",
+  "mitre": [
+    "T1564",
+    "T1564.008",
+    "T1137",
+    "T1137.005"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Exchange inbox forwarding rule configured",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/exchange-inbox-forwarding-rule-configured.md",
+    "motivo": "Termos do título: inbox, exchange, rule. Plataforma: o365."
+  }
+}

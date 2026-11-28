@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b35f645e834c12b1",
+  "titulo": "Attachment: ICS file with meeting prefix",
+  "origem": {
+    "id": "383a5810-0b85-55a8-ac9b-e7135823317b",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_ics_meeting_invite.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: regex.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

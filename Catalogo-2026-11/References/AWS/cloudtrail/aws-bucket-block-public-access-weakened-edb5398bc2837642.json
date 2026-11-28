@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "edb5398bc2837642",
+  "titulo": "AWS Bucket Block Public Access Weakened",
+  "origem": {
+    "id": "ab18a523-e093-4ac6-8303-8c47431f4fca",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/aws/cloudtrail/aws_cloudtrail_bucket_block_public_access_weakened.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Shoban Chiddarth"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw conforme perfil histórico do projeto. Validar tipos, campos e coleta da ação no tenant atual.",
+  "mitre": [
+    "T1686.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Bucket's block public access setting disabled or deleted",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/bucket-s-block-public-access-setting-disabled-or-deleted.md",
+    "motivo": "Termos do título: block, public, bucket, access. Contexto: setting. Plataforma: aws."
+  }
+}

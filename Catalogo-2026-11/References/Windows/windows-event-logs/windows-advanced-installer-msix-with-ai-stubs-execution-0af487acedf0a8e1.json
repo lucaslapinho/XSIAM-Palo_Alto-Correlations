@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0af487acedf0a8e1",
+  "titulo": "Windows Advanced Installer MSIX with AI_STUBS Execution",
+  "origem": {
+    "id": "56b2e58c-5909-49a3-998e-1f4815186ec2",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_advanced_installer_msix_with_ai_stubs_execution.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Avaliar dependências",
+  "motivo": "Estágio SPL adicional afeta a seleção ou a agregação: `drop_dm_object_name(\"Processes\")`"
+}

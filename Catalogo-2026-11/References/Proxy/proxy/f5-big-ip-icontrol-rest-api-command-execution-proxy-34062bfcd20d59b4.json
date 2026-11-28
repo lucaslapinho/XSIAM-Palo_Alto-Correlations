@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "34062bfcd20d59b4",
+  "titulo": "F5 BIG-IP iControl Rest API Command Execution - Proxy",
+  "origem": {
+    "id": "b59c98c6-95e8-4d65-93ee-f594dfb96b17",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/web/proxy_generic/proxy_f5_tm_utility_bash_api_request.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems), Thurein Oo"
+  },
+  "plataforma": "Proxy",
+  "servico": "proxy",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"category\":\"proxy\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1190"
+  ]
+}

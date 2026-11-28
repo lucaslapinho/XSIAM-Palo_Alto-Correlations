@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "58944438445d5d7f",
+  "titulo": "AWS Bedrock API Key Phantom User Activity Outside Bedrock",
+  "origem": {
+    "id": "56788ae8-794b-4ade-affd-534aa5c9e28d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/privilege_escalation_bedrock_phantom_user_activity_outside_bedrock.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS requer mapeamento adicional: user.name",
+  "mitre": [
+    "T1078",
+    "T1078.004"
+  ]
+}

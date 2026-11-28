@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "74178e8a30fc31c5",
+  "titulo": "Suspicious Linux Process Connection to AWS IoT Core MQTT",
+  "origem": {
+    "id": "3c92b53d-3376-4c79-86fb-7e785fe8d882",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/command_and_control_suspicious_linux_process_aws_iot_mqtt.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1071",
+    "T1071.005"
+  ]
+}

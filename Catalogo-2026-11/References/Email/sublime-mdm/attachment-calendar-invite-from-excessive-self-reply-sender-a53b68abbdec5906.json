@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a53b68abbdec5906",
+  "titulo": "Attachment: Calendar invite from excessive self-reply sender",
+  "origem": {
+    "id": "5a9ba97f-715e-5999-84d3-b459c1eb4117",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_ics_excessive_self_reply_sender.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.file, body.previous_threads, headers.in_reply_to, headers.references, sender.email, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

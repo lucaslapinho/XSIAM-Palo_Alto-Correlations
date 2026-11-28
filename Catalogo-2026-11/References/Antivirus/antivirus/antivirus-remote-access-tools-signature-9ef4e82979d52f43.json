@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9ef4e82979d52f43",
+  "titulo": "Antivirus - Remote Access Tools Signature",
+  "origem": {
+    "id": "97233998-3838-4581-88c6-f1d19d3993fb",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/category/antivirus/av_remote_access_toolkit.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Arnim Rupp (Nextron Systems)"
+  },
+  "plataforma": "Antivirus",
+  "servico": "antivirus",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"category\":\"antivirus\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1203",
+    "T1219.002"
+  ]
+}

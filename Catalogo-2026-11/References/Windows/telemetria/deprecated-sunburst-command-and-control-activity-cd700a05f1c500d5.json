@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cd700a05f1c500d5",
+  "titulo": "Deprecated - SUNBURST Command and Control Activity",
+  "origem": {
+    "id": "22599847-5d13-48cb-8872-5796fee8692b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/_deprecated/command_and_control_sunburst_c2_activity_detected.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1071",
+    "T1071.001",
+    "T1195",
+    "T1195.002"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4d7420da7404b8ec",
+  "titulo": "Cisco NVM - Browser Spawned Unix Shell with External Connection",
+  "origem": {
+    "id": "6f2de8d1-9a2d-4c7a-9b8c-3b8a2f7d0e41",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/cisco_nvm___browser_spawned_unix_shell_with_external_connection.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Maria Jose Erquiaga, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "996db718c0d6c3c2",
+  "titulo": "Unusual D-Bus Daemon Child Process",
+  "origem": {
+    "id": "9705b458-689a-4ec6-afe8-b4648d090612",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_dbus_unsual_daemon_parent_execution.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Token incompatível na expressão.",
+  "mitre": [
+    "T1543",
+    "T1059",
+    "T1059.004",
+    "T1559"
+  ]
+}

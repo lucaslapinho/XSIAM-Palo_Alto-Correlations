@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5918b8c1fdc46c9f",
+  "titulo": "Link: Observed URL path (lht) with recipient email address",
+  "origem": {
+    "id": "0fc98e55-e933-51da-9d37-cb5bc3bfcb8d",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_sus_url_path_lht_rcpt_addr.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, strings.concat, strings.iends_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

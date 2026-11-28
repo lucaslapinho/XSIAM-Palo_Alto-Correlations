@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "03b012b5e3b68e7a",
+  "titulo": "MsiExec Web Install",
+  "origem": {
+    "id": "f7b5f842-a6af-4da5-9e95-e32478f3cd2f",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_msiexec_web_install.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows).",
+  "mitre": [
+    "T1218.007",
+    "T1105"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Msiexec execution of an executable from an uncommon remote location",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/msiexec-execution-of-an-executable-from-an-uncommon-remote-location.md",
+    "motivo": "Termos do título: msiexec. ATT&CK coincidente: T1218.007."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "85b56a50d40e6507",
+  "titulo": "Windows Uncommon Remote Thread Creation In Browser Process",
+  "origem": {
+    "id": "634cce27-a3a6-4079-b0d6-3ced361a0aa9",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_uncommon_remote_thread_creation_in_browser_process.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Nasreddine Bencherchali, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

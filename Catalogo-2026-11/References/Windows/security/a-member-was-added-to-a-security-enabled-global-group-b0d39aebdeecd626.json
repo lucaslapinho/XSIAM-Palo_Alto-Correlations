@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b0d39aebdeecd626",
+  "titulo": "A Member Was Added to a Security-Enabled Global Group",
+  "origem": {
+    "id": "c43c26be-2e87-46c7-8661-284588c5a53e",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/account_management/win_security_member_added_security_enabled_global_group.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Alexandr Yampolskyi, SOC Prime"
+  },
+  "plataforma": "Windows",
+  "servico": "Security",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer o dataset microsoft_windows_raw e ingestão do canal Security com event_id e provider_name.",
+  "mitre": [
+    "T1098"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Member added to a Windows local security group",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/member-added-to-a-windows-local-security-group.md",
+    "motivo": "Termos do título: member, group, add. ATT&CK coincidente: T1098. Plataforma: windows."
+  }
+}

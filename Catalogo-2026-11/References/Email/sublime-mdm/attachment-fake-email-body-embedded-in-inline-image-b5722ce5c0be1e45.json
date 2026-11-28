@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b5722ce5c0be1e45",
+  "titulo": "Attachment: Fake email body embedded in inline image",
+  "origem": {
+    "id": "c2195370-692d-5287-b28a-fa8fa2c2cdc8",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_fake_email_body_inline_image.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.ocr, body.current_thread, body.html, headers.auth_summary, ml.nlu_classifier, regex.icount, sender.email, strings.iends_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

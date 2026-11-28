@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4f139d228eb9ff01",
+  "titulo": "Link: Multistage landing - Trello board abuse",
+  "origem": {
+    "id": "14a5b23a-2432-5c58-a3c4-1f0606977dcc",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_multistage_trello.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, ml.link_analysis, profile.by_sender, profile.by_sender_email, regex.icontains, strings.istarts_with, strings.parse_url, strings.replace_confusables.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "61bf3eb9f74a0b8f",
+  "titulo": "Hidden File Created in System Directory by Suspicious Process",
+  "origem": {
+    "id": "d8949491-03f4-4af7-b095-5e0cc1b200f0",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/defense_evasion_hidden_file_creation_in_system_directory_by_suspicious_process.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1564",
+    "T1564.001"
+  ]
+}

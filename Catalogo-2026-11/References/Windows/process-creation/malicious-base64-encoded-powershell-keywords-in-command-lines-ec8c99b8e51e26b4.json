@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ec8c99b8e51e26b4",
+  "titulo": "Malicious Base64 Encoded PowerShell Keywords in Command Lines",
+  "origem": {
+    "id": "f26c6093-6f14-4b12-800f-0fcb46f5ffd0",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_powershell_base64_hidden_flag.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "John Lambert (rule)"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.",
+  "mitre": [
+    "T1059.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "PowerShell runs suspicious base64-encoded commands",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/powershell-runs-suspicious-base64-encoded-commands.md",
+    "motivo": "Termos do título: base64, encoded, powershell. ATT&CK coincidente: T1059.001."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "df1e0f2d2b9e1c67",
+  "titulo": "Cisco ASA - Logging Disabled via CLI",
+  "origem": {
+    "id": "7b4c9f3e-5a88-4b7b-9c4b-94d8e5d67201",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/cisco_asa___logging_disabled_via_cli.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Bhavin Patel, Micheal Haag, Nasreddine Bencherchali, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Application",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "232e6d97cc5e0207",
+  "titulo": "GCP Pub/Sub Subscription Creation",
+  "origem": {
+    "id": "d62b64a8-a7c9-43e5-aee3-15a725a794e7",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/gcp/collection_gcp_pub_sub_subscription_creation.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "GCP",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1119",
+    "T1530"
+  ]
+}

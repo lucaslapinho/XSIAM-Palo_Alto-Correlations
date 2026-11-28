@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c6d80e276c298b32",
+  "titulo": "Okta User Session Start Via An Anonymising Proxy Service",
+  "origem": {
+    "id": "bde30855-5c53-4c18-ae90-1ff79ebc9578",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/identity/okta/okta_user_session_start_via_anonymised_proxy.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "kelnage"
+  },
+  "plataforma": "Okta",
+  "servico": "okta",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"okta\",\"service\":\"okta\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1685"
+  ]
+}

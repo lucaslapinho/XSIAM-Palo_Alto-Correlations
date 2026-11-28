@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5da3fc0d9d723d48",
+  "titulo": "Microsoft Defender Incident Alerts",
+  "origem": {
+    "id": "13435b55-afd8-46d4-9045-7d5457f430a5",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/microsoft_defender_incident_alerts.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Bryan Pluta, Bhavin Patel, Splunk, lyonheart14, Github Community"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5e554daafee19b64",
+  "titulo": "Threat Intel Hash Indicator Match",
+  "origem": {
+    "id": "aab184d3-72b3-4639-b242-6597c99d8bca",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/threat_intel/threat_intel_indicator_match_hash.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Threat_Intel",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica threat_match no XSIAM."
+}

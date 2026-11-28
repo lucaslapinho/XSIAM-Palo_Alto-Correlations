@@ -1,0 +1,29 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "54b83ca343d701ea",
+  "titulo": "Kubernetes Sensitive Configuration File Activity",
+  "origem": {
+    "id": "0fe2290a-2664-4c9c-8263-b88904f12f0d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_kubernetes_sensitive_file_activity.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1053",
+    "T1053.007",
+    "T1543",
+    "T1543.005",
+    "T1610"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Access to Kubernetes configuration file",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/access-to-kubernetes-configuration-file.md",
+    "motivo": "Termos do título: configuration, kubernete, file. Plataforma: k8s."
+  }
+}

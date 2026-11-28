@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a39b8161ef782120",
+  "titulo": "URL with Unicode U+2044 (⁄) or U+2215 (∕) characters",
+  "origem": {
+    "id": "12069f5b-a774-53ba-8473-633291f71e84",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/body_unicode_slashes_in_url.yml",
+    "licenca": "MIT",
+    "autoria": "{'twitter': 'delivr_to'}"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, body.plain, regex.icontains, strings.contains.",
+  "mitre": [
+    "T1566"
+  ]
+}

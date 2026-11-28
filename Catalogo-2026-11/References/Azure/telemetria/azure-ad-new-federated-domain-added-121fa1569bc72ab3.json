@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "121fa1569bc72ab3",
+  "titulo": "Azure AD New Federated Domain Added",
+  "origem": {
+    "id": "a87cd633-076d-4ab2-9047-977751a3c1a0",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/azure_ad_new_federated_domain_added.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mauricio Velazco, Gowthamaraj Rajendran, Splunk"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Rare unverified domain addition to Azure AD",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/unverified-domain-added-to-azure-ad.md",
+    "motivo": "Termos do título: entra, add, domain, azure. Variante de Unverified domain added to Azure AD. Plataforma: azure."
+  }
+}

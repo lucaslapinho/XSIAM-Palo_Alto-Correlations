@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "018c589493bccadd",
+  "titulo": "Process Injection by the Microsoft Build Engine",
+  "origem": {
+    "id": "9d110cb3-5f4b-4c9a-b9f5-53f0a1707ae9",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_injection_msbuild.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Reter • revisar Analytics",
+  "motivo": "EQL não limita todos os ramos a início de processo.",
+  "mitre": [
+    "T1055",
+    "T1127",
+    "T1127.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Rare and unsigned DLL into an injected Microsoft process",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/unsigned-dll-hijack-into-a-microsoft-process.md",
+    "motivo": "Termos do título: inject, microsoft. Variante de Unsigned DLL Hijack into a Microsoft process."
+  }
+}

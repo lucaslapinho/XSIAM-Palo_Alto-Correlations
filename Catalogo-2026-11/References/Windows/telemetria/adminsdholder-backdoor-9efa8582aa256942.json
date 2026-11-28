@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9efa8582aa256942",
+  "titulo": "AdminSDHolder Backdoor",
+  "origem": {
+    "id": "6e9130a5-9be6-48e5-943a-9628bfc74b18",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/persistence_ad_adminsdholder.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1078",
+    "T1078.002",
+    "T1098"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Suspicious modification of the AdminSDHolder's ACL",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/suspicious-modification-of-the-adminsdholder-s-acl.md",
+    "motivo": "A regra Elastic aceita 5136 no objeto AdminSDHolder sem exigir mudança de ACL. A descrição do Cortex cobre alterações de ACL."
+  }
+}

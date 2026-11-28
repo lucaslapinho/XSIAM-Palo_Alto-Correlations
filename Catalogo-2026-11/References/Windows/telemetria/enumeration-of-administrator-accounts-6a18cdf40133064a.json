@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6a18cdf40133064a",
+  "titulo": "Enumeration of Administrator Accounts",
+  "origem": {
+    "id": "871ea072-1b71-4def-b016-6278b505138d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/discovery_admin_recon.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: ?process.pe.original_file_name",
+  "mitre": [
+    "T1069",
+    "T1069.001",
+    "T1069.002",
+    "T1087",
+    "T1087.001",
+    "T1087.002"
+  ]
+}

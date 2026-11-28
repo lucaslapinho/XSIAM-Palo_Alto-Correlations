@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a140902eca984e08",
+  "titulo": "Databricks Account Admin Privileged Role Assignment",
+  "origem": {
+    "id": "Databricks.Audit.AccountAdminPrivilegedRoleAssignment",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/databricks_rules/databricks_account_admin_privileged_role_assignment.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Databricks",
+  "servico": "Audit",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Databricks.Audit e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1098",
+    "T1136"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious Azure AD Administrator Role assignment",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/identity-assigned-an-azure-ad-administrator-role.md",
+    "motivo": "Termos do título: assignment, role, admin. Variante de Identity assigned an Azure AD Administrator Role."
+  }
+}

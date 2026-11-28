@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "09b3fdf2c74c4cfe",
+  "titulo": "Shell Command-Line History Deletion Detected via Defend for Containers",
+  "origem": {
+    "id": "cebabc1e-1145-4e39-b04b-34d621ee1e2c",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/cloud_defend/defense_evasion_deletion_of_shell_cmdline_history.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1070",
+    "T1070.003"
+  ]
+}

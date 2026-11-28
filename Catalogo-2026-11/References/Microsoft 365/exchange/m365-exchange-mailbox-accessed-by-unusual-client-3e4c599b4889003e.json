@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3e4c599b4889003e",
+  "titulo": "M365 Exchange Mailbox Accessed by Unusual Client",
+  "origem": {
+    "id": "48819484-9826-4083-9eba-1da74cd0eaf2",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/o365/collection_exchange_mailbox_access_by_unusual_client_app_id.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Exchange",
+  "status": "Avaliar dependências",
+  "motivo": "KQL exige tipo query simples sem filtros externos.",
+  "mitre": [
+    "T1114",
+    "T1114.002"
+  ]
+}

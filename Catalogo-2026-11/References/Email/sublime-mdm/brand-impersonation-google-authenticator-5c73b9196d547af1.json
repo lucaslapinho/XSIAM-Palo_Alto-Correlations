@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5c73b9196d547af1",
+  "titulo": "Brand impersonation: Google Authenticator",
+  "origem": {
+    "id": "ee4b6a17-7424-57c8-9499-7bc21eef8dd4",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/brand_impersonation_google_authenticator.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, headers.auth_summary, ml.nlu_classifier, sender.email, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

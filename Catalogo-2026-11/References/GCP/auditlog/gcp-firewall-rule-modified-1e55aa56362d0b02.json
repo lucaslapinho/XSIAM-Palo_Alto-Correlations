@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1e55aa56362d0b02",
+  "titulo": "GCP Firewall Rule Modified",
+  "origem": {
+    "id": "GCP.Firewall.Rule.Modified",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/gcp_audit_rules/gcp_firewall_rule_modified.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "GCP",
+  "servico": "AuditLog",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer GCP.AuditLog e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "GCP Firewall Rule Modification",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/gcp-firewall-rule-modification.md",
+    "motivo": "Termos do título: firewall, rule, gcp, change. Plataforma: gcp."
+  }
+}

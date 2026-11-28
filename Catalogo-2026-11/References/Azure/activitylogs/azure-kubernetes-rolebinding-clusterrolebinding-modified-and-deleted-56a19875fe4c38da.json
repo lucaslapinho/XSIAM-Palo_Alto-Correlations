@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "56a19875fe4c38da",
+  "titulo": "Azure Kubernetes RoleBinding/ClusterRoleBinding Modified and Deleted",
+  "origem": {
+    "id": "25cb259b-bbdc-4b87-98b7-90d7c72f8743",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/activity_logs/azure_kubernetes_rolebinding_modified_or_deleted.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Songer @austinsonger"
+  },
+  "plataforma": "Azure",
+  "servico": "activitylogs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"activitylogs\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1485",
+    "T1496",
+    "T1489"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "An Azure Kubernetes Role-Binding or Cluster-Role-Binding was modified or deleted",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-azure-kubernetes-role-binding-or-cluster-role-binding-was-modified-or-deleted.md",
+    "motivo": "Os recursos e ações coincidem, mas a regra Sigma inclui operações sem restrição de resultado. A documentação descreve alteração ou remoção concluída."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1b4348e22325593a",
+  "titulo": "Audio Capture",
+  "origem": {
+    "id": "a7af2487-9c2f-42e4-9bb9-ff961f0561d5",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/auditd/lnx_auditd_audio_capture.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Pawel Mazur, Milad Cheraghi"
+  },
+  "plataforma": "Linux",
+  "servico": "auditd",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"linux\",\"service\":\"auditd\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1123"
+  ]
+}

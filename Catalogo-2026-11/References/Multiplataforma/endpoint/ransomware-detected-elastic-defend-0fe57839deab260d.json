@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0fe57839deab260d",
+  "titulo": "Ransomware - Detected - Elastic Defend",
+  "origem": {
+    "id": "0c74cd7e-ea35-11ee-a417-f661ea17fbce",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/endpoint/impact_elastic_ransomware_detected.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Avaliar dependências",
+  "motivo": "Filtros ou exceções adicionais externos à query.",
+  "mitre": [
+    "T1486"
+  ]
+}

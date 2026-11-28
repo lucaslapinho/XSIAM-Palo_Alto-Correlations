@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "12d8b3ce8f9835db",
+  "titulo": "OpenCanary - Telnet Login Attempt",
+  "origem": {
+    "id": "512cff7a-683a-43ad-afe0-dd398e872f36",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/opencanary/opencanary_telnet_login_attempt.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Security Onion Solutions"
+  },
+  "plataforma": "Opencanary",
+  "servico": "application",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"category\":\"application\",\"product\":\"opencanary\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1133",
+    "T1078"
+  ]
+}

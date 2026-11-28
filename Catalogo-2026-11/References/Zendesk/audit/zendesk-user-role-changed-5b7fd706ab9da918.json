@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5b7fd706ab9da918",
+  "titulo": "Zendesk User Role Changed",
+  "origem": {
+    "id": "Zendesk.UserRoleChanged",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/zendesk_rules/zendesk_user_role.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Zendesk",
+  "servico": "Audit",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Zendesk.Audit e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

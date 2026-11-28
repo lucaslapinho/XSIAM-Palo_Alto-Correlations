@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1f80dec4480d25c3",
+  "titulo": "Python Site Hooks Creation During Package Installation",
+  "origem": {
+    "id": "efaf40f5-779f-4b48-a941-b7d1a7c931ed",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/python_site_hooks_creation_during_package_installation.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Onur Mustafa Erdogan, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

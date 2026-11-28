@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c3628d969c8da9e8",
+  "titulo": "Link: Google Firebase dynamic link that redirects to new domain (<7 days old)",
+  "origem": {
+    "id": "5a204a37-3120-53c1-a55a-5f4f09c61dc4",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_firebase_new_domain_redirect.yml",
+    "licenca": "MIT",
+    "autoria": "{'twitter': 'ajpc500'}"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, ml.link_analysis, network.whois, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

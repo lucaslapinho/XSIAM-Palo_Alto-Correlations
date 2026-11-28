@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "517337e15315677e",
+  "titulo": "AWS CloudTrail SES List Identities",
+  "origem": {
+    "id": "AWS.CloudTrail.SES.ListIdentities",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_cloudtrail_rules/aws_cloudtrail_ses_list_identities.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw. 1 testes Panther reproduzidos em avaliador local do predicado. Validar coleta da ação no tenant. Configurações de alerta/deduplicação pertencem ao agendamento.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "AWS CloudTrail modification",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-cloudtrail-modification.md",
+    "motivo": "Termos do título: cloudtrail, aws. Plataforma: aws."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "14de2e7477e92f5a",
+  "titulo": "Google Workspace 2SV Policy Disabled By User",
+  "origem": {
+    "id": "5e161522-2545-11ed-ac47-f661ea17fbce",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/google_workspace/persistence_google_workspace_2sv_policy_disabled.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Google_Workspace",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1556"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "56f4e7f5f567f818",
+  "titulo": "Django Framework Exceptions",
+  "origem": {
+    "id": "fd435618-981e-4a7c-81f8-f78ce480d616",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/django/appframework_django_exceptions.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Thomas Patzke"
+  },
+  "plataforma": "Django",
+  "servico": "application",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"category\":\"application\",\"product\":\"django\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1190"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "484f021116694518",
+  "titulo": "Permission Groups Discovery: Domain Groups",
+  "origem": {
+    "id": "16633.25783",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/endpoint/permission_groups_discovery_domain_groups/permission_groups_discovery_domain_groups-snowflake-crowdstrikefdr_process.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Operador, escape de literal SQL ou construção fora do perfil.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Permission Groups discovery commands",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/permission-groups-discovery-commands.md",
+    "motivo": "Termos do título: permission, group, enum."
+  }
+}

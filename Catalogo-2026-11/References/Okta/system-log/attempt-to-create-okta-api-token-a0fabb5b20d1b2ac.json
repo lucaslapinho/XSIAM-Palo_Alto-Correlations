@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a0fabb5b20d1b2ac",
+  "titulo": "Attempt to Create Okta API Token",
+  "origem": {
+    "id": "96b9f4ea-0e8c-435b-8d53-2096e75fcac5",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/okta/persistence_attempt_to_create_okta_api_token.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Okta",
+  "servico": "System Log",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Predicados keyword KQL sobre eventos okta. Confirmar dataset, capitalização e tipos de campos do payload original no tenant. Janela configurada no Query Center.",
+  "mitre": [
+    "T1098",
+    "T1098.001",
+    "T1136"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Okta API Token Created",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/okta-api-token-created.md",
+    "motivo": "O evento selecionado é criação de API token; o Analytics descreve tokens criados. É necessário verificar se tentativas sem sucesso presentes na origem também são observadas."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3d47077b592883d6",
+  "titulo": "Malicious PowerShell Process - Execution Policy Bypass",
+  "origem": {
+    "id": "9be56c82-b1cc-4318-87eb-d138afaaca39",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/malicious_powershell_process___execution_policy_bypass.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Rico Valdez, Mauricio Velazco, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Avaliar dependências",
+  "motivo": "Agregação, datamodel ou medidas do tstats requerem tradução específica."
+}

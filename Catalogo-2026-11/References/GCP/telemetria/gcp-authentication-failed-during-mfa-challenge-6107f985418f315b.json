@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6107f985418f315b",
+  "titulo": "GCP Authentication Failed During MFA Challenge",
+  "origem": {
+    "id": "345f7e1d-a3fe-4158-abd8-e630f9878323",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/gcp_authentication_failed_during_mfa_challenge.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Bhavin Patel, Mauricio Velazco, Splunk"
+  },
+  "plataforma": "GCP",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

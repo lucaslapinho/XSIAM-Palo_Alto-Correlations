@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 500115,
+    "name": "CAT_WINDOWS_Office Application Startup - Office Test [0d27afe2]",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 12, 13, 14. Campos EventData nomeados: TargetObject.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id in (12, 13, 14)\n| alter ev_targetobject = json_extract_scalar(action_evtlog_data_fields, \"$.TargetObject\")\n| filter (ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cSoftware\\\\x5cMicrosoft\\\\x5cOffice test\\\\x5cSpecial\\\\x5cPerf.*$\"\"\")",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/registry/registry_event/registry_event_office_test_regadd.yml | Autoria omkar72",
+    "alert_name": "CAT_WINDOWS_Office Application Startup - Office Test [0d27afe2]",
+    "alert_category": "PERSISTENCE",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Office Application Startup - Office Test. Endpoint $agent_hostname . Autoria da regra Sigma omkar72.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0003 - Persistence": [
+        "T1137.002 - Office Application Startup: Office Test"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

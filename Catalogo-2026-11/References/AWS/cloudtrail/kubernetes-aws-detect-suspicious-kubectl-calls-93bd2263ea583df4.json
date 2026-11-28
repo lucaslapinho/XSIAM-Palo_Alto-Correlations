@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "93bd2263ea583df4",
+  "titulo": "Kubernetes AWS detect suspicious kubectl calls",
+  "origem": {
+    "id": "042a3d32-8318-4763-9679-09db2644a8f2",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/kubernetes_aws_detect_suspicious_kubectl_calls.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Rod Soto, Patrick Bareiss, Splunk"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

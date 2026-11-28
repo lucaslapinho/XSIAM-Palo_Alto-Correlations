@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "61b5911af19f6b45",
+  "titulo": "Clear or Disable Kernel Ring Buffer Logs via Syslog Syscall",
+  "origem": {
+    "id": "eca5e022-d368-4043-98e5-9736fb01f72f",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/auditd/syscall/lnx_auditd_clean_disable_dmesg_logs_via_syslog.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Milad Cheraghi"
+  },
+  "plataforma": "Linux",
+  "servico": "auditd",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"linux\",\"service\":\"auditd\",\"definition\":\"Required auditd configuration:\\n-a always,exit -F arch=b64 -S syslog -F a0=4 -k clear_dmesg_logs\\n-a always,exit -F arch=b64 -S syslog -F a0=5 -k clear_dmesg_logs\\n-a always,exit -F arch=b64 -S syslog -F a0=6 -k disable_dmesg_logs\\n-a always,exit -F arch=b32 -S syslog -F a0=4 -k clear_dmesg_logs\\n-a always,exit -F arch=b32 -S syslog -F a0=5 -k clear_dmesg_logs\\n-a always,exit -F arch=b32 -S syslog -F a0=6 -k disable_dmesg_logs\\n\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1685.006"
+  ]
+}

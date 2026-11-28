@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7f623808075b74b9",
+  "titulo": "Suspicious macOS MS Office Child Process",
+  "origem": {
+    "id": "66da12b1-ac83-40eb-814c-07ed1d82b7b9",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/initial_access_suspicious_mac_ms_office_child_process.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "macOS",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Operador de origem sem tradutor.",
+  "mitre": [
+    "T1566",
+    "T1566.001",
+    "T1059",
+    "T1059.002",
+    "T1059.004",
+    "T1059.006",
+    "T1203",
+    "T1204",
+    "T1204.002"
+  ]
+}

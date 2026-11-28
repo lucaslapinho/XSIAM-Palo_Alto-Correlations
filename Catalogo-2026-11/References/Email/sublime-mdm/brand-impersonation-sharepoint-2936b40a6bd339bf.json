@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2936b40a6bd339bf",
+  "titulo": "Brand impersonation: Sharepoint",
+  "origem": {
+    "id": "284b1b70-8daa-5adf-9df8-15d4c6b5ead9",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/impersonation_sharepoint_body_credential_theft.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.ocr, beta.parse_exif, body.current_thread, body.html, body.links, body.plain, body.previous_threads, file.explode, file.message_screenshot, headers.auth_summary, headers.hops, headers.in_reply_to.",
+  "mitre": [
+    "T1566"
+  ]
+}

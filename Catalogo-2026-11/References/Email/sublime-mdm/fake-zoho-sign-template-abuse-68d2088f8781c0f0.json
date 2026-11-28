@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "68d2088f8781c0f0",
+  "titulo": "Fake Zoho Sign template abuse",
+  "origem": {
+    "id": "785fd0d5-87ef-5f0e-ad35-ecd4f2388fc0",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/credential_phishing_zoho_sign_template_abuse.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.html, body.links, regex.contains, strings.concat, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

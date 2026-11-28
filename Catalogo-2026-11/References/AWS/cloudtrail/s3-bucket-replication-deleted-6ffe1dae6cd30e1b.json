@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6ffe1dae6cd30e1b",
+  "titulo": "S3 Bucket Replication Deleted",
+  "origem": {
+    "id": "AWS.S3.DeleteBucketReplication",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_cloudtrail_rules/aws_s3_delete_bucket_replication.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw. 4 testes Panther reproduzidos em avaliador local do predicado. Validar coleta da ação no tenant. Configurações de alerta/deduplicação pertencem ao agendamento.",
+  "mitre": [
+    "T1562",
+    "T1485"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious deletion on S3 access logs bucket",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/suspicious-activity-on-logging-bucket.md",
+    "motivo": "Termos do título: s3, bucket, delete. Variante de Suspicious activity on logging bucket. Plataforma: aws."
+  }
+}

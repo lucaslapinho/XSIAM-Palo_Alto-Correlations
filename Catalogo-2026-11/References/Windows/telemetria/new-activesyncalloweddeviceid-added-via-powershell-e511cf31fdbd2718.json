@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e511cf31fdbd2718",
+  "titulo": "New ActiveSyncAllowedDeviceID Added via PowerShell",
+  "origem": {
+    "id": "ce64d965-6cb0-466d-b74f-8d2c76f47f05",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/persistence_powershell_exch_mailbox_activesync_add_device.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: process.args",
+  "mitre": [
+    "T1098",
+    "T1098.002",
+    "T1059",
+    "T1059.001",
+    "T1114",
+    "T1114.002"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6bd32eaa6759a756",
+  "titulo": "Okta API Token Created",
+  "origem": {
+    "id": "19951c21-229d-4ccb-8774-b993c3ff3c5c",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/identity/okta/okta_api_token_created.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Songer @austinsonger"
+  },
+  "plataforma": "Okta",
+  "servico": "okta",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"okta\",\"service\":\"okta\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Okta API Token Created",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/okta-api-token-created.md",
+    "motivo": "O evento selecionado é criação de API token; o Analytics descreve tokens criados. É necessário verificar se tentativas sem sucesso presentes na origem também são observadas."
+  }
+}

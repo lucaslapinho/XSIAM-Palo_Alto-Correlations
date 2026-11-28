@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "da8d1b73be2dc3e6",
+  "titulo": "Kubelet Certificate File Access Detected via Defend for Containers",
+  "origem": {
+    "id": "42de0740-8ed8-4b8b-995c-635b56a8bbf4",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/cloud_defend/discovery_kubelet_certificate_file_access.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1613",
+    "T1552",
+    "T1552.004"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious process accessed certificate files",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/suspicious-process-accessed-certificate-files.md",
+    "motivo": "Termos do título: certificate, access, file. ATT&CK coincidente: T1552."
+  }
+}

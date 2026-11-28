@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "76bd525cf138b0dc",
+  "titulo": "Link: Squarespace infrastructure abuse",
+  "origem": {
+    "id": "a8fe9d30-e64e-50e8-95d8-720e90676409",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_squarespace_abuse.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, headers.domains, headers.return_path, profile.by_sender_email.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c42fb42266607fcf",
+  "titulo": "Microsoft Intune Bulk Wipe",
+  "origem": {
+    "id": "c3f48aa9-878e-443f-8889-e42a11a9bea9",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/microsoft_intune_bulk_wipe.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Jake Enea"
+  },
+  "plataforma": "Azure",
+  "servico": "Azure Monitor Activity",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

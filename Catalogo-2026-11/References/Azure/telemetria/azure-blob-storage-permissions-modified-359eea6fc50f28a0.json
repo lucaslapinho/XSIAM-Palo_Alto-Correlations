@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "359eea6fc50f28a0",
+  "titulo": "Azure Blob Storage Permissions Modified",
+  "origem": {
+    "id": "d79c4b2a-6134-4edd-86e6-564a92a933f9",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/defense_evasion_storage_blob_permissions_modified.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Austin Songer"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1222"
+  ]
+}

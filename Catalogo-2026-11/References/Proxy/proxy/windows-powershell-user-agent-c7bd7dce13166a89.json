@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c7bd7dce13166a89",
+  "titulo": "Windows PowerShell User Agent",
+  "origem": {
+    "id": "c8557060-9221-4448-8794-96320e6f3e74",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/web/proxy_generic/proxy_ua_powershell.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Proxy",
+  "servico": "proxy",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"category\":\"proxy\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1071.001"
+  ]
+}

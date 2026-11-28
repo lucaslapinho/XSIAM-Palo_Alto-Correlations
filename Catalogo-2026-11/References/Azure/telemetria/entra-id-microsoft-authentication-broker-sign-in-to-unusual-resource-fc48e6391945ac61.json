@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "fc48e6391945ac61",
+  "titulo": "Entra ID Microsoft Authentication Broker Sign-In to Unusual Resource",
+  "origem": {
+    "id": "4f95e0f8-18b7-459a-b8b5-b2f5c94bf6eb",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/initial_access_entra_id_microsoft_auth_broker_unusual_resource.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1078",
+    "T1078.004",
+    "T1550",
+    "T1550.001"
+  ]
+}

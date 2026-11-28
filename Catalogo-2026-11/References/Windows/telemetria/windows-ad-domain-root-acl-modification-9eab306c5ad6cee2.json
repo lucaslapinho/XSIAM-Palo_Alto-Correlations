@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9eab306c5ad6cee2",
+  "titulo": "Windows AD Domain Root ACL Modification",
+  "origem": {
+    "id": "4981e2db-1372-440d-816e-3e7e2ed74433",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_ad_domain_root_acl_modification.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Dean Luxton"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "SPL comentado ou com múltiplos estágios requer revisão."
+}

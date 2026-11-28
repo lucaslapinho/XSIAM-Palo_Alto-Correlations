@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5bacff06201da51e",
+  "titulo": "Windows Computer Account Requesting Kerberos Ticket",
+  "origem": {
+    "id": "fb3b2bb3-75a4-4279-848a-165b42624770",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_computer_account_requesting_kerberos_ticket.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo extraído do Splunk requer mapeamento: src_ip",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Weakly-Encrypted Kerberos Ticket Requested",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/weakly-encrypted-kerberos-ticket-requested.md",
+    "motivo": "Termos do título: ticket, kerberos."
+  }
+}

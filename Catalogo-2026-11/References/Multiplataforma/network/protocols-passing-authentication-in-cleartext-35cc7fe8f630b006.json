@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "35cc7fe8f630b006",
+  "titulo": "Protocols passing authentication in cleartext",
+  "origem": {
+    "id": "6923cd64-17a0-453c-b945-81ac2d8c6db9",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/network/protocols_passing_authentication_in_cleartext.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Rico Valdez, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

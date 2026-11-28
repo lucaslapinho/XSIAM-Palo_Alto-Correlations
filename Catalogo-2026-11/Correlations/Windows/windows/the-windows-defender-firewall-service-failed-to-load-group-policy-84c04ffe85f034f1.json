@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 501286,
+    "name": "CAT_WINDOWS_The Windows Defender Firewall Service Failed To Load Group Policy [84c04ffe]",
+    "severity": "SEV_020_LOW",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Windows Firewall With Advanced Security no preset xdr_event_log, Event ID 2009.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Windows Firewall With Advanced Security\"\n| filter (action_evtlog_event_id != null and action_evtlog_event_id = 2009)",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/firewall_as/win_firewall_as_failed_load_gpo.yml | Autoria frack113",
+    "alert_name": "CAT_WINDOWS_The Windows Defender Firewall Service Failed To Load Group Policy [84c04ffe]",
+    "alert_category": "TAMPERING",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra The Windows Defender Firewall Service Failed To Load Group Policy. Endpoint $agent_hostname . Autoria da regra Sigma frack113.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0112 - Defense Impairment": [
+        "T1686.003 - Disable or Modify System Firewall: Windows Host Firewall"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

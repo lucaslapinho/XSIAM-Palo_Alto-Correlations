@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "178b4d9c7e84fe7c",
+  "titulo": "Nsenter Execution with Target Flag Inside Container",
+  "origem": {
+    "id": "39029450-8e2d-4034-81b0-15af8e4e3a4e",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/cloud_defend/privilege_escalation_nsenter_execution_inside_container.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1611"
+  ]
+}

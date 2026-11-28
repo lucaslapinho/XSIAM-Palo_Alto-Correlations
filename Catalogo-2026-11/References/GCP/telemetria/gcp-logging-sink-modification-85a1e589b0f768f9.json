@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "85a1e589b0f768f9",
+  "titulo": "GCP Logging Sink Modification",
+  "origem": {
+    "id": "184dfe52-2999-42d9-b9d1-d1ca54495a61",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/gcp/exfiltration_gcp_logging_sink_modification.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "GCP",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1537",
+    "T1562",
+    "T1562.008"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "GCP logging sink modification",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/gcp-logging-sink-modification.md",
+    "motivo": "Termos do título: sink, logging, gcp, change. Plataforma: gcp."
+  }
+}

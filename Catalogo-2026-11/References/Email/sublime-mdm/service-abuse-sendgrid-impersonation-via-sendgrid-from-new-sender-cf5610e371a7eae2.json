@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cf5610e371a7eae2",
+  "titulo": "Service abuse: SendGrid impersonation via Sendgrid from new sender",
+  "origem": {
+    "id": "aa5d18ca-665a-5817-89d6-d76e29c44580",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/service_abuse_sendgrid_impersonation.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.html, file.message_screenshot, headers.auth_summary, headers.hops, ml.link_analysis, ml.logo_detect, profile.by_sender_email, regex.contains, regex.icontains, sender.display_name, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

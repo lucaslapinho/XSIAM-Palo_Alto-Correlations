@@ -1,0 +1,36 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3cbaa7b5f84997d0",
+  "titulo": "Suspicious .NET Code Compilation",
+  "origem": {
+    "id": "201200f1-a99b-43fb-88ed-f65a45c4972c",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_dotnet_compiler_parent_process.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Criação de processo em xdr_data. O pai corresponde ao processo pai registrado pelo SO. Validar cobertura do agente, campos nulos, escopo dos índices Elastic e intervalo original no Query Center.",
+  "mitre": [
+    "T1027",
+    "T1027.004",
+    "T1127",
+    "T1218",
+    "T1218.003",
+    "T1218.005",
+    "T1218.010",
+    "T1218.011",
+    "T1047",
+    "T1059",
+    "T1059.005",
+    "T1059.007"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Possible malicious .NET compilation started by a commonly abused process",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/possible-malicious-net-compilation-started-by-a-commonly-abused-process.md",
+    "motivo": "Termos do título: compilation, net. Predicado-fonte e ficha nativa contêm csc.exe. ATT&CK coincidente: T1027.004."
+  }
+}

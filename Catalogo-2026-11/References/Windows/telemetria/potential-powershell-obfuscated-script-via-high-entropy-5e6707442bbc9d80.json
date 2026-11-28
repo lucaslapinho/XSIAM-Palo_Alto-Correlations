@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5e6707442bbc9d80",
+  "titulo": "Potential PowerShell Obfuscated Script via High Entropy",
+  "origem": {
+    "id": "737b5532-cf2e-4d40-9209-d7aec9dd25d5",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_posh_high_entropy.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Filtros ou exceções adicionais externos à query.",
+  "mitre": [
+    "T1027",
+    "T1027.010",
+    "T1140",
+    "T1059",
+    "T1059.001"
+  ]
+}

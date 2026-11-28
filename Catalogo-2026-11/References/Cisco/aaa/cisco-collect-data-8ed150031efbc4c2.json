@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8ed150031efbc4c2",
+  "titulo": "Cisco Collect Data",
+  "origem": {
+    "id": "cd072b25-a418-4f98-8ebc-5093fb38fe1a",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/network/cisco/aaa/cisco_cli_collect_data.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Clark"
+  },
+  "plataforma": "Cisco",
+  "servico": "aaa",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"cisco\",\"service\":\"aaa\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1087.001",
+    "T1552.001",
+    "T1005"
+  ]
+}

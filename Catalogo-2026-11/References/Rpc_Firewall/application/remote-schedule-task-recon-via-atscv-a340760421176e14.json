@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a340760421176e14",
+  "titulo": "Remote Schedule Task Recon via AtScv",
+  "origem": {
+    "id": "f177f2bc-5f3e-4453-b599-57eefce9a59c",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/rpc_firewall/rpc_firewall_atsvc_recon.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Sagie Dulce, Dekel Paz"
+  },
+  "plataforma": "Rpc_Firewall",
+  "servico": "application",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"rpc_firewall\",\"category\":\"application\",\"definition\":\"Requirements: install and apply the RPC Firewall to all processes with \\\"audit:true action:block uuid:1ff70682-0a51-30e8-076d-740be8cee98b\\\"\"} e os campos dos seletores no dataset XSIAM correspondente."
+}

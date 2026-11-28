@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "45c5098df4a55210",
+  "titulo": "Windows AD DCShadow Privileges ACL Addition",
+  "origem": {
+    "id": "ae915743-1aa8-4a94-975c-8062ebc8b723",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_ad_dcshadow_privileges_acl_addition.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Dean Luxton"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "SPL comentado ou com múltiplos estágios requer revisão."
+}

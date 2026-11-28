@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "dabce64f7cb5243a",
+  "titulo": "Attempts to Brute Force an Okta User Account",
+  "origem": {
+    "id": "e08ccd49-0380-4b2b-8d71-8000377d6e49",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/okta/credential_access_attempts_to_brute_force_okta_user_account.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic, @BenB196, Austin Songer"
+  },
+  "plataforma": "Okta",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "KQL exige tipo query simples sem filtros externos.",
+  "mitre": [
+    "T1110",
+    "T1110.001",
+    "T1110.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Possible Brute-Force attempt",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/possible-brute-force-attempt.md",
+    "motivo": "Termos do título: bruteforce. ATT&CK coincidente: T1110."
+  }
+}

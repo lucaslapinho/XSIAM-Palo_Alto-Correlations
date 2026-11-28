@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9c1816a32453c7f6",
+  "titulo": "DNS Server Error Failed Loading the ServerLevelPluginDLL",
+  "origem": {
+    "id": "cbe51394-cd93-4473-b555-edf0144952d9",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/dns_server/win_dns_server_susp_server_level_plugin_dll.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "dns-server",
+  "status": "Avaliar dependências",
+  "motivo": "Canal, provedor ou categoria Windows sem mapeamento de esquema validado.",
+  "mitre": [
+    "T1574.001"
+  ]
+}

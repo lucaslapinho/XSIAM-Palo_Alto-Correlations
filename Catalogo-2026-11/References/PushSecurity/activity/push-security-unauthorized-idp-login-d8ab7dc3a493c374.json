@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d8ab7dc3a493c374",
+  "titulo": "Push Security Unauthorized IdP Login",
+  "origem": {
+    "id": "Push.Security.Unauthorized.IdP.Login",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/push_security_rules/push_security_unauthorized_idp_login.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "PushSecurity",
+  "servico": "Activity",
+  "status": "Avaliar dependências",
+  "motivo": "Requer PushSecurity.Activity e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

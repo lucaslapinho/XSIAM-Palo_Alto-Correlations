@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9ec2ae0c00a91048",
+  "titulo": "Brand impersonation: DHL",
+  "origem": {
+    "id": "be4b4ae0-d393-5f8b-b984-5cf4ad7cbeb5",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/impersonation_dhl.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.ocr, beta.scan_qr, body.current_thread, file.message_screenshot, headers.auth_summary, headers.in_reply_to, headers.references, ml.logo_detect, ml.nlu_classifier, profile.by_sender, regex.contains, regex.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

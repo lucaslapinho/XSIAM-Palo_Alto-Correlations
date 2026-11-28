@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b82eab1c145b8b31",
+  "titulo": "Windows DisableAntiSpyware Registry",
+  "origem": {
+    "id": "23150a40-9301-4195-b802-5bb4f43067fb",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/deprecated/windows_disableantispyware_registry.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Rod Soto, Jose Hernandez, Michael Haag, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

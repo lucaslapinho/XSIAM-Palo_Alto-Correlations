@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e3e49d1fc1ca7bf5",
+  "titulo": "BITS Transfer Job Download From File Sharing Domains",
+  "origem": {
+    "id": "d635249d-86b5-4dad-a8c7-d7272b788586",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/bits_client/win_bits_client_new_transfer_via_file_sharing_domains.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "bits-client",
+  "status": "Avaliar dependências",
+  "motivo": "EventID de bits-client ausente no manifesto verificado: 16403",
+  "mitre": [
+    "T1197"
+  ]
+}

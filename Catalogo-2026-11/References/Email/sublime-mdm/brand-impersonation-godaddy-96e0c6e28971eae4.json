@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "96e0c6e28971eae4",
+  "titulo": "Brand impersonation: GoDaddy",
+  "origem": {
+    "id": "4130d555-40fc-5b12-bbf0-60cf5e93c15f",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/brand_impersonation_godaddy.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: headers.auth_summary, profile.by_sender, sender.display_name, sender.email, strings.icontains, strings.ilevenshtein.",
+  "mitre": [
+    "T1566"
+  ]
+}

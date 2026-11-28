@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1f273cf66d1df1b9",
+  "titulo": "Unusual Windows Process Calling the Metadata Service",
+  "origem": {
+    "id": "abae61a8-c560-4dbd-acca-1e1438bff36b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/ml/credential_access_ml_windows_anomalous_metadata_process.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "machine_learning: mapear a fonte ECS e preservar a semântica machine_learning no XSIAM.",
+  "mitre": [
+    "T1552",
+    "T1552.005",
+    "T1580"
+  ]
+}

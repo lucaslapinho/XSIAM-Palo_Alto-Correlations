@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1ec4be3965aa13e1",
+  "titulo": "AWS EKS Admission Webhook Created or Modified",
+  "origem": {
+    "id": "82f48bb2-bb1b-582b-8cf5-c8172f1e3da9",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/persistence_kubernetes_admission_webhook_created_or_modified_aws_eks.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1546",
+    "T1562"
+  ]
+}

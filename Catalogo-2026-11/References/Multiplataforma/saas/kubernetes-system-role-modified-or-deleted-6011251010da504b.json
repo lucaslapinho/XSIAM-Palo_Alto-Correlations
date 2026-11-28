@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6011251010da504b",
+  "titulo": "Kubernetes System Role Modified or Deleted",
+  "origem": {
+    "id": "Kubernetes.SystemRole.Modified",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/kubernetes_rules/k8s_system_role_modified.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "SaaS",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Amazon.EKS.Audit, Azure.MonitorActivity, GCP.AuditLog e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1078.004",
+    "T1222",
+    "T1098"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "An Azure Kubernetes Role or Cluster-Role was modified",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-azure-kubernetes-role-or-cluster-role-was-modified.md",
+    "motivo": "Termos do título: role, kubernete, change. Contexto: cluster. Plataforma: azure, k8s."
+  }
+}

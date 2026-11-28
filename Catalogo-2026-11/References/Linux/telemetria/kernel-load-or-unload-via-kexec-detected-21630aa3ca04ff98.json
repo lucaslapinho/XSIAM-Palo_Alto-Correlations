@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "21630aa3ca04ff98",
+  "titulo": "Kernel Load or Unload via Kexec Detected",
+  "origem": {
+    "id": "4d4c35f4-414e-4d0c-bb7e-6db7c80a6957",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/privilege_escalation_load_and_unload_of_kernel_via_kexec.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1611",
+    "T1547",
+    "T1547.006",
+    "T1014",
+    "T1601",
+    "T1601.001"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b6333fa0b02c937e",
+  "titulo": "Triple Cross eBPF Rootkit Default Persistence",
+  "origem": {
+    "id": "1a2ea919-d11d-4d1e-8535-06cda13be20f",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/file_event/file_event_lnx_triple_cross_rootkit_persistence.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Linux",
+  "servico": "file_event",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"linux\",\"category\":\"file_event\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1053.003"
+  ]
+}

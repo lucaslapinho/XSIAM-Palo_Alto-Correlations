@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7aec8a1806432588",
+  "titulo": "Splunk Enterprise PostgreSQL Recovery Endpoint Injection Artifacts",
+  "origem": {
+    "id": "2a7823db-0bc2-48f6-aa2f-e6aef233c6dc",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/network/initial_access_splunk_postgres_recovery_body_injection.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1190"
+  ]
+}

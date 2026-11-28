@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "607796aaba0bb27c",
+  "titulo": "Disabling Windows Defender WMI Autologger Session via Reg.exe",
+  "origem": {
+    "id": "a1b2c3d4-e5f6-a7b8-c9d0-e1f2a3b4c5d6",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_reg_disable_defender_wmi_autologger.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Matt Anderson (Huntress)"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.",
+  "mitre": [
+    "T1685"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Disable Microsoft Defender Antivirus via registry",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/disable-microsoft-defender-antivirus-via-registry.md",
+    "motivo": "O Analytics usa o registro para detectar desativação do antivírus. Comparar o componente afetado e o método efetivo da regra externa."
+  }
+}

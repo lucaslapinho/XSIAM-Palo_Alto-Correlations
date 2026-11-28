@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a1aa9a98d3452cfd",
+  "titulo": "Hidden User Created - Windows",
+  "origem": {
+    "id": "13615.19726",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/endpoint/hidden_user_created-windows/hidden_user_created-windows-snowflake-crowdstrikefdr_process.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Operador, escape de literal SQL ou construção fora do perfil.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious hidden user created",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/suspicious-hidden-user-created.md",
+    "motivo": "Termos do título: hidden, create. Plataforma: windows."
+  }
+}

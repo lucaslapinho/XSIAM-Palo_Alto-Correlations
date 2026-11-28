@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ac4f1d7d86651a3e",
+  "titulo": "Link: Excessive URL rewrite encoders",
+  "origem": {
+    "id": "b88e53a7-9947-5c6b-bea9-d67906634655",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_multiple_rewrite_encoders_high.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread.",
+  "mitre": [
+    "T1566"
+  ]
+}

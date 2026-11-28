@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c34ca7fdd8577782",
+  "titulo": "Detect Large ICMP Traffic",
+  "origem": {
+    "id": "9cd6d066-94d5-4ccd-a8b9-28c03ca91be8",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/deprecated/detect_large_icmp_traffic.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Rico Valdez, Dean Luxton, Bhavin Patel, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Geral",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

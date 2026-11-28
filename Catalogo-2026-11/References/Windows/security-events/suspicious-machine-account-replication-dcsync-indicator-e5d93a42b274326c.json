@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e5d93a42b274326c",
+  "titulo": "Suspicious Machine Account Replication - DcSync Indicator",
+  "origem": {
+    "id": "611eab06-a145-4dfa-a295-3ccc5c20f59a",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/win_security_ad_replication_machine_account.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Benjamin Delpy, Florian Roth (Nextron Systems), Scott Dermett, Sorina Ionescu"
+  },
+  "plataforma": "Windows",
+  "servico": "Security Events",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Security-Auditing no preset xdr_event_log, Event ID 4662. Campos EventData nomeados: Properties, SubjectUserName, SubjectUserSid.",
+  "mitre": [
+    "T1003.006"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Possible DCSync from a non domain controller",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/possible-dcsync-from-a-non-domain-controller.md",
+    "motivo": "O 4662 seleciona contas com sufixo $ e exclui SYSTEM. O detector oficial exige origem fora de um controlador de domínio e usa telemetria de rede/XTH. As populações se sobrepõem parcialmente."
+  }
+}

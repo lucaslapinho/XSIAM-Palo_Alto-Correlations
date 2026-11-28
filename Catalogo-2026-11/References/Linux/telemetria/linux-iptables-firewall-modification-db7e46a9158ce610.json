@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "db7e46a9158ce610",
+  "titulo": "Linux Iptables Firewall Modification",
+  "origem": {
+    "id": "309d59dc-1e1b-49b2-9800-7cf18d12f7b7",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/linux_iptables_firewall_modification.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Splunk"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Linux system firewall was modified",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/linux-system-firewall-was-modified.md",
+    "motivo": "Termos do título: firewall, linux, change. Plataforma: linux."
+  }
+}

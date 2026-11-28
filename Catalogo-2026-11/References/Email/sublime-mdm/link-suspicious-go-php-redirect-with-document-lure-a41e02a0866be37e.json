@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a41e02a0866be37e",
+  "titulo": "Link: Suspicious go.php redirect with document lure",
+  "origem": {
+    "id": "f3d8c227-116e-578c-9e12-4be0efd02e94",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_susp_gophp.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, strings.count, strings.ends_with, strings.starts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cff9d58f18bdfdaf",
+  "titulo": "TCP Port 8000 Activity to the Internet",
+  "origem": {
+    "id": "08d5d7e2-740f-44d8-aeda-e41f4263efaf",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/_deprecated/command_and_control_port_8000_activity_to_the_internet.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "_Deprecated",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM."
+}

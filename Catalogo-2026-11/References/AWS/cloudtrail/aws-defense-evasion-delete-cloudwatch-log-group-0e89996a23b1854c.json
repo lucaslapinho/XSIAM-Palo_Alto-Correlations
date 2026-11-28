@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0e89996a23b1854c",
+  "titulo": "AWS Defense Evasion Delete CloudWatch Log Group",
+  "origem": {
+    "id": "d308b0f1-edb7-4a62-a614-af321160710f",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/aws_defense_evasion_delete_cloudwatch_log_group.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Gowthamaraj Rajendran, Splunk"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Ignorar • Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Cobertura nativa documentada",
+    "detector": "AWS CloudWatch log group deletion",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-cloudwatch-log-group-deletion.md",
+    "motivo": "DeleteLogGroup bem-sucedido corresponde à exclusão do grupo CloudWatch. A fonte aplica restrições de cliente ou IP."
+  }
+}

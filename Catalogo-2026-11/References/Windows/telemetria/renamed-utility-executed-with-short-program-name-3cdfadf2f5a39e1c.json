@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3cdfadf2f5a39e1c",
+  "titulo": "Renamed Utility Executed with Short Program Name",
+  "origem": {
+    "id": "17c7f6a5-5bc9-4e1f-92bf-13632d24384d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_suspicious_short_program_name.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Operador de origem sem tradutor.",
+  "mitre": [
+    "T1036",
+    "T1036.003"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d2db6f8c79142045",
+  "titulo": "Interactive Bash Suspicious Children",
+  "origem": {
+    "id": "ea3ecad2-db86-4a89-ad0b-132a10d2db55",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/process_creation/proc_creation_lnx_susp_interactive_bash.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Linux",
+  "servico": "process_creation",
+  "status": "Avaliar dependências",
+  "motivo": "Campos sem equivalência nativa verificada: ParentCommandLine",
+  "mitre": [
+    "T1059.004",
+    "T1036"
+  ]
+}

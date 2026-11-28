@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d4e6a10e70f757d2",
+  "titulo": "Headers: Outlook Express mailer",
+  "origem": {
+    "id": "b7a698de-08c0-5f1a-8172-896438e632ea",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/headers_outlook_express.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: headers.mailer, profile.by_sender_email, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

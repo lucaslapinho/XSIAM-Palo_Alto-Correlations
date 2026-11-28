@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "48bda2a39cfe7662",
+  "titulo": "Attachment: Office document with VSTO add-in",
+  "origem": {
+    "id": "27afa730-6dd5-58ec-9deb-ed5170de210d",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_office_file_with_vsto.yml",
+    "licenca": "MIT",
+    "autoria": "{'twitter': 'vector_sec'}"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: file.explode, headers.reply_to, profile.by_sender, strings.contains, strings.ilike.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a9d5e67e5184ec20",
+  "titulo": "Potential TerminalFix Cloudflare Lure in PowerShell",
+  "origem": {
+    "id": "a4071476-76c8-4dc4-a3e2-956148d22aa2",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/execution_windows_terminalfix_cloudflare_lure.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1059",
+    "T1059.001",
+    "T1204",
+    "T1204.004",
+    "T1189"
+  ]
+}

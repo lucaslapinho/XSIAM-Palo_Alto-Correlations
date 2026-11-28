@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5ca29441404b4410",
+  "titulo": "Google Cloud Kubernetes Admission Controller",
+  "origem": {
+    "id": "6ad91e31-53df-4826-bd27-0166171c8040",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/gcp/audit/gcp_kubernetes_admission_controller.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Songer @austinsonger"
+  },
+  "plataforma": "GCP",
+  "servico": "gcp.audit",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"gcp\",\"service\":\"gcp.audit\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1078",
+    "T1552",
+    "T1552.007"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Kubernetes admission controller activity",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/kubernetes-admission-controller-activity.md",
+    "motivo": "Termos do título: admission, controller, kubernete. ATT&CK coincidente: T1078, T1552.007. Plataforma: gcp, k8s."
+  }
+}

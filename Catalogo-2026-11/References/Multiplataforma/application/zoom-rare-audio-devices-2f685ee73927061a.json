@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2f685ee73927061a",
+  "titulo": "Zoom Rare Audio Devices",
+  "origem": {
+    "id": "9fdbf709-4c46-4819-9fb6-98b2d72059ed",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/zoom_rare_audio_devices.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Marissa Bower, Raven Tait"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Application",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

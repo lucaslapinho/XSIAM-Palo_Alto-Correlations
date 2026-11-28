@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f0b7047571fa38b8",
+  "titulo": "Okta: Auth from Suspicious Country",
+  "origem": {
+    "id": "5351.12197",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/authentication/okta_auth_from_suspicious_country/okta_auth_from_suspicious_country-splunk-okta.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Okta",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem."
+}

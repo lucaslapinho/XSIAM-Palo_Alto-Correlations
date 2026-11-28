@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "dc3e378a3ed2575c",
+  "titulo": "AWS RDS Snapshot Export",
+  "origem": {
+    "id": "119c8877-8613-416d-a98a-96b6664ee73a5",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/_deprecated/exfiltration_rds_snapshot_export.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw; confirmar projeção de campos e tipos do JSON. Semântica de event.outcome segundo o pipeline aws.cloudtrail da Elastic; aplicar intervalo original no Query Center.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Failed RDS snapshot export attempt to an unknown bucket",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-rds-snapshot-was-exported-to-an-unknown-bucket.md",
+    "motivo": "Termos do título: rds, export, snapshot. Variante de An RDS snapshot was exported to an unknown bucket. Plataforma: aws."
+  }
+}

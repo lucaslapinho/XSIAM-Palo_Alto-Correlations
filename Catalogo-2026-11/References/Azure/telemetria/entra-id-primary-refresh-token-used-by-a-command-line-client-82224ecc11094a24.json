@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "82224ecc11094a24",
+  "titulo": "Entra ID Primary Refresh Token Used by a Command-Line Client",
+  "origem": {
+    "id": "c894f171-b863-413e-adbb-7ef4844d104a",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/credential_access_entra_id_prt_used_by_cli_client.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1528",
+    "T1550",
+    "T1550.001"
+  ]
+}

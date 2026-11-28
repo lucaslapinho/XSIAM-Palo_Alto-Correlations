@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "255c063cc3e8728c",
+  "titulo": "AWS IAM Group Read Only Events",
+  "origem": {
+    "id": "AWS.IAM.Group.Read.Only.Events",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_cloudtrail_rules/aws_iam_group_read_only_events.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Avaliar dependências",
+  "motivo": "Regra Panther depende de limiar, pré-filtro ou detecção declarativa."
+}

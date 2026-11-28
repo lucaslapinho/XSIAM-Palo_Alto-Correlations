@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b7a3f4fbc1a892c2",
+  "titulo": "Link: Mixed case HTTPS protocol",
+  "origem": {
+    "id": "f3424a81-3843-5a3e-8fc8-126cf7037cfa",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/sus_urllink_hTTPs.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, strings.contains.",
+  "mitre": [
+    "T1566"
+  ]
+}

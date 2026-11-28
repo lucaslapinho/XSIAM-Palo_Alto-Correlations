@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cf62445659c150fd",
+  "titulo": "Sign-in Failure Due to Conditional Access Requirements Not Met",
+  "origem": {
+    "id": "b4a6d707-9430-4f5f-af68-0337f52d5c42",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/signin_logs/azure_conditional_access_failure.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Yochana Henderson, '@Yochana-H'"
+  },
+  "plataforma": "Azure",
+  "servico": "signinlogs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"signinlogs\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1110",
+    "T1078.004"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Excessive user account login failure due to lockout from a suspicious source",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/multiple-user-accounts-failed-login-due-to-account-lockouts.md",
+    "motivo": "Termos do título: due, fail, login. Variante de Multiple user accounts failed login due to account lockouts. ATT&CK coincidente: T1110."
+  }
+}

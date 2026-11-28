@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "de17525136db1847",
+  "titulo": "Kubernetes Pod Exec Potential Reverse Shell",
+  "origem": {
+    "id": "f1a2b3c4-d5e6-4789-a012-3456789abc01",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/kubernetes/execution_kubernetes_pod_exec_potential_reverse_shell.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1609",
+    "T1059"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Unusual exec into a Kubernetes Pod",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/unusual-exec-into-a-kubernetes-pod.md",
+    "motivo": "Termos do título: exec, pod, kubernete. ATT&CK coincidente: T1609. Plataforma: k8s."
+  }
+}

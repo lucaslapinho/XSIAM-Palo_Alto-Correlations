@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f992ee9a9f45e810",
+  "titulo": "CA Policy Updated by Non Approved Actor",
+  "origem": {
+    "id": "50a3c7aa-ec29-44a4-92c1-fce229eef6fc",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/audit_logs/azure_aad_secops_ca_policy_updatedby_bad_actor.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Corissa Koopmans, '@corissalea'"
+  },
+  "plataforma": "Azure",
+  "servico": "auditlogs",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"auditlogs\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1548",
+    "T1556"
+  ]
+}

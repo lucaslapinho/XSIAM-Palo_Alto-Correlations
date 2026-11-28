@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "45e0316a772615a4",
+  "titulo": "Potential Root Effective Shell from Non-Standard Path via Auditd",
+  "origem": {
+    "id": "7f3a9c2e-1d4b-5e6f-8a9b-0c1d2e3f4a5b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/privilege_escalation_auditd_euid_root_shell_from_non_standard_path.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1548",
+    "T1548.001"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b510b96ca0dfe338",
+  "titulo": "GCP Pub/Sub Subscription Deletion",
+  "origem": {
+    "id": "cc89312d-6f47-48e4-a87c-4977bd4633c3",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/gcp/defense_evasion_gcp_pub_sub_subscription_deletion.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "GCP",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1562",
+    "T1489"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "GCP Pub/Sub Subscription Deletion",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/gcp-pub-sub-subscription-deletion.md",
+    "motivo": "Termos do título: pub, sub, subscription, gcp, delete. ATT&CK coincidente: T1489. Plataforma: gcp."
+  }
+}

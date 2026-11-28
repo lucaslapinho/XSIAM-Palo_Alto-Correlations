@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cbaf5a4096f1ae8f",
+  "titulo": "Attachment: PDF Grant Payment lure with embedded link",
+  "origem": {
+    "id": "6cbbc908-5492-5ab5-af4f-6d3aa22205cf",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_pdf_grant_payment.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: file.explode, strings.icontains, strings.raw.",
+  "mitre": [
+    "T1566"
+  ]
+}

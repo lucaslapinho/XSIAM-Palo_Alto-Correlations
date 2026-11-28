@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e57d498f5dba7ec0",
+  "titulo": "Clearing Windows Console History",
+  "origem": {
+    "id": "b5877334-677f-4fb9-86d5-a9721274223b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_clearing_windows_console_history.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Austin Songer"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Criação de processo em xdr_data. O pai corresponde ao processo pai registrado pelo SO. Validar cobertura do agente, campos nulos, escopo dos índices Elastic e intervalo original no Query Center.",
+  "mitre": [
+    "T1070",
+    "T1070.003",
+    "T1059",
+    "T1059.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon attempt to clear shell history",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-attempt-to-clear-shell-history.md",
+    "motivo": "Termos do título: history, clear. ATT&CK coincidente: T1070."
+  }
+}

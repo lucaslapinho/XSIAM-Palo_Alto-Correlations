@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 500069,
+    "name": "CAT_WINDOWS_HackTool - SOAPHound Execution [07b07468]",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Telemetria de início de processo Cortex EDR (windows).\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter agent_os_type = ENUM.AGENT_OS_WINDOWS\n| filter event_type = ENUM.PROCESS and event_sub_type = ENUM.PROCESS_START\n| filter ((action_process_image_command_line != null and (action_process_image_command_line contains \" --buildcache \" or action_process_image_command_line contains \" --bhdump \" or action_process_image_command_line contains \" --certdump \" or action_process_image_command_line contains \" --dnsdump \")) and (action_process_image_command_line != null and (action_process_image_command_line contains \" -c \" or action_process_image_command_line contains \" --cachefilename \" or action_process_image_command_line contains \" -o \" or action_process_image_command_line contains \" --outputdirectory\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_hktl_soaphound_execution.yml | Autoria @kostastsale",
+    "alert_name": "CAT_WINDOWS_HackTool - SOAPHound Execution [07b07468]",
+    "alert_category": "DISCOVERY",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra HackTool - SOAPHound Execution. Endpoint $agent_hostname . Autoria da regra Sigma @kostastsale.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0007 - Discovery": [
+        "T1087 - Account Discovery"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

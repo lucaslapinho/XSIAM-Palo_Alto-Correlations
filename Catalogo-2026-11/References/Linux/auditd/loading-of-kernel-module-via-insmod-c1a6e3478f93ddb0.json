@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c1a6e3478f93ddb0",
+  "titulo": "Loading of Kernel Module via Insmod",
+  "origem": {
+    "id": "106d7cbd-80ff-4985-b682-a7043e5acb72",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/auditd/syscall/lnx_auditd_load_module_insmod.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Pawel Mazur"
+  },
+  "plataforma": "Linux",
+  "servico": "auditd",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"linux\",\"service\":\"auditd\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1547.006"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon kernel module load",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-kernel-module-load.md",
+    "motivo": "Termos do título: kernel, module, load."
+  }
+}

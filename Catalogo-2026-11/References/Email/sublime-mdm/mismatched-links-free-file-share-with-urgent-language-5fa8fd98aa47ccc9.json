@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5fa8fd98aa47ccc9",
+  "titulo": "Mismatched links: Free file share with urgent language",
+  "origem": {
+    "id": "478334c8-66be-5cc2-8bd5-3422cc8d2e9d",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/free_file_share_with_mismatched_links.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.links, ml.nlu_classifier, profile.by_sender_email, regex.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

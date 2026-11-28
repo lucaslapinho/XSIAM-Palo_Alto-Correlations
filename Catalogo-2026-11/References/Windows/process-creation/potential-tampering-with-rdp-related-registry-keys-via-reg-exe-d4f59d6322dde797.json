@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d4f59d6322dde797",
+  "titulo": "Potential Tampering With RDP Related Registry Keys Via Reg.EXE",
+  "origem": {
+    "id": "0d5675be-bc88-4172-86d3-1e96a4476536",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_reg_rdp_keys_tamper.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "pH-T (Nextron Systems), @Kostastsale, TheDFIRReport"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.",
+  "mitre": [
+    "T1021.001",
+    "T1112"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon sensitive registry hive dump by reg.exe lolbin process",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-sensitive-registry-hive-dump.md",
+    "motivo": "Termos do título: reg, registry. Predicado-fonte e ficha nativa contêm reg.exe. Variante de Uncommon sensitive registry hive dump."
+  }
+}

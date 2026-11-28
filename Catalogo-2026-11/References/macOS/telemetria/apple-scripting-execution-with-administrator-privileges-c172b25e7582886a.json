@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c172b25e7582886a",
+  "titulo": "Apple Scripting Execution with Administrator Privileges",
+  "origem": {
+    "id": "827f8d8f-4117-4ae4-b551-f56d54b9da6b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/privilege_escalation_applescript_with_admin_privs.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Tipo de literal sem correspondência.",
+  "mitre": [
+    "T1078",
+    "T1548",
+    "T1548.004",
+    "T1059",
+    "T1059.002"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ed6518dd8a1483fa",
+  "titulo": "Linux Magic SysRq Key Abuse",
+  "origem": {
+    "id": "22c03600-f84a-47fa-abaa-ffbe3e72c782",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/linux_magic_sysrq_key_abuse.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Milad Cheraghi"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

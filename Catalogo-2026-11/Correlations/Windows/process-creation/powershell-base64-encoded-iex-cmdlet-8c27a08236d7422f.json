@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 501357,
+    "name": "CAT_WINDOWS_PowerShell Base64 Encoded IEX Cmdlet [8c27a082]",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Telemetria de início de processo Cortex EDR (windows).\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter agent_os_type = ENUM.AGENT_OS_WINDOWS\n| filter event_type = ENUM.PROCESS and event_sub_type = ENUM.PROCESS_START\n| filter ((action_process_image_command_line != null and ((action_process_image_command_line contains \"SUVYIChb\" or action_process_image_command_line contains \"lFWCAoW\" or action_process_image_command_line contains \"JRVggKF\") or (action_process_image_command_line contains \"aWV4IChb\" or action_process_image_command_line contains \"lleCAoW\" or action_process_image_command_line contains \"pZXggKF\") or (action_process_image_command_line contains \"aWV4IChOZX\" or action_process_image_command_line contains \"lleCAoTmV3\" or action_process_image_command_line contains \"pZXggKE5ld\") or (action_process_image_command_line contains \"SUVYIChOZX\" or action_process_image_command_line contains \"lFWCAoTmV3\" or action_process_image_command_line contains \"JRVggKE5ld\") or (action_process_image_command_line contains \"SUVYKF\" or action_process_image_command_line contains \"lFWChb\" or action_process_image_command_line contains \"JRVgoW\") or (action_process_image_command_line contains \"aWV4KF\" or action_process_image_command_line contains \"lleChb\" or action_process_image_command_line contains \"pZXgoW\") or (action_process_image_command_line contains \"aWV4KE5ld\" or action_process_image_command_line contains \"lleChOZX\" or action_process_image_command_line contains \"pZXgoTmV3\") or (action_process_image_command_line contains \"SUVYKE5ld\" or action_process_image_command_line contains \"lFWChOZX\" or action_process_image_command_line contains \"JRVgoTmV3\") or (action_process_image_command_line contains \"SUVYKCgn\" or action_process_image_command_line contains \"lFWCgoJ\" or action_process_image_command_line contains \"JRVgoKC\") or (action_process_image_command_line contains \"aWV4KCgn\" or action_process_image_command_line contains \"lleCgoJ\" or action_process_image_command_line contains \"pZXgoKC\"))) or (action_process_image_command_line != null and (action_process_image_command_line contains \"SQBFAFgAIAAoAFsA\" or action_process_image_command_line contains \"kARQBYACAAKABbA\" or action_process_image_command_line contains \"JAEUAWAAgACgAWw\" or action_process_image_command_line contains \"aQBlAHgAIAAoAFsA\" or action_process_image_command_line contains \"kAZQB4ACAAKABbA\" or action_process_image_command_line contains \"pAGUAeAAgACgAWw\" or action_process_image_command_line contains \"aQBlAHgAIAAoAE4AZQB3A\" or action_process_image_command_line contains \"kAZQB4ACAAKABOAGUAdw\" or action_process_image_command_line contains \"pAGUAeAAgACgATgBlAHcA\" or action_process_image_command_line contains \"SQBFAFgAIAAoAE4AZQB3A\" or action_process_image_command_line contains \"kARQBYACAAKABOAGUAdw\" or action_process_image_command_line contains \"JAEUAWAAgACgATgBlAHcA\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_powershell_base64_iex.yml | Autoria Florian Roth (Nextron Systems)",
+    "alert_name": "CAT_WINDOWS_PowerShell Base64 Encoded IEX Cmdlet [8c27a082]",
+    "alert_category": "EXECUTION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra PowerShell Base64 Encoded IEX Cmdlet. Endpoint $agent_hostname . Autoria da regra Sigma Florian Roth (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0002 - Execution": [
+        "T1059.001 - Command and Scripting Interpreter: PowerShell"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

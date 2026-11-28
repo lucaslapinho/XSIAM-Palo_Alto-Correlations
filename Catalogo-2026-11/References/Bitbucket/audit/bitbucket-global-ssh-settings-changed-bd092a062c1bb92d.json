@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bd092a062c1bb92d",
+  "titulo": "Bitbucket Global SSH Settings Changed",
+  "origem": {
+    "id": "16ab6143-510a-44e2-a615-bdb80b8317fc",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/bitbucket/audit/bitbucket_audit_global_ssh_settings_change_detected.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Muhammad Faisal (@faisalusuf)"
+  },
+  "plataforma": "Bitbucket",
+  "servico": "audit",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"bitbucket\",\"service\":\"audit\",\"definition\":\"Requirements: \\\"Advance\\\" log level is required to receive these audit events.\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1685",
+    "T1021.004"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "07927ad214e2b9cc",
+  "titulo": "Excessive number of service control start as disabled",
+  "origem": {
+    "id": "77592bec-d5cc-11eb-9e60-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/excessive_number_of_service_control_start_as_disabled.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Hart, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Agregação, datamodel ou medidas do tstats requerem tradução específica.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon remote service start via sc.exe",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-remote-service-start-via-sc-exe.md",
+    "motivo": "Termos do título: start, service. Predicado-fonte e ficha nativa contêm sc.exe. Contexto: sc, control."
+  }
+}

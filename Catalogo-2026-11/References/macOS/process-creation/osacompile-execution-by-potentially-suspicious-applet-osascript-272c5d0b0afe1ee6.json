@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "272c5d0b0afe1ee6",
+  "titulo": "Osacompile Execution By Potentially Suspicious Applet/Osascript",
+  "origem": {
+    "id": "a753a6af-3126-426d-8bd0-26ebbcb92254",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/macos/process_creation/proc_creation_macos_suspicious_applet_behaviour.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Sohan G (D4rkCiph3r), Red Canary (Idea)"
+  },
+  "plataforma": "macOS",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campos sem equivalência nativa verificada: ParentImage",
+  "mitre": [
+    "T1059.002"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon Launch Agent persistency was registered or modified while using osascript",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-launch-agent-persistency-was-registered-or-modified.md",
+    "motivo": "Termos do título: osascript, execute. Variante de Uncommon Launch Agent persistency was registered or modified."
+  }
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 501356,
+    "name": "CAT_WINDOWS_Outbound RDP Connections Over Non-Standard Tools [8c275aac]",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 3. Campos EventData nomeados: DestinationPort, Image, Initiated, Protocol, SourcePort.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 3\n| alter ev_destinationport = to_integer(json_extract_scalar(action_evtlog_data_fields, \"$.DestinationPort\"))\n| alter ev_image = json_extract_scalar(action_evtlog_data_fields, \"$.Image\")\n| alter ev_initiated = json_extract_scalar(action_evtlog_data_fields, \"$.Initiated\")\n| alter ev_protocol = json_extract_scalar(action_evtlog_data_fields, \"$.Protocol\")\n| alter ev_sourceport = to_integer(json_extract_scalar(action_evtlog_data_fields, \"$.SourcePort\"))\n| filter (((ev_destinationport != null and ev_destinationport = 3389) and (ev_initiated != null and ev_initiated = \"true\")) and (not ((ev_image != null and (ev_image ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSystem32\\\\x5cmstsc\\\\x2eexe$\"\"\" or ev_image ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSysWOW64\\\\x5cmstsc\\\\x2eexe$\"\"\")))) and (not ((((ev_image != null and ev_image ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSystem32\\\\x5cdns\\\\x2eexe$\"\"\") and (ev_sourceport != null and ev_sourceport = 53) and (ev_protocol != null and ev_protocol = \"udp\")) or (ev_image != null and (ev_image ~= \"\"\"(?is)^.*\\\\x5cAvast Software\\\\x5cAvast\\\\x5cAvastSvc\\\\x2eexe$\"\"\" or ev_image ~= \"\"\"(?is)^.*\\\\x5cAvast\\\\x5cAvastSvc\\\\x2eexe$\"\"\")) or (ev_image != null and ev_image ~= \"\"\"(?is)^.*\\\\x5cRDCMan\\\\x2eexe$\"\"\") or (ev_image != null and ev_image ~= \"\"\"(?is)^C:\\\\x5cProgram Files\\\\x5cGoogle\\\\x5cChrome\\\\x5cApplication\\\\x5cchrome\\\\x2eexe$\"\"\") or (ev_image != null and (ev_image ~= \"\"\"(?is)^.*\\\\x5cFSAssessment\\\\x2eexe$\"\"\" or ev_image ~= \"\"\"(?is)^.*\\\\x5cFSDiscovery\\\\x2eexe$\"\"\" or ev_image ~= \"\"\"(?is)^.*\\\\x5cMobaRTE\\\\x2eexe$\"\"\" or ev_image ~= \"\"\"(?is)^.*\\\\x5cmRemote\\\\x2eexe$\"\"\" or ev_image ~= \"\"\"(?is)^.*\\\\x5cmRemoteNG\\\\x2eexe$\"\"\" or ev_image ~= \"\"\"(?is)^.*\\\\x5cPasswordstate\\\\x2eexe$\"\"\" or ev_image ~= \"\"\"(?is)^.*\\\\x5cRemoteDesktopManager\\\\x2eexe$\"\"\" or ev_image ~= \"\"\"(?is)^.*\\\\x5cRemoteDesktopManager64\\\\x2eexe$\"\"\" or ev_image ~= \"\"\"(?is)^.*\\\\x5cRemoteDesktopManagerFree\\\\x2eexe$\"\"\" or ev_image ~= \"\"\"(?is)^.*\\\\x5cRSSensor\\\\x2eexe$\"\"\" or ev_image ~= \"\"\"(?is)^.*\\\\x5cRTS2App\\\\x2eexe$\"\"\" or ev_image ~= \"\"\"(?is)^.*\\\\x5cRTSApp\\\\x2eexe$\"\"\" or ev_image ~= \"\"\"(?is)^.*\\\\x5cspiceworks-finder\\\\x2eexe$\"\"\" or ev_image ~= \"\"\"(?is)^.*\\\\x5cTerminals\\\\x2eexe$\"\"\" or ev_image ~= \"\"\"(?is)^.*\\\\x5cws_TunnelService\\\\x2eexe$\"\"\")) or (ev_image != null and (ev_image ~= \"\"\"(?is)^.*\\\\x5cthor\\\\x2eexe$\"\"\" or ev_image ~= \"\"\"(?is)^.*\\\\x5cthor64\\\\x2eexe$\"\"\")) or (ev_image != null and ev_image ~= \"\"\"(?is)^C:\\\\x5cProgram Files\\\\x5cSplunkUniversalForwarder\\\\x5cbin\\\\x5c.*$\"\"\") or (ev_image != null and ev_image ~= \"\"\"(?is)^.*\\\\x5cRanger\\\\x5cSentinelRanger\\\\x2eexe$\"\"\") or (ev_image != null and ev_image ~= \"\"\"(?is)^C:\\\\x5cProgram Files\\\\x5cMozilla Firefox\\\\x5cfirefox\\\\x2eexe$\"\"\") or (ev_image != null and (ev_image ~= \"\"\"(?is)^C:\\\\x5cProgram Files\\\\x5cTSplus\\\\x5cJava\\\\x5cbin\\\\x5cHTML5service\\\\x2eexe$\"\"\" or ev_image ~= \"\"\"(?is)^C:\\\\x5cProgram Files \\\\x28x86\\\\x29\\\\x5cTSplus\\\\x5cJava\\\\x5cbin\\\\x5cHTML5service\\\\x2eexe$\"\"\")) or ev_image = null or (ev_image != null and ev_image = \"\") or (ev_image != null and ev_image = \"<unknown process>\")))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/network_connection/net_connection_win_rdp_outbound_over_non_standard_tools.yml | Autoria Markus Neis",
+    "alert_name": "CAT_WINDOWS_Outbound RDP Connections Over Non-Standard Tools [8c275aac]",
+    "alert_category": "LATERAL_MOVEMENT",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Outbound RDP Connections Over Non-Standard Tools. Endpoint $agent_hostname . Autoria da regra Sigma Markus Neis.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0008 - Lateral Movement": [
+        "T1021.001 - Remote Services: Remote Desktop Protocol"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

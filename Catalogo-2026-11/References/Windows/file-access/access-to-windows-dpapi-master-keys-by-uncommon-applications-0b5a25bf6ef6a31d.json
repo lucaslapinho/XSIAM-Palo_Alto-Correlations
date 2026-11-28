@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0b5a25bf6ef6a31d",
+  "titulo": "Access To Windows DPAPI Master Keys By Uncommon Applications",
+  "origem": {
+    "id": "46612ae6-86be-4802-bc07-39b59feb1309",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/file/file_access/file_access_win_susp_dpapi_master_key_access.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "file_access",
+  "status": "Avaliar dependências",
+  "motivo": "Canal, provedor ou categoria Windows sem mapeamento de esquema validado.",
+  "mitre": [
+    "T1555.004"
+  ]
+}

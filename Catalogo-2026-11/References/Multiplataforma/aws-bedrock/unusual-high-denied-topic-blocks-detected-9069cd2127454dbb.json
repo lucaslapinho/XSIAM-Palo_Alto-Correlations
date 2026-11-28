@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9069cd2127454dbb",
+  "titulo": "Unusual High Denied Topic Blocks Detected",
+  "origem": {
+    "id": "266bbea8-fcf9-4b0e-ba7b-fc00f6b1dc73",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws_bedrock/aws_bedrock_multiple_topic_policy_blocks_detected.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Aws_Bedrock",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM."
+}

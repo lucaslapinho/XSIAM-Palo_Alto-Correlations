@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bd52f672a5a2ec05",
+  "titulo": "Amazon EKS Kubernetes cluster scan detection",
+  "origem": {
+    "id": "294c4686-63dd-4fe6-93a2-ca807626704a",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/amazon_eks_kubernetes_cluster_scan_detection.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Rod Soto, Splunk"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

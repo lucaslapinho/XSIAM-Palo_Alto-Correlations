@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "26690c3227211949",
+  "titulo": "M365 Identity Global Administrator Role Assigned",
+  "origem": {
+    "id": "88671231-6626-4e1b-abb7-6e361a171fbb",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/o365/persistence_entra_id_global_administrator_role_assign.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Unified Audit",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Origem O365 depende do Workload e da rota de ingestão.",
+  "mitre": [
+    "T1098",
+    "T1098.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Identity assigned an Azure AD Administrator Role",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/identity-assigned-an-azure-ad-administrator-role.md",
+    "motivo": "Termos do título: assigned, role, identity, admin. Contexto: entra. ATT&CK coincidente: T1098.003."
+  }
+}

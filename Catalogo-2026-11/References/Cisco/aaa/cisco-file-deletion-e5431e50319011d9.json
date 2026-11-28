@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e5431e50319011d9",
+  "titulo": "Cisco File Deletion",
+  "origem": {
+    "id": "71d65515-c436-43c0-841b-236b1f32c21e",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/network/cisco/aaa/cisco_cli_file_deletion.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Clark"
+  },
+  "plataforma": "Cisco",
+  "servico": "aaa",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"cisco\",\"service\":\"aaa\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1070.004",
+    "T1561.001",
+    "T1561.002"
+  ]
+}

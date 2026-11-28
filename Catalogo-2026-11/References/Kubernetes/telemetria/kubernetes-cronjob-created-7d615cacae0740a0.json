@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7d615cacae0740a0",
+  "titulo": "Kubernetes CronJob Created",
+  "origem": {
+    "id": "6876.8105",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/application/kubernetes_cronjob_created/kubernetes_cronjob_created-splunk-api.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "A Kubernetes Cronjob was created",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-kubernetes-cronjob-was-created.md",
+    "motivo": "O SPL procura o verbo create sobre cronjobs, sem exigir resultado. A ficha Analytics cobre criação efetivada."
+  }
+}

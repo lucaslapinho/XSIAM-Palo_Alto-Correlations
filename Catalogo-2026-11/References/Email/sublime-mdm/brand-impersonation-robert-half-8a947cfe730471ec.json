@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8a947cfe730471ec",
+  "titulo": "Brand impersonation: Robert Half",
+  "origem": {
+    "id": "74f8826c-6bf8-5e7d-8c75-1f06a98921a4",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/brand_impersonation_robert_half.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, file.message_screenshot, headers.auth_summary, headers.in_reply_to, headers.references, ml.logo_detect, ml.nlu_classifier, sender.display_name, sender.email, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

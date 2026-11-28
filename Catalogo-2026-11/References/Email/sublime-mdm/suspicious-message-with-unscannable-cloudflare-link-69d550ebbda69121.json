@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "69d550ebbda69121",
+  "titulo": "Suspicious message with unscannable Cloudflare link",
+  "origem": {
+    "id": "70ea21f9-2a88-5e33-81a2-4f3384080a04",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_suspicious_message_unscannable_cloudflare.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.scan_qr, body.links, file.message_screenshot, headers.auth_summary, ml.link_analysis, profile.by_sender, profile.by_sender_email, regex.icontains, sender.display_name, sender.email, strings.ends_with, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

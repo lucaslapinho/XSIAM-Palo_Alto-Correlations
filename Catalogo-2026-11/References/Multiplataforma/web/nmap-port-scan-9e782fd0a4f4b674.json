@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9e782fd0a4f4b674",
+  "titulo": "NMAP Port Scan",
+  "origem": {
+    "id": "1063.1098",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/web/nmap_port_scan/nmap_port_scan-splunk-waf.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Web",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Port Scan",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/port-scan.md",
+    "motivo": "Termos do título: scan, port."
+  }
+}

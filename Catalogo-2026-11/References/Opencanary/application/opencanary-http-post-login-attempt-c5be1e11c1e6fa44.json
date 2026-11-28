@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c5be1e11c1e6fa44",
+  "titulo": "OpenCanary - HTTP POST Login Attempt",
+  "origem": {
+    "id": "af1ac430-df6b-4b38-b976-0b52f07a0252",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/opencanary/opencanary_http_post_login_attempt.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Security Onion Solutions"
+  },
+  "plataforma": "Opencanary",
+  "servico": "application",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"category\":\"application\",\"product\":\"opencanary\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1190"
+  ]
+}

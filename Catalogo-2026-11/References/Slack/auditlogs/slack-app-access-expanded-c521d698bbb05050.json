@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c521d698bbb05050",
+  "titulo": "Slack App Access Expanded",
+  "origem": {
+    "id": "Slack.AuditLogs.AppAccessExpanded",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/slack_rules/slack_app_access_expanded.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Slack",
+  "servico": "AuditLogs",
+  "status": "Avaliar dependências",
+  "motivo": "A função Panther usa lógica além das comparações estáticas de campos do audit log.",
+  "mitre": [
+    "T1098"
+  ]
+}

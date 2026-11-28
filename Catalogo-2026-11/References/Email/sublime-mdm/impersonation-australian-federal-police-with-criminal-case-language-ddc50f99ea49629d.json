@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ddc50f99ea49629d",
+  "titulo": "Impersonation: Australian Federal Police with criminal case language",
+  "origem": {
+    "id": "1f712b4c-597b-53a4-b9b8-fc3d77d9086e",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/impersonation_afp_australian_federal_police.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, regex.icontains, strings.ilike.",
+  "mitre": [
+    "T1566"
+  ]
+}

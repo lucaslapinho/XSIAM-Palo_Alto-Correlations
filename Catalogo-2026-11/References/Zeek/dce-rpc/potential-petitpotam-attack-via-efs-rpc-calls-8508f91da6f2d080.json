@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8508f91da6f2d080",
+  "titulo": "Potential PetitPotam Attack Via EFS RPC Calls",
+  "origem": {
+    "id": "4096842a-8f9f-4d36-92b4-d0b2a62f9b2a",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/network/zeek/zeek_dce_rpc_potential_petit_potam_efs_rpc_call.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "@neu5ron, @Antonlovesdnb, Mike Remen"
+  },
+  "plataforma": "Zeek",
+  "servico": "dce_rpc",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"zeek\",\"service\":\"dce_rpc\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1557.001",
+    "T1187"
+  ]
+}

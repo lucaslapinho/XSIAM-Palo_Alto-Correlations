@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "eacd0e40a288e2f0",
+  "titulo": "Remote Management Access Launch After MSI Install",
+  "origem": {
+    "id": "1b5e9d4a-7c2f-4e8b-a3d6-0f9c8e2b1a4d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/command_and_control_rmm_after_msi_install.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1219",
+    "T1219.002"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ce06ce0b9bdb3bce",
+  "titulo": "Potential DGA Activity",
+  "origem": {
+    "id": "ff0d807d-869b-4a0d-a493-52bc46d2f1b1",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/dga/command_and_control_ml_dga_high_sum_probability.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Dga",
+  "status": "Avaliar dependências",
+  "motivo": "machine_learning: mapear a fonte ECS e preservar a semântica machine_learning no XSIAM.",
+  "mitre": [
+    "T1071",
+    "T1071.004",
+    "T1568",
+    "T1568.002"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4709bd91f78777f0",
+  "titulo": "Potential PowerShell Obfuscation via High Numeric Character Proportion",
+  "origem": {
+    "id": "f9abcddc-a05d-4345-a81d-000b79aa5525",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_posh_obfuscation_high_number_proportion.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1027",
+    "T1027.010",
+    "T1140",
+    "T1059",
+    "T1059.001"
+  ]
+}

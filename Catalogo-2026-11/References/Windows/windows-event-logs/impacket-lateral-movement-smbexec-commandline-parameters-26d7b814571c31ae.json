@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "26d7b814571c31ae",
+  "titulo": "Impacket Lateral Movement smbexec CommandLine Parameters",
+  "origem": {
+    "id": "bb3c1bac-6bdf-4aa0-8dc9-068b8b712a76",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/impacket_lateral_movement_smbexec_commandline_parameters.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Avaliar dependências",
+  "motivo": "Estágio SPL adicional afeta a seleção ou a agregação: where"
+}

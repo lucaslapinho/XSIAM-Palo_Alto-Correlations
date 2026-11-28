@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3227df9fbd81434e",
+  "titulo": "Okta Suspicious Activity Reported",
+  "origem": {
+    "id": "bfc840f5-c9c6-454c-aa13-b46fd0bf1e79",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/okta_suspicious_activity_reported.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Splunk"
+  },
+  "plataforma": "Okta",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "A user observed and reported unusual activity in Okta",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-user-observed-and-reported-unusual-activity-in-okta.md",
+    "motivo": "As duas detecções tratam do relato do usuário. O Analytics publica janela de teste de uma hora; a fonte seleciona cada evento individual."
+  }
+}

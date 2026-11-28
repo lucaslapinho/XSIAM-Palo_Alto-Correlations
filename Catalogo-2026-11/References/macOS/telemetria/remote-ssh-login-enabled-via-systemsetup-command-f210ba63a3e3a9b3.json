@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f210ba63a3e3a9b3",
+  "titulo": "Remote SSH Login Enabled via systemsetup Command",
+  "origem": {
+    "id": "5ae4e6f8-d1bf-40fa-96ba-e29645e1e4dc",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/lateral_movement_remote_ssh_login_enabled.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic, Massimo Bertocchi"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1021",
+    "T1021.004",
+    "T1133"
+  ]
+}

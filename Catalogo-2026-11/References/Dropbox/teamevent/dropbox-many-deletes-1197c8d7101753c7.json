@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1197c8d7101753c7",
+  "titulo": "Dropbox Many Deletes",
+  "origem": {
+    "id": "Dropbox.BulkDeletes",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/dropbox_rules/dropbox_many_deletes.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Dropbox",
+  "servico": "TeamEvent",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Dropbox.TeamEvent e tradução de função rule(event), limiar 11 e dependências utilizadas.",
+  "mitre": [
+    "T1485"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Massive files deletion in Dropbox",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/massive-files-deletion-in-dropbox.md",
+    "motivo": "Termos do título: dropbox, delete. ATT&CK coincidente: T1485."
+  }
+}

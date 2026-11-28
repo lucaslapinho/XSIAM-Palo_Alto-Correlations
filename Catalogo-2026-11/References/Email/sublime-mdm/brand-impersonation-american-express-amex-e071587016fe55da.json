@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e071587016fe55da",
+  "titulo": "Brand impersonation: American Express (AMEX)",
+  "origem": {
+    "id": "992a9fa9-84ee-5065-8486-b3a2a8ffa676",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/impersonation_amex.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, headers.auth_summary, ml.nlu_classifier, profile.by_sender, regex.icontains, regex.imatch, sender.display_name, sender.email, strings.icontains, strings.ilevenshtein, strings.ilike, strings.istarts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

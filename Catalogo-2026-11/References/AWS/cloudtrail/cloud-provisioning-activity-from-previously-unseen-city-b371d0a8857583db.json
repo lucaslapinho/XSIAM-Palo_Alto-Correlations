@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b371d0a8857583db",
+  "titulo": "Cloud Provisioning Activity From Previously Unseen City",
+  "origem": {
+    "id": "e7ecc5e0-88df-48b9-91af-51104c68f02f",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/cloud_provisioning_activity_from_previously_unseen_city.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Rico Valdez, Bhavin Patel, Splunk"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

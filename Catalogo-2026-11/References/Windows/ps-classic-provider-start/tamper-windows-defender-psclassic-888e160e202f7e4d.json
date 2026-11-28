@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "888e160e202f7e4d",
+  "titulo": "Tamper Windows Defender - PSClassic",
+  "origem": {
+    "id": "ec19ebab-72dc-40e1-9728-4c0b805d722c",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/powershell/powershell_classic/posh_pc_tamper_windows_defender_set_mp.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "frack113, Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "ps_classic_provider_start",
+  "status": "Avaliar dependências",
+  "motivo": "Canal, provedor ou categoria Windows sem mapeamento de esquema validado.",
+  "mitre": [
+    "T1685"
+  ]
+}

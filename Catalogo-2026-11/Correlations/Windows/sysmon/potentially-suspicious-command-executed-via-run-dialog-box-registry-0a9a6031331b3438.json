@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 500093,
+    "name": "CAT_WINDOWS_Potentially Suspicious Command Executed Via Run Dialog Box - Registry [0a9a6031]",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 13. Campos EventData nomeados: Details, TargetObject.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 13\n| alter ev_details = json_extract_scalar(action_evtlog_data_fields, \"$.Details\")\n| alter ev_targetobject = json_extract_scalar(action_evtlog_data_fields, \"$.TargetObject\")\n| filter ((ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cMicrosoft\\\\x5cWindows\\\\x5cCurrentVersion\\\\x5cExplorer\\\\x5cRunMRU.*$\"\"\") and (((ev_details != null and (ev_details contains \"powershell\" or ev_details contains \"pwsh\")) and (ev_details != null and (ev_details contains \" -e \" or ev_details contains \" -ec \" or ev_details contains \" -en \" or ev_details contains \" -enc \" or ev_details contains \" -enco\" or ev_details contains \"ftp\" or ev_details contains \"Hidden\" or ev_details contains \"http\" or ev_details contains \"iex\" or ev_details contains \"Invoke-\"))) or ((ev_details != null and ev_details contains \"wmic\") and (ev_details != null and (ev_details contains \"shadowcopy\" or ev_details contains \"process call create\")))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/registry/registry_set/registry_set_runmru_susp_command_execution.yml | Autoria Ahmed Farouk, Nasreddine Bencherchali",
+    "alert_name": "CAT_WINDOWS_Potentially Suspicious Command Executed Via Run Dialog Box - Registry [0a9a6031]",
+    "alert_category": "EXECUTION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Potentially Suspicious Command Executed Via Run Dialog Box - Registry. Endpoint $agent_hostname . Autoria da regra Sigma Ahmed Farouk, Nasreddine Bencherchali.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0002 - Execution": [
+        "T1059.001 - Command and Scripting Interpreter: PowerShell"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

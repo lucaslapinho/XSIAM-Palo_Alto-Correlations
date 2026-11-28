@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6e35a42278596b15",
+  "titulo": "Renamed ProcDump Execution",
+  "origem": {
+    "id": "4a0b2c7e-7cb2-495d-8b63-5f268e7bfd67",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_renamed_sysinternals_procdump.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems), Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.",
+  "mitre": [
+    "T1036.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Procdump executed from an atypical directory",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/procdump-executed-from-an-atypical-directory.md",
+    "motivo": "Termos do título: procdump, execute. Predicado-fonte e ficha nativa contêm procdump.exe."
+  }
+}

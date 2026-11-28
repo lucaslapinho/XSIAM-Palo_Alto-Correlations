@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "310ba0e1764c7b12",
+  "titulo": "Zoom User Promoted to Privileged Role",
+  "origem": {
+    "id": "Zoom.User.Promoted.to.Privileged.Role",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/zoom_operation_rules/zoom_user_promoted_to_privileged_role.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Zoom",
+  "servico": "Operation",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Zoom.Operation e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

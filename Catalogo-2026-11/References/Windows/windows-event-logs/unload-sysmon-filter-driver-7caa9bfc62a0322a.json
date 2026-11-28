@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7caa9bfc62a0322a",
+  "titulo": "Unload Sysmon Filter Driver",
+  "origem": {
+    "id": "e5928ff3-23eb-4d8b-b8a4-dcbc844fdfbe",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/unload_sysmon_filter_driver.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Bhavin Patel, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Avaliar dependências",
+  "motivo": "Agregação, datamodel ou medidas do tstats requerem tradução específica."
+}

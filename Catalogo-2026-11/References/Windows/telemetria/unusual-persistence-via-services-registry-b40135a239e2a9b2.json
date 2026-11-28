@@ -1,0 +1,29 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b40135a239e2a9b2",
+  "titulo": "Unusual Persistence via Services Registry",
+  "origem": {
+    "id": "403ef0d3-8259-40c9-a5b6-d48354712e49",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/persistence_services_registry.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1543",
+    "T1543.003",
+    "T1574",
+    "T1574.011",
+    "T1112"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Rare service DLL was added to the registry",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/rare-service-dll-was-added-to-the-registry.md",
+    "motivo": "Termos do título: registry, service. Predicado-fonte e ficha nativa contêm svchost.exe. ATT&CK coincidente: T1543.003."
+  }
+}

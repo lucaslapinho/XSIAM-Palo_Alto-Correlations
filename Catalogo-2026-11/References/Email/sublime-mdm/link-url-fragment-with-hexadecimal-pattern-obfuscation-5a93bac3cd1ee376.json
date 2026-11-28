@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5a93bac3cd1ee376",
+  "titulo": "Link: URL fragment with hexadecimal pattern obfuscation",
+  "origem": {
+    "id": "51f51aa0-4e62-5140-8baa-014cd95f7a46",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_url_repeating_hex_pattern_with_periods.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, regex.contains.",
+  "mitre": [
+    "T1566"
+  ]
+}

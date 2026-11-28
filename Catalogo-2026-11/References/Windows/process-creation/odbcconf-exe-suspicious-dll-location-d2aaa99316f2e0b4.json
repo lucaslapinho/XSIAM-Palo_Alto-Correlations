@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d2aaa99316f2e0b4",
+  "titulo": "Odbcconf.EXE Suspicious DLL Location",
+  "origem": {
+    "id": "6b65c28e-11f3-46cb-902a-68f2cafaf474",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_odbcconf_exec_susp_locations.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.",
+  "mitre": [
+    "T1218.008"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon execution of ODBCConf to load dll directly",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-execution-of-odbcconf.md",
+    "motivo": "Termos do título: odbcconf, dll. Predicado-fonte e ficha nativa contêm odbcconf.exe. Variante de Uncommon execution of ODBCConf. ATT&CK coincidente: T1218.008."
+  }
+}

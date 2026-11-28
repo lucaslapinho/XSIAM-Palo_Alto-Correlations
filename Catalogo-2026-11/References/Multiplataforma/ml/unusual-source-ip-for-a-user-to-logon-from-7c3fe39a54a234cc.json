@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7c3fe39a54a234cc",
+  "titulo": "Unusual Source IP for a User to Logon from",
+  "origem": {
+    "id": "d4b73fa0-9d43-465e-b8bf-50230da6718b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/ml/initial_access_ml_auth_rare_source_ip_for_a_user.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Ml",
+  "status": "Avaliar dependências",
+  "motivo": "machine_learning: mapear a fonte ECS e preservar a semântica machine_learning no XSIAM.",
+  "mitre": [
+    "T1078",
+    "T1021"
+  ]
+}

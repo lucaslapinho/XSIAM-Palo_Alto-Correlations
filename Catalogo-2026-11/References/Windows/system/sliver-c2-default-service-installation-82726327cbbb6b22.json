@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "82726327cbbb6b22",
+  "titulo": "Sliver C2 Default Service Installation",
+  "origem": {
+    "id": "31c51af6-e7aa-4da7-84d4-8f32cc580af2",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/system/service_control_manager/win_system_service_install_sliver.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems), Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "system",
+  "status": "Avaliar dependências",
+  "motivo": "Regex exige validação de dialeto PCRE/RE2 para ev_imagepath",
+  "mitre": [
+    "T1543.003",
+    "T1569.002"
+  ]
+}

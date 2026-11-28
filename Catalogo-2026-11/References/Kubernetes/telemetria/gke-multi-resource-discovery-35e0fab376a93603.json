@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "35e0fab376a93603",
+  "titulo": "GKE Multi-Resource Discovery",
+  "origem": {
+    "id": "0302d3b2-1892-4448-a805-980aa4a36ba3",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/gcp/discovery_gcp_gke_multi_resource_discovery.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1613"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "AWS resource discovery",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-resource-discovery.md",
+    "motivo": "Termos do título: resource, enum."
+  }
+}

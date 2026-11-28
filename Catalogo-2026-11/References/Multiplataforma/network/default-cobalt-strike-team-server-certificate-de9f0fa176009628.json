@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "de9f0fa176009628",
+  "titulo": "Default Cobalt Strike Team Server Certificate",
+  "origem": {
+    "id": "e7075e8d-a966-458e-a183-85cd331af255",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/network/command_and_control_cobalt_strike_default_teamserver_cert.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1071",
+    "T1071.001",
+    "T1573"
+  ]
+}

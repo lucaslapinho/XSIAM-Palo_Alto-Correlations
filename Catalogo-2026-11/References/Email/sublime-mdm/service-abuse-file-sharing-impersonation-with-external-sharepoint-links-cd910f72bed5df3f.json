@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cd910f72bed5df3f",
+  "titulo": "Service abuse: File sharing impersonation with external SharePoint links",
+  "origem": {
+    "id": "729661f2-8c11-5e74-8c2b-c20448d66576",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/sharepoint_file_name_is_sender_name.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, sender.display_name, strings.icontains, strings.ilike.",
+  "mitre": [
+    "T1566"
+  ]
+}

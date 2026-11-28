@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "325d451778c08cc9",
+  "titulo": "Scheduled Cron Task/Job - Linux",
+  "origem": {
+    "id": "6b14bac8-3e3a-4324-8109-42f0546a347f",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/process_creation/proc_creation_lnx_schedule_task_job_cron.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Alejandro Ortuno, oscd.community"
+  },
+  "plataforma": "Linux",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (linux).",
+  "mitre": [
+    "T1053.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious cron job task execution of a binary from the tmp folder",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/suspicious-process-execution-from-tmp-folder.md",
+    "motivo": "Termos do título: cron, job, task. Contexto: folder. Variante de Suspicious process execution from tmp folder."
+  }
+}

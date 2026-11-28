@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "927ddd27a98c8a0b",
+  "titulo": "Attachment: PDF file with low reputation link to ZIP file (unsolicited)",
+  "origem": {
+    "id": "d1ee2859-acd1-5c12-9b74-89439ed1eaf1",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_pdf_with_low_reputation_link_to_zip_file.yml",
+    "licenca": "MIT",
+    "autoria": "Michael Tingle"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, file.explode, ml.nlu_classifier, profile.by_sender, regex.contains.",
+  "mitre": [
+    "T1566"
+  ]
+}

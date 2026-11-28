@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2c5df697884a065b",
+  "titulo": "Source Code Enumeration Detection by Keyword",
+  "origem": {
+    "id": "953d460b-f810-420a-97a2-cfca4c98e602",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/web/webserver_generic/web_source_code_enumeration.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "James Ahearn"
+  },
+  "plataforma": "Webserver",
+  "servico": "webserver",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"category\":\"webserver\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1083"
+  ]
+}

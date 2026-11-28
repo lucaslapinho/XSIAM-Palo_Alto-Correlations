@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "eb5fae1fb182f83a",
+  "titulo": "Service abuse: Apple TestFlight with suspicious developer reference",
+  "origem": {
+    "id": "e7ea0ee0-667a-5b76-b064-8fa847c665ff",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/service_abuse_apple_testflight.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.html, ml.nlu_classifier, regex.iextract, sender.email, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

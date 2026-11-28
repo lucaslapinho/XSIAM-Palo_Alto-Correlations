@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8c742e9fe49edee0",
+  "titulo": "Deprecated - Potential Process Injection via LD_PRELOAD Environment Variable",
+  "origem": {
+    "id": "4973e46b-a663-41b8-a875-ced16dda2bb0",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/_deprecated/defense_evasion_ld_preload_env_variable_process_injection.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1574",
+    "T1574.006"
+  ]
+}

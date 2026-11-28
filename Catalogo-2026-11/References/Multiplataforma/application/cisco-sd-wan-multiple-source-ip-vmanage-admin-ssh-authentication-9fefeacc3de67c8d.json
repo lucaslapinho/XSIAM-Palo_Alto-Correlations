@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9fefeacc3de67c8d",
+  "titulo": "Cisco SD-WAN Multiple Source IP vManage Admin SSH Authentication",
+  "origem": {
+    "id": "7882ec59-0e5b-4899-bd1a-7f9b16078bd4",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/cisco_sd_wan_multiple_source_ip_vmanage_admin_ssh_authentication.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Application",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

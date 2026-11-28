@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "731c33df23cbb5b0",
+  "titulo": "ETW Logging/Processing Option Disabled On IIS Server",
+  "origem": {
+    "id": "a5b40a90-baf5-4bf7-a6f7-373494881d22",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/iis-configuration/win_iis_logging_etw_disabled.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "frack113, Nasreddine Bencherchali"
+  },
+  "plataforma": "Windows",
+  "servico": "iis-configuration",
+  "status": "Avaliar dependências",
+  "motivo": "Canal, provedor ou categoria Windows sem mapeamento de esquema validado.",
+  "mitre": [
+    "T1685.001",
+    "T1505.004"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8b969fe90ad70ad7",
+  "titulo": "Cisco Secure Firewall - PHP2Shell Suspicious Upload Activity",
+  "origem": {
+    "id": "4db3c408-2081-498e-86e8-b35c7c3be910",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/network/cisco_secure_firewall___php2shell_suspicious_upload_activity.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

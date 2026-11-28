@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c52192f501265bf3",
+  "titulo": "PsExec Service Child Process Execution as LOCAL SYSTEM",
+  "origem": {
+    "id": "7c0dcd3d-acf8-4f71-9570-f448b0034f94",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_sysinternals_psexesvc_as_system.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: ParentImage, User.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "PsExec was executed with a suspicious command line",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/psexec-was-executed-with-a-suspicious-command-line.md",
+    "motivo": "Termos do título: psexec, execute."
+  }
+}

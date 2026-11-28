@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "aaba0e914c0b3269",
+  "titulo": "Snowflake Copy Into URL",
+  "origem": {
+    "id": "32575.57883",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/application/snowflake_copy_into_url/snowflake_copy_into_url-snowflake-database_query_history.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Application",
+  "status": "Avaliar dependências",
+  "motivo": "Dataset, janela temporal ou SQL fora dos perfis CloudTrail e criação de processo."
+}

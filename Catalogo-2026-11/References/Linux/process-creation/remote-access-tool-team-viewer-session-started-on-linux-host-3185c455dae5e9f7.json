@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3185c455dae5e9f7",
+  "titulo": "Remote Access Tool - Team Viewer Session Started On Linux Host",
+  "origem": {
+    "id": "1f6b8cd4-3e60-47cc-b282-5aa1cbc9182d",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/process_creation/proc_creation_lnx_remote_access_tools_teamviewer_incoming_connection.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Josh Nickels, Qi Nan"
+  },
+  "plataforma": "Linux",
+  "servico": "process_creation",
+  "status": "Avaliar dependências",
+  "motivo": "Campos sem equivalência nativa verificada: ParentImage",
+  "mitre": [
+    "T1133"
+  ]
+}

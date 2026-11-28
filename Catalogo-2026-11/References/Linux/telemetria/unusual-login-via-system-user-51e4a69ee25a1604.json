@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "51e4a69ee25a1604",
+  "titulo": "Unusual Login via System User",
+  "origem": {
+    "id": "428e9109-dc13-4ae9-84cb-100464d4c6fa",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_ssh_via_backdoored_system_user.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1078",
+    "T1078.003",
+    "T1098",
+    "T1098.004",
+    "T1564",
+    "T1564.002"
+  ]
+}

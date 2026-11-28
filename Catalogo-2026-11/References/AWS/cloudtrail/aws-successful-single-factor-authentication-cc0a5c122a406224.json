@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cc0a5c122a406224",
+  "titulo": "AWS Successful Single-Factor Authentication",
+  "origem": {
+    "id": "a520b1fe-cc9e-4f56-b762-18354594c52f",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/aws_successful_single_factor_authentication.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Bhavin Patel, Splunk"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Ignorar • Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Cobertura nativa documentada",
+    "detector": "AWS console login without MFA",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-console-login-without-mfa.md",
+    "motivo": "ConsoleLogin bem-sucedido com MFAUsed=No. O catálogo descreve login no console AWS sem MFA. A agregação da busca Splunk, quando presente, organiza as correspondências."
+  }
+}

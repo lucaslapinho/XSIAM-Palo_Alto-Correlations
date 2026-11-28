@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3e155a8a07efc9f6",
+  "titulo": "Windows New Service Security Descriptor Set Via Sc.EXE",
+  "origem": {
+    "id": "cde00c31-042a-4307-bf70-25e471da56e9",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_new_service_security_descriptor_set_via_sc_exe.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Nasreddine Bencherchali, Michael Haag, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Agregação, datamodel ou medidas do tstats requerem tradução específica.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Service execution via sc.exe",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/service-execution-via-sc-exe.md",
+    "motivo": "Termos do título: sc, service. Predicado-fonte e ficha nativa contêm sc.exe."
+  }
+}

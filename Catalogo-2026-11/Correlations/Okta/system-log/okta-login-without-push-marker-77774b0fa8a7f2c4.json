@@ -1,0 +1,33 @@
+[
+  {
+    "rule_id": 501158,
+    "name": "CAT_OKTA_Okta Login Without Push Marker [77774b0f]",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Okta.SystemLog em okta_sso_raw. Predicado de evento conferido com 2 fixtures Panther. Deduplicação e destino do alerta dependem da implantação.\nconfig case_sensitive = true\n| dataset = okta_sso_raw\n| filter (not (json_extract_scalar(client, \"$.userAgent.rawUserAgent\") != null and json_extract_scalar(client, \"$.userAgent.rawUserAgent\") = \"\"\"*PS_mxzqarw\"\"\"))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Panther Rules (Apache-2.0). Origem https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/okta_rules/okta_login_without_push_marker.yml",
+    "alert_name": "CAT_OKTA_Okta Login Without Push Marker [77774b0f]",
+    "alert_category": "OTHER",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Okta Login Without Push Marker.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {},
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

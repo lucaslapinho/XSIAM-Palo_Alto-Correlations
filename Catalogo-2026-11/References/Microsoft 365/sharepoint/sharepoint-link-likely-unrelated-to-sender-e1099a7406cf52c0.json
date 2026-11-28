@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e1099a7406cf52c0",
+  "titulo": "Sharepoint link likely unrelated to sender",
+  "origem": {
+    "id": "6870f489-5581-53f0-a6f7-a03e259fb073",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/unrelated_sharepoint_link.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "SharePoint",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.html, body.links, headers.auth_summary, ml.nlu_classifier, regex.icontains, sender.email, strings.icontains, strings.iends_with, strings.ilevenshtein.",
+  "mitre": [
+    "T1566"
+  ]
+}

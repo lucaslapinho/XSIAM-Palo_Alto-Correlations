@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "55bc642fd7867c64",
+  "titulo": "Kerberos Traffic from Unusual Process",
+  "origem": {
+    "id": "897dc6b5-b39f-432a-8d75-d3730d50c782",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/credential_access_kerberoasting_unusual_process.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1558",
+    "T1558.003",
+    "T1550",
+    "T1550.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Rare Kerberos Traffic from a Process",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/kerberos-traffic-from-non-standard-process.md",
+    "motivo": "Termos do título: traffic, kerberos. Variante de Kerberos Traffic from Non-Standard Process."
+  }
+}

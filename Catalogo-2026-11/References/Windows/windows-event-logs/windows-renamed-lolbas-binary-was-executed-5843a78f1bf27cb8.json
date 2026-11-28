@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5843a78f1bf27cb8",
+  "titulo": "Windows Renamed LOLBAS Binary was Executed",
+  "origem": {
+    "id": "10c3850e-810d-41b4-a197-2f14d7883579",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_renamed_lolbas_binary_was_executed.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Steven Dick, Onur Mustafa Erdogan, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Avaliar dependências",
+  "motivo": "Agregação, datamodel ou medidas do tstats requerem tradução específica."
+}

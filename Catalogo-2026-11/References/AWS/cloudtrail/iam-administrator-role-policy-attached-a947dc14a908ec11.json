@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a947dc14a908ec11",
+  "titulo": "IAM Administrator Role Policy Attached",
+  "origem": {
+    "id": "AWS.IAM.AttachAdminRolePolicy",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_cloudtrail_rules/aws_iam_attach_admin_role_policy.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo CloudTrail sem equivalência escalar validada: requestParameters.policyArn",
+  "mitre": [
+    "T1078"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "IAM policy was attached to role",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/iam-policy-was-attached-to-role.md",
+    "motivo": "A origem exige AdministratorAccess; a descrição da variante administrativa não especifica os ARNs de políticas que fazem disparar o detector."
+  }
+}

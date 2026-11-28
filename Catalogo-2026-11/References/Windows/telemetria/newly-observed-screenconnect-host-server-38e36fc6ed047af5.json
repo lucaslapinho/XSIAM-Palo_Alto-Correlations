@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "38e36fc6ed047af5",
+  "titulo": "Newly Observed ScreenConnect Host Server",
+  "origem": {
+    "id": "a8b2c4d6-e8f0-12a4-b6c8-d0e2f4a6b8c0",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/command_and_control_newly_observed_screenconnect_host_server.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1219",
+    "T1219.002"
+  ]
+}

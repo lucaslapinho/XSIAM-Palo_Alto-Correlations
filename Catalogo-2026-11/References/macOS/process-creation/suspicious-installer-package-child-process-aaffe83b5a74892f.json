@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "aaffe83b5a74892f",
+  "titulo": "Suspicious Installer Package Child Process",
+  "origem": {
+    "id": "e0cfaecd-602d-41af-988d-f6ccebb2af26",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/macos/process_creation/proc_creation_macos_installer_susp_child_process.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Sohan G (D4rkCiph3r)"
+  },
+  "plataforma": "macOS",
+  "servico": "process_creation",
+  "status": "Avaliar dependências",
+  "motivo": "Campos sem equivalência nativa verificada: ParentImage",
+  "mitre": [
+    "T1059",
+    "T1059.007",
+    "T1071",
+    "T1071.001"
+  ]
+}

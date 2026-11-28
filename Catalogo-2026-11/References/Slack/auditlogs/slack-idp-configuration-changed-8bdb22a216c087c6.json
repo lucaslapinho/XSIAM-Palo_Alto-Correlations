@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8bdb22a216c087c6",
+  "titulo": "Slack IDP Configuration Changed",
+  "origem": {
+    "id": "Slack.AuditLogs.IDPConfigurationChanged",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/slack_rules/slack_idp_configuration_change.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Slack",
+  "servico": "AuditLogs",
+  "status": "Avaliar dependências",
+  "motivo": "A função Panther usa lógica além das comparações estáticas de campos do audit log.",
+  "mitre": [
+    "T1556"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5f2acee63506bf58",
+  "titulo": "AWS GuardDuty Medium Severity Finding",
+  "origem": {
+    "id": "AWS.GuardDuty.MediumSeverityFinding",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_guardduty_rules/aws_guardduty_med_sev_findings.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "GuardDuty",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer AWS.GuardDuty e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "An AWS GuardDuty IP set was created",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-aws-guardduty-ip-set-was-created.md",
+    "motivo": "Termos do título: guardduty, aws. Plataforma: aws."
+  }
+}

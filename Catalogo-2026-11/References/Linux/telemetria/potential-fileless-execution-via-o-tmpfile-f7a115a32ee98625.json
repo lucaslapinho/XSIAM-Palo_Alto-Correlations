@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f7a115a32ee98625",
+  "titulo": "Potential Fileless Execution via O_TMPFILE",
+  "origem": {
+    "id": "6fdd522d-421c-49f5-884e-0f278c388276",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/defense_evasion_fileless_execution_via_o_tempfile.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Operador de origem sem tradutor.",
+  "mitre": [
+    "T1036",
+    "T1036.005"
+  ]
+}

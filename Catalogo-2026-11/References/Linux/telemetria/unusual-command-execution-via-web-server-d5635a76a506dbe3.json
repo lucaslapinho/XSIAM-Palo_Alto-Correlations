@@ -1,0 +1,30 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d5635a76a506dbe3",
+  "titulo": "Unusual Command Execution via Web Server",
+  "origem": {
+    "id": "65f28c4d-cfc8-4847-9cca-f2fb1e319151",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_webserver_unusual_command_execution.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1505",
+    "T1505.003",
+    "T1059",
+    "T1059.004",
+    "T1071",
+    "T1190"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon Linux shell command execution executed from within a web server",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-linux-shell-command-execution.md",
+    "motivo": "Termos do título: web, server, command, execute. Variante de Uncommon Linux shell command execution. ATT&CK coincidente: T1059, T1059.004. Plataforma: linux."
+  }
+}

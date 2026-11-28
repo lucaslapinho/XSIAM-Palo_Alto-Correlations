@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "be0d494260ba86a3",
+  "titulo": "Windows Subsystem for Linux Distribution Installed",
+  "origem": {
+    "id": "a1699af0-8e1e-4ed0-8ec1-89783538a061",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_wsl_registry_modification.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1112",
+    "T1202",
+    "T1059",
+    "T1059.004"
+  ]
+}

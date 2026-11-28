@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f46987447874bb7b",
+  "titulo": "Service Abuse: HelloSign share with suspicious sender or document name",
+  "origem": {
+    "id": "464d98f3-38b4-5a72-b0d5-e3a148f88025",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/abuse_hellosign_sus_names.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.html, file.message_screenshot, headers.auth_summary, headers.hops, ml.logo_detect, ml.nlu_classifier, regex.contains, regex.icontains, regex.iextract, sender.display_name, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

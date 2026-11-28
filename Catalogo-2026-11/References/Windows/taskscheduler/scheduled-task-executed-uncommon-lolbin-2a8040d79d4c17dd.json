@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2a8040d79d4c17dd",
+  "titulo": "Scheduled Task Executed Uncommon LOLBIN",
+  "origem": {
+    "id": "f0767f15-0fb3-44b9-851e-e8d9a6d0005d",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/taskscheduler/win_taskscheduler_lolbin_execution_via_task_scheduler.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "TaskScheduler",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-TaskScheduler no preset xdr_event_log, Event ID 129. Campos EventData nomeados: Path.",
+  "mitre": [
+    "T1053.005"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "An uncommon lolbin execution by scheduled task",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-uncommon-lolbin-execution-by-scheduled-task.md",
+    "motivo": "Termos do título: lolbin, scheduledtask, execute."
+  }
+}

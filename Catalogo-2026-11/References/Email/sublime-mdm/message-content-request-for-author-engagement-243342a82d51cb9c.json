@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "243342a82d51cb9c",
+  "titulo": "Message content: Request for author engagement",
+  "origem": {
+    "id": "c52f5f19-0928-59bf-8409-d58df640c5a7",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/body_author_engagement_scam.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, headers.auth_summary, regex.icontains, sender.email, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

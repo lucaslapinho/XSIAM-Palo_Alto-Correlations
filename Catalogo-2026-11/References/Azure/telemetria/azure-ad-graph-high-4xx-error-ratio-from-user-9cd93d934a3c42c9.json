@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9cd93d934a3c42c9",
+  "titulo": "Azure AD Graph High 4xx Error Ratio from User",
+  "origem": {
+    "id": "8cbc7793-9ce4-4b7d-9c20-a30afbde2a05",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/discovery_aad_graph_high_4xx_ratio_by_user.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1087",
+    "T1087.004",
+    "T1526"
+  ]
+}

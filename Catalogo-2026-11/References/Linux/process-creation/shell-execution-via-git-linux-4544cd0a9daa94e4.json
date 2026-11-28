@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4544cd0a9daa94e4",
+  "titulo": "Shell Execution via Git - Linux",
+  "origem": {
+    "id": "47b3bbd4-1bf7-48cc-84ab-995362aaa75a",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/process_creation/proc_creation_lnx_git_shell_execution.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Li Ling, Andy Parkidomo, Robert Rakowski, Blake Hartstein (Bloomberg L.P.)"
+  },
+  "plataforma": "Linux",
+  "servico": "process_creation",
+  "status": "Avaliar dependências",
+  "motivo": "Campos sem equivalência nativa verificada: ParentCommandLine, ParentImage",
+  "mitre": [
+    "T1059"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9a2e18d59d55cb54",
+  "titulo": "PowerShell Environment Variable Execution",
+  "origem": {
+    "id": "02c1d8e9-044c-401f-906c-cc95445af8bd",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/powershell_environment_variable_execution.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Nasreddine Bencherchali, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

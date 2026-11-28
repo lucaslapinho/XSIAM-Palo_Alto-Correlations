@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "87a784da4fba36c9",
+  "titulo": "High Number of Process Terminations",
+  "origem": {
+    "id": "67f8443a-4ff3-4a70-916d-3cfa3ae9f02b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/impact_process_kill_threshold.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica threshold no XSIAM.",
+  "mitre": [
+    "T1489",
+    "T1562",
+    "T1562.001"
+  ]
+}

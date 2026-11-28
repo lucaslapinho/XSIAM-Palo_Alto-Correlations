@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1f3a47ff55877b60",
+  "titulo": "Kernel Module Loaded with Tainting Flags",
+  "origem": {
+    "id": "cc3dab79-3706-4775-9404-a722e2b00fed",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_tainted_kernel_module_loaded.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1547",
+    "T1547.006",
+    "T1014"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon kernel module load",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-kernel-module-load.md",
+    "motivo": "Termos do título: kernel, module, load. ATT&CK coincidente: T1014."
+  }
+}

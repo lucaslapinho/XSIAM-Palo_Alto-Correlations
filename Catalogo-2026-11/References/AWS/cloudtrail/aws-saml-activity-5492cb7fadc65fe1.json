@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5492cb7fadc65fe1",
+  "titulo": "AWS SAML Activity",
+  "origem": {
+    "id": "AWS.Suspicious.SAML.Activity",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_cloudtrail_rules/aws_saml_activity.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Panther usa enriquecimento, função auxiliar, transformação ou campo dinâmico.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "An AWS SAML provider was modified",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-aws-saml-provider-was-modified.md",
+    "motivo": "A origem trata criação, alteração e exclusão do provedor SAML. O Analytics citado documenta modificação."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7aaa5e85c70b2f3f",
+  "titulo": "Windows Audit Policy Auditing Option Modified - Registry",
+  "origem": {
+    "id": "27914692-9c62-44ea-9129-ceb429b61bd0",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_audit_policy_auditing_option_modified___registry.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Nasreddine Bencherchali, Bhavin Patel, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

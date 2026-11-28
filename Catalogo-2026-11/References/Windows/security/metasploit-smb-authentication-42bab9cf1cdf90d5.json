@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "42bab9cf1cdf90d5",
+  "titulo": "Metasploit SMB Authentication",
+  "origem": {
+    "id": "72124974-a68b-4366-b990-d30e0b2a190d",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/win_security_metasploit_authentication.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Chakib Gzenayi (@Chak092), Hosni Mribah"
+  },
+  "plataforma": "Windows",
+  "servico": "security",
+  "status": "Avaliar dependências",
+  "motivo": "Regex exige validação de dialeto PCRE/RE2 para ev_workstationname",
+  "mitre": [
+    "T1021.002"
+  ]
+}

@@ -1,0 +1,2 @@
+id_catalogo,titulo,fonte,status,arquivo,licenca,autoria,url_origem
+56f4e7f5f567f818,Django Framework Exceptions,Sigma Rules,Avaliar dependências,References/Django/application/django-framework-exceptions-56f4e7f5f567f818.json,DRL-1.1,Thomas Patzke,https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/django/appframework_django_exceptions.yml

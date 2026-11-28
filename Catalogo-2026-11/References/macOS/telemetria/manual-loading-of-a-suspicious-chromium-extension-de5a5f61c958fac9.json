@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "de5a5f61c958fac9",
+  "titulo": "Manual Loading of a Suspicious Chromium Extension",
+  "origem": {
+    "id": "f1f3070e-045c-4e03-ae58-d11d43d2ee51",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/persistence_manual_chromium_extension_loading.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1176",
+    "T1176.001",
+    "T1539",
+    "T1185"
+  ]
+}

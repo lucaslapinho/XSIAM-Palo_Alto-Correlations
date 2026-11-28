@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "28f26648f39d4a36",
+  "titulo": "OpenAI Failed Login (Base Rule)",
+  "origem": {
+    "id": "OpenAI.Login.Failed",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/openai_rules/openai_login_failed.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "OpenAI",
+  "servico": "Audit",
+  "status": "Avaliar dependências",
+  "motivo": "Requer OpenAI.Audit e tradução de função rule(event), limiar 999999 e dependências utilizadas."
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9e18a442e7f36540",
+  "titulo": "Windows Hidden Schedule Task Settings",
+  "origem": {
+    "id": "0b730470-5fe8-4b13-93a7-fe0ad014d0cc",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_hidden_schedule_task_settings.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo extraído do Splunk requer mapeamento: TaskContent"
+}

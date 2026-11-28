@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7038605fbd0ef86e",
+  "titulo": "VIP Impersonation: VIP handoff with fake forwarded invoice thread",
+  "origem": {
+    "id": "f8f7881e-04d6-5016-811c-20c565f43e4a",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/vip_impersonation_fake_thread_invoice_handoff_struct.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.previous_threads, headers.auth_summary, sender.display_name, sender.email, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

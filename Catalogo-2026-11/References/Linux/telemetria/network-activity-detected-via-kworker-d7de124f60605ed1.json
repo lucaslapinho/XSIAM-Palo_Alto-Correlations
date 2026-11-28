@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d7de124f60605ed1",
+  "titulo": "Network Activity Detected via Kworker",
+  "origem": {
+    "id": "25d917c4-aa3c-4111-974c-286c0312ff95",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/command_and_control_linux_kworker_netcon.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1014",
+    "T1036",
+    "T1036.004",
+    "T1041"
+  ]
+}

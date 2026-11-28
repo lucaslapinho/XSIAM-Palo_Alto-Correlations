@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cd516a5881a3d98b",
+  "titulo": "XSL Script Execution Via WMIC.EXE",
+  "origem": {
+    "id": "05c36dd6-79d6-4a9a-97da-3db20298ab2d",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_wmic_xsl_script_processing.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Timur Zinniatullin, oscd.community, Swachchhanda Shrawan Poudel"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: CommandLine, Hashes, Image, OriginalFileName.",
+  "mitre": [
+    "T1047",
+    "T1220",
+    "T1059.005",
+    "T1059.007"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Remote command execution via wmic.exe",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/remote-command-execution-via-wmic-exe.md",
+    "motivo": "Termos do título: wmic, execute. Predicado-fonte e ficha nativa contêm wmic.exe. ATT&CK coincidente: T1047."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "431753cc18fc7680",
+  "titulo": "Spam: VertiStream/SenderTeam consent disclaimer",
+  "origem": {
+    "id": "ec57e532-9731-569c-ba05-f6c61dc0c1aa",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/spam_vertistream_consent_disclaimer.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, regex.icontains, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

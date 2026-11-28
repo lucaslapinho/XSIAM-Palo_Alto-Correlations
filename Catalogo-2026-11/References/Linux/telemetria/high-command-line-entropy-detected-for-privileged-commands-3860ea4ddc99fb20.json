@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3860ea4ddc99fb20",
+  "titulo": "High Command Line Entropy Detected for Privileged Commands",
+  "origem": {
+    "id": "0cbbb5e0-f93a-47fe-ab72-8213366c38f1",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/pad/privileged_access_ml_linux_high_median_process_command_line_entropy_by_user.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "machine_learning: mapear a fonte ECS e preservar a semântica machine_learning no XSIAM.",
+  "mitre": [
+    "T1078",
+    "T1027"
+  ]
+}

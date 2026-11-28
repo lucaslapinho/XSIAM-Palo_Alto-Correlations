@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bfce8e3ea4b53cd5",
+  "titulo": "Linux Proxy Socks Curl",
+  "origem": {
+    "id": "bd596c22-ad1e-44fc-b242-817253ce8b08",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/linux_proxy_socks_curl.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Splunk, 0xC0FFEEEE, Github Community"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

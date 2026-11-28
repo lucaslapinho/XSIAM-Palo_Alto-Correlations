@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9e0725f94117d805",
+  "titulo": "GCP External User Ownership Invite",
+  "origem": {
+    "id": "GCP.Project.ExternalUserOwnershipInvite",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/gcp_audit_rules/gcp_invite_external_user_as_owner.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "GCP",
+  "servico": "AuditLog",
+  "status": "Avaliar dependências",
+  "motivo": "Requer GCP.AuditLog e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

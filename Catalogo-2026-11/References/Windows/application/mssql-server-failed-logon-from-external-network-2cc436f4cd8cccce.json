@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2cc436f4cd8cccce",
+  "titulo": "MSSQL Server Failed Logon From External Network",
+  "origem": {
+    "id": "ebfe73c2-5bc9-4ed9-aaa8-8b54b2b4777d",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/application/mssqlserver/win_mssql_failed_logon_from_external_network.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "j4son"
+  },
+  "plataforma": "Windows",
+  "servico": "application",
+  "status": "Avaliar dependências",
+  "motivo": "Canal, provedor ou categoria Windows sem mapeamento de esquema validado.",
+  "mitre": [
+    "T1110"
+  ]
+}

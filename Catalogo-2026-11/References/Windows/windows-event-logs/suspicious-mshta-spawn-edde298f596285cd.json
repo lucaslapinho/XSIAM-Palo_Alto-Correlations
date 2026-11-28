@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "edde298f596285cd",
+  "titulo": "Suspicious mshta spawn",
+  "origem": {
+    "id": "4d33a488-5b5f-11eb-ae93-0242ac130002",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/suspicious_mshta_spawn.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Agregação, datamodel ou medidas do tstats requerem tradução específica.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Mshta.exe spawns from a browser process",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/mshta-exe-spawns-from-a-browser-process.md",
+    "motivo": "Termos do título: mshta, spawn."
+  }
+}

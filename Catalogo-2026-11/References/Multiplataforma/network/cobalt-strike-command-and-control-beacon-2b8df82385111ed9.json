@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2b8df82385111ed9",
+  "titulo": "Cobalt Strike Command and Control Beacon",
+  "origem": {
+    "id": "cf53f532-9cc9-445a-9ae7-fced307ec53c",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/network/command_and_control_cobalt_strike_beacon.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1071",
+    "T1071.001",
+    "T1568",
+    "T1568.002"
+  ]
+}

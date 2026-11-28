@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "271ccf2ffd1fb0e5",
+  "titulo": "Remote Thread Creation By Uncommon Source Image",
+  "origem": {
+    "id": "66d31e5f-52d6-40a4-9615-002d3789a119",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/create_remote_thread/create_remote_thread_win_susp_uncommon_source_image.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Perez Diego (@darkquassar), oscd.community"
+  },
+  "plataforma": "Windows",
+  "servico": "create_remote_thread",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campos sem equivalência no manifesto de sysmon / 8: SourceCommandLine, SourceParentImage, TargetParentProcessId",
+  "mitre": [
+    "T1055"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon remote scheduled task creation",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-remote-scheduled-task-creation.md",
+    "motivo": "Termos do título: remote, create. Predicado-fonte e ficha nativa contêm schtasks.exe."
+  }
+}

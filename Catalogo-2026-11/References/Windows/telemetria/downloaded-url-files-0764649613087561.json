@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0764649613087561",
+  "titulo": "Downloaded URL Files",
+  "origem": {
+    "id": "cd82e3d6-1346-4afd-8f22-38388bbf34cb",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/execution_downloaded_url_file.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1204",
+    "T1204.002",
+    "T1566",
+    "T1566.001",
+    "T1566.002"
+  ]
+}

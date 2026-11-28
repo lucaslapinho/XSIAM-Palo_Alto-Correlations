@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e22463bccfe1ce0e",
+  "titulo": "Callback phishing solicitation in message body",
+  "origem": {
+    "id": "10a3a446-c70f-5843-a4e4-4d815d33fcb1",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/body_callback_phishing_no_attachment.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.ocr, body.current_thread, file.explode, file.message_screenshot, headers.auth_summary, headers.mailer, headers.message_id, ml.logo_detect, network.whois, profile.by_sender, regex.icontains, regex.icount.",
+  "mitre": [
+    "T1566"
+  ]
+}

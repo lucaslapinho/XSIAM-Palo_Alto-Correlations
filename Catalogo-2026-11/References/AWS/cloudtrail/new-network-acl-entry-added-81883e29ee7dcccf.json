@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "81883e29ee7dcccf",
+  "titulo": "New Network ACL Entry Added",
+  "origem": {
+    "id": "e1f7febb-7b94-4234-b5c6-00fb8500f5dd",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/aws/cloudtrail/aws_cloudtrail_new_acl_entries.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "jamesc-grafana"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw conforme perfil histórico do projeto. Validar tipos, campos e coleta da ação no tenant atual.",
+  "mitre": [
+    "T1686.001"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "AWS network ACL rule creation",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-network-acl-rule-creation.md",
+    "motivo": "A regra aceita a chamada CreateNetworkAclEntry sem exigir sucesso. A documentação descreve a criação efetiva da regra."
+  }
+}

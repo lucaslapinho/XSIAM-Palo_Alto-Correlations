@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bb5b0468facf83a4",
+  "titulo": "Link: QR Code with suspicious language (untrusted sender)",
+  "origem": {
+    "id": "25a84d1c-9578-53e3-98a7-ca9b43abb28b",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_qr_code_suspicious_language_fts.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.scan_base64, body.current_thread, file.explode, headers.auth_summary, ml.nlu_classifier, profile.by_sender, regex.icontains, sender.email, strings.decode_hex, strings.icontains, strings.strings.",
+  "mitre": [
+    "T1566"
+  ]
+}

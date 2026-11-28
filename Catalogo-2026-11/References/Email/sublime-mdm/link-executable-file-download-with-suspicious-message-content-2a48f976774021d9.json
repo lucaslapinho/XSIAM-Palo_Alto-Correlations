@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2a48f976774021d9",
+  "titulo": "Link: Executable file download with suspicious message content",
+  "origem": {
+    "id": "ce9a4926-6e38-5af4-8740-4a141e84958b",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_executable_suspicious.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.links, body.previous_threads, headers.auth_summary, headers.in_reply_to, headers.references, ml.nlu_classifier, sender.email, strings.concat, strings.iends_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

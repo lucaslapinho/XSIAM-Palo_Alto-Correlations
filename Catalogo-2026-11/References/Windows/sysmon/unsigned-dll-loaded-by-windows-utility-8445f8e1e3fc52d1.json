@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8445f8e1e3fc52d1",
+  "titulo": "Unsigned DLL Loaded by Windows Utility",
+  "origem": {
+    "id": "b5de0c9a-6f19-43e0-af4e-55ad01f550af",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/image_load/image_load_susp_unsigned_dll.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Swachchhanda Shrawan Poudel"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 7. Campos EventData nomeados: Image, ImageLoaded, SignatureStatus, Signed.",
+  "mitre": [
+    "T1218.011",
+    "T1218.010"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Unsigned DLL Side-Loading of a Windows system DLL name",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/unsigned-dll-side-loading.md",
+    "motivo": "Termos do título: unsigned, load, dll, windows. Variante de Unsigned DLL Side-Loading. Plataforma: windows."
+  }
+}

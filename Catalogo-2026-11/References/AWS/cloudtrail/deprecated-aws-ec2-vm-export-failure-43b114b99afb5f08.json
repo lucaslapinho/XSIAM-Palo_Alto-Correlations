@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "43b114b99afb5f08",
+  "titulo": "Deprecated - AWS EC2 VM Export Failure",
+  "origem": {
+    "id": "e919611d-6b6f-493b-8314-7ed6ac2e413b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/_deprecated/exfiltration_ec2_vm_export_failure.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic, Austin Songer"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Referência • regra descontinuada",
+  "motivo": "A fonte marca esta regra como descontinuada.",
+  "mitre": [
+    "T1537",
+    "T1005"
+  ]
+}

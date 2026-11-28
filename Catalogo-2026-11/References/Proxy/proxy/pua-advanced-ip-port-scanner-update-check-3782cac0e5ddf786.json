@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3782cac0e5ddf786",
+  "titulo": "PUA - Advanced IP/Port Scanner Update Check",
+  "origem": {
+    "id": "1a9bb21a-1bb5-42d7-aa05-3219c7c8f47d",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/web/proxy_generic/proxy_pua_advanced_ip_scanner_update_check.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Axel Olsson"
+  },
+  "plataforma": "Proxy",
+  "servico": "proxy",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"category\":\"proxy\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1590"
+  ]
+}

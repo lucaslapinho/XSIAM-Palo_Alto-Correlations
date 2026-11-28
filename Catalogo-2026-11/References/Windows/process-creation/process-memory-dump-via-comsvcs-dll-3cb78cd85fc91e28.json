@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3cb78cd85fc91e28",
+  "titulo": "Process Memory Dump Via Comsvcs.DLL",
+  "origem": {
+    "id": "646ea171-dded-4578-8a4d-65e9822892e3",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_rundll32_process_dump_via_comsvcs.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems), Modexp, Nasreddine Bencherchali (Nextron Systems), Swachchhanda Shrawan Poudel (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.",
+  "mitre": [
+    "T1036",
+    "T1003.001"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Memory dumping with comsvcs.dll",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/memory-dumping-with-comsvcs-dll.md",
+    "motivo": "A origem usa rastros de acesso a processo ou padrões da linha de comando com comsvcs. A ficha nativa descreve dump realizado; a abrangência de variantes, falhas e fonte da telemetria difere. Fonte requerida: XDR Agent."
+  }
+}

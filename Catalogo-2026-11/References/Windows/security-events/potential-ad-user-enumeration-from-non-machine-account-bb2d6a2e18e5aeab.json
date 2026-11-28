@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bb2d6a2e18e5aeab",
+  "titulo": "Potential AD User Enumeration From Non-Machine Account",
+  "origem": {
+    "id": "ab6bffca-beff-4baa-af11-6733f296d57a",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/win_security_ad_user_enumeration.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Maxime Thiebaut (@0xThiebaut)"
+  },
+  "plataforma": "Windows",
+  "servico": "Security Events",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Security-Auditing no preset xdr_event_log, Event ID 4662. Campos EventData nomeados: AccessMask, ObjectType, SubjectUserName.",
+  "mitre": [
+    "T1087.002"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Unusual IAM enumeration activity by a non-user Identity",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/unusual-iam-enumeration-activity-by-a-non-user-identity.md",
+    "motivo": "Termos do título: non, enum."
+  }
+}

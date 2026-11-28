@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "59fc7d1ba8c6e1d4",
+  "titulo": "GCP Vertex AI Caller Impossible Travel",
+  "origem": {
+    "id": "9bd6800b-a299-4c2f-978d-8219560bbee5",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/gcp_vertexai/credential_access_gcp_vertexai_caller_impossible_travel.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "GCP",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1528",
+    "T1078",
+    "T1078.004"
+  ]
+}

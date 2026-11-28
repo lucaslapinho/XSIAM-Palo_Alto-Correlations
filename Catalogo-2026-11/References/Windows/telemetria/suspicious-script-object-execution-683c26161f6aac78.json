@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "683c26161f6aac78",
+  "titulo": "Suspicious Script Object Execution",
+  "origem": {
+    "id": "4ed678a9-3a4f-41fb-9fea-f85a6e0a0dff",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_suspicious_scrobj_load.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1218",
+    "T1218.010",
+    "T1059"
+  ]
+}

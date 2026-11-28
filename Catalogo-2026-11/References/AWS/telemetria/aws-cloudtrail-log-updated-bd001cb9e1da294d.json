@@ -1,0 +1,29 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bd001cb9e1da294d",
+  "titulo": "AWS CloudTrail Log Updated",
+  "origem": {
+    "id": "3e002465-876f-4f04-b016-84ef48ce7e5d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/impact_cloudtrail_logging_updated.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Ignorar • Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw; confirmar projeção de campos e tipos do JSON. Semântica de event.outcome segundo o pipeline aws.cloudtrail da Elastic; aplicar intervalo original no Query Center.",
+  "mitre": [
+    "T1565",
+    "T1565.001",
+    "T1530",
+    "T1562",
+    "T1562.008"
+  ],
+  "analytics": {
+    "status": "Cobertura nativa documentada",
+    "detector": "AWS CloudTrail modification",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-cloudtrail-modification.md",
+    "motivo": "UpdateTrail bem-sucedido altera a configuração do trail. As buscas restringem o agente, e o Analytics cobre a alteração."
+  }
+}

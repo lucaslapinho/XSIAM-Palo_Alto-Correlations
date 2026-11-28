@@ -1,0 +1,33 @@
+[
+  {
+    "rule_id": 500516,
+    "name": "CAT_WINDOWS_Windows PsTools Recon Usage [35b70fdf]",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Predicado por evento no preset; Sysmon Operational EID 1. Requer os campos EventData indicados. Adaptação para uma linha por evento correspondente. O SPL agrupa por chaves e pode suprimir grupos com chave nula; a consulta XQL mantém ocorrências individuais, inclusive com chave de agrupamento ausente. Considera a macro final de tuning padrão sem exclusões locais.\nconfig case_sensitive = true\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 1\n| alter src_image = json_extract_scalar(action_evtlog_data_fields, \"$.Image\"),\n        src_originalfilename = json_extract_scalar(action_evtlog_data_fields, \"$.OriginalFileName\")\n| filter ((src_image != null and (src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?PsGetsid\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?PsGetsid64\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?PsInfo\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?PsInfo64\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?pslist\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?pslist64\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?PsLoggedon\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?PsLoggedon64\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?psloglist\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?psloglist64\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?PsPing\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?PsPing64\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?PsService\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?PsService64\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Tcpvcon\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Tcpvcon64\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Tcpvcon64a\\\\.exe\\\\z\"\"\")) or (src_originalfilename != null and (src_originalfilename ~= \"\"\"(?is)\\\\APsGetSid\\\\.exe\\\\z\"\"\" or src_originalfilename ~= \"\"\"(?is)\\\\APsinfo\\\\.exe\\\\z\"\"\" or src_originalfilename ~= \"\"\"(?is)\\\\Apslist\\\\.exe\\\\z\"\"\" or src_originalfilename ~= \"\"\"(?is)\\\\Apsloggedon\\\\.exe\\\\z\"\"\" or src_originalfilename ~= \"\"\"(?is)\\\\Apsloglist\\\\.exe\\\\z\"\"\" or src_originalfilename ~= \"\"\"(?is)\\\\Apsping\\\\.exe\\\\z\"\"\" or src_originalfilename ~= \"\"\"(?is)\\\\Apsservice\\\\.exe\\\\z\"\"\" or src_originalfilename ~= \"\"\"(?is)\\\\ATcpvcon\\\\.exe\\\\z\"\"\")))\n| fields _time, agent_hostname, action_evtlog_provider_name, action_evtlog_event_id, action_evtlog_data_fields",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Splunk Security Content (Apache-2.0). Origem https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_pstools_recon_usage.yml | Autoria Nasreddine Bencherchali",
+    "alert_name": "CAT_WINDOWS_Windows PsTools Recon Usage [35b70fdf]",
+    "alert_category": "OTHER",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Windows PsTools Recon Usage.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {},
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

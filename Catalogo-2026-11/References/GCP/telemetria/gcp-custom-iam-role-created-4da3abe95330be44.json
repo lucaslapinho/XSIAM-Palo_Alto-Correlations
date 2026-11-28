@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4da3abe95330be44",
+  "titulo": "GCP: Custom IAM Role Created",
+  "origem": {
+    "id": "12502.18530",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/cloud/gcp_custom_iam_role_created/gcp_custom_iam_role_created-snowflake-gcpaudit.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "GCP",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Dataset, janela temporal ou SQL fora dos perfis CloudTrail e criação de processo.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "IAM role was created",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/iam-role-was-created.md",
+    "motivo": "Termos do título: iam, role, create. Plataforma: gcp."
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d7e79e830325fba8",
+  "titulo": "Unusual SSHD Child Process",
+  "origem": {
+    "id": "4c3c6c47-e38f-4944-be27-5c80be973bd7",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_unusual_sshd_child_process.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1133",
+    "T1546",
+    "T1546.004",
+    "T1021",
+    "T1021.004",
+    "T1563",
+    "T1563.001"
+  ]
+}

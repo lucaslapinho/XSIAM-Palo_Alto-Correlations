@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "132ae9ed276d6fa7",
+  "titulo": "Kubernetes Privileged Pod Created",
+  "origem": {
+    "id": "c7908cac-337a-4f38-b50d-5eeb78bdb531",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/kubernetes/privilege_escalation_privileged_pod_created.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1611",
+    "T1610"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Kubernetes Privileged Pod Creation",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/kubernetes-privileged-pod-creation.md",
+    "motivo": "A consulta seleciona pods privilegiados com exclusões de imagens. As variantes nativas publicadas usam primeira ocorrência; verificar repetições."
+  }
+}

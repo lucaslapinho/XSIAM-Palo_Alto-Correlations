@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "27d4a8c9649a74d6",
+  "titulo": "AWS IAM AdministratorAccess Policy Attached to User",
+  "origem": {
+    "id": "9aa4be8d-5828-417d-9f54-7cd304571b24",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/privilege_escalation_iam_administratoraccess_policy_attached_to_user.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1098",
+    "T1098.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "IAM policy was attached to role",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/iam-policy-was-attached-to-role.md",
+    "motivo": "Termos do título: attached, iam, policy. ATT&CK coincidente: T1098.003. Plataforma: aws."
+  }
+}

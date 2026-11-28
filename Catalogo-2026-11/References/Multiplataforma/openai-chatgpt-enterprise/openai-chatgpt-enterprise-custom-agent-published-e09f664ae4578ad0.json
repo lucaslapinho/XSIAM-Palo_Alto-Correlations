@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e09f664ae4578ad0",
+  "titulo": "OpenAI ChatGPT Enterprise Custom Agent Published",
+  "origem": {
+    "id": "c73d406c-4399-40f2-a255-4a42f8ead9e0",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/openai_chatgpt_enterprise/persistence_openai_chatgpt_enterprise_custom_agent_published.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Openai_Chatgpt_Enterprise",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1176"
+  ]
+}

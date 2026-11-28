@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5da66e685b060855",
+  "titulo": "Service abuse: Dropbox share from new domain",
+  "origem": {
+    "id": "0e664bd9-c3dd-53ca-a912-bb1a627e22ae",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/abuse_dropbox_new_domain.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.profile, headers.auth_summary, headers.reply_to, network.whois, sender.email, strings.ends_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "795f94f801ae46fc",
+  "titulo": "Notion Workspace Exported",
+  "origem": {
+    "id": "Notion.Workspace.Exported",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/notion_rules/notion_workspace_exported.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Notion",
+  "servico": "AuditLogs",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Notion.AuditLogs e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

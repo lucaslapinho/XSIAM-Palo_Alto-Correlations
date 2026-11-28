@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1be33785c34f741f",
+  "titulo": "Attachment: RTF with link to free-hosted Cloudflare Pages",
+  "origem": {
+    "id": "017a97cc-4a5c-5475-8fa2-5e89a491c36c",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_rtf_cloudflare_link_from_free_email_sender.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: file.explode, ml.link_analysis.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bbe2e59b4a1051f8",
+  "titulo": "Unusual Process Spawned by a Parent Process",
+  "origem": {
+    "id": "ea09ff26-3902-4c53-bb8e-24b7a5d029dd",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/problemchild/defense_evasion_ml_rare_process_for_a_parent_process.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "machine_learning: mapear a fonte ECS e preservar a semântica machine_learning no XSIAM.",
+  "mitre": [
+    "T1036",
+    "T1218"
+  ]
+}

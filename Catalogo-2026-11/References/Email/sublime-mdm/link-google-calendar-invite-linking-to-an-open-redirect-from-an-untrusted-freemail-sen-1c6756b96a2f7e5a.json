@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1c6756b96a2f7e5a",
+  "titulo": "Link: Google Calendar invite linking to an open redirect from an untrusted freemail sender",
+  "origem": {
+    "id": "bb4f1ea9-0888-5f93-bbfe-fcb7f08ba500",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_gcal_invite_open_redirect.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, headers.auth_summary, headers.message_id, ml.link_analysis, profile.by_sender, sender.email, strings.icontains, strings.iends_with, strings.ilike.",
+  "mitre": [
+    "T1566"
+  ]
+}

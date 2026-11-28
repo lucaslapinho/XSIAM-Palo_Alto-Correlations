@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2a0e7fe5411c680d",
+  "titulo": "Callback phishing: Branded invoice from sender/reply-to domain less than 30 days old",
+  "origem": {
+    "id": "e6f4af53-dbb6-5917-acee-bfd7d8042c03",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/callback_phishing_invoice_fraud_30d_domains.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.ocr, body.current_thread, file.message_screenshot, headers.reply_to, headers.return_path, ml.logo_detect, ml.nlu_classifier, network.whois, profile.by_sender, regex.icontains, sender.email, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

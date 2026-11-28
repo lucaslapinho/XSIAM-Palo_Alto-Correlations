@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "aac65681524e0cfb",
+  "titulo": "Wscript_Cscript Execution",
+  "origem": {
+    "id": "1029.14519",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/endpoint/wscript_cscript_execution/wscript_cscript_execution-snowflake-crowdstrikefdr_process.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Operador, escape de literal SQL ou construção fora do perfil.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Wscript/Cscript loads .NET DLLs",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/wscript-cscript-loads-net-dlls.md",
+    "motivo": "Termos do título: cscript, wscript."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "85378085ce517704",
+  "titulo": "AWS STS GetSessionToken Misuse",
+  "origem": {
+    "id": "b45ab1d2-712f-4f01-a751-df3826969807",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/aws/cloudtrail/aws_sts_getsessiontoken_misuse.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Songer @austinsonger"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw conforme perfil histórico do projeto. Validar tipos, campos e coleta da ação no tenant atual.",
+  "mitre": [
+    "T1548",
+    "T1550",
+    "T1550.001"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "AWS STS temporary credentials were generated",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-sts-temporary-credentials-were-generated.md",
+    "motivo": "GetSessionToken por IAMUser é verificado sem filtro de resultado. O Analytics descreve geração efetiva das credenciais temporárias."
+  }
+}

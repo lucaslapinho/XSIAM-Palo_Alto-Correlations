@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c6074bcc750971ca",
+  "titulo": "Execution via Windows Subsystem for Linux",
+  "origem": {
+    "id": "db7dbad5-08d2-4d25-b9b1-d3a1e4a15efd",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_wsl_child_process.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: data_stream.dataset",
+  "mitre": [
+    "T1202",
+    "T1059",
+    "T1059.004"
+  ]
+}

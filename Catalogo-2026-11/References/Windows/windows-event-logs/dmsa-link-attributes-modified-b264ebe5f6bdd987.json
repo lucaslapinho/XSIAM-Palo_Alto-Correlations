@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b264ebe5f6bdd987",
+  "titulo": "DMSA Link Attributes Modified",
+  "origem": {
+    "id": "9b111d8e-92e0-4153-88bc-daefc1333aba",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/powershell/powershell_script/posh_ps_modification_of_dmsa_link_attribute.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Swachchhanda Shrawan Poudel (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-PowerShell/PowerShellCore no preset xdr_event_log, Event ID 4104. Campos EventData nomeados: ScriptBlockText.",
+  "mitre": [
+    "T1078.002",
+    "T1098"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious account attribute modification that matches that of a sensitive machine account",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/suspicious-account-attribute-modification-that-matches-that-of-another-account.md",
+    "motivo": "Termos do título: attribute, change. Variante de Suspicious account attribute modification that matches that of another account. ATT&CK coincidente: T1078.002, T1098. Plataforma: windows."
+  }
+}

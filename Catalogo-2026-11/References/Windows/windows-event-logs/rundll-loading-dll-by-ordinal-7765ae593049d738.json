@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7765ae593049d738",
+  "titulo": "RunDLL Loading DLL By Ordinal",
+  "origem": {
+    "id": "6c135f8d-5e60-454e-80b7-c56eed739833",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/rundll_loading_dll_by_ordinal.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, David Dorsey, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Avaliar dependências",
+  "motivo": "Agregação, datamodel ou medidas do tstats requerem tradução específica."
+}

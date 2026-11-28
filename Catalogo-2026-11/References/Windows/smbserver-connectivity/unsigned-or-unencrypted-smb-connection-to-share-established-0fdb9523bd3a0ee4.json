@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0fdb9523bd3a0ee4",
+  "titulo": "Unsigned or Unencrypted SMB Connection to Share Established",
+  "origem": {
+    "id": "8d91f6e4-9f3b-4c21-ae41-2c5b7d9f7a12",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/smbserver/connectivity/win_smbserver_connectivity_unsigned_and_unencrypted_share_connection.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Mohamed Abdelghani"
+  },
+  "plataforma": "Windows",
+  "servico": "smbserver-connectivity",
+  "status": "Reter • revisar Analytics",
+  "motivo": "EventID de smbserver-connectivity ausente no manifesto verificado: 4000",
+  "mitre": [
+    "T1021.002"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "A user established an SMB connection to multiple hosts",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-user-established-an-smb-connection-to-multiple-hosts.md",
+    "motivo": "Termos do título: established, smb, connect."
+  }
+}

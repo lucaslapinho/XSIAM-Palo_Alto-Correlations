@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e40aa7d5d2ef21ed",
+  "titulo": "User Added to Local Administrator Group",
+  "origem": {
+    "id": "c265cf08-3f99-46c1-8d59-328247057d57",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/win_security_user_added_to_local_administrators.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "Security",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer o dataset microsoft_windows_raw e ingestão do canal Security com event_id e provider_name. Conferir chaves do payload em event_data/user_data: SubjectUserName, TargetSid, TargetUserName.",
+  "mitre": [
+    "T1078",
+    "T1098"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "User added to the Windows local Administrator group",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/member-added-to-a-windows-local-security-group.md",
+    "motivo": "Termos do título: local, admin, group, add. Variante de Member added to a Windows local security group. ATT&CK coincidente: T1078, T1098. Plataforma: windows."
+  }
+}

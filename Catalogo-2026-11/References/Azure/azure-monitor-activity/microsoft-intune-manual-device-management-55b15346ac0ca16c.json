@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "55b15346ac0ca16c",
+  "titulo": "Microsoft Intune Manual Device Management",
+  "origem": {
+    "id": "5ca7ebee-4ee7-4cf2-b3be-0ea26a00d822",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/microsoft_intune_manual_device_management.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Dean Luxton"
+  },
+  "plataforma": "Azure",
+  "servico": "Azure Monitor Activity",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

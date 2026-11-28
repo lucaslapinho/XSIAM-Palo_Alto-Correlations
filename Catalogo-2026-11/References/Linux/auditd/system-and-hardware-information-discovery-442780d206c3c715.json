@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "442780d206c3c715",
+  "titulo": "System and Hardware Information Discovery",
+  "origem": {
+    "id": "1f358e2e-cb63-43c3-b575-dfb072a6814f",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/auditd/path/lnx_auditd_system_info_discovery2.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Ömer Günal, oscd.community"
+  },
+  "plataforma": "Linux",
+  "servico": "auditd",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"linux\",\"service\":\"auditd\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1082"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon AppleScript with a potential discovery command was executed via the command line, querying hardware or software information",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-applescript-with-a-potential-discovery-command-was-executed-via-the-command-line.md",
+    "motivo": "Termos do título: hardware, enum. Variante de Uncommon AppleScript with a potential discovery command was executed via the command line. ATT&CK coincidente: T1082."
+  }
+}

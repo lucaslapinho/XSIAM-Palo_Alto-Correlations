@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c7f02d4520ba16f1",
+  "titulo": "Service abuse: Zohodesk reply-to mismatch with job scam indicators",
+  "origem": {
+    "id": "af2ab304-7f1e-5284-936d-f04ae91370f7",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/service_abuse_zohodesk_job_scam.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, headers.reply_to, ml.nlu_classifier, sender.email, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

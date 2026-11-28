@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "25c143d7db5d855d",
+  "titulo": "High Mean of RDP Session Duration",
+  "origem": {
+    "id": "a74c60cb-70ee-4629-a127-608ead14ebf1",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/lmd/lateral_movement_ml_high_mean_rdp_session_duration.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Lmd",
+  "status": "Avaliar dependências",
+  "motivo": "machine_learning: mapear a fonte ECS e preservar a semântica machine_learning no XSIAM.",
+  "mitre": [
+    "T1021",
+    "T1021.001",
+    "T1210"
+  ]
+}

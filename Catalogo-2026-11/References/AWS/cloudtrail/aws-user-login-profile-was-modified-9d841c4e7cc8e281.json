@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9d841c4e7cc8e281",
+  "titulo": "AWS User Login Profile Was Modified",
+  "origem": {
+    "id": "055fb148-60f8-462d-ad16-26926ce050f1",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/aws/cloudtrail/aws_update_login_profile.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "toffeebr33k"
+  },
+  "plataforma": "AWS",
+  "servico": "cloudtrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Modificador Sigma exige revisão: userIdentity.arn|fieldref",
+  "mitre": [
+    "T1098"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "An identity created or updated password for an IAM user",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-identity-created-or-updated-password-for-an-iam-user.md",
+    "motivo": "O Analytics destaca senha IAM criada ou alterada por identidade suspeita. A fonte possui condições próprias sobre autor, alvo, criação, exclusão ou resultado."
+  }
+}

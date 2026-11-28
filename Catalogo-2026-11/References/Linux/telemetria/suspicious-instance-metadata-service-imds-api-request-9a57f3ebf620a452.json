@@ -1,0 +1,29 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9a57f3ebf620a452",
+  "titulo": "Suspicious Instance Metadata Service (IMDS) API Request",
+  "origem": {
+    "id": "ad02da2f-443d-454c-a12e-d9e6c65831ff",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/credential_access_suspicious_instance_metadata_service_api_request.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1552",
+    "T1552.005",
+    "T1016",
+    "T1082",
+    "T1580"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Unusual cloud Instance Metadata Service (IMDS) access",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/unusual-cloud-instance-metadata-service-imds-access.md",
+    "motivo": "Termos do título: imds, metadata, instance, service. Contexto: request. ATT&CK coincidente: T1552.005."
+  }
+}

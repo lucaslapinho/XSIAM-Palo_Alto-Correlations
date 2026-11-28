@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c9acf8ea39308f1a",
+  "titulo": "Clear PowerShell History - PowerShell",
+  "origem": {
+    "id": "26b692dc-1722-49b2-b496-a8258aa6371d",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/powershell/powershell_script/posh_ps_clear_powershell_history.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Ilyas Ochkov, Jonhnathan Ribeiro, Daniil Yugoslavskiy, oscd.community"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-PowerShell/PowerShellCore no preset xdr_event_log, Event ID 4104. Campos EventData nomeados: ScriptBlockText.",
+  "mitre": [
+    "T1070.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon attempt to clear shell history",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-attempt-to-clear-shell-history.md",
+    "motivo": "Termos do título: history, clear."
+  }
+}

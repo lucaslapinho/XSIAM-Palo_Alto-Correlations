@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c7eebfdeced9ea50",
+  "titulo": "Linux SSH Authorized Keys Modification",
+  "origem": {
+    "id": "f5ab595e-28e5-4327-8077-5008ba97c850",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/linux_ssh_authorized_keys_modification.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Splunk"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "A process modified an SSH authorized\\_keys file",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-process-modified-an-ssh-authorized-keys-file.md",
+    "motivo": "A lógica original usa criação, modificação, exclusão ou menção do caminho ao executar comandos. O Analytics documenta modificação de authorized_keys/authorized_keys2; equivalência por operação e sistema exige confirmação."
+  }
+}

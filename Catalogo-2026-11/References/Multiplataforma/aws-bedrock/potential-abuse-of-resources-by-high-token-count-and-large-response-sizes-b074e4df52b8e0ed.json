@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b074e4df52b8e0ed",
+  "titulo": "Potential Abuse of Resources by High Token Count and Large Response Sizes",
+  "origem": {
+    "id": "b1773d05-f349-45fb-9850-287b8f92f02d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws_bedrock/aws_bedrock_high_resource_consumption_detection.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Aws_Bedrock",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM."
+}

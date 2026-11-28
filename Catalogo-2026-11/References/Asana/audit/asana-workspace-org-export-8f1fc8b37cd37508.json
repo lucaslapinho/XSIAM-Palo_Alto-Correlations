@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8f1fc8b37cd37508",
+  "titulo": "Asana Workspace Org Export",
+  "origem": {
+    "id": "Asana.Workspace.Org.Export",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/asana_rules/asana_workspace_org_export.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Asana",
+  "servico": "Audit",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Asana.Audit e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

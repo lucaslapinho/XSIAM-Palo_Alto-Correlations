@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9f46ad8c598d51da",
+  "titulo": "Brand impersonation: Binance",
+  "origem": {
+    "id": "c3302a76-ff5f-5619-b806-2bfec382f588",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/impersonation_binance.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, ml.nlu_classifier, sender.display_name, sender.email, strings.ilevenshtein, strings.ilike.",
+  "mitre": [
+    "T1566"
+  ]
+}

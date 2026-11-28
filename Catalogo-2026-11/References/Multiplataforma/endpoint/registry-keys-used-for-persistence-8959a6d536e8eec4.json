@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8959a6d536e8eec4",
+  "titulo": "Registry Keys Used For Persistence",
+  "origem": {
+    "id": "f5f6af30-7aa7-4295-bfe9-07fe87c01a4b",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/registry_keys_used_for_persistence.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Jose Hernandez, David Dorsey, Teoderick Contreras, Rod Soto, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

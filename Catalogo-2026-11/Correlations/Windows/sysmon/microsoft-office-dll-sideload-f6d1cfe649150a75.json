@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 502420,
+    "name": "CAT_WINDOWS_Microsoft Office DLL Sideload [f6d1cfe6]",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 7. Campos EventData nomeados: ImageLoaded.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 7\n| alter ev_imageloaded = json_extract_scalar(action_evtlog_data_fields, \"$.ImageLoaded\")\n| filter ((ev_imageloaded != null and ev_imageloaded ~= \"\"\"(?is)^.*\\\\x5coutllib\\\\x2edll$\"\"\") and (not ((ev_imageloaded != null and (ev_imageloaded ~= \"\"\"(?is)^C:\\\\x5cProgram Files\\\\x5cMicrosoft Office\\\\x5cOFFICE.*$\"\"\" or ev_imageloaded ~= \"\"\"(?is)^C:\\\\x5cProgram Files \\\\x28x86\\\\x29\\\\x5cMicrosoft Office\\\\x5cOFFICE.*$\"\"\" or ev_imageloaded ~= \"\"\"(?is)^C:\\\\x5cProgram Files\\\\x5cMicrosoft Office\\\\x5cRoot\\\\x5cOFFICE.*$\"\"\" or ev_imageloaded ~= \"\"\"(?is)^C:\\\\x5cProgram Files \\\\x28x86\\\\x29\\\\x5cMicrosoft Office\\\\x5cRoot\\\\x5cOFFICE.*$\"\"\")))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/image_load/image_load_side_load_office_dlls.yml | Autoria Nasreddine Bencherchali (Nextron Systems), Wietze Beukema (project and research)",
+    "alert_name": "CAT_WINDOWS_Microsoft Office DLL Sideload [f6d1cfe6]",
+    "alert_category": "EXECUTION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Microsoft Office DLL Sideload. Endpoint $agent_hostname . Autoria da regra Sigma Nasreddine Bencherchali (Nextron Systems), Wietze Beukema (project and research).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0002 - Execution": [
+        "T1574.001 - Hijack Execution Flow: DLL"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

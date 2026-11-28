@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d0dcf9f91a6cfd09",
+  "titulo": "Potential Privilege Escalation via Linux DAC permissions",
+  "origem": {
+    "id": "f7c70f2e-4616-439c-85ac-5b98415042fe",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/privilege_escalation_dac_permissions.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1068",
+    "T1003",
+    "T1003.008",
+    "T1552",
+    "T1552.004"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6297bbd05bc40077",
+  "titulo": "Windows Vulnerable Driver Loaded",
+  "origem": {
+    "id": "a2b1f1ef-221f-4187-b2a4-d4b08ec745f4",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_vulnerable_driver_loaded.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon and known vulnerable driver loaded",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-driver-loaded.md",
+    "motivo": "Termos do título: vulnerable, driver, load. Variante de Uncommon driver loaded."
+  }
+}

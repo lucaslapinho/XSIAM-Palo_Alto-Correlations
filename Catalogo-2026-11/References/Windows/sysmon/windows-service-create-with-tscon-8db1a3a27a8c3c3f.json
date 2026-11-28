@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8db1a3a27a8c3c3f",
+  "titulo": "Windows Service Create with Tscon",
+  "origem": {
+    "id": "c13b3d74-6b63-4db5-a841-4206f0370077",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_service_create_with_tscon.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Predicado por evento no preset; Sysmon Operational EID 1. Requer os campos EventData indicados. Adaptação para uma linha por evento correspondente. O SPL agrupa por chaves e pode suprimir grupos com chave nula; a consulta XQL mantém ocorrências individuais, inclusive com chave de agrupamento ausente. Considera a macro final de tuning padrão sem exclusões locais.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon Service Create/Config",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-service-create-config.md",
+    "motivo": "Termos do título: service, create. Predicado-fonte e ficha nativa contêm sc.exe."
+  }
+}

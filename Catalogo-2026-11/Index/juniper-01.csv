@@ -1,0 +1,2 @@
+id_catalogo,titulo,fonte,status,arquivo,licenca,autoria,url_origem
+b94869bcc1687994,Juniper BGP Missing MD5,Sigma Rules,Avaliar dependências,References/Juniper/bgp/juniper-bgp-missing-md5-b94869bcc1687994.json,DRL-1.1,Tim Brown,https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/network/juniper/bgp/juniper_bgp_missing_md5.yml

@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d36761755583b3cd",
+  "titulo": "GenAI Agent Instruction File Written to Downloads",
+  "origem": {
+    "id": "c6c790fe-2bfa-45fa-b3c5-6b702e66bbea",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/initial_access_genai_agent_instruction_file_in_downloads.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1189",
+    "T1204",
+    "T1204.002"
+  ]
+}

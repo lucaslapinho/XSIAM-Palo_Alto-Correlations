@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "295d6e25947c55b3",
+  "titulo": "Clipboard Collection of Image Data with Xclip Tool",
+  "origem": {
+    "id": "f200dc3f-b219-425d-a17e-c38467364816",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/auditd/execve/lnx_auditd_clipboard_image_collection.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Pawel Mazur"
+  },
+  "plataforma": "Linux",
+  "servico": "auditd",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"linux\",\"service\":\"auditd\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1115"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "00987423de166826",
+  "titulo": "AWS SAML Update identity provider",
+  "origem": {
+    "id": "2f0604c6-6030-11eb-ae93-0242ac130002",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/aws_saml_update_identity_provider.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Rod Soto, Splunk"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "An AWS SAML provider was modified",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-aws-saml-provider-was-modified.md",
+    "motivo": "As buscas consideram UpdateSAMLProvider mesmo sem resultado de sucesso explícito. O Analytics descreve modificação efetiva."
+  }
+}

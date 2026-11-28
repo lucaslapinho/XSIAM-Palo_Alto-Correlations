@@ -1,0 +1,30 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2dffceb924b819d4",
+  "titulo": "Unusual Child Execution via Web Server",
+  "origem": {
+    "id": "b2f0ea08-2b60-4a2d-93d7-fe996a30031a",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_webserver_unusual_child_execution.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1505",
+    "T1505.003",
+    "T1059",
+    "T1059.004",
+    "T1071",
+    "T1190"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "An executable was written and executed by a web server",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-executable-was-written-and-executed-by-a-web-server.md",
+    "motivo": "Termos do título: web, server, execute. ATT&CK coincidente: T1505.003."
+  }
+}

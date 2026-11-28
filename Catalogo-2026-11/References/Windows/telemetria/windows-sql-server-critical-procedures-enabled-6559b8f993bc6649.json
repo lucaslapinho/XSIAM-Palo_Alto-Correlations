@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6559b8f993bc6649",
+  "titulo": "Windows SQL Server Critical Procedures Enabled",
+  "origem": {
+    "id": "d0434864-b043-41e3-8c08-30e53605e9cb",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_sql_server_critical_procedures_enabled.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Splunk, sidoyle from Splunk Community"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

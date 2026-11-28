@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6c7866fabbe5dc94",
+  "titulo": "Batch File Write to System32",
+  "origem": {
+    "id": "503d17cb-9eab-4cf8-a20e-01d5c6987ae3",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/batch_file_write_to_system32.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Steven Dick, Michael Haag, Rico Valdez, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5bd6db11cf47e55a",
+  "titulo": "AWS EKS Pod Exec Potential Reverse Shell",
+  "origem": {
+    "id": "cbb10288-ee36-5879-b457-0f4f495c132e",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/execution_kubernetes_pod_exec_potential_reverse_shell_aws_eks.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1059",
+    "T1609"
+  ]
+}

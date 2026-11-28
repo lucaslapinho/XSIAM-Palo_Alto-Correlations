@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3e1f8b0214f537dc",
+  "titulo": "Gsuite Attachments Downloaded from Spam Email",
+  "origem": {
+    "id": "GSuite.Gmail.SpamEmail.AttachmentDownload",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/gsuite_activityevent_rules/gsuite_attachments_downloaded_from_spam_email.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Google Workspace",
+  "servico": "ActivityEvent",
+  "status": "Avaliar dependências",
+  "motivo": "Requer GSuite.ActivityEvent e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1566.001",
+    "T1204.002"
+  ]
+}

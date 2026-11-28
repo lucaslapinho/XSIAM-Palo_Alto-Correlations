@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "502ab538d868b667",
+  "titulo": "GCP Vertex AI Safety Filters Set to BLOCK_NONE",
+  "origem": {
+    "id": "08244b2a-6017-48f2-bfc5-ec4d2d0fe7c5",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/gcp_vertexai/defense_evasion_gcp_vertexai_safety_filters_disabled.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "GCP",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1562"
+  ]
+}

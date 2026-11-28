@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "228d4ada2f5e24df",
+  "titulo": "Snowflake Drop User",
+  "origem": {
+    "id": "17339.28235",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/application/snowflake_drop_user/snowflake_drop_user-snowflake-database_query_history.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Application",
+  "status": "Avaliar dependências",
+  "motivo": "Dataset, janela temporal ou SQL fora dos perfis CloudTrail e criação de processo."
+}

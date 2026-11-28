@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4ff6853c51ba8eb9",
+  "titulo": "Okta AiTM Session Cookie Replay",
+  "origem": {
+    "id": "9ed5d08f-aad6-4c03-838c-d686da887c2c",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/okta/credential_access_okta_aitm_session_cookie_replay.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Okta",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1539",
+    "T1550",
+    "T1550.004"
+  ]
+}

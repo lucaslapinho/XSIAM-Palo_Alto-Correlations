@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ca952d9b89600d5a",
+  "titulo": "Brand impersonation: Google Careers",
+  "origem": {
+    "id": "cf2d97ad-1866-57a5-a098-fe875d59e46e",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/brand_impersonation_google_careers.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.ocr, body.current_thread, body.links, file.message_screenshot, headers.auth_summary, ml.logo_detect, regex.icontains, sender.email, strings.icontains, strings.starts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

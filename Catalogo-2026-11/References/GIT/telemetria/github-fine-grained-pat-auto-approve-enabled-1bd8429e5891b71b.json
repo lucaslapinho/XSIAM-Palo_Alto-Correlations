@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1bd8429e5891b71b",
+  "titulo": "GitHub Fine-Grained PAT Auto-Approve Enabled",
+  "origem": {
+    "id": "56fe656f-641f-412f-92d7-d450f992011f",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/github/defense_evasion_github_pat_auto_approve_enabled.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "GIT",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1562",
+    "T1484",
+    "T1098",
+    "T1098.001"
+  ]
+}

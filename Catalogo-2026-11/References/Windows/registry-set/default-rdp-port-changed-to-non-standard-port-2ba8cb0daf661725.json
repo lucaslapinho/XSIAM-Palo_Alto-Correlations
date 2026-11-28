@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2ba8cb0daf661725",
+  "titulo": "Default RDP Port Changed to Non Standard Port",
+  "origem": {
+    "id": "509e84b9-a71a-40e0-834f-05470369bd1e",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/registry/registry_set/registry_set_change_rdp_port.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "frack113"
+  },
+  "plataforma": "Windows",
+  "servico": "registry_set",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Valor não textual para ev_details.",
+  "mitre": [
+    "T1547.010"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Kerberos Traffic from Non-Standard Process",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/kerberos-traffic-from-non-standard-process.md",
+    "motivo": "Termos do título: standard, non. Contexto: port."
+  }
+}

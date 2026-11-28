@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 502091,
+    "name": "CAT_AWS_AWS Bedrock Untrusted Model Imported or Marketplace Endpoint Registered [da0cf234]",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// CloudTrail em amazon_aws_raw; confirmar projeção de campos e tipos do JSON. Semântica de event.outcome segundo o pipeline aws.cloudtrail da Elastic; aplicar intervalo original no Query Center.\nconfig case_sensitive = true\n| dataset = amazon_aws_raw\n| filter eventSource != null and eventName != null\n| alter login_result = json_extract_scalar(responseElements, \"$.ConsoleLogin\")\n| alter outcome = if(eventName = \"ConsoleLogin\" and login_result != null, lowercase(login_result), if(errorCode != null or errorMessage != null, \"failure\", \"success\"))\n| filter (eventSource != null and eventSource = \"bedrock.amazonaws.com\") and ((eventName != null and eventName = \"CreateModelImportJob\") or (eventName != null and eventName = \"CreateCustomModelDeployment\") or (eventName != null and eventName = \"CreateMarketplaceModelEndpoint\") or (eventName != null and eventName = \"RegisterMarketplaceModelEndpoint\")) and outcome = \"success\"",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Elastic Detection Rules (Elastic-2.0). Origem https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/persistence_bedrock_untrusted_model_imported_or_marketplace_endpoint_registered.toml | Autoria Elastic",
+    "alert_name": "CAT_AWS_AWS Bedrock Untrusted Model Imported or Marketplace Endpoint Registered [da0cf234]",
+    "alert_category": "PERSISTENCE",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra AWS Bedrock Untrusted Model Imported or Marketplace Endpoint Registered. Operação $eventName .",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0003 - Persistence": [
+        "T1525 - Implant Internal Image"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

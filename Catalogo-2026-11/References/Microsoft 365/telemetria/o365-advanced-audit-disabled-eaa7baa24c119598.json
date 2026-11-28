@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "eaa7baa24c119598",
+  "titulo": "O365 Advanced Audit Disabled",
+  "origem": {
+    "id": "49862dd4-9cb2-4c48-a542-8c8a588d9361",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/o365_advanced_audit_disabled.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mauricio Velazco, Michael Haag, Splunk"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

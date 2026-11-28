@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c77d986d6f2ed49e",
+  "titulo": "Dump Ntds.dit To Suspicious Location",
+  "origem": {
+    "id": "94dc4390-6b7c-4784-8ffc-335334404650",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/application/esent/win_esent_ntdsutil_abuse_susp_location.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "application",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Canal, provedor ou categoria Windows sem mapeamento de esquema validado.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious dump of ntds.dit using Shadow Copy with ntdsutil/vssadmin",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/suspicious-dump-of-ntds-dit-using-shadow-copy-with-ntdsutil-vssadmin.md",
+    "motivo": "Termos do título: dit, ntds, dump. Contexto: ntdsutil. Plataforma: windows."
+  }
+}

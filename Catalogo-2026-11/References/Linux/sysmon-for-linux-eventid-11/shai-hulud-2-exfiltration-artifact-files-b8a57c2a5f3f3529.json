@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b8a57c2a5f3f3529",
+  "titulo": "Shai-Hulud 2 Exfiltration Artifact Files",
+  "origem": {
+    "id": "9e7d3c0f-4a5b-6c8d-1e2f-3a4b5c6d7e8f",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/shai_hulud_2_exfiltration_artifact_files.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Splunk"
+  },
+  "plataforma": "Linux",
+  "servico": "Sysmon for Linux EventID 11",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

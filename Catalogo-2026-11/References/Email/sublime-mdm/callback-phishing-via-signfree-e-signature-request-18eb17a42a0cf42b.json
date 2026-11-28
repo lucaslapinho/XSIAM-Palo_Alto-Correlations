@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "18eb17a42a0cf42b",
+  "titulo": "Callback phishing via SignFree e-signature request",
+  "origem": {
+    "id": "21381c37-ecc7-5c3c-b7ab-87e936f4b048",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/callback_phishing_signfree.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.ocr, beta.profile, body.current_thread, file.message_screenshot, headers.auth_summary, ml.logo_detect, regex.icontains, regex.icount, sender.email, strings.icontains, strings.replace_confusables.",
+  "mitre": [
+    "T1566"
+  ]
+}

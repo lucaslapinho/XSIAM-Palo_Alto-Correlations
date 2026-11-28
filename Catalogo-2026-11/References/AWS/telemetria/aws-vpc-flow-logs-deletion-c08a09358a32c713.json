@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c08a09358a32c713",
+  "titulo": "AWS VPC Flow Logs Deletion",
+  "origem": {
+    "id": "9395fd2c-9947-4472-86ef-4aceb2f7e872",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/defense_evasion_ec2_flow_log_deletion.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Ignorar • Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw; confirmar projeção de campos e tipos do JSON. Semântica de event.outcome segundo o pipeline aws.cloudtrail da Elastic; aplicar intervalo original no Query Center.",
+  "mitre": [
+    "T1562",
+    "T1562.008"
+  ],
+  "analytics": {
+    "status": "Cobertura nativa documentada",
+    "detector": "AWS Flow Logs deletion",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-flow-logs-deletion.md",
+    "motivo": "DeleteFlowLogs bem-sucedido corresponde à exclusão de Flow Logs. A detecção Elastic também exclui automação conhecida."
+  }
+}

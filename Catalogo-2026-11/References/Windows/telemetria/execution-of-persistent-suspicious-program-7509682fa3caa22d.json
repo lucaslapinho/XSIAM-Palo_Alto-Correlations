@@ -1,0 +1,30 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7509682fa3caa22d",
+  "titulo": "Execution of Persistent Suspicious Program",
+  "origem": {
+    "id": "e7125cea-9fe1-42a5-9a05-b0792cf86f5a",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/persistence_runtime_run_key_startup_susp_procs.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1547",
+    "T1547.001",
+    "T1127",
+    "T1127.001",
+    "T1218",
+    "T1218.004",
+    "T1218.005",
+    "T1218.009",
+    "T1218.010",
+    "T1218.011",
+    "T1059",
+    "T1059.001"
+  ]
+}

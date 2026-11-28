@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1b5214b587707239",
+  "titulo": "Remote Access Tool - ScreenConnect File Transfer",
+  "origem": {
+    "id": "5d19eb78-5b5b-4ef2-a9f0-4bfa94d58a13",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/application/screenconnect/win_app_remote_access_tools_screenconnect_file_transfer.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Ali Alwashali"
+  },
+  "plataforma": "Windows",
+  "servico": "application",
+  "status": "Avaliar dependências",
+  "motivo": "Canal, provedor ou categoria Windows sem mapeamento de esquema validado.",
+  "mitre": [
+    "T1059.003"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d0bcc9976e838899",
+  "titulo": "Google Workspace Restrictions for Marketplace Modified to Allow Any App",
+  "origem": {
+    "id": "a2795334-2499-11ed-9e1a-f661ea17fbce",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/google_workspace/defense_evasion_restrictions_for_marketplace_modified_to_allow_any_app.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Google_Workspace",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1484",
+    "T1562",
+    "T1562.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Google Marketplace restrictions were modified by a non Google Workspace administrative user",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/google-marketplace-restrictions-were-modified.md",
+    "motivo": "Termos do título: marketplace, restriction, gworkspace, change. Contexto: google. Variante de Google Marketplace restrictions were modified. ATT&CK coincidente: T1484. Plataforma: gws."
+  }
+}

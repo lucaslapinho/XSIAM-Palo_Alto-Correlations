@@ -1,0 +1,31 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "26717996d39d621b",
+  "titulo": "Enumeration Command Spawned via WMIPrvSE",
+  "origem": {
+    "id": "770e0c4d-b998-41e5-a62e-c7901fd7f470",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/execution_enumeration_via_wmiprvse.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: process.args",
+  "mitre": [
+    "T1047",
+    "T1007",
+    "T1012",
+    "T1016",
+    "T1016.001",
+    "T1018",
+    "T1033",
+    "T1049",
+    "T1057",
+    "T1082",
+    "T1087",
+    "T1518",
+    "T1615"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a70cfe2527e357d7",
+  "titulo": "M365 Exchange Mail Flow Transport Rule Created",
+  "origem": {
+    "id": "ff4dd44a-0ac6-44c4-8609-3f81bc820f02",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/o365/exfiltration_exchange_transport_rule_creation.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Exchange",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Predicados keyword KQL sobre eventos o365. Confirmar dataset, capitalização e tipos de campos do payload original no tenant. Janela configurada no Query Center.",
+  "mitre": [
+    "T1537",
+    "T1114",
+    "T1114.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Exchange email-hiding transport rule",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/exchange-email-hiding-transport-rule.md",
+    "motivo": "Termos do título: transport, exchange, rule. Plataforma: o365."
+  }
+}

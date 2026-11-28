@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "807bffacbc5a2724",
+  "titulo": "Windows Webshell Strings",
+  "origem": {
+    "id": "7ff9db12-1b94-4a79-ba68-a2402c5d6729",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/web/webserver_generic/web_win_webshells_in_access_logs.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems), Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Webserver",
+  "servico": "webserver",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"category\":\"webserver\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1505.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Possible webshell file written by a web server process",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/possible-webshell-file-written-by-a-web-server-process.md",
+    "motivo": "Termos do título: webshell. ATT&CK coincidente: T1505.003."
+  }
+}

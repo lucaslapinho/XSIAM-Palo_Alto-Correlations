@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8e6cf6be91e2f914",
+  "titulo": "Large HTTP POST Request Failure or Missing Response - Suricata",
+  "origem": {
+    "id": "e2cda18b-ec22-4028-ba77-26e88a6c865a",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/web/large_http_post_request_failure_or_missing_response___suricata.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Raven Tait, Onur Mustafa Erdogan, Nasreddine Bencherchali, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Web",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

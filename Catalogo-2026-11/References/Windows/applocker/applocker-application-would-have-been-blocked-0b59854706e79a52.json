@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0b59854706e79a52",
+  "titulo": "AppLocker Application Would Have Been Blocked",
+  "origem": {
+    "id": "557e3bd3-7f21-495d-8d50-7c8bdfb8041c",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/applocker/win_applocker_application_would_have_been_blocked.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "heyyanu"
+  },
+  "plataforma": "Windows",
+  "servico": "applocker",
+  "status": "Avaliar dependências",
+  "motivo": "Canal, provedor ou categoria Windows sem mapeamento de esquema validado.",
+  "mitre": [
+    "T1204.002",
+    "T1059.001",
+    "T1059.003",
+    "T1059.005",
+    "T1059.006",
+    "T1059.007"
+  ]
+}

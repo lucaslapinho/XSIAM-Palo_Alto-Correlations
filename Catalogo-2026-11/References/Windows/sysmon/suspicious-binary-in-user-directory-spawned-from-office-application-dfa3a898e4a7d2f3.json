@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "dfa3a898e4a7d2f3",
+  "titulo": "Suspicious Binary In User Directory Spawned From Office Application",
+  "origem": {
+    "id": "aa3a6f94-890e-4e22-b634-ffdfd54792cc",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_office_spawn_exe_from_users_directory.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Jason Lynch"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: Image, ParentImage.",
+  "mitre": [
+    "T1204.002"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Rare Unsigned Process Spawned by Office Process Under Suspicious Directory",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/rare-unsigned-process-spawned-by-office-process-under-suspicious-directory.md",
+    "motivo": "Termos do título: office, directory, spawn."
+  }
+}

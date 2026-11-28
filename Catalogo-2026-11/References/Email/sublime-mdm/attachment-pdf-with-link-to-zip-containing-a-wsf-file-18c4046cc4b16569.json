@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "18c4046cc4b16569",
+  "titulo": "Attachment: PDF with link to zip containing a wsf file",
+  "origem": {
+    "id": "93bc7db4-248f-502a-bc9a-919915cbc0fb",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_pdf_with_link_to_zip_containing_wsf.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: file.explode, ml.link_analysis, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

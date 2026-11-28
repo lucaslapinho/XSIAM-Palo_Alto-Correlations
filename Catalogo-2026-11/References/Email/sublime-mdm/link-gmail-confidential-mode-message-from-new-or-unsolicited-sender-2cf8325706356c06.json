@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2cf8325706356c06",
+  "titulo": "Link: Gmail confidential mode message from new or unsolicited sender",
+  "origem": {
+    "id": "1ef2d01c-c5dd-5c77-bfe0-fac0b1b0edc8",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_gmail_confidential_mode_unsolicited_sender.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, profile.by_sender_email, strings.istarts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

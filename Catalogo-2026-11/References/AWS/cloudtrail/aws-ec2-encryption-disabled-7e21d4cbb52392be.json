@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7e21d4cbb52392be",
+  "titulo": "AWS EC2 Encryption Disabled",
+  "origem": {
+    "id": "bb9b13b2-1700-48a8-a750-b43b0a72ab69",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/impact_ec2_disable_ebs_encryption.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw; confirmar projeção de campos e tipos do JSON. Semântica de event.outcome segundo o pipeline aws.cloudtrail da Elastic; aplicar intervalo original no Query Center.",
+  "mitre": [
+    "T1565",
+    "T1565.001",
+    "T1578",
+    "T1578.005"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Data encryption was disabled",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/data-encryption-was-disabled.md",
+    "motivo": "Termos do título: encryption, disable. Plataforma: aws."
+  }
+}

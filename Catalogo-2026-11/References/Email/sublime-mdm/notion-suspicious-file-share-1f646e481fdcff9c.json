@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1f646e481fdcff9c",
+  "titulo": "Notion suspicious file share",
+  "origem": {
+    "id": "f7307929-bbfd-58b6-81e4-afff7610cff2",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_notion_file_share.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, profile.by_sender, sender.email, strings.ilike.",
+  "mitre": [
+    "T1566"
+  ]
+}

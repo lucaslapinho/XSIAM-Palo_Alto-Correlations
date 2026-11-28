@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1a68e484ee49d050",
+  "titulo": "Splunk Sensitive Information Disclosure in DEBUG Logging Channels",
+  "origem": {
+    "id": "93dc7182-c5da-4085-82ec-401abf33d623",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/splunk_sensitive_information_disclosure_in_debug_logging_channels.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Rod Soto, Eric McGinnis, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Application",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

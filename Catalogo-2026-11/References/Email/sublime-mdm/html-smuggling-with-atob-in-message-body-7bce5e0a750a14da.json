@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7bce5e0a750a14da",
+  "titulo": "HTML smuggling with atob in message body",
+  "origem": {
+    "id": "0f86851f-3ec4-50b6-ba1a-cba096642d0e",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/body_html_smuggling_atob_in_body.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.html, body.plain, regex.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

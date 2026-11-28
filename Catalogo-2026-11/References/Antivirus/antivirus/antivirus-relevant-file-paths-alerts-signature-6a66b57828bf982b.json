@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6a66b57828bf982b",
+  "titulo": "Antivirus - Relevant File Paths Alerts Signature",
+  "origem": {
+    "id": "c9a88268-0047-4824-ba6e-4d81ce0b907c",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/category/antivirus/av_relevant_files.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems), Arnim Rupp"
+  },
+  "plataforma": "Antivirus",
+  "servico": "antivirus",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"category\":\"antivirus\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1588"
+  ]
+}

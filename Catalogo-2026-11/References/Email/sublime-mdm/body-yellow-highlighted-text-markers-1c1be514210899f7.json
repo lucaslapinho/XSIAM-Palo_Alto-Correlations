@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1c1be514210899f7",
+  "titulo": "Body: Yellow highlighted text markers",
+  "origem": {
+    "id": "869dd39d-02a5-59f2-8fa9-3922a8fd5467",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/body_sus_yellow_highlighted_text.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.html, regex.icount, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

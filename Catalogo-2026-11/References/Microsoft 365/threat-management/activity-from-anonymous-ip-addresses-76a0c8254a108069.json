@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "76a0c8254a108069",
+  "titulo": "Activity from Anonymous IP Addresses",
+  "origem": {
+    "id": "d8b0a4fe-07a8-41be-bd39-b14afa025d95",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/m365/threat_management/microsoft365_activity_from_anonymous_ip_addresses.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Songer @austinsonger"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "threat_management",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"service\":\"threat_management\",\"product\":\"m365\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1573"
+  ]
+}

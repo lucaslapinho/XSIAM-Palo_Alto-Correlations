@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6ae5834cbdc0bf3f",
+  "titulo": "Unusually long local part from untrusted sender address",
+  "origem": {
+    "id": "91a9cd45-41a9-51b9-9207-ded98d398d70",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/sender_long_local_part.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: headers.auth_summary, profile.by_sender_email, sender.email, strings.istarts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

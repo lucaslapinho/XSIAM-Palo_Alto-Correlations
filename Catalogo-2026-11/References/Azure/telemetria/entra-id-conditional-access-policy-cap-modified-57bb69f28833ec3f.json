@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "57bb69f28833ec3f",
+  "titulo": "Entra ID Conditional Access Policy (CAP) Modified",
+  "origem": {
+    "id": "bc48bba7-4a23-4232-b551-eca3ca1e3f20",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/persistence_entra_id_conditional_access_policy_modified.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1556",
+    "T1556.009"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Azure conditional access policy creation or modification",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/azure-conditional-access-policy-creation-or-modification.md",
+    "motivo": "Termos do título: conditionalaccess, policy, azure, change. ATT&CK coincidente: T1556.009. Plataforma: azure."
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ef6de89840fb5340",
+  "titulo": "Suspect Svchost Activity",
+  "origem": {
+    "id": "16c37b52-b141-42a5-a3ea-bbe098444397",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_svchost_execution_with_no_cli_flags.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "David Burkett, @signalblur"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: CommandLine, Image, ParentImage.",
+  "mitre": [
+    "T1055"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Unsigned and unpopular process performed injection into svchost.exe",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/unsigned-and-unpopular-process-performed-an-injection.md",
+    "motivo": "Termos do título: svchost. Predicado-fonte e ficha nativa contêm svchost.exe. Variante de Unsigned and unpopular process performed an injection. ATT&CK coincidente: T1055."
+  }
+}

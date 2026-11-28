@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "496c853774eb8896",
+  "titulo": "APT Package Manager Configuration File Creation",
+  "origem": {
+    "id": "7c2e1297-7664-42bc-af11-6d5d35220b6b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_apt_package_manager_file_creation.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1543",
+    "T1546",
+    "T1546.016",
+    "T1574"
+  ]
+}

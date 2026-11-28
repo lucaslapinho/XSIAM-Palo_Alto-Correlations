@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 501336,
+    "name": "CAT_WINDOWS_HackTool - SecurityXploded Execution [89b1af25]",
+    "severity": "SEV_050_CRITICAL",
+    "xql_query": "// Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: Company, Image, OriginalFileName.\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter event_type = ENUM.EVENT_LOG\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 1\n| alter sm_company = json_extract_scalar(action_evtlog_data_fields, \"$.Company\")\n| alter sm_image = json_extract_scalar(action_evtlog_data_fields, \"$.Image\")\n| alter sm_originalfilename = json_extract_scalar(action_evtlog_data_fields, \"$.OriginalFileName\")\n| filter ((sm_company != null and sm_company = \"SecurityXploded\") or (sm_image != null and sm_image ~= \"\"\"(?is)^.*PasswordDump\\\\x2eexe$\"\"\") or (sm_originalfilename != null and sm_originalfilename ~= \"\"\"(?is)^.*PasswordDump\\\\x2eexe$\"\"\"))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_hktl_secutyxploded.yml | Autoria Florian Roth (Nextron Systems)",
+    "alert_name": "CAT_WINDOWS_HackTool - SecurityXploded Execution [89b1af25]",
+    "alert_category": "CREDENTIAL_ACCESS",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra HackTool - SecurityXploded Execution. Endpoint $agent_hostname . Autoria da regra Sigma Florian Roth (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0006 - Credential Access": [
+        "T1555 - Credentials from Password Stores"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

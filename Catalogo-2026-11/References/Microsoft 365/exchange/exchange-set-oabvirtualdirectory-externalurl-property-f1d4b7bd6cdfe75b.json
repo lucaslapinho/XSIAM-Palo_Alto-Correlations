@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f1d4b7bd6cdfe75b",
+  "titulo": "Exchange Set OabVirtualDirectory ExternalUrl Property",
+  "origem": {
+    "id": "9db37458-4df2-46a5-95ab-307e7f29e675",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/msexchange/win_exchange_set_oabvirtualdirectory_externalurl.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Jose Rodriguez @Cyb3rPandaH"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Exchange",
+  "status": "Avaliar dependências",
+  "motivo": "Canal, provedor ou categoria Windows sem mapeamento de esquema validado.",
+  "mitre": [
+    "T1505.003"
+  ]
+}

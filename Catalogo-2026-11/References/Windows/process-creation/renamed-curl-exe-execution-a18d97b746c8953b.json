@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a18d97b746c8953b",
+  "titulo": "Renamed CURL.EXE Execution",
+  "origem": {
+    "id": "7530cd3d-7671-43e3-b209-976966f6ea48",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_renamed_curl.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "X__Junior (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para Description, OriginalFileName.",
+  "mitre": [
+    "T1059",
+    "T1202"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Multiple curl process executions by user",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/multiple-rare-lolbin-process-executions-by-user.md",
+    "motivo": "Termos do título: curl, execute. Variante de Multiple Rare LOLBIN Process Executions by User."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0f7c59023f22463f",
+  "titulo": "Syslog Forwarding Tampering via iptables_ufw - *nix",
+  "origem": {
+    "id": "41092.75713",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/endpoint/syslog_forwarding_tampering_via_iptables_ufw-nix/syslog_forwarding_tampering_via_iptables_ufw-nix-splunk-unix.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Avaliar dependências",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem."
+}

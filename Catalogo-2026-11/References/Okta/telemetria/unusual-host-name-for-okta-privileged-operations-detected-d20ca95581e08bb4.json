@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d20ca95581e08bb4",
+  "titulo": "Unusual Host Name for Okta Privileged Operations Detected",
+  "origem": {
+    "id": "8c9ae3e2-f0b1-4b2c-9eba-bd87c2db914f",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/pad/privileged_access_ml_okta_rare_host_name_by_user.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Okta",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "machine_learning: mapear a fonte ECS e preservar a semântica machine_learning no XSIAM.",
+  "mitre": [
+    "T1078",
+    "T1078.004"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f910710b867aa66e",
+  "titulo": "Anthropic Excessive Chat Access Failures",
+  "origem": {
+    "id": "a304c107-e0f0-4042-aa6c-5332ce6ca967",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/anthropic/discovery_anthropic_excessive_chat_access_failures.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Anthropic",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1526"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "db915731c459a905",
+  "titulo": "MacOS Osascript Executing JavaScript Code With ObjC",
+  "origem": {
+    "id": "9ad44dce-7291-47f8-84a7-e343a5147242",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/macos_osascript_executing_javascript_code_with_objc.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Radka Viskova, Splunk"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon Launch Agent persistency was registered or modified while using osascript",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-launch-agent-persistency-was-registered-or-modified.md",
+    "motivo": "Termos do título: osascript, execute. Variante de Uncommon Launch Agent persistency was registered or modified."
+  }
+}

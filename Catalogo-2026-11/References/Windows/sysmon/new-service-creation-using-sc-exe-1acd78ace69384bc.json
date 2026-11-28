@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1acd78ace69384bc",
+  "titulo": "New Service Creation Using Sc.EXE",
+  "origem": {
+    "id": "85ff530b-261d-48c6-a441-facaa2e81e48",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_sc_create_service.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Timur Zinniatullin, Daniil Yugoslavskiy, oscd.community"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: CommandLine, Image, ParentImage.",
+  "mitre": [
+    "T1543.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Service execution via sc.exe",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/service-execution-via-sc-exe.md",
+    "motivo": "Termos do título: sc, service. Predicado-fonte e ficha nativa contêm sc.exe."
+  }
+}

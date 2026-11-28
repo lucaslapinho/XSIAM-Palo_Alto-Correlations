@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "60ab86038e008b17",
+  "titulo": "Service abuse: Adobe Creative Cloud share from an unsolicited sender address",
+  "origem": {
+    "id": "47e42ca1-aee3-527c-b9cd-a1384efc9334",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/service_abuse_adobe_creative_cloud.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.html, headers.auth_summary, sender.email, strings.parse_email.",
+  "mitre": [
+    "T1566"
+  ]
+}

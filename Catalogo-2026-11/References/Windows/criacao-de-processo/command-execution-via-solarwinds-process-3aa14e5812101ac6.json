@@ -1,0 +1,29 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3aa14e5812101ac6",
+  "titulo": "Command Execution via SolarWinds Process",
+  "origem": {
+    "id": "d72e33fc-6e91-42ff-ac8b-e573268c5a87",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/execution_apt_solarwinds_backdoor_child_cmd_powershell.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Criação de processo em xdr_data. O pai corresponde ao processo pai registrado pelo SO. Validar cobertura do agente, campos nulos, escopo dos índices Elastic e intervalo original no Query Center.",
+  "mitre": [
+    "T1059",
+    "T1059.001",
+    "T1059.003",
+    "T1195",
+    "T1195.002"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Command running with COMSPEC in the command line argument",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/command-running-with-comspec-in-the-command-line-argument.md",
+    "motivo": "Termos do título: command, execute. Predicado-fonte e ficha nativa contêm cmd.exe. ATT&CK coincidente: T1059.003."
+  }
+}

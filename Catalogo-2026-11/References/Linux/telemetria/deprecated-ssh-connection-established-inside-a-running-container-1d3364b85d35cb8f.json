@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1d3364b85d35cb8f",
+  "titulo": "Deprecated - SSH Connection Established Inside A Running Container",
+  "origem": {
+    "id": "f5488ac1-099e-4008-a6cb-fb638a0f0828",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/_deprecated/initial_access_ssh_connection_established_inside_a_container.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Tipo de literal sem correspondência.",
+  "mitre": [
+    "T1133",
+    "T1021",
+    "T1021.004"
+  ]
+}

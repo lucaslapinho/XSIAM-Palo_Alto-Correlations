@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ef030f9801534b1f",
+  "titulo": "Link: Spam website with evasion indicators",
+  "origem": {
+    "id": "08bcd353-a0a5-5718-8a6e-287320202dd3",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/spam_evasive_link.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, ml.link_analysis, sender.email, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

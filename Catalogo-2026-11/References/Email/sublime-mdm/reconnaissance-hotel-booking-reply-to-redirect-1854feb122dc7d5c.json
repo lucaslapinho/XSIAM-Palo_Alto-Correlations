@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1854feb122dc7d5c",
+  "titulo": "Reconnaissance: Hotel booking reply-to redirect",
+  "origem": {
+    "id": "08c36035-dc50-5169-808c-c8a6d2f64932",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/recon_hotel_booking_reply_to_redirect.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.links, headers.in_reply_to, headers.references, headers.reply_to, sender.email, strings.ilike."
+}

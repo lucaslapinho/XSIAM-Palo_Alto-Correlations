@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1d90bd92db402a2e",
+  "titulo": "Remote Windows Service Installed",
+  "origem": {
+    "id": "d33ea3bf-9a11-463e-bd46-f648f2a0f4b1",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/lateral_movement_remote_service_installed_winlog.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1021",
+    "T1021.002",
+    "T1543",
+    "T1543.003",
+    "T1569",
+    "T1569.002"
+  ]
+}

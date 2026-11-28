@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "452e2cfc57c47c82",
+  "titulo": "Brand impersonation: Fastway",
+  "origem": {
+    "id": "0170dbf2-418f-5e12-a685-7cee3de33f2d",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/impersonation_fastway.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: headers.auth_summary, profile.by_sender, sender.display_name, sender.email, strings.ilevenshtein, strings.ilike.",
+  "mitre": [
+    "T1566"
+  ]
+}

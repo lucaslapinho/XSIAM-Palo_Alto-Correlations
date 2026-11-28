@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6f845415f4228532",
+  "titulo": "Volume Shadow Copy Deletion via PowerShell",
+  "origem": {
+    "id": "d99a037b-c8e2-47a5-97b9-170d076827c4",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/impact_volume_shadow_copy_deletion_via_powershell.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic, Austin Songer"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: process.args",
+  "mitre": [
+    "T1490",
+    "T1047",
+    "T1059",
+    "T1059.001"
+  ]
+}

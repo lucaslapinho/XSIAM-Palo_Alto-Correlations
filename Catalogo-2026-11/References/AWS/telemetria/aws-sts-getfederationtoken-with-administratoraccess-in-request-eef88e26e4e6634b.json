@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "eef88e26e4e6634b",
+  "titulo": "AWS STS GetFederationToken with AdministratorAccess in Request",
+  "origem": {
+    "id": "f2a3b4c5-d6e7-4f89-a012-b3c4d5e6f789",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/privilege_escalation_sts_get_federation_token_administrator_access.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS requer mapeamento adicional: aws.cloudtrail.request_parameters",
+  "mitre": [
+    "T1548",
+    "T1548.005",
+    "T1550",
+    "T1550.001"
+  ]
+}

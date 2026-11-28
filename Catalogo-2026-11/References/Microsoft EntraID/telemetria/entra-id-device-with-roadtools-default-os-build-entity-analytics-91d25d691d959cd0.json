@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "91d25d691d959cd0",
+  "titulo": "Entra ID Device with ROADtools Default OS Build (Entity Analytics)",
+  "origem": {
+    "id": "10b63b69-9f08-4767-b318-12208f97ad41",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/entityanalytics_entra_id/persistence_entra_id_device_roadtools_default_os_build.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Microsoft EntraID",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1098",
+    "T1098.005"
+  ]
+}

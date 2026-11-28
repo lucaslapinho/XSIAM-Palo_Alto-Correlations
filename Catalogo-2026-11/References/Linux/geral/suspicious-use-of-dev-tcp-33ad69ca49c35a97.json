@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "33ad69ca49c35a97",
+  "titulo": "Suspicious Use of /dev/tcp",
+  "origem": {
+    "id": "6cc5fceb-9a71-4c23-aeeb-963abe0b279c",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/builtin/lnx_susp_dev_tcp.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "frack113"
+  },
+  "plataforma": "Linux",
+  "servico": "Geral",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"linux\"} e os campos dos seletores no dataset XSIAM correspondente."
+}

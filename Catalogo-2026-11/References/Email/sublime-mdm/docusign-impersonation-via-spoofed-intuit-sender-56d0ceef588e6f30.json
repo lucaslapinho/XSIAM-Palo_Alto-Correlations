@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "56d0ceef588e6f30",
+  "titulo": "DocuSign impersonation via spoofed Intuit sender",
+  "origem": {
+    "id": "d437710b-ad4e-5618-93de-f559aa27ad8a",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/impersonation_docusign_via_spoof_intuit.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: headers.auth_summary, sender.display_name, sender.email, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

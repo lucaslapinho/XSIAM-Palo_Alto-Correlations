@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "541d158bd160abbb",
+  "titulo": "Registry Modification to Hidden File Extension",
+  "origem": {
+    "id": "5df86130-4e95-4a54-90f7-26541b40aec2",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/registry/registry_set/registry_set_hidden_extention.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "frack113"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 13. Campos EventData nomeados: Details, TargetObject.",
+  "mitre": [
+    "T1137"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Scheduled Task hidden by registry modification",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/scheduled-task-hidden-by-registry-modification.md",
+    "motivo": "Termos do título: hidden, registry, change."
+  }
+}

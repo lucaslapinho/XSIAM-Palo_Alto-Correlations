@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ab30f3b248a9f074",
+  "titulo": "Mshta Making Network Connections",
+  "origem": {
+    "id": "c2d90150-0133-451c-a783-533e736c12d7",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_mshta_beacon.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1218",
+    "T1218.005"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Mshta.exe launched with suspicious arguments",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/mshta-exe-launched-with-suspicious-arguments.md",
+    "motivo": "Termos do título: mshta. Predicado-fonte e ficha nativa contêm mshta.exe. ATT&CK coincidente: T1218.005."
+  }
+}

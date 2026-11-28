@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5cd2d587fdccba18",
+  "titulo": "Brand impersonation: Amazon",
+  "origem": {
+    "id": "13fc967d-4cc6-501d-9637-8c0761a1a354",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/impersonation_amazon.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.ocr, body.current_thread, body.html, file.message_screenshot, headers.auth_summary, headers.hops, ml.logo_detect, ml.nlu_classifier, regex.icontains, regex.imatch, sender.display_name, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

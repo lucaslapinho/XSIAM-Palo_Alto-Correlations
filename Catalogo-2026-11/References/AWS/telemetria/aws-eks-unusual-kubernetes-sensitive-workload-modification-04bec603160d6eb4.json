@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "04bec603160d6eb4",
+  "titulo": "AWS EKS Unusual Kubernetes Sensitive Workload Modification",
+  "origem": {
+    "id": "a6ee626d-fb50-55c9-b55d-b9e6930aedf0",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/privilege_escalation_sensitive_workload_modification_by_user_agent_aws_eks.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1098",
+    "T1098.006"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "97c9a1f601cfaf2c",
+  "titulo": "Open redirect: giving.lluh.org",
+  "origem": {
+    "id": "a2bf1099-132b-51bf-a36a-f2773788b5e5",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/open_redirect_lluh.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, headers.auth_summary, sender.email, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

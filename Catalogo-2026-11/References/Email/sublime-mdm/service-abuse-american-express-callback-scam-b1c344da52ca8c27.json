@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b1c344da52ca8c27",
+  "titulo": "Service Abuse: American Express callback scam",
+  "origem": {
+    "id": "c43f2cd1-216e-5391-b6e9-2b89c5ead1fc",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/service_abuse_amex_callback.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, ml.nlu_classifier, regex.iextract, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

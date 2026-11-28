@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "598c624e5fae4842",
+  "titulo": "Network Connection via Registration Utility",
+  "origem": {
+    "id": "fb02b8d3-71ee-4af1-bacd-215d23f17efa",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/execution_register_server_program_connecting_to_the_internet.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1218",
+    "T1218.009",
+    "T1218.010"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Registration of Uncommon .NET Services and/or Assemblies",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/registration-of-uncommon-net-services-and-or-assemblies.md",
+    "motivo": "Termos do título: registration. Predicado-fonte e ficha nativa contêm regasm.exe, regsvcs.exe. ATT&CK coincidente: T1218.009."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1a6c775eb306eafc",
+  "titulo": "Suspicious Java Class File Created in PaperCut Server Library",
+  "origem": {
+    "id": "a2d4508e-e9c2-41f6-9466-0c3aed8cc2c9",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/initial_access_papercut_java_class_file.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Cross-Platform",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1190",
+    "T1059",
+    "T1620"
+  ]
+}

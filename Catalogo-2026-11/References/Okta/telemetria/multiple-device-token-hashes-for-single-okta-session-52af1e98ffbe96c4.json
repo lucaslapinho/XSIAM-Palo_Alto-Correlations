@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "52af1e98ffbe96c4",
+  "titulo": "Multiple Device Token Hashes for Single Okta Session",
+  "origem": {
+    "id": "cc382a2e-7e52-11ee-9aac-f661ea17fbcd",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/okta/credential_access_multiple_device_token_hashes_for_single_okta_session.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Okta",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1539",
+    "T1550",
+    "T1550.004"
+  ]
+}

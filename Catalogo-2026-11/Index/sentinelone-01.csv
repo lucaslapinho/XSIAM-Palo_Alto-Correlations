@@ -1,0 +1,3 @@
+id_catalogo,titulo,fonte,status,arquivo,licenca,autoria,url_origem
+b6f3b5c76fb48327,SentinelOne Threats,Panther Rules,Avaliar dependências,References/SentinelOne/activity/sentinelone-threats-b6f3b5c76fb48327.json,Apache-2.0,,https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/sentinelone_rules/sentinelone_threats.yml
+cdf2a2c72b4111a9,SentinelOne Alert Passthrough,Panther Rules,Avaliar dependências,References/SentinelOne/activity/sentinelone-alert-passthrough-cdf2a2c72b4111a9.json,Apache-2.0,,https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/sentinelone_rules/sentinelone_alert_passthrough.yml

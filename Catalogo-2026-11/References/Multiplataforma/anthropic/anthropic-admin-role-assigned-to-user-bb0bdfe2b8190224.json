@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bb0bdfe2b8190224",
+  "titulo": "Anthropic Admin Role Assigned to User",
+  "origem": {
+    "id": "f280afaf-332a-40c9-9213-8e2e717ed320",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/anthropic/persistence_anthropic_admin_role_assigned_to_user.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Anthropic",
+  "status": "Reter • revisar Analytics",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1098",
+    "T1098.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Identity assigned an Azure AD Administrator Role",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/identity-assigned-an-azure-ad-administrator-role.md",
+    "motivo": "Termos do título: assigned, role, admin. ATT&CK coincidente: T1098.003."
+  }
+}

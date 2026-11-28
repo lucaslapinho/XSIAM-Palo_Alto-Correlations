@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d5aacd01d88e8f81",
+  "titulo": "Unusual Windows Username",
+  "origem": {
+    "id": "1781d055-5c66-4adf-9c59-fc0fa58336a5",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/ml/initial_access_ml_windows_anomalous_user_name.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "machine_learning: mapear a fonte ECS e preservar a semântica machine_learning no XSIAM.",
+  "mitre": [
+    "T1078",
+    "T1078.002",
+    "T1078.003"
+  ]
+}

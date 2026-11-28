@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "601c31678b4fcce7",
+  "titulo": "DllUnregisterServer Function Call Via Msiexec.EXE",
+  "origem": {
+    "id": "84f52741-8834-4a8c-a413-2eb2269aa6c8",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_msiexec_dll.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "frack113"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.",
+  "mitre": [
+    "T1218.007"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Msiexec execution of an executable from an uncommon remote location",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/msiexec-execution-of-an-executable-from-an-uncommon-remote-location.md",
+    "motivo": "Termos do título: msiexec. Predicado-fonte e ficha nativa contêm msiexec.exe. ATT&CK coincidente: T1218.007."
+  }
+}

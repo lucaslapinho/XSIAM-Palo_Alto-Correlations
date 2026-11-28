@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cf0ad2e5dcbff8f6",
+  "titulo": "Data Encrypted via OpenSSL Utility",
+  "origem": {
+    "id": "feba48f6-40ca-4d04-b41f-5dfa327de865",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/defense_evasion_data_encrypted_via_openssl.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Cross-Platform",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1027",
+    "T1027.013",
+    "T1074",
+    "T1074.001"
+  ]
+}

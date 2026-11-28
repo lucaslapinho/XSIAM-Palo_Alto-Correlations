@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "038898501f8803b4",
+  "titulo": "Service abuse: AppSheet infrastructure with suspicious indicators",
+  "origem": {
+    "id": "5937646a-60b0-5b86-9df0-94c8d18aa774",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/appsheet_infra_abuse.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.links, headers.reply_to, ml.nlu_classifier, network.whois, regex.icontains, sender.display_name, sender.email, strings.ilike, strings.replace_confusables.",
+  "mitre": [
+    "T1566"
+  ]
+}

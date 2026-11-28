@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5f274c95de1a63c2",
+  "titulo": "AWS EC2 Startup Script Change",
+  "origem": {
+    "id": "AWS.EC2.Startup.Script.Change",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_cloudtrail_rules/aws_ec2_startup_script_change.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Avaliar dependências",
+  "motivo": "Campo CloudTrail sem equivalência escalar validada: requestParameters.userData",
+  "mitre": [
+    "T1059"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9e462572db4171e1",
+  "titulo": "Disabling Security Tools - Builtin",
+  "origem": {
+    "id": "49f5dfc1-f92e-4d34-96fa-feba3f6acf36",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/builtin/syslog/lnx_syslog_security_tools_disabling_syslog.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Ömer Günal, Alejandro Ortuno, oscd.community"
+  },
+  "plataforma": "Linux",
+  "servico": "syslog",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"linux\",\"service\":\"syslog\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1686"
+  ]
+}

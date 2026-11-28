@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9bf3b3b53d7b60c9",
+  "titulo": "M365 Exchange Mailbox Items Accessed Excessively",
+  "origem": {
+    "id": "7fc95782-4bd1-11f0-9838-f661ea17fbcd",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/o365/collection_exchange_excessive_mail_items_accessed.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Exchange",
+  "status": "Avaliar dependências",
+  "motivo": "Expressão booleana KQL requer revisão.",
+  "mitre": [
+    "T1114",
+    "T1114.002"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "528e405496d7075b",
+  "titulo": "Unusual Process Execution - Temp",
+  "origem": {
+    "id": "df959768-b0c9-4d45-988c-5606a2be8e5a",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/_deprecated/execution_linux_process_started_in_temp_directory.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "_Deprecated",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Masquerading binary execution from Temp directory",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/abusable-command-line-activity-by-untrusted-causality-actor.md",
+    "motivo": "Termos do título: temp, execute. Variante de Abusable command-line activity by untrusted causality actor."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6f066156689df230",
+  "titulo": "Threat Intel Email Indicator Match",
+  "origem": {
+    "id": "fcf18de8-ad7d-4d01-b3f7-a11d5b3883af",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/threat_intel/threat_intel_indicator_match_email.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Threat_Intel",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica threat_match no XSIAM."
+}

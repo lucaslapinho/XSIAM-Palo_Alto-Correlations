@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f9d4f5814625a60e",
+  "titulo": "BEC/Fraud: Penpal scam",
+  "origem": {
+    "id": "a4bdfa17-7527-5ee2-a27b-44d03e190773",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/bec_fraud_penpal_scam.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, headers.auth_summary, headers.in_reply_to, headers.references, headers.reply_to, ml.nlu_classifier, regex.contains, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

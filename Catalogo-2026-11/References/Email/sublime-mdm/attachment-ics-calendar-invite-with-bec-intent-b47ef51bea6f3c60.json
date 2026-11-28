@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b47ef51bea6f3c60",
+  "titulo": "Attachment: ICS calendar invite with BEC intent",
+  "origem": {
+    "id": "b9f819b8-3498-5322-b9cd-f411475e38b5",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_ics_large_guest_list_bec.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.file, body.current_thread, headers.auth_summary, ml.nlu_classifier, sender.email, strings.contains.",
+  "mitre": [
+    "T1566"
+  ]
+}

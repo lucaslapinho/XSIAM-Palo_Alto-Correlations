@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "dc8b84370036b50c",
+  "titulo": "BITS Transfer Job With Uncommon Or Suspicious Remote TLD",
+  "origem": {
+    "id": "6d44fb93-e7d2-475c-9d3d-54c9c1e33427",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/bits_client/win_bits_client_new_transfer_via_uncommon_tld.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "bits-client",
+  "status": "Avaliar dependências",
+  "motivo": "EventID de bits-client ausente no manifesto verificado: 16403",
+  "mitre": [
+    "T1197"
+  ]
+}

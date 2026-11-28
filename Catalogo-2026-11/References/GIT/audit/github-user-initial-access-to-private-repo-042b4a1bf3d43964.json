@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "042b4a1bf3d43964",
+  "titulo": "GitHub User Initial Access to Private Repo",
+  "origem": {
+    "id": "GitHub.Repo.InitialAccess",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/github_rules/github_repo_initial_access.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "GIT",
+  "servico": "Audit",
+  "status": "Avaliar dependências",
+  "motivo": "A função Panther usa lógica além das comparações estáticas de campos do audit log."
+}

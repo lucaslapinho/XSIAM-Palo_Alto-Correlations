@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "36ac7e74f345bca6",
+  "titulo": "GitHub Repository Archive Status Changed",
+  "origem": {
+    "id": "dca8991c-cb16-4128-abf8-6b11e5cd156f",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/github/audit/github_repository_archive_status_changed.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Ivan Saakov"
+  },
+  "plataforma": "GIT",
+  "servico": "audit",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"github\",\"service\":\"audit\"} e os campos dos seletores no dataset XSIAM correspondente."
+}

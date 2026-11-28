@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c32471a3a286a56b",
+  "titulo": "AWS IAM Successful Group Deletion",
+  "origem": {
+    "id": "e776d06c-9267-11eb-819b-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/aws_iam_successful_group_deletion.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Splunk"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Ignorar • Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Cobertura nativa documentada",
+    "detector": "AWS IAM resource group deletion",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-iam-resource-group-deletion.md",
+    "motivo": "DeleteGroup bem-sucedido remove o grupo IAM, conforme a detecção de evento único. Os filtros de agentes da fonte restringem esse conjunto."
+  }
+}

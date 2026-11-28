@@ -1,0 +1,37 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ebcd5d72fd81aaf6",
+  "titulo": "Connection to Commonly Abused Web Services",
+  "origem": {
+    "id": "66883649-f908-4a5b-a1e0-54090a1d3a32",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/command_and_control_common_webservices.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1071",
+    "T1071.001",
+    "T1090",
+    "T1090.002",
+    "T1102",
+    "T1102.001",
+    "T1102.002",
+    "T1568",
+    "T1568.002",
+    "T1567",
+    "T1567.001",
+    "T1567.002",
+    "T1567.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "A commonly abused process connected to a rare external host",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-commonly-abused-process-connected-to-a-rare-external-host.md",
+    "motivo": "Termos do título: commonly, abused, connect. ATT&CK coincidente: T1071.001."
+  }
+}

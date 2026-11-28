@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c888a39c6d36bc3c",
+  "titulo": "Business Email Compromise (BEC) attempt with masked recipients and reply-to mismatch (unsolicited)",
+  "origem": {
+    "id": "682191bf-a623-5f03-a497-9b8590535697",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/headers_bec_masked_recipients_no_links_freemail_replyto.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, headers.reply_to, profile.by_sender, sender.email.",
+  "mitre": [
+    "T1566"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Potential Business Email Compromise has been detected",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/potential-phishing-has-been-detected.md",
+    "motivo": "Termos do título: compromise, business, email. Contexto: recipient. Variante de Potential Phishing has been detected. ATT&CK coincidente: T1566."
+  }
+}

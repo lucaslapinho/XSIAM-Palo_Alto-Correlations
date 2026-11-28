@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ea4812c7a91e4b38",
+  "titulo": "Service abuse: Demio notifications with suspicious content patterns",
+  "origem": {
+    "id": "d9365c88-cfcd-5046-9285-ef620441940e",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/abuse_demio_notification_sus_content.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: regex.icontains, sender.email, strings.count, strings.replace_confusables.",
+  "mitre": [
+    "T1566"
+  ]
+}

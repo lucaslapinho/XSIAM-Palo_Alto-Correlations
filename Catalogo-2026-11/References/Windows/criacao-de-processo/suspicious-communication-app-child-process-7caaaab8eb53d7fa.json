@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7caaaab8eb53d7fa",
+  "titulo": "Suspicious Communication App Child Process",
+  "origem": {
+    "id": "adbfa3ee-777e-4747-b6b0-7bd645f30880",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_communication_apps_suspicious_child_process.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Tipo de literal sem correspondência.",
+  "mitre": [
+    "T1036",
+    "T1036.001",
+    "T1036.005",
+    "T1055",
+    "T1554",
+    "T1203"
+  ]
+}

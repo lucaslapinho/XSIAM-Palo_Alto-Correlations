@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c1be19a3ed9618df",
+  "titulo": "AWS Resource Made Public",
+  "origem": {
+    "id": "AWS.CloudTrail.ResourceMadePublic",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_cloudtrail_rules/aws_resource_made_public.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "O predicado Panther usa uma constante dinâmica.",
+  "mitre": [
+    "T1537"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "AWS S3 bucket or object was exposed to public access",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-s3-bucket-or-object-was-exposed-to-public-access.md",
+    "motivo": "A documentação descreve exposição efetiva e variantes com administrador/dado sensível. As condições de política ou de outros recursos na fonte são mais amplas."
+  }
+}

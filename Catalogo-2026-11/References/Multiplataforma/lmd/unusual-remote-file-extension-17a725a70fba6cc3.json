@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "17a725a70fba6cc3",
+  "titulo": "Unusual Remote File Extension",
+  "origem": {
+    "id": "814d96c7-2068-42aa-ba8e-fe0ddd565e2e",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/lmd/lateral_movement_ml_rare_remote_file_extension.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Lmd",
+  "status": "Avaliar dependências",
+  "motivo": "machine_learning: mapear a fonte ECS e preservar a semântica machine_learning no XSIAM.",
+  "mitre": [
+    "T1210",
+    "T1570"
+  ]
+}

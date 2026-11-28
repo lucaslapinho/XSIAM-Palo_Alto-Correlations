@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "779365422e3e7bf6",
+  "titulo": "Windows Non Discord App Access Discord LevelDB",
+  "origem": {
+    "id": "1166360c-d495-45ac-87a6-8948aac1fa07",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_non_discord_app_access_discord_leveldb.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo extraído do Splunk requer mapeamento: object_file_path"
+}

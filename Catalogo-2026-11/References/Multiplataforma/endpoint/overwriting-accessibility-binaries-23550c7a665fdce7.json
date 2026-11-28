@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "23550c7a665fdce7",
+  "titulo": "Overwriting Accessibility Binaries",
+  "origem": {
+    "id": "13c2f6c3-10c5-4deb-9ba1-7c4460ebe4ae",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/overwriting_accessibility_binaries.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "David Dorsey, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

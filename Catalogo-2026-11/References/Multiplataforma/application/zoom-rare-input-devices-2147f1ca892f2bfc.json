@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2147f1ca892f2bfc",
+  "titulo": "Zoom Rare Input Devices",
+  "origem": {
+    "id": "d290eeef-d05e-49a8-b598-72296023b87b",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/zoom_rare_input_devices.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Marissa Bower, Raven Tait"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Application",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

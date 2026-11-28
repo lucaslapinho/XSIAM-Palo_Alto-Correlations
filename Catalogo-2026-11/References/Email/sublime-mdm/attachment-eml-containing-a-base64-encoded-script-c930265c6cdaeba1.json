@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c930265c6cdaeba1",
+  "titulo": "Attachment: EML containing a base64 encoded script",
+  "origem": {
+    "id": "fc3d9445-b977-5653-814f-079d40c04609",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_eml_b64_script.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.html, file.parse_eml, sender.email, strings.ilike, strings.like.",
+  "mitre": [
+    "T1566"
+  ]
+}

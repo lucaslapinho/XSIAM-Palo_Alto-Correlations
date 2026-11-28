@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "69e74d1c0dadb6f7",
+  "titulo": "Brand impersonation: MetaMask",
+  "origem": {
+    "id": "ddb4c618-8ffb-5f01-963e-cd5b69e419b2",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/brand_impersonation_metamask.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.links, file.message_screenshot, headers.auth_summary, ml.logo_detect, ml.nlu_classifier, profile.by_sender, regex.icontains, regex.imatch, sender.display_name, sender.email, strings.contains.",
+  "mitre": [
+    "T1566"
+  ]
+}

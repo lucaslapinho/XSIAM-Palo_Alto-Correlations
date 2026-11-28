@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8763a62e883aea01",
+  "titulo": "Attachment: SVG files with evasion elements",
+  "origem": {
+    "id": "5d2dbb60-d4bd-5231-bc3e-712e1cda865a",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_svg_evasion.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: file.explode, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

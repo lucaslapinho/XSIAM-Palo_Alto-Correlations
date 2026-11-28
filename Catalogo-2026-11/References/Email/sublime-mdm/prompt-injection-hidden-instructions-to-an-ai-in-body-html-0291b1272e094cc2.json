@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0291b1272e094cc2",
+  "titulo": "Prompt injection: Hidden instructions to an AI in body HTML",
+  "origem": {
+    "id": "8c09455a-ae6a-57c9-83a8-bf4d827725a5",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/prompt_injection_hidden_body_html.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.prompt_injection_detection, body.html, body.plain, headers.auth_summary, ml.attack_score_flash, ml.nlu_classifier, regex.contains, regex.icontains, regex.icount.",
+  "mitre": [
+    "T1566"
+  ]
+}

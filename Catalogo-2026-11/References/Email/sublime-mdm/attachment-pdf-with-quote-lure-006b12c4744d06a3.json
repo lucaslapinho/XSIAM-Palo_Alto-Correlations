@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "006b12c4744d06a3",
+  "titulo": "Attachment: PDF with quote lure",
+  "origem": {
+    "id": "23cef350-d85a-5c1c-bfa3-8103dab89ae0",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_pdf_quote_lure_yara.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: file.explode.",
+  "mitre": [
+    "T1566"
+  ]
+}

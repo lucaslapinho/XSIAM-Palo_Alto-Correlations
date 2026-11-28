@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4d6b48a89303b7b2",
+  "titulo": "Too Many Global Admins",
+  "origem": {
+    "id": "7bbc309f-e2b1-4eb1-8369-131a367d67d3",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/privileged_identity_management/azure_pim_too_many_global_admins.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Mark Morowczynski '@markmorow', Gloria Lee, '@gleeiamglo'"
+  },
+  "plataforma": "Azure",
+  "servico": "pim",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"pim\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1078"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8a293c7119c54e5d",
+  "titulo": "Sendgrid voicemail phish",
+  "origem": {
+    "id": "21cad89c-55e0-5cf1-8677-bf0242633a82",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/headers_voicemail_sendgrid.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, headers.return_path, ml.nlu_classifier, regex.icontains, strings.replace_confusables.",
+  "mitre": [
+    "T1566"
+  ]
+}

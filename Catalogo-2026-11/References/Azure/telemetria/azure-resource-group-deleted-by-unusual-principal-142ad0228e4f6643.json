@@ -1,0 +1,30 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "142ad0228e4f6643",
+  "titulo": "Azure Resource Group Deleted by Unusual Principal",
+  "origem": {
+    "id": "bb4fe8d2-7ae2-475c-8b5d-55b449e4264f",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/impact_resources_resource_group_deletion.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1529",
+    "T1490",
+    "T1489",
+    "T1485",
+    "T1562",
+    "T1562.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Azure Resource Group Deletion",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/azure-resource-group-deletion.md",
+    "motivo": "Termos do título: resource, group, azure, delete. ATT&CK coincidente: T1485. Plataforma: azure."
+  }
+}

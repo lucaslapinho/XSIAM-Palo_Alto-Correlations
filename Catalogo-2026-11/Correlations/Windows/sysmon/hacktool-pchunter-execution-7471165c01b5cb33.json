@@ -1,0 +1,41 @@
+[
+  {
+    "rule_id": 501130,
+    "name": "CAT_WINDOWS_HackTool - PCHunter Execution [7471165c]",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: Description, Hashes, Image, OriginalFileName.\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter event_type = ENUM.EVENT_LOG\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 1\n| alter sm_description = json_extract_scalar(action_evtlog_data_fields, \"$.Description\")\n| alter sm_hashes = json_extract_scalar(action_evtlog_data_fields, \"$.Hashes\")\n| alter sm_image = json_extract_scalar(action_evtlog_data_fields, \"$.Image\")\n| alter sm_originalfilename = json_extract_scalar(action_evtlog_data_fields, \"$.OriginalFileName\")\n| filter ((sm_image != null and (sm_image ~= \"\"\"(?is)^.*\\\\x5cPCHunter64\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cPCHunter32\\\\x2eexe$\"\"\")) or ((sm_originalfilename != null and sm_originalfilename = \"PCHunter.exe\") or (sm_description != null and sm_description = \"Epoolsoft Windows Information View Tools\")) or (sm_hashes != null and (sm_hashes contains \"SHA1=5F1CBC3D99558307BC1250D084FA968521482025\" or sm_hashes contains \"MD5=987B65CD9B9F4E9A1AFD8F8B48CF64A7\" or sm_hashes contains \"SHA256=2B214BDDAAB130C274DE6204AF6DBA5AEEC7433DA99AA950022FA306421A6D32\" or sm_hashes contains \"IMPHASH=444D210CEA1FF8112F256A4997EED7FF\" or sm_hashes contains \"SHA1=3FB89787CB97D902780DA080545584D97FB1C2EB\" or sm_hashes contains \"MD5=228DD0C2E6287547E26FFBD973A40F14\" or sm_hashes contains \"SHA256=55F041BF4E78E9BFA6D4EE68BE40E496CE3A1353E1CA4306598589E19802522C\" or sm_hashes contains \"IMPHASH=0479F44DF47CFA2EF1CCC4416A538663\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_hktl_pchunter.yml | Autoria Florian Roth (Nextron Systems), Nasreddine Bencherchali",
+    "alert_name": "CAT_WINDOWS_HackTool - PCHunter Execution [7471165c]",
+    "alert_category": "DISCOVERY",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra HackTool - PCHunter Execution. Endpoint $agent_hostname . Autoria da regra Sigma Florian Roth (Nextron Systems), Nasreddine Bencherchali.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0007 - Discovery": [
+        "T1082 - System Information Discovery",
+        "T1057 - Process Discovery",
+        "T1012 - Query Registry",
+        "T1083 - File and Directory Discovery",
+        "T1007 - System Service Discovery"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1d6b85751fe43dc7",
+  "titulo": "Splunk AppDynamics Secure Application Alerts",
+  "origem": {
+    "id": "d1a45d84-8dd1-4b31-8854-62b0b1d5da0b",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/splunk_appdynamics_secure_application_alerts.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Ryan Long, Bhavin Patel, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Application",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

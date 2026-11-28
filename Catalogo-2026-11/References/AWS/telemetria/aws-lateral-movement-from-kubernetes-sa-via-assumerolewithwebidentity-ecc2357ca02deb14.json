@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ecc2357ca02deb14",
+  "titulo": "AWS Lateral Movement from Kubernetes SA via AssumeRoleWithWebIdentity",
+  "origem": {
+    "id": "a1b2c3d4-e5f6-4789-a0b1-c2d3e4f5a6b7",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/lateral_movement_k8_assumed_web_identity_session_with_multi_phase_api_use.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1550",
+    "T1550.001",
+    "T1021",
+    "T1021.007",
+    "T1526",
+    "T1555",
+    "T1555.006"
+  ]
+}

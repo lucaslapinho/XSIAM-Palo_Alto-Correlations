@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e0b3324a9db541f6",
+  "titulo": "Suspicious Endpoint Security Parent Process",
+  "origem": {
+    "id": "b41a13c6-ba45-4bab-a534-df53d0cfed6a",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_masquerading_as_elastic_endpoint_process.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: process.args",
+  "mitre": [
+    "T1036",
+    "T1036.005",
+    "T1055",
+    "T1055.012"
+  ]
+}

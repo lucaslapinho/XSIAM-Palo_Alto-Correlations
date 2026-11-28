@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8be19b50f79de4c7",
+  "titulo": "Link: Free file hosting with undisclosed recipients",
+  "origem": {
+    "id": "b6281306-bf26-58e2-8445-0ef8d05d9820",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_free_file_hosting_undisclosed_recipients.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.previous_threads, headers.auth_summary, headers.hops, headers.return_path, ml.nlu_classifier, profile.by_sender, profile.by_sender_email, sender.email, strings.ilike, strings.istarts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

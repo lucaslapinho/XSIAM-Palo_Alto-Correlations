@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "38c82b8f0d06b176",
+  "titulo": "Ruby Repeated Legacy Sharp S Bytes in POST Body",
+  "origem": {
+    "id": "10c3a0e9-a5e6-4fa3-bc75-1d46b0def3c8",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/web/ruby_repeated_legacy_sharp_s_bytes_in_post_body.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Nasreddine Bencherchali, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Web",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

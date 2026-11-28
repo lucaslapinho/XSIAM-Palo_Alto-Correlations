@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6a4a70a9ae81e951",
+  "titulo": "Detect Exchange Web Shell",
+  "origem": {
+    "id": "8c14eeee-2af1-4a4b-bda8-228da0f4862a",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/detect_exchange_web_shell.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Shannon Davis, David Dorsey, Splunk"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

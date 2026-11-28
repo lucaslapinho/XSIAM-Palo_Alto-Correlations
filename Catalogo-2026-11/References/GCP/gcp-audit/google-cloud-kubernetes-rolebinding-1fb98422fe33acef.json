@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1fb98422fe33acef",
+  "titulo": "Google Cloud Kubernetes RoleBinding",
+  "origem": {
+    "id": "0322d9f2-289a-47c2-b5e1-b63c90901a3e",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/gcp/audit/gcp_kubernetes_rolebinding.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Songer @austinsonger"
+  },
+  "plataforma": "GCP",
+  "servico": "gcp.audit",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"gcp\",\"service\":\"gcp.audit\"} e os campos dos seletores no dataset XSIAM correspondente."
+}

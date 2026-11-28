@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d6b5904c40d82260",
+  "titulo": "Azure WireServer OpenSSL Certificate Decrypt or LinuxTransport Generation",
+  "origem": {
+    "id": "5bb27863-2da6-4d0d-879a-1efb10479c39",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/credential_access_azure_wireserver_openssl_cms_decrypt.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1552",
+    "T1552.005",
+    "T1140"
+  ]
+}

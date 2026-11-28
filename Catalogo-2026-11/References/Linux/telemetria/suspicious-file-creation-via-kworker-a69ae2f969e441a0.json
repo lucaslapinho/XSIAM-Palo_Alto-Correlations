@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a69ae2f969e441a0",
+  "titulo": "Suspicious File Creation via Kworker",
+  "origem": {
+    "id": "ae343298-97bc-47bc-9ea2-5f2ad831c16e",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_kworker_file_creation.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1547",
+    "T1014",
+    "T1036",
+    "T1036.005"
+  ]
+}

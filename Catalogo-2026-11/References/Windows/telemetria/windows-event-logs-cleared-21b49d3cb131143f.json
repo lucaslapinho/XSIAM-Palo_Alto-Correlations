@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "21b49d3cb131143f",
+  "titulo": "Windows Event Logs Cleared",
+  "origem": {
+    "id": "45ac4800-840f-414c-b221-53dd36a5aaf7",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_clearing_windows_security_logs.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic, Anabella Cristaldi"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1070",
+    "T1070.001"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Windows Event Log was cleared using wevtutil.exe",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/windows-event-log-was-cleared-using-wevtutil-exe.md",
+    "motivo": "A origem observa o evento de log já limpo, independente da ferramenta. O detector oficial observa limpeza por wevtutil.exe através do agente; outros mecanismos podem produzir os mesmos eventos de auditoria."
+  }
+}

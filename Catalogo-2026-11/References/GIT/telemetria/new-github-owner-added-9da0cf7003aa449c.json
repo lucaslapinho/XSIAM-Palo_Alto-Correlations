@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9da0cf7003aa449c",
+  "titulo": "New GitHub Owner Added",
+  "origem": {
+    "id": "24401eca-ad0b-4ff9-9431-487a8e183af9",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/github/persistence_github_org_owner_added.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "GIT",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1098",
+    "T1098.003",
+    "T1136",
+    "T1136.003"
+  ]
+}

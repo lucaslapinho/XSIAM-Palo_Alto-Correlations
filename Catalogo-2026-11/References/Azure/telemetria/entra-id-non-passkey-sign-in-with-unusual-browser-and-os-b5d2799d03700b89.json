@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b5d2799d03700b89",
+  "titulo": "Entra ID Non-Passkey Sign-In with Unusual Browser and OS",
+  "origem": {
+    "id": "d685d0fd-9072-4bf8-bbd2-200051c19289",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/credential_access_entra_id_non_passkey_signin_unusual_browser_os.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1556",
+    "T1556.006"
+  ]
+}

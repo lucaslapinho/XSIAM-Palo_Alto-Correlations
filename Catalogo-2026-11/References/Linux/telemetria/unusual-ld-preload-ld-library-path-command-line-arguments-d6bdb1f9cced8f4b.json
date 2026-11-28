@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d6bdb1f9cced8f4b",
+  "titulo": "Unusual LD_PRELOAD/LD_LIBRARY_PATH Command Line Arguments",
+  "origem": {
+    "id": "65613f5e-0d48-4b55-ad61-2fb9567cb1ad",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/defense_evasion_ld_preload_cmdline.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1574",
+    "T1574.006",
+    "T1059",
+    "T1059.004"
+  ]
+}

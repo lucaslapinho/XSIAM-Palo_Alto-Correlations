@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 500867,
+    "name": "CAT_WINDOWS_System Information Discovery via Registry Queries [5957d5dd]",
+    "severity": "SEV_020_LOW",
+    "xql_query": "// Telemetria de início de processo Cortex EDR (windows).\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter agent_os_type = ENUM.AGENT_OS_WINDOWS\n| filter event_type = ENUM.PROCESS and event_sub_type = ENUM.PROCESS_START\n| filter ((((action_process_image_path != null and action_process_image_path ~= \"\"\"(?is)^.*\\\\x5creg\\\\x2eexe$\"\"\") and (action_process_image_command_line != null and action_process_image_command_line contains \"query\") and (action_process_image_command_line != null and action_process_image_command_line ~= \"\"\"(?is)^.*[-/–—―]v.*$\"\"\")) or ((action_process_image_path != null and (action_process_image_path ~= \"\"\"(?is)^.*\\\\x5cpowershell\\\\x2eexe$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*\\\\x5cpwsh\\\\x2eexe$\"\"\")) and (action_process_image_command_line != null and (action_process_image_command_line contains \"Get-ItemPropertyValue\" or action_process_image_command_line contains \"gpv\")))) and (action_process_image_command_line != null and (action_process_image_command_line ~= \"\"\"(?is)^.*\\\\x5cSOFTWARE\\\\x5cMicrosoft\\\\x5cWindows Defender.*$\"\"\" or action_process_image_command_line ~= \"\"\"(?is)^.*\\\\x5cSOFTWARE\\\\x5cMicrosoft\\\\x5cWindows NT\\\\x5cCurrentVersion.*$\"\"\" or action_process_image_command_line ~= \"\"\"(?is)^.*\\\\x5cSOFTWARE\\\\x5cMicrosoft\\\\x5cWindows\\\\x5cCurrentVersion\\\\x5cUninstall.*$\"\"\" or action_process_image_command_line ~= \"\"\"(?is)^.*\\\\x5cSYSTEM\\\\x5cCurrentControlSet\\\\x5cControl\\\\x5cTimeZoneInformation.*$\"\"\" or action_process_image_command_line ~= \"\"\"(?is)^.*\\\\x5cSYSTEM\\\\x5cCurrentControlSet\\\\x5cServices.*$\"\"\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_discovery_via_reg_queries.yml | Autoria lazarg",
+    "alert_name": "CAT_WINDOWS_System Information Discovery via Registry Queries [5957d5dd]",
+    "alert_category": "DISCOVERY",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra System Information Discovery via Registry Queries. Endpoint $agent_hostname . Autoria da regra Sigma lazarg.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0007 - Discovery": [
+        "T1082 - System Information Discovery"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

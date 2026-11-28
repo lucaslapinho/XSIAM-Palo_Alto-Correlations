@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f4f0a3431744f4b7",
+  "titulo": "Conhost Spawned By Uncommon Parent Process",
+  "origem": {
+    "id": "cbb9e3d1-2386-4e59-912e-62f1484f7a89",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_conhost_uncommon_parent.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Tim Rauch, Elastic (idea)"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: Image, ParentCommandLine, ParentImage.",
+  "mitre": [
+    "T1059"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Conhost.exe spawned a suspicious child process",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/conhost-exe-spawned-a-suspicious-cmd-process.md",
+    "motivo": "Termos do título: conhost, spawn. Predicado-fonte e ficha nativa contêm conhost.exe. Variante de Conhost.exe spawned a suspicious cmd process."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "40177068d8ab1eb4",
+  "titulo": "Potential Reverse Shell via Java",
+  "origem": {
+    "id": "5a3d5447-31c9-409a-aed1-72f9921594fd",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/execution_shell_via_java_revshell_linux.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1059",
+    "T1059.004",
+    "T1071"
+  ]
+}

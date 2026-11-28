@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e442d625a3c24d9d",
+  "titulo": "Suspected cross-site scripting (XSS) found in subject",
+  "origem": {
+    "id": "8a946cfa-58ea-59c5-9726-94a1892b5556",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/credential_phishing_cross_site_scripting_in_sub.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: headers.auth_summary, headers.hops, regex.icontains, sender.display_name, sender.email, strings.concat, strings.ends_with, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6f2fda9ec8b5ba37",
+  "titulo": "BPFDoor Abnormal Process ID or Lock File Accessed",
+  "origem": {
+    "id": "808146b2-9332-4d78-9416-d7e47012d83d",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/auditd/path/lnx_auditd_bpfdoor_file_accessed.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Rafal Piasecki"
+  },
+  "plataforma": "Linux",
+  "servico": "auditd",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"linux\",\"service\":\"auditd\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1106",
+    "T1059"
+  ]
+}

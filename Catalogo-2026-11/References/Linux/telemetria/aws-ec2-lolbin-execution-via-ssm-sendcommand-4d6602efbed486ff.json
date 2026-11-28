@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4d6602efbed486ff",
+  "titulo": "AWS EC2 LOLBin Execution via SSM SendCommand",
+  "origem": {
+    "id": "a8b3e2f0-8c7d-11ef-b4c6-f661ea17fbcd",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/execution_aws_ec2_lolbin_via_ssm.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1059",
+    "T1059.004",
+    "T1651",
+    "T1105"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "AWS SSM send command attempt",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-ssm-send-command-attempt.md",
+    "motivo": "As regras observam SendCommand. As variações públicas usam múltiplas instâncias ou atividade incomum. O escopo e os critérios da regra-fonte não foram comprovados como equivalentes."
+  }
+}

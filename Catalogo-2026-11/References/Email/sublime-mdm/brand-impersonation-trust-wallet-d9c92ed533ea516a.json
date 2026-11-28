@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d9c92ed533ea516a",
+  "titulo": "Brand impersonation: Trust Wallet",
+  "origem": {
+    "id": "e456974c-a62d-590a-b0d7-f659c9f60c8c",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/brand_impersonation_trust_wallet.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.links, headers.auth_summary, ml.nlu_classifier, regex.icontains, sender.display_name, sender.email, strings.ilevenshtein, strings.replace_confusables.",
+  "mitre": [
+    "T1566"
+  ]
+}

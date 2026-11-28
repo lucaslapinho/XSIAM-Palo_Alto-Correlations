@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9c4a3d7a86f046b0",
+  "titulo": "AWS S3 Object Encryption Using External KMS Key",
+  "origem": {
+    "id": "ab8f074c-5565-4bc4-991c-d49770e19fc9",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/impact_s3_object_encryption_with_external_key.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1486"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious objects encryption in an AWS bucket",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/suspicious-objects-encryption-in-an-aws-bucket.md",
+    "motivo": "Termos do título: encryption, object, aws. Contexto: kms. ATT&CK coincidente: T1486. Plataforma: aws."
+  }
+}

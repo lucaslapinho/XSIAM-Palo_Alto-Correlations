@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9e9b5b51774070b9",
+  "titulo": "GitHub Supply Chain - Software Installation Tool User Agents",
+  "origem": {
+    "id": "GitHub.SupplyChain.SuspiciousUserAgents",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/github_rules/github_supply_chain_suspicious_user_agents.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "GIT",
+  "servico": "Audit",
+  "status": "Avaliar dependências",
+  "motivo": "A função Panther usa lógica além das comparações estáticas de campos do audit log.",
+  "mitre": [
+    "T1195.002"
+  ]
+}

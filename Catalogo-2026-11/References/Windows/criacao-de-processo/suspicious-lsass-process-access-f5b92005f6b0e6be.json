@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f5b92005f6b0e6be",
+  "titulo": "Suspicious Lsass Process Access",
+  "origem": {
+    "id": "128468bf-cab1-4637-99ea-fdf3780a4609",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/credential_access_suspicious_lsass_access_generic.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "EQL não limita todos os ramos a início de processo.",
+  "mitre": [
+    "T1003",
+    "T1003.001"
+  ]
+}

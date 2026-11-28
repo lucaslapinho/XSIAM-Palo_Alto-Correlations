@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "538b73c29d431678",
+  "titulo": "Deprecated - AWS RDS Cluster Creation",
+  "origem": {
+    "id": "e14c5fd7-fdd7-49c2-9e5b-ec49d817bc8d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/_deprecated/persistence_rds_cluster_creation.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw; confirmar projeção de campos e tipos do JSON. Semântica de event.outcome segundo o pipeline aws.cloudtrail da Elastic; aplicar intervalo original no Query Center.",
+  "mitre": [
+    "T1133"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "An AWS RDS instance was created from a snapshot",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-aws-rds-instance-was-created-from-a-snapshot.md",
+    "motivo": "Termos do título: rds, aws, create. Plataforma: aws."
+  }
+}

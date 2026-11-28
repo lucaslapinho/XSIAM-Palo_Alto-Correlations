@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "af5efcd198540785",
+  "titulo": "Pbpaste Execution via Unusual Parent Process",
+  "origem": {
+    "id": "d7182e12-df8f-4ecf-b8f8-7cc0adcec425",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/collection_pbpaste_execution_via_unusual_parent.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "macOS",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Tipo de literal sem correspondência.",
+  "mitre": [
+    "T1115"
+  ]
+}

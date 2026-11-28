@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "314061693e720257",
+  "titulo": "Spam: SenderTeam marketing tracking links",
+  "origem": {
+    "id": "e6202ccd-9a5f-5ec2-9501-796066ee9af9",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/spam_senderteam_marketing.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, regex.imatch, regex.match, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

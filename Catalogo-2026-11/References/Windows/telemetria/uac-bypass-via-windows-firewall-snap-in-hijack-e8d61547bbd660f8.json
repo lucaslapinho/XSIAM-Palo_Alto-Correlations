@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e8d61547bbd660f8",
+  "titulo": "UAC Bypass via Windows Firewall Snap-In Hijack",
+  "origem": {
+    "id": "1178ae09-5aff-460a-9f2f-455cd0ac4d8e",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/privilege_escalation_uac_bypass_winfw_mmc_hijack.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: process.parent.args",
+  "mitre": [
+    "T1548",
+    "T1548.002",
+    "T1218",
+    "T1218.014"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "14e9ba3651d92c3e",
+  "titulo": "Deprecated - Suspicious File Creation in /etc for Persistence",
+  "origem": {
+    "id": "1c84dd64-7e6c-4bad-ac73-a5014ee37042",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/_deprecated/persistence_etc_file_creation.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1037",
+    "T1037.004",
+    "T1543",
+    "T1543.002",
+    "T1574",
+    "T1574.006",
+    "T1053",
+    "T1053.003",
+    "T1548",
+    "T1548.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon link creation to /etc/passwd",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-access-to-etc-passwd.md",
+    "motivo": "Termos do título: etc, create. Variante de Uncommon access to /etc/passwd."
+  }
+}

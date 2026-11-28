@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4fc06fc8a0612a54",
+  "titulo": "AWS API Activity from Uncommon S3 Client by Rare User",
+  "origem": {
+    "id": "73344d2d-9cfb-4daf-b3c5-1d40a8182b86",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/exfiltration_s3_uncommon_client_user_agent.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1567",
+    "T1567.002",
+    "T1530"
+  ]
+}

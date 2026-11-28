@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8524c1027e919719",
+  "titulo": "First-Seen Brotli-Compressed Chunked HTTP POST to Destination",
+  "origem": {
+    "id": "3b3f80f0-6d80-4303-ac53-b410f8aa2c7d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/network/command_and_control_first_seen_brotli_compressed_chunked_http_post.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1071",
+    "T1071.001"
+  ]
+}

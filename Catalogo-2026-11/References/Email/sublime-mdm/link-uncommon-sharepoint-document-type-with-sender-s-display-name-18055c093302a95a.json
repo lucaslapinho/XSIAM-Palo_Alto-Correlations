@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "18055c093302a95a",
+  "titulo": "Link: Uncommon SharePoint document type with sender's display name",
+  "origem": {
+    "id": "02d290b2-9cf5-5699-ac0c-e1e595d74d57",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_sharepoint_sender_display_name.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.html, body.links, headers.hops, headers.message_id, sender.display_name, strings.ends_with, strings.icontains, strings.like, strings.starts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

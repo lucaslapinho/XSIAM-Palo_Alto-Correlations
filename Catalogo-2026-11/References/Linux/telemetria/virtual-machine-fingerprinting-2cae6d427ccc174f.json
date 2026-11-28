@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2cae6d427ccc174f",
+  "titulo": "Virtual Machine Fingerprinting",
+  "origem": {
+    "id": "5b03c9fb-9945-4d2f-9568-fd690fee3fba",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/discovery_virtual_machine_fingerprinting.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1082",
+    "T1497",
+    "T1497.001"
+  ]
+}

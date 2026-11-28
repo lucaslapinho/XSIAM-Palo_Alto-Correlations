@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "851ae9623d28d0f0",
+  "titulo": "Suspicious invoice reference with missing or image-only attachments",
+  "origem": {
+    "id": "466c1680-b9ff-5bd0-baf8-e65cca99d18b",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/cred_theft_suspicious_invoice_w_missing_or_image_only_attachments.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.html, body.links, body.plain, headers.auth_summary, ml.nlu_classifier, profile.by_sender, regex.contains, regex.count, regex.icontains, regex.imatch, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

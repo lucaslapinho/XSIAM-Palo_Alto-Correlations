@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2021a9232f1e9430",
+  "titulo": "Potential File Extension Spoofing Using Right-to-Left Override",
+  "origem": {
+    "id": "979baf41-ca44-4540-9d0c-4fcef3b5a3a4",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/file/file_event/file_event_win_susp_right_to_left_override_extension_spoofing.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Jonathan Peters (Nextron Systems), Florian Roth (Nextron Systems), Swachchhanda Shrawan Poudel (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 11. Campos EventData nomeados: TargetFilename.",
+  "mitre": [
+    "T1036.002"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Email attachment with Right-to-Left Override Unicode character",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/email-attachment-with-right-to-left-override-unicode-character.md",
+    "motivo": "Termos do título: left, right, override."
+  }
+}

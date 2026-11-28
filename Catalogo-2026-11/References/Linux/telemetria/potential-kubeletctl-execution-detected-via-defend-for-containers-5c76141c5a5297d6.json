@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5c76141c5a5297d6",
+  "titulo": "Potential Kubeletctl Execution Detected via Defend for Containers",
+  "origem": {
+    "id": "2572f7e0-7647-4c68-a42b-d3b1973deaae",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/cloud_defend/execution_kubeletctl_execution.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1059",
+    "T1059.004",
+    "T1609",
+    "T1613"
+  ]
+}

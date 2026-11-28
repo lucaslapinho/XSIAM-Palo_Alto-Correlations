@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0e0449ced50da220",
+  "titulo": "Suspicious Network Tool Launch Detected via Defend for Containers",
+  "origem": {
+    "id": "1a289854-5b78-49fe-9440-8a8096b1ab50",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/cloud_defend/discovery_suspicious_network_tool_launched_inside_a_container.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1046",
+    "T1105",
+    "T1595",
+    "T1040"
+  ]
+}

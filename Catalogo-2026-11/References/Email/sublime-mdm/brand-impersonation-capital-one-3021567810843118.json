@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3021567810843118",
+  "titulo": "Brand impersonation: Capital One",
+  "origem": {
+    "id": "d53848e4-fc40-5bd1-ad5e-c9c4e85a669f",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/impersonation_capitalone.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.ml_topic, body.current_thread, body.html, body.links, file.message_screenshot, headers.auth_summary, headers.hops, headers.in_reply_to, headers.references, ml.logo_detect, regex.icontains, regex.imatch.",
+  "mitre": [
+    "T1566"
+  ]
+}

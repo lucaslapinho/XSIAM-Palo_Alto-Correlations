@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0142ce1c78d63d1d",
+  "titulo": "Non-RFC compliant calendar files from unsolicited sender",
+  "origem": {
+    "id": "9859f100-5fa5-5bb5-9ca6-bce8925afe6d",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_ics_file_non_rfc_compliant.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: file.explode, profile.by_sender_email."
+}

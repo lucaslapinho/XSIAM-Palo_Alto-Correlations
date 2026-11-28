@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c21cbc0db75c565d",
+  "titulo": "Open redirect: api.spently.com",
+  "origem": {
+    "id": "69740e97-265f-515b-b5ae-80ec234f07ac",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/open_redirect_spently.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, headers.auth_summary, regex.icontains, sender.email, strings.icontains, strings.istarts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

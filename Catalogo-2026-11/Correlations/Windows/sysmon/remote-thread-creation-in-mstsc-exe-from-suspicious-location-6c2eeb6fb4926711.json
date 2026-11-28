@@ -1,0 +1,33 @@
+[
+  {
+    "rule_id": 501069,
+    "name": "CAT_WINDOWS_Remote Thread Creation In Mstsc.Exe From Suspicious Location [6c2eeb6f]",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 8. Campos EventData nomeados: SourceImage, TargetImage.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 8\n| alter ev_sourceimage = json_extract_scalar(action_evtlog_data_fields, \"$.SourceImage\")\n| alter ev_targetimage = json_extract_scalar(action_evtlog_data_fields, \"$.TargetImage\")\n| filter ((ev_targetimage != null and ev_targetimage ~= \"\"\"(?is)^.*\\\\x5cmstsc\\\\x2eexe$\"\"\") and (ev_sourceimage != null and (ev_sourceimage ~= \"\"\"(?is)^.*:\\\\x5cTemp\\\\x5c.*$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*:\\\\x5cUsers\\\\x5cPublic\\\\x5c.*$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cPerfLogs\\\\x5c.*$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cTasks\\\\x5c.*$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cTemp\\\\x5c.*$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cAppData\\\\x5cLocal\\\\x5cTemp\\\\x5c.*$\"\"\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/create_remote_thread/create_remote_thread_win_mstsc_susp_location.yml | Autoria Nasreddine Bencherchali (Nextron Systems)",
+    "alert_name": "CAT_WINDOWS_Remote Thread Creation In Mstsc.Exe From Suspicious Location [6c2eeb6f]",
+    "alert_category": "OTHER",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Remote Thread Creation In Mstsc.Exe From Suspicious Location. Endpoint $agent_hostname . Autoria da regra Sigma Nasreddine Bencherchali (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {},
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

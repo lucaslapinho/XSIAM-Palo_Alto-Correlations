@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a228dad650b65aa7",
+  "titulo": "Shim Database Installation With Suspicious Parameters",
+  "origem": {
+    "id": "404620de-46d8-48b6-90cc-8a8d7b0876a3",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/shim_database_installation_with_suspicious_parameters.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "David Dorsey, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Avaliar dependências",
+  "motivo": "Agregação, datamodel ou medidas do tstats requerem tradução específica."
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "08785df38b802582",
+  "titulo": "Dylib Injection via Process Environment Variables",
+  "origem": {
+    "id": "fb8790fc-d485-45e2-8d6e-2fb813f4af95",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/defense_evasion_dylib_injection_via_env_vars.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "macOS",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1574",
+    "T1574.006"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6be7ee2fb7c7ef7e",
+  "titulo": "Unusual Service Host Child Process - Childless Service",
+  "origem": {
+    "id": "6a8ab9cc-4023-4d17-b5df-1a3e16882ce7",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/privilege_escalation_unusual_svchost_childproc_childless.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: process.parent.args",
+  "mitre": [
+    "T1055",
+    "T1055.012"
+  ]
+}

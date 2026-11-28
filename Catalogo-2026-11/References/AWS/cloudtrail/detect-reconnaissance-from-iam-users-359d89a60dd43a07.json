@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "359d89a60dd43a07",
+  "titulo": "Detect Reconnaissance from IAM Users",
+  "origem": {
+    "id": "AWS.IAMUser.ReconAccessDenied",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_cloudtrail_rules/aws_iam_user_recon_denied.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Avaliar dependências",
+  "motivo": "Regra Panther depende de limiar, pré-filtro ou detecção declarativa.",
+  "mitre": [
+    "T1526"
+  ]
+}

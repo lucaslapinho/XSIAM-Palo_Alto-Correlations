@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 500362,
+    "name": "CAT_WINDOWS_Suspicious Get Local Groups Information - PowerShell [26d98441]",
+    "severity": "SEV_020_LOW",
+    "xql_query": "// Requer coleta de Microsoft-Windows-PowerShell/PowerShellCore no preset xdr_event_log, Event ID 4104. Campos EventData nomeados: ScriptBlockText.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name in (\"Microsoft-Windows-PowerShell\", \"PowerShellCore\") and action_evtlog_event_id = 4104\n| alter ev_scriptblocktext = json_extract_scalar(action_evtlog_data_fields, \"$.ScriptBlockText\")\n| filter ((ev_scriptblocktext != null and (ev_scriptblocktext contains \"get-localgroup \" or ev_scriptblocktext contains \"get-localgroupmember \")) or ((ev_scriptblocktext != null and (ev_scriptblocktext contains \"get-wmiobject \" or ev_scriptblocktext contains \"gwmi \" or ev_scriptblocktext contains \"get-ciminstance \" or ev_scriptblocktext contains \"gcim \")) and (ev_scriptblocktext != null and ev_scriptblocktext contains \"win32_group\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/powershell/powershell_script/posh_ps_susp_local_group_reco.yml | Autoria frack113",
+    "alert_name": "CAT_WINDOWS_Suspicious Get Local Groups Information - PowerShell [26d98441]",
+    "alert_category": "DISCOVERY",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Suspicious Get Local Groups Information - PowerShell. Endpoint $agent_hostname . Autoria da regra Sigma frack113.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0007 - Discovery": [
+        "T1069.001 - Permission Groups Discovery: Local Groups"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

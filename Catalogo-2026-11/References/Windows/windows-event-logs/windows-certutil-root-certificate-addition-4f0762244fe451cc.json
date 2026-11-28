@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4f0762244fe451cc",
+  "titulo": "Windows Certutil Root Certificate Addition",
+  "origem": {
+    "id": "e9926391-ec0c-4bad-8a95-e450dbf6aae4",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_certutil_root_certificate_addition.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Nasreddine Bencherchali, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Agregação, datamodel ou medidas do tstats requerem tradução específica.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Certutil pfx parsing",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/certutil-pfx-parsing.md",
+    "motivo": "Termos do título: certutil. Contexto: certificate."
+  }
+}

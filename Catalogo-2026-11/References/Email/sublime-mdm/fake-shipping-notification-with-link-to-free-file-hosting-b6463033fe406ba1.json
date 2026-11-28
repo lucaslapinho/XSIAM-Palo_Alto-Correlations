@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b6463033fe406ba1",
+  "titulo": "Fake shipping notification with link to free file hosting",
+  "origem": {
+    "id": "6d3fe05e-8ee6-586e-a2c6-60488ecf347a",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/impersonation_fake_shipping_notification.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.html, body.links, headers.return_path, regex.icontains, sender.email, strings.contains.",
+  "mitre": [
+    "T1566"
+  ]
+}

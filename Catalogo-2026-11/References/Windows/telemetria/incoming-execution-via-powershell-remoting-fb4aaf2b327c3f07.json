@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "fb4aaf2b327c3f07",
+  "titulo": "Incoming Execution via PowerShell Remoting",
+  "origem": {
+    "id": "2772264c-6fb9-4d9d-9014-b416eed21254",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/lateral_movement_powershell_remoting_target.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1021",
+    "T1021.006",
+    "T1059",
+    "T1059.001"
+  ]
+}

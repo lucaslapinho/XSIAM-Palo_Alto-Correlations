@@ -1,0 +1,29 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "76207081bf399e87",
+  "titulo": "Suspicious React Server Child Process",
+  "origem": {
+    "id": "ae3e9625-89ad-4fc3-a7bf-fced5e64f01b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/initial_access_execution_susp_react_serv_child.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Cross-Platform",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1190",
+    "T1095",
+    "T1033",
+    "T1082",
+    "T1059",
+    "T1059.001",
+    "T1059.003",
+    "T1059.004",
+    "T1059.006",
+    "T1059.007",
+    "T1059.011"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4a75d01eac785895",
+  "titulo": "SOCRadar Alert Passthrough",
+  "origem": {
+    "id": "SOCRadar.Alert.Passthrough",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/socradar_rules/socradar_alert_passthrough.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "SOCRadar",
+  "servico": "Incidents",
+  "status": "Avaliar dependências",
+  "motivo": "Requer SOCRadar.Incidents e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

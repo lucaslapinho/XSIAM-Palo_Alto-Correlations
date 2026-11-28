@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6cc4ca593e60ce6d",
+  "titulo": "System Binary Moved or Copied",
+  "origem": {
+    "id": "fda1d332-5e08-4f27-8a9b-8c802e3292a6",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/defense_evasion_binary_copied_to_suspicious_directory.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1036",
+    "T1036.003",
+    "T1564"
+  ]
+}

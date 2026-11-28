@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bcabc57b96244c7a",
+  "titulo": "Azure AD Successful PowerShell Authentication",
+  "origem": {
+    "id": "62f10052-d7b3-4e48-b57b-56f8e3ac7ceb",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/azure_ad_successful_powershell_authentication.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mauricio Velazco, Gowthamaraj Rajendran, Splunk"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious Entra ID Device Code Authentication Flow",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/suspicious-entra-id-device-code-authentication-flow.md",
+    "motivo": "Termos do título: entra, auth, azure. Plataforma: azure."
+  }
+}

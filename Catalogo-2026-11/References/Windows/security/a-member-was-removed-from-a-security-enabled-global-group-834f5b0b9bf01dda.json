@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "834f5b0b9bf01dda",
+  "titulo": "A Member Was Removed From a Security-Enabled Global Group",
+  "origem": {
+    "id": "02c39d30-02b5-45d2-b435-8aebfe5a8629",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/account_management/win_security_member_removed_security_enabled_global_group.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Alexandr Yampolskyi, SOC Prime"
+  },
+  "plataforma": "Windows",
+  "servico": "Security",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer o dataset microsoft_windows_raw e ingestão do canal Security com event_id e provider_name.",
+  "mitre": [
+    "T1098"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "PIM privilege member removal",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/pim-privilege-member-removal.md",
+    "motivo": "Termos do título: member, delete."
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bac98fcac9b2f75a",
+  "titulo": "AWS IAM S3Browser Templated S3 Bucket Policy Creation",
+  "origem": {
+    "id": "db014773-7375-4f4e-b83b-133337c0ffee",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/aws/cloudtrail/aws_iam_s3browser_templated_s3_bucket_policy_creation.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "daniel.bohannon@permiso.io (@danielhbohannon)"
+  },
+  "plataforma": "AWS",
+  "servico": "cloudtrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo CloudTrail sem equivalência escalar validada: requestParameters",
+  "mitre": [
+    "T1059.009",
+    "T1078.004"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "IAM inline policy was added to user",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/iam-inline-policy-was-added-to-user.md",
+    "motivo": "A origem filtra política modelo e agente S3 Browser. A variação do Analytics usa indicadores de anomalia; a mesma identificação não está comprovada."
+  }
+}

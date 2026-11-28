@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5ae8bb3d059406b5",
+  "titulo": "Potential MFA Bypass Using Legacy Client Authentication",
+  "origem": {
+    "id": "53bb4f7f-48a8-4475-ac30-5a82ddfdf6fc",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/signin_logs/azure_ad_suspicious_signin_bypassing_mfa.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Harjot Singh, '@cyb3rjy0t'"
+  },
+  "plataforma": "Azure",
+  "servico": "signinlogs",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"signinlogs\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1078.004",
+    "T1110"
+  ]
+}

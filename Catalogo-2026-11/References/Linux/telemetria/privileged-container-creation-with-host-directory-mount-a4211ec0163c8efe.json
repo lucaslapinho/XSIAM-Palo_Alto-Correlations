@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a4211ec0163c8efe",
+  "titulo": "Privileged Container Creation with Host Directory Mount",
+  "origem": {
+    "id": "d1f310cb-5921-4d37-bbdf-cfdab7a6df9c",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/execution_privileged_container_creation_with_host_reference.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1059",
+    "T1059.004",
+    "T1609",
+    "T1610",
+    "T1611"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "38460360f566eac3",
+  "titulo": "Pass the Hash Activity 2",
+  "origem": {
+    "id": "8eef149c-bd26-49f2-9e5a-9b00e3af499b",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/account_management/win_security_pass_the_hash_2.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Dave Kennedy, Jeff Warren (method) / David Vassallo (rule)"
+  },
+  "plataforma": "Windows",
+  "servico": "Security",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer o dataset microsoft_windows_raw e ingestão do canal Security com event_id e provider_name. Conferir chaves do payload em event_data/user_data: KeyLength, LogonProcessName, LogonType, SubjectUserSid, TargetUserName.",
+  "mitre": [
+    "T1550.002"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Possible Pass-the-Hash",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/possible-pass-the-hash.md",
+    "motivo": "Termos do título: passthehash. ATT&CK coincidente: T1550.002."
+  }
+}

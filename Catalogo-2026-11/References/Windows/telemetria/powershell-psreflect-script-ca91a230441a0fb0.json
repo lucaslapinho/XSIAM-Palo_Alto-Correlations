@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ca91a230441a0fb0",
+  "titulo": "PowerShell PSReflect Script",
+  "origem": {
+    "id": "56f2e9b5-4803-4e44-a0a4-a52dc79d57fe",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/execution_posh_psreflect.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Filtros ou exceções adicionais externos à query.",
+  "mitre": [
+    "T1059",
+    "T1059.001",
+    "T1106"
+  ]
+}

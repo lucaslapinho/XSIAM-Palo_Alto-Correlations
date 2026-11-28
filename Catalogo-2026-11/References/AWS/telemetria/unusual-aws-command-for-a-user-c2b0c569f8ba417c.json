@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c2b0c569f8ba417c",
+  "titulo": "Unusual AWS Command for a User",
+  "origem": {
+    "id": "ac706eae-d5ec-4b14-b4fd-e8ba8086f0e1",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/ml_cloudtrail_rare_method_by_user.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "machine_learning: mapear a fonte ECS e preservar a semântica machine_learning no XSIAM.",
+  "mitre": [
+    "T1078",
+    "T1078.004",
+    "T1021",
+    "T1021.007",
+    "T1041"
+  ]
+}

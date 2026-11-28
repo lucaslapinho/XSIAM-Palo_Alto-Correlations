@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 500365,
+    "name": "CAT_WINDOWS_Creation Of Non-Existent System DLL [27587045]",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 11. Campos EventData nomeados: TargetFilename.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 11\n| alter ev_targetfilename = json_extract_scalar(action_evtlog_data_fields, \"$.TargetFilename\")\n| filter (ev_targetfilename != null and (ev_targetfilename ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cSystem32\\\\x5caxeonoffhelper\\\\x2edll$\"\"\" or ev_targetfilename ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cSystem32\\\\x5ccdpsgshims\\\\x2edll$\"\"\" or ev_targetfilename ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cSystem32\\\\x5coci\\\\x2edll$\"\"\" or ev_targetfilename ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cSystem32\\\\x5coffdmpsvc\\\\x2edll$\"\"\" or ev_targetfilename ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cSystem32\\\\x5cshellchromeapi\\\\x2edll$\"\"\" or ev_targetfilename ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cSystem32\\\\x5cTSMSISrv\\\\x2edll$\"\"\" or ev_targetfilename ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cSystem32\\\\x5cTSVIPSrv\\\\x2edll$\"\"\" or ev_targetfilename ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cSystem32\\\\x5cwbem\\\\x5cwbemcomn\\\\x2edll$\"\"\" or ev_targetfilename ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cSystem32\\\\x5cWLBSCTRL\\\\x2edll$\"\"\" or ev_targetfilename ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cSystem32\\\\x5cwow64log\\\\x2edll$\"\"\" or ev_targetfilename ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cSystem32\\\\x5cWptsExtensions\\\\x2edll$\"\"\" or ev_targetfilename ~= \"\"\"(?is)^.*\\\\x5cSprintCSP\\\\x2edll$\"\"\"))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/file/file_event/file_event_win_create_non_existent_dlls.yml | Autoria Nasreddine Bencherchali (Nextron Systems), fornotes",
+    "alert_name": "CAT_WINDOWS_Creation Of Non-Existent System DLL [27587045]",
+    "alert_category": "EXECUTION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Creation Of Non-Existent System DLL. Endpoint $agent_hostname . Autoria da regra Sigma Nasreddine Bencherchali (Nextron Systems), fornotes.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0002 - Execution": [
+        "T1574.001 - Hijack Execution Flow: DLL"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

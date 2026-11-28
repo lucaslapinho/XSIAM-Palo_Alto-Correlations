@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "30df2e256b37c574",
+  "titulo": "SSH Authorized Keys File Deletion",
+  "origem": {
+    "id": "3c216ace-2633-4911-9aac-b61d4dc320e8",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/defense_evasion_authorized_keys_file_deletion.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Operacoes de Arquivo",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Criação/exclusão de arquivo no xdr_data com operação explícita. Processo mapeado ao ator da operação de arquivo. Confirmar cobertura de auditoria, ações registradas e retenção no tenant.",
+  "mitre": [
+    "T1070",
+    "T1070.004",
+    "T1531"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "A process modified an SSH authorized\\_keys file",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-process-modified-an-ssh-authorized-keys-file.md",
+    "motivo": "A lógica original usa criação, modificação, exclusão ou menção do caminho ao executar comandos. O Analytics documenta modificação de authorized_keys/authorized_keys2; equivalência por operação e sistema exige confirmação."
+  }
+}

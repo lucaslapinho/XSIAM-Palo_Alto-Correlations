@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "68be4bc9e77017c2",
+  "titulo": "Fake email quarantine notification",
+  "origem": {
+    "id": "73f26a3d-b7a5-5b85-83e6-45f1b40f78fb",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/credential_phishing_fake_email_quarantine_notification.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.links, headers.auth_summary, headers.domains, headers.message_id, ml.nlu_classifier, profile.by_sender, regex.icontains, sender.email, strings.ends_with, strings.icontains, strings.ilike.",
+  "mitre": [
+    "T1566"
+  ]
+}

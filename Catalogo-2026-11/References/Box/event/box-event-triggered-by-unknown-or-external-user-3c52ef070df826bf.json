@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3c52ef070df826bf",
+  "titulo": "Box event triggered by unknown or external user",
+  "origem": {
+    "id": "Box.Event.Triggered.Externally",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/box_rules/box_event_triggered_externally.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Box",
+  "servico": "Event",
+  "status": "Avaliar dependências",
+  "motivo": "Panther exige contagem em janela e chave de deduplicação.",
+  "mitre": [
+    "T1567"
+  ]
+}

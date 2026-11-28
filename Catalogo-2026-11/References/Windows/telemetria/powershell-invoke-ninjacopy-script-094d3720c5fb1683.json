@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "094d3720c5fb1683",
+  "titulo": "PowerShell Invoke-NinjaCopy script",
+  "origem": {
+    "id": "b8386923-b02c-4b94-986a-d223d9b01f88",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/credential_access_posh_invoke_ninjacopy.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1003",
+    "T1003.002",
+    "T1003.003",
+    "T1003.004",
+    "T1003.005",
+    "T1059",
+    "T1059.001",
+    "T1006"
+  ]
+}

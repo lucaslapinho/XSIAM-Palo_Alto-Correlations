@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "92a63a4f2bbb88c1",
+  "titulo": "MacOS Osascript Executing Interactive Shell",
+  "origem": {
+    "id": "01168215-d1c7-4a37-8bd3-c5b64664c947",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/macos_osascript_executing_interactive_shell.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Radka Viskova, Splunk"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon Launch Agent persistency was registered or modified while using osascript",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-launch-agent-persistency-was-registered-or-modified.md",
+    "motivo": "Termos do título: osascript, execute. Variante de Uncommon Launch Agent persistency was registered or modified."
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3f2b74b07b22774a",
+  "titulo": "Suspicious Eventlog Clear",
+  "origem": {
+    "id": "0f017df3-8f5a-414f-ad6b-24aff1128278",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/powershell/powershell_script/posh_ps_susp_clear_eventlog.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems), Swachchhanda Shrawan Poudel (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-PowerShell/PowerShellCore no preset xdr_event_log, Event ID 4104. Campos EventData nomeados: ScriptBlockText.",
+  "mitre": [
+    "T1685.005"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Windows event logs were cleared with PowerShell",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/windows-event-logs-were-cleared-with-powershell.md",
+    "motivo": "A origem procura texto de comando em script block, inclusive tentativas; o Analytics descreve a limpeza ou remoção por PowerShell com agente XTH. Não documenta todos os métodos e expressões da fonte."
+  }
+}

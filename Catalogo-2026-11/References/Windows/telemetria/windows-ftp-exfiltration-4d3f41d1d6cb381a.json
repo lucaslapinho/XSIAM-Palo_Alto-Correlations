@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4d3f41d1d6cb381a",
+  "titulo": "Windows FTP Exfiltration",
+  "origem": {
+    "id": "5704.14599",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/endpoint/windows_ftp_exfiltration/windows_ftp_exfiltration-snowflake-crowdstrikefdr_process.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Operador, escape de literal SQL ou construção fora do perfil."
+}

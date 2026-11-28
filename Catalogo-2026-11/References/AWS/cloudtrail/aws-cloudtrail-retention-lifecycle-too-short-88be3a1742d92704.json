@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "88be3a1742d92704",
+  "titulo": "AWS CloudTrail Retention Lifecycle Too Short",
+  "origem": {
+    "id": "AWS.CloudTrail.ShortLifecycle",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_cloudtrail_rules/aws_cloudtrail_short_lifecycle.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo CloudTrail sem equivalência escalar validada: requestParameters.bucketName",
+  "mitre": [
+    "T1562.008"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "AWS CloudTrail modification",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-cloudtrail-modification.md",
+    "motivo": "Termos do título: cloudtrail, aws. Plataforma: aws."
+  }
+}

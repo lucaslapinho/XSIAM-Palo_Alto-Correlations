@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a5a5fa2491dc02c5",
+  "titulo": "System Network Discovery - macOS",
+  "origem": {
+    "id": "58800443-f9fc-4d55-ae0c-98a3966dfb97",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/macos/process_creation/proc_creation_macos_susp_system_network_discovery.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "remotephone, oscd.community"
+  },
+  "plataforma": "macOS",
+  "servico": "process_creation",
+  "status": "Avaliar dependências",
+  "motivo": "Campos sem equivalência nativa verificada: ParentImage",
+  "mitre": [
+    "T1016"
+  ]
+}

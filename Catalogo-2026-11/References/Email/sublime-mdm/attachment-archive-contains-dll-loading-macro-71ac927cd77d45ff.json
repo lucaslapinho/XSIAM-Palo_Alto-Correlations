@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "71ac927cd77d45ff",
+  "titulo": "Attachment: Archive contains DLL-loading macro",
+  "origem": {
+    "id": "3a193f5f-1596-54d8-8fd7-1e09e63e6ea4",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_macro_dll_loader.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: file.explode, strings.icontains, strings.ilike, strings.like, strings.strings.",
+  "mitre": [
+    "T1566"
+  ]
+}

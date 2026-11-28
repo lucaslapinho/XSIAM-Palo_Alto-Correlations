@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "120b42e7d537bfbc",
+  "titulo": "Potential RemoteFXvGPUDisablement.EXE Abuse",
+  "origem": {
+    "id": "f65e22f9-819e-4f96-9c7b-498364ae7a25",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/powershell/powershell_classic/posh_pc_remotefxvgpudisablement_abuse.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "frack113, Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "powershell-classic",
+  "status": "Avaliar dependências",
+  "motivo": "Canal, provedor ou categoria Windows sem mapeamento de esquema validado.",
+  "mitre": [
+    "T1218"
+  ]
+}

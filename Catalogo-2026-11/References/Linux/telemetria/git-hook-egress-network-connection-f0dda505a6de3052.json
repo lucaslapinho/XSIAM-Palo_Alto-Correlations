@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f0dda505a6de3052",
+  "titulo": "Git Hook Egress Network Connection",
+  "origem": {
+    "id": "9822c5a1-1494-42de-b197-487197bb540c",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_git_hook_netcon.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1543",
+    "T1546",
+    "T1574",
+    "T1059",
+    "T1059.004",
+    "T1071"
+  ]
+}

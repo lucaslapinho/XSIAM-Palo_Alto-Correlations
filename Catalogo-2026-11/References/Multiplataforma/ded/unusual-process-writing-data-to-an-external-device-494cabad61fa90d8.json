@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "494cabad61fa90d8",
+  "titulo": "Unusual Process Writing Data to an External Device",
+  "origem": {
+    "id": "4b95ecea-7225-4690-9938-2a2c0bad9c99",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/ded/exfiltration_ml_rare_process_writing_to_external_device.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Ded",
+  "status": "Avaliar dependências",
+  "motivo": "machine_learning: mapear a fonte ECS e preservar a semântica machine_learning no XSIAM.",
+  "mitre": [
+    "T1052",
+    "T1052.001"
+  ]
+}

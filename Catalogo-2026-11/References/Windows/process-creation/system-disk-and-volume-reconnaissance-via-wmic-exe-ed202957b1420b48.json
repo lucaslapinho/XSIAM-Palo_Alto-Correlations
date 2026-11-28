@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ed202957b1420b48",
+  "titulo": "System Disk And Volume Reconnaissance Via Wmic.EXE",
+  "origem": {
+    "id": "c79da740-5030-45ec-a2e0-479e824a562c",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_wmic_recon_volume.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Stephen Lincoln '@slincoln-aiq' (AttackIQ)"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.",
+  "mitre": [
+    "T1047",
+    "T1082"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Remote command execution via wmic.exe",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/remote-command-execution-via-wmic-exe.md",
+    "motivo": "Termos do título: wmic. Predicado-fonte e ficha nativa contêm wmic.exe. ATT&CK coincidente: T1047."
+  }
+}

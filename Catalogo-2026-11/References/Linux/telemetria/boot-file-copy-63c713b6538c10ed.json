@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "63c713b6538c10ed",
+  "titulo": "Boot File Copy",
+  "origem": {
+    "id": "5bda8597-69a6-4b9e-87a2-69a7c963ea83",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_boot_file_copy.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1542",
+    "T1543",
+    "T1574",
+    "T1059",
+    "T1059.004"
+  ]
+}

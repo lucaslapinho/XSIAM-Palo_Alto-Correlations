@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4a43556d92ffcd07",
+  "titulo": "Attachment: ICS calendar file with real estate fraud link",
+  "origem": {
+    "id": "1ff7696f-2e6d-5967-a46c-abf00d7d67a9",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_ics_real_estate_fraud.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.file, regex.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

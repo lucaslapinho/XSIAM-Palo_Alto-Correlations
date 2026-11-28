@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0d19179cac8d9326",
+  "titulo": "Okta Multiple Accounts Locked Out",
+  "origem": {
+    "id": "a511426e-184f-4de6-8711-cfd2af29d1e1",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/okta_multiple_accounts_locked_out.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Mauricio Velazco, Splunk"
+  },
+  "plataforma": "Okta",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Failed Login For Locked-Out Account",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/failed-login-for-locked-out-account.md",
+    "motivo": "Termos do título: locked, out."
+  }
+}

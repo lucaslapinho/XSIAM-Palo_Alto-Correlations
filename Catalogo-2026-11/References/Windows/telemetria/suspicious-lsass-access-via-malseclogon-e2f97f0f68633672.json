@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e2f97f0f68633672",
+  "titulo": "Suspicious LSASS Access via MalSecLogon",
+  "origem": {
+    "id": "7ba58110-ae13-439b-8192-357b0fcfa9d7",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/credential_access_lsass_handle_via_malseclogon.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "EQL não limita todos os ramos a início de processo.",
+  "mitre": [
+    "T1003",
+    "T1003.001"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cae850fce64d3f0c",
+  "titulo": "Set Default Azure Subscription",
+  "origem": {
+    "id": "5756.6030",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/cloud/set_default_azure_subscription/set_default_azure_subscription-splunk-set.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem."
+}

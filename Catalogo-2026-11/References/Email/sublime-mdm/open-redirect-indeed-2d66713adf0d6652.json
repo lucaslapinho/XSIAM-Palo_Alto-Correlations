@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2d66713adf0d6652",
+  "titulo": "Open redirect: Indeed",
+  "origem": {
+    "id": "98ce5477-49dd-5e60-b778-f8c2fcb283c2",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/open_redirect_indeed.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, file.explode, headers.auth_summary, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

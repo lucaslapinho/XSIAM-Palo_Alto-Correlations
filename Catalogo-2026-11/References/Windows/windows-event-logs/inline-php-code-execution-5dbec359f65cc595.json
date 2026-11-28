@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5dbec359f65cc595",
+  "titulo": "Inline PHP Code Execution",
+  "origem": {
+    "id": "312567b0-4e9b-4f3a-b842-a3ba17a89975",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/inline_php_code_execution.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Nasreddine Bencherchali, Onur Mustafa Erdogan, Raven Tait, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Avaliar dependências",
+  "motivo": "Estágio SPL adicional afeta a seleção ou a agregação: eval"
+}

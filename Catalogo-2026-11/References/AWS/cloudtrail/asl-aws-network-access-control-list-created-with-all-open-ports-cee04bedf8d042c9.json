@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cee04bedf8d042c9",
+  "titulo": "ASL AWS Network Access Control List Created with All Open Ports",
+  "origem": {
+    "id": "a2625034-c2de-44fc-b45c-7bac9c4a7974",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/asl_aws_network_access_control_list_created_with_all_open_ports.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Patrick Bareiss, Splunk"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "AWS network ACL rule creation",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-network-acl-rule-creation.md",
+    "motivo": "Há sobreposição na criação de regra de ACL. A fonte inclui criação da ACL, substituição de regra, controles de abertura ou contexto da identidade."
+  }
+}

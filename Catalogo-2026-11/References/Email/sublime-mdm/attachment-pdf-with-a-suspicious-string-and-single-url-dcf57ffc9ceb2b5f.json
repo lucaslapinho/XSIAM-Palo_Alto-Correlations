@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "dcf57ffc9ceb2b5f",
+  "titulo": "Attachment: PDF with a suspicious string and single URL",
+  "origem": {
+    "id": "3bdbb7ad-ca08-546a-ac20-309bef95779a",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_pdf_sus_string_single_url.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.parse_exif, file.explode, regex.icontains, regex.imatch, strings.icontains, strings.istarts_with, strings.strings.",
+  "mitre": [
+    "T1566"
+  ]
+}

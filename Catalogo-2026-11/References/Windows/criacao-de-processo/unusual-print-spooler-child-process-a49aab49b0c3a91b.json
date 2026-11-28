@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a49aab49b0c3a91b",
+  "titulo": "Unusual Print Spooler Child Process",
+  "origem": {
+    "id": "ee5300a7-7e31-4a72-a258-250abb8b3aa1",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/privilege_escalation_unusual_printspooler_childprocess.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: ?process.Ext.token.integrity_level_name",
+  "mitre": [
+    "T1068"
+  ]
+}

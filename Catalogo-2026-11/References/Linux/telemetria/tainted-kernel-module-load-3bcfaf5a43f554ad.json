@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3bcfaf5a43f554ad",
+  "titulo": "Tainted Kernel Module Load",
+  "origem": {
+    "id": "05cad2fb-200c-407f-b472-02ea8c9e5e4a",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_tainted_kernel_module_load.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1547",
+    "T1547.006",
+    "T1014"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon kernel module load",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-kernel-module-load.md",
+    "motivo": "Termos do título: kernel, module, load. ATT&CK coincidente: T1014."
+  }
+}

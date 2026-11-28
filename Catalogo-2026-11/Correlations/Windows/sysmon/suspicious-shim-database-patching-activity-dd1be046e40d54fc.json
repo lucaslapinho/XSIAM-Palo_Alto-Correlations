@@ -1,0 +1,40 @@
+[
+  {
+    "rule_id": 502135,
+    "name": "CAT_WINDOWS_Suspicious Shim Database Patching Activity [dd1be046]",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 13. Campos EventData nomeados: TargetObject.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 13\n| alter ev_targetobject = json_extract_scalar(action_evtlog_data_fields, \"$.TargetObject\")\n| filter ((ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cSOFTWARE\\\\x5cMicrosoft\\\\x5cWindows NT\\\\x5cCurrentVersion\\\\x5cAppCompatFlags\\\\x5cCustom\\\\x5c.*$\"\"\") and (ev_targetobject != null and (ev_targetobject ~= \"\"\"(?is)^.*\\\\x5ccsrss\\\\x2eexe$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cdllhost\\\\x2eexe$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cexplorer\\\\x2eexe$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cRuntimeBroker\\\\x2eexe$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cservices\\\\x2eexe$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5csihost\\\\x2eexe$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5csvchost\\\\x2eexe$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5ctaskhostw\\\\x2eexe$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cwinlogon\\\\x2eexe$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cWmiPrvSe\\\\x2eexe$\"\"\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/registry/registry_set/registry_set_persistence_shim_database_susp_application.yml | Autoria Nasreddine Bencherchali (Nextron Systems)",
+    "alert_name": "CAT_WINDOWS_Suspicious Shim Database Patching Activity [dd1be046]",
+    "alert_category": "PRIVILEGE_ESCALATION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Suspicious Shim Database Patching Activity. Endpoint $agent_hostname . Autoria da regra Sigma Nasreddine Bencherchali (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0004 - Privilege Escalation": [
+        "T1546.011 - Event Triggered Execution: Application Shimming"
+      ],
+      "TA0003 - Persistence": [
+        "T1546.011 - Event Triggered Execution: Application Shimming"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

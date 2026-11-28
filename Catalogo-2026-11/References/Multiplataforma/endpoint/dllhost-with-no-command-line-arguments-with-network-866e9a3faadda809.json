@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "866e9a3faadda809",
+  "titulo": "DLLHost with no Command Line Arguments with Network",
+  "origem": {
+    "id": "f1c07594-a141-11eb-8407-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/dllhost_with_no_command_line_arguments_with_network.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Steven Dick, Michael Haag, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

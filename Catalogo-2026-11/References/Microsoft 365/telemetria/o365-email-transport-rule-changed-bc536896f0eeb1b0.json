@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bc536896f0eeb1b0",
+  "titulo": "O365 Email Transport Rule Changed",
+  "origem": {
+    "id": "11ebb7c2-46bd-41c9-81e1-d0b4b34583a2",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/o365_email_transport_rule_changed.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Steven Dick"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Exchange email-hiding transport rule",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/exchange-email-hiding-transport-rule.md",
+    "motivo": "Termos do título: transport, rule, email. Contexto: hiding, exchange. Plataforma: o365."
+  }
+}

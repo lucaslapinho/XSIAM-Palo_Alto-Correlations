@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "06d52cce516a85c8",
+  "titulo": "AWS EC2 AMI Shared with Another Account",
+  "origem": {
+    "id": "6a309864-fc3f-11ee-b8cc-f661ea17fbce",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/exfiltration_ec2_ami_shared_with_separate_account.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS requer mapeamento adicional: aws.cloudtrail.request_parameters",
+  "mitre": [
+    "T1537"
+  ]
+}

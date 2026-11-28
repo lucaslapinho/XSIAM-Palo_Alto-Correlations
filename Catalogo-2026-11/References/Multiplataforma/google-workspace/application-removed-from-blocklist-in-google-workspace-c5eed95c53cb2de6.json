@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c5eed95c53cb2de6",
+  "titulo": "Application Removed from Blocklist in Google Workspace",
+  "origem": {
+    "id": "495e5f2e-2480-11ed-bea8-f661ea17fbce",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/google_workspace/defense_evasion_application_removed_from_blocklist_in_google_workspace.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Google_Workspace",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1484",
+    "T1562",
+    "T1562.001"
+  ]
+}

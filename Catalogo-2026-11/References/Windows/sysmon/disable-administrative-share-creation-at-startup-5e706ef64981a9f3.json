@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5e706ef64981a9f3",
+  "titulo": "Disable Administrative Share Creation at Startup",
+  "origem": {
+    "id": "c7dcacd0-cc59-4004-b0a4-1d6cdebe6f3e",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/registry/registry_set/registry_set_disable_administrative_share.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "frack113"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 13. Campos EventData nomeados: Details, TargetObject.",
+  "mitre": [
+    "T1070.005"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "An uncommon file was created in the startup folder",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-uncommon-file-was-created-in-the-startup-folder.md",
+    "motivo": "Termos do título: startup, create."
+  }
+}

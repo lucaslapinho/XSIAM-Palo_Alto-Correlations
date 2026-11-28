@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8050160ee47c2f49",
+  "titulo": "Powerview Add-DomainObjectAcl DCSync AD Extend Right",
+  "origem": {
+    "id": "2c99737c-585d-4431-b61a-c911d86ff32f",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/win_security_account_backdoor_dcsync_rights.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Samir Bousseaden, Roberto Rodriguez @Cyb3rWard0g, oscd.community, Tim Shelton, Maxence Fossat"
+  },
+  "plataforma": "Windows",
+  "servico": "Security Events",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Security-Auditing no preset xdr_event_log, Event ID 5136. Campos EventData nomeados: AttributeLDAPDisplayName, AttributeValue, ObjectClass.",
+  "mitre": [
+    "T1098"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Possible DCSync attack",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/possible-dcsync-attack.md",
+    "motivo": "A ficha descreve características do pedido GetNCChanges. A regra externa pode observar permissões, comando ou evento de diretório em vez do pedido de replicação."
+  }
+}

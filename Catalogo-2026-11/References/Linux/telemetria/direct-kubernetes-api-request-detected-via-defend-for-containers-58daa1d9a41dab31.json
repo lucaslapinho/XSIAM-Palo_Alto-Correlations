@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "58daa1d9a41dab31",
+  "titulo": "Direct Kubernetes API Request Detected via Defend for Containers",
+  "origem": {
+    "id": "26a989d2-010e-4dae-b46b-689d03cc22b3",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/cloud_defend/execution_direct_interactive_kubernetes_api_request.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1059",
+    "T1059.004",
+    "T1609",
+    "T1613",
+    "T1550",
+    "T1550.001"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4843844900716832",
+  "titulo": "Kubernetes Pod Created With HostIPC",
+  "origem": {
+    "id": "764c8437-a581-4537-8060-1fdb0e92c92d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/kubernetes/privilege_escalation_pod_created_with_hostipc.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1611",
+    "T1610"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Kubernetes Pod Created with host Inter Process Communications (IPC) namespace",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/kubernetes-pod-created-with-host-inter-process-communications-ipc-namespace.md",
+    "motivo": "A origem inclui create, patch e update com hostIPC ativo. A ficha nativa documenta criações e variações de primeira ocorrência."
+  }
+}

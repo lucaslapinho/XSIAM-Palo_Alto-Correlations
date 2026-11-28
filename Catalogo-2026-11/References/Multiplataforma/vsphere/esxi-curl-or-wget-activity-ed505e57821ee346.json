@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ed505e57821ee346",
+  "titulo": "ESXi Curl or Wget Activity",
+  "origem": {
+    "id": "8b01751e-702d-5a27-b754-e2c6e020167f",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/vsphere/command_and_control_esxi_curl_or_wget.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Vsphere",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1105"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon Node.js package process execution using curl or wget",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-node-js-package-process-execution.md",
+    "motivo": "Termos do título: wget, curl. Contexto: package. Variante de Uncommon Node.js package process execution. ATT&CK coincidente: T1105."
+  }
+}

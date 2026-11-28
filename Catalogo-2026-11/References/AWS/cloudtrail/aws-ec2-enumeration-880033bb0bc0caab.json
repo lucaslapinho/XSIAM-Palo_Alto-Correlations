@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "880033bb0bc0caab",
+  "titulo": "AWS EC2 Enumeration",
+  "origem": {
+    "id": "15703.23326",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/cloud/aws_ec2_enumeration/aws_ec2_enumeration-snowflake-awscloudtrail.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail AWS em amazon_aws_raw, com _time = eventTime e campos originais em camelCase. Janela móvel original de duas horas.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "AWS EC2 infrastructure enumeration activity",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-ec2-infrastructure-enumeration-activity.md",
+    "motivo": "Termos do título: ec2, enum, aws. Plataforma: aws."
+  }
+}

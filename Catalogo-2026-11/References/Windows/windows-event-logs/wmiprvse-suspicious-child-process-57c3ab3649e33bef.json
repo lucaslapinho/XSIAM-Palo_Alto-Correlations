@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "57c3ab3649e33bef",
+  "titulo": "WmiPrvSE Suspicious Child Process",
+  "origem": {
+    "id": "25922.47940",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/endpoint/wmiprvse_suspicious_child_process/wmiprvse_suspicious_child_process-splunk-winevent.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows event logs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "WmiPrvSe.exe Rare Child Command Line",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/wmiprvse-exe-rare-child-command-line.md",
+    "motivo": "Termos do título: wmiprvse, child. Predicado-fonte e ficha nativa contêm wmiprvse.exe."
+  }
+}

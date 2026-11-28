@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "49aaf814b5051e6c",
+  "titulo": "Potential Sudo Hijacking",
+  "origem": {
+    "id": "88fdcb8c-60e5-46ee-9206-2663adf1b1ce",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/privilege_escalation_sudo_hijacking.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1548",
+    "T1548.003",
+    "T1574",
+    "T1056"
+  ]
+}

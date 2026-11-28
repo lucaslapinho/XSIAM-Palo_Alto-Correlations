@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3170684e26186595",
+  "titulo": "Okta: Policy Rule Modified or Deleted",
+  "origem": {
+    "id": "9054.16114",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/application/okta_policy_rule_modified_or_deleted/okta_policy_rule_modified_or_deleted-snowflake-okta.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Okta",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Dataset, janela temporal ou SQL fora dos perfis CloudTrail e criação de processo.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "A user modified an Okta policy rule",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-user-modified-an-okta-policy-rule.md",
+    "motivo": "A fonte explicita ações de política. O Analytics descreve modificação da regra sem enumerar todos os códigos de operação nem tentativas com falha."
+  }
+}

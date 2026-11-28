@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "27babf0cf5c5ca99",
+  "titulo": "M365 Exchange Email Safe Attachment Rule Disabled",
+  "origem": {
+    "id": "03024bd9-d23f-4ec1-8674-3cf1a21e130b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/o365/defense_evasion_exchange_safe_attach_rule_disabled.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Exchange",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Predicados keyword KQL sobre eventos o365. Confirmar dataset, capitalização e tipos de campos do payload original no tenant. Janela configurada no Query Center.",
+  "mitre": [
+    "T1562",
+    "T1562.001"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Exchange Safe Attachment policy disabled or removed",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/exchange-safe-attachment-policy-disabled-or-removed.md",
+    "motivo": "A origem exige Disable-SafeAttachmentRule bem-sucedido em auditoria Exchange. O Analytics descreve desativação da política; o gatilho por cmdlet e a equivalência entre regra de aplicação e política não são explicitados. Fonte requerida: Office 365 Audit."
+  }
+}

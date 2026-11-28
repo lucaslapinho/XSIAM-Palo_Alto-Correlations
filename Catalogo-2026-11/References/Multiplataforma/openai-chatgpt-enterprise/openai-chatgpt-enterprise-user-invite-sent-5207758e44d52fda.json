@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5207758e44d52fda",
+  "titulo": "OpenAI ChatGPT Enterprise User Invite Sent",
+  "origem": {
+    "id": "d0aaa2e8-9bde-4f3b-8599-c767958d45e3",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/openai_chatgpt_enterprise/persistence_openai_chatgpt_enterprise_user_invite_sent.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Openai_Chatgpt_Enterprise",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1136",
+    "T1136.003"
+  ]
+}

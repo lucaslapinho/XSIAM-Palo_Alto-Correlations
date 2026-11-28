@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "44b7499c4b361b72",
+  "titulo": "AWS AssumeRoleWithWebIdentity from Kubernetes SA and External ASN",
+  "origem": {
+    "id": "ae32268b-bfd0-4c35-b002-13461b5830ca",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/initial_access_assume_role_with_web_identity_kubernetes_sa_from_external_asn.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS requer mapeamento adicional: user.name",
+  "mitre": [
+    "T1078",
+    "T1078.004"
+  ]
+}

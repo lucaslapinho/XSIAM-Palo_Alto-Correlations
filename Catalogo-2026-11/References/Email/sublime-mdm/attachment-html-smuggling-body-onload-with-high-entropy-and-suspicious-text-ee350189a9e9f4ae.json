@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ee350189a9e9f4ae",
+  "titulo": "Attachment: HTML smuggling 'body onload' with high entropy and suspicious text",
+  "origem": {
+    "id": "329ac12d-f74e-577c-936c-1db80ccf860e",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_html_smuggling_suspicious_onload.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: file.explode, regex.icontains, strings.ilike, strings.strings.",
+  "mitre": [
+    "T1566"
+  ]
+}

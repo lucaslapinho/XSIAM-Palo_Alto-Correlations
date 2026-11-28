@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c03ed50c4b5ccbb4",
+  "titulo": "Bypass UAC via Fodhelper.exe",
+  "origem": {
+    "id": "7f741dcf-fc22-4759-87b4-9ae8376676a2",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_uac_bypass_fodhelper.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "E.M. Anhaus (originally from Atomic Blue Detections, Tony Lambert), oscd.community"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: ParentImage.",
+  "mitre": [
+    "T1548.002"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Fodhelper.exe UAC bypass",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/fodhelper-exe-uac-bypass.md",
+    "motivo": "Termos do título: fodhelper, uac, bypass. Predicado-fonte e ficha nativa contêm fodhelper.exe. ATT&CK coincidente: T1548.002."
+  }
+}

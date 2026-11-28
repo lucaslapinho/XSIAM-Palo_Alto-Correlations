@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b7a196e07a59f1cc",
+  "titulo": "GitHub OAuth App Access Restrictions Disabled",
+  "origem": {
+    "id": "d5f49e8c-8dad-41a0-a4ad-b9bf584fee3a",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/github/defense_evasion_github_oauth_app_restrictions_disabled.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "GIT",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1484",
+    "T1562",
+    "T1562.001"
+  ]
+}

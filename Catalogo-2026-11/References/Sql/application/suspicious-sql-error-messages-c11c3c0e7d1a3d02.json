@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c11c3c0e7d1a3d02",
+  "titulo": "Suspicious SQL Error Messages",
+  "origem": {
+    "id": "8a670c6d-7189-4b1c-8017-a417ca84a086",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/sql/app_sqlinjection_errors.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Bjoern Kimminich"
+  },
+  "plataforma": "Sql",
+  "servico": "application",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"category\":\"application\",\"product\":\"sql\",\"definition\":\"Requirements: application error logs must be collected (with LOG_LEVEL ERROR and above)\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1190"
+  ]
+}

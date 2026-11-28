@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9263c6ac3543b391",
+  "titulo": "AWS SSM Session Started to EC2 Instance",
+  "origem": {
+    "id": "804a7ac8-fc00-11ee-924b-f661ea17fbce",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/lateral_movement_aws_ssm_start_session_to_ec2_instance.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1021",
+    "T1021.007"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "An identity started an AWS SSM session",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-identity-started-an-aws-ssm-session.md",
+    "motivo": "StartSession coincide, mas as variantes publicadas de início de sessão exigem anomalia ou identidade incomum."
+  }
+}

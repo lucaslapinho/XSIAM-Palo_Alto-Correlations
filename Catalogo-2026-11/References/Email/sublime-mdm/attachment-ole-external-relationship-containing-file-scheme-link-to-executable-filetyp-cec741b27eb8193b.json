@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cec741b27eb8193b",
+  "titulo": "Attachment: OLE external relationship containing file scheme link to executable filetype",
+  "origem": {
+    "id": "33bf6fd4-b170-5da2-808a-ffe74af6e21b",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_file_scheme_link_to_executable_filetype.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: file.oletools, profile.by_sender, regex.icontains, regex.imatch, strings.starts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

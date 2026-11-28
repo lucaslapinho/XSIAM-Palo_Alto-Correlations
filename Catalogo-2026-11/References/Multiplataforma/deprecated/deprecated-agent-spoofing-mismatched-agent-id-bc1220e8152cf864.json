@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bc1220e8152cf864",
+  "titulo": "Deprecated - Agent Spoofing - Mismatched Agent ID",
+  "origem": {
+    "id": "3115bd2c-0baa-4df0-80ea-45e474b5ef93",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/_deprecated/defense_evasion_agent_spoofing_mismatched_id.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "_Deprecated",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1036"
+  ]
+}

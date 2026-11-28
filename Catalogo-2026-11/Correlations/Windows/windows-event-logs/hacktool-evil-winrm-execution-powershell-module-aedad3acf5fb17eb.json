@@ -1,0 +1,33 @@
+[
+  {
+    "rule_id": 501690,
+    "name": "CAT_WINDOWS_HackTool - Evil-WinRm Execution - PowerShell Module [aedad3ac]",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer coleta de Microsoft-Windows-PowerShell/PowerShellCore no preset xdr_event_log, Event ID 4103. Campos EventData nomeados: ContextInfo, Payload.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name in (\"Microsoft-Windows-PowerShell\", \"PowerShellCore\") and action_evtlog_event_id = 4103\n| alter ev_contextinfo = json_extract_scalar(action_evtlog_data_fields, \"$.ContextInfo\")\n| alter ev_payload = json_extract_scalar(action_evtlog_data_fields, \"$.Payload\")\n| filter ((ev_contextinfo != null and (ev_contextinfo ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cSystem32\\\\x5cwsmprovhost\\\\x2eexe.*$\"\"\" or ev_contextinfo ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cSysWOW64\\\\x5cwsmprovhost\\\\x2eexe.*$\"\"\")) and ((ev_payload != null and (ev_payload ~= \"\"\"(?is)^.*value=\\\\x22\\\\x28get-location\\\\x29\\\\x2epath.*$\"\"\" or ev_payload ~= \"\"\"(?is)^.*value=\\\\x22\\\\x28get-item.*\\\\x29\\\\x2elength.*$\"\"\" or ev_payload contains \"Invoke-Binary \" or ev_payload ~= \"\"\"(?is)^.*Donut-Loader -process_id.*-donutfile.*$\"\"\" or ev_payload contains \"Bypass-4MSI\" or ev_payload ~= \"\"\"(?is)^.*IEX \\\\x28\\\\x5bSystem\\\\x2eText\\\\x2eEncoding\\\\x5d::ASCII\\\\x2eGetString\\\\x28\\\\x5bSystem\\\\x2eConvert\\\\x5d::FromBase64String\\\\x28\\\\x24a\\\\x29\\\\x29\\\\x29\\\\x2ereplace\\\\x28'...',''\\\\x29.*$\"\"\")) or (ev_payload != null and (ev_payload ~= \"\"\"(?is)^.*\\\\x24servicios = Get-ItemProperty \\\\x22registry::HKLM\\\\x5cSystem\\\\x5cCurrentControlSet\\\\x5cServices\\\\x5c\\\\x22.*$\"\"\" and ev_payload ~= \"\"\"(?is)^.*Where-Object \\\\x7b\\\\x24_\\\\x2eimagepath -notmatch \\\\x22system\\\\x22 -and \\\\x24_\\\\x2eimagepath -ne \\\\x24null \\\\x7d \\\\x7c Select-Object pschildname,imagepath.*$\"\"\")) or (ev_payload != null and (ev_payload ~= \"\"\"(?is)^.*\\\\x24a \\\\x2b=  \\\\x5c\\\\x22\\\\x24\\\\x28\\\\x24_\\\\x2eFullName\\\\x2eReplace\\\\x28'\\\\x5c','/'\\\\x29\\\\x29/\\\\x5c\\\\x22\\\\x7delse\\\\x7b  \\\\x24a \\\\x2b= \\\\x5c\\\\x22\\\\x24\\\\x28\\\\x24_\\\\x2eFullName\\\\x2eReplace\\\\x28'\\\\x5c', '/'\\\\x29\\\\x29\\\\x5c\\\\x22 \\\\x7d.*$\"\"\" and ev_payload contains \"$a=@();$\"))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/powershell/powershell_module/posh_pm_hktl_evil_winrm_execution.yml | Autoria Nasreddine Bencherchali (Nextron Systems)",
+    "alert_name": "CAT_WINDOWS_HackTool - Evil-WinRm Execution - PowerShell Module [aedad3ac]",
+    "alert_category": "OTHER",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra HackTool - Evil-WinRm Execution - PowerShell Module. Endpoint $agent_hostname . Autoria da regra Sigma Nasreddine Bencherchali (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {},
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

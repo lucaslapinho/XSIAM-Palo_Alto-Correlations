@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6ba593826f26ceba",
+  "titulo": "Deprecated - Adobe Hijack Persistence",
+  "origem": {
+    "id": "2bf78aa2-9c56-48de-b139-f169bf99cf86",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/_deprecated/persistence_adobe_hijack_persistence.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Operacoes de Arquivo",
+  "status": "Referência • regra descontinuada",
+  "motivo": "A fonte marca esta regra como descontinuada.",
+  "mitre": [
+    "T1554",
+    "T1574",
+    "T1574.010"
+  ]
+}

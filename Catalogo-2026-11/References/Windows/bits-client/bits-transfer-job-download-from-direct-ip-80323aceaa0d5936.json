@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "80323aceaa0d5936",
+  "titulo": "BITS Transfer Job Download From Direct IP",
+  "origem": {
+    "id": "90f138c1-f578-4ac3-8c49-eecfd847c8b7",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/bits_client/win_bits_client_new_transfer_via_ip_address.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "bits-client",
+  "status": "Avaliar dependências",
+  "motivo": "EventID de bits-client ausente no manifesto verificado: 16403",
+  "mitre": [
+    "T1197"
+  ]
+}

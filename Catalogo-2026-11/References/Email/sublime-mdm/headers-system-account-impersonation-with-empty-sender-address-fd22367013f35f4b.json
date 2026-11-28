@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "fd22367013f35f4b",
+  "titulo": "Headers: System account impersonation with empty sender address",
+  "origem": {
+    "id": "887f7953-9dbc-5582-a4b6-b5b79cce6744",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/headers_system_account_spoof.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, ml.nlu_classifier, regex.icontains, sender.display_name, sender.email, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Rarely seen sender address in the organization",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/rarely-seen-sender-address-in-the-organization.md",
+    "motivo": "Termos do título: address, send. ATT&CK coincidente: T1566."
+  }
+}

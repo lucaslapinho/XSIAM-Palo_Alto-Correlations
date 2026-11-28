@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "341c8d07a5165186",
+  "titulo": "Entra ID Passkey Sign-In with Nonattestable Authenticator AAGUID",
+  "origem": {
+    "id": "26ca4e6b-9c67-4d51-a23a-e3eccbbee3ec",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/persistence_entra_id_passkey_signin_null_aaguid_fingerprint.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1098",
+    "T1098.001"
+  ]
+}

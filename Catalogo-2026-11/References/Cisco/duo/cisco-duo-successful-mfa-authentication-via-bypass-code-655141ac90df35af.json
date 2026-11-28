@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "655141ac90df35af",
+  "titulo": "Cisco Duo Successful MFA Authentication Via Bypass Code",
+  "origem": {
+    "id": "6f7e1c10-2dc9-4312-adb6-9574ff09a5c8",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/identity/cisco_duo/cisco_duo_mfa_bypass_via_bypass_code.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nikita Khalimonenkov"
+  },
+  "plataforma": "Cisco",
+  "servico": "duo",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"cisco\",\"service\":\"duo\"} e os campos dos seletores no dataset XSIAM correspondente."
+}

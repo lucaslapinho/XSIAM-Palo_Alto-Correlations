@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4ae6e947d49f6210",
+  "titulo": "ASL AWS Defense Evasion Delete CloudWatch Log Group",
+  "origem": {
+    "id": "0f701b38-a0fb-43fd-a83d-d12265f71f33",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/asl_aws_defense_evasion_delete_cloudwatch_log_group.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Patrick Bareiss, Splunk"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "AWS CloudWatch log group deletion",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-cloudwatch-log-group-deletion.md",
+    "motivo": "A busca OCSF admite chamadas DeleteLogGroup sem filtro de resultado. A documentação descreve exclusão realizada."
+  }
+}

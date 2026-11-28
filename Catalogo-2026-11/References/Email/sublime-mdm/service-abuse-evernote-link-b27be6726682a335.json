@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b27be6726682a335",
+  "titulo": "Service abuse: Evernote link",
+  "origem": {
+    "id": "72a4e9ba-fd02-5f7b-ac0f-af9b3ae8f35e",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/abuse_evernote_suspicious_indicators.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, headers.auth_summary, ml.nlu_classifier, regex.icontains, sender.email, strings.iends_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

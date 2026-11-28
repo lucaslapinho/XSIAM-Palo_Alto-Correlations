@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "76ade76deec4e5c5",
+  "titulo": "Attempted Bypass of Okta MFA",
+  "origem": {
+    "id": "3805c3dc-f82c-4f8d-891e-63c24d3102b0",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/okta/credential_access_attempted_bypass_of_okta_mfa.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Okta",
+  "servico": "Telemetria",
+  "status": "Ignorar • Analytics",
+  "motivo": "Predicados keyword KQL sobre eventos okta. Confirmar dataset, capitalização e tipos de campos do payload original no tenant. Janela configurada no Query Center.",
+  "mitre": [
+    "T1111"
+  ],
+  "analytics": {
+    "status": "Cobertura nativa documentada",
+    "detector": "A user attempted to bypass Okta MFA",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-user-attempted-to-bypass-okta-mfa.md",
+    "motivo": "O único evento de segurança selecionado é a tentativa de contornar o MFA do Okta. O Analytics documenta a tentativa por evento no mesmo log de auditoria."
+  }
+}

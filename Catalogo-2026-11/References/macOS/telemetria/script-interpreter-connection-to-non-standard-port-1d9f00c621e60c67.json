@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1d9f00c621e60c67",
+  "titulo": "Script Interpreter Connection to Non-Standard Port",
+  "origem": {
+    "id": "aa1e007a-2997-4247-b048-dd9344742560",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/command_and_control_script_interpreter_connection_to_non_standard_port.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1571",
+    "T1059",
+    "T1059.005",
+    "T1059.006",
+    "T1059.007"
+  ]
+}

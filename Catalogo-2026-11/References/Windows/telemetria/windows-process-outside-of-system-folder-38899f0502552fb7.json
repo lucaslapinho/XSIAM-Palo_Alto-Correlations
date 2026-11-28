@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "38899f0502552fb7",
+  "titulo": "Windows Process Outside of System Folder",
+  "origem": {
+    "id": "13077.18850",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/endpoint/windows_process_outside_of_system_folder/windows_process_outside_of_system_folder-snowflake-crowdstrikefdr_process.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Operador, escape de literal SQL ou construção fora do perfil."
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f977510bc4e43992",
+  "titulo": "Kubernetes CronJob/Job Modification",
+  "origem": {
+    "id": "0c9b3bda-41a6-4442-9345-356ae86343dc",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/kubernetes/audit/kubernetes_audit_cronjob_modification.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "kelnage"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "audit",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"kubernetes\",\"service\":\"audit\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "A Kubernetes Cronjob was created",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-kubernetes-cronjob-was-created.md",
+    "motivo": "O Analytics documenta criação de CronJob. O Sigma cobre também jobs e verbos delete, patch, replace e update."
+  }
+}

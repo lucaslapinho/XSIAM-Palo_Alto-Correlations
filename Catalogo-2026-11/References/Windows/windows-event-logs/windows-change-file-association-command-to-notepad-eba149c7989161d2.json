@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "eba149c7989161d2",
+  "titulo": "Windows Change File Association Command To Notepad",
+  "origem": {
+    "id": "339155d6-34cb-4788-9d00-e67f190af93a",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_change_file_association_command_to_notepad.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Nasreddine Bencherchali, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Avaliar dependências",
+  "motivo": "SPL comentado ou com múltiplos estágios requer revisão."
+}

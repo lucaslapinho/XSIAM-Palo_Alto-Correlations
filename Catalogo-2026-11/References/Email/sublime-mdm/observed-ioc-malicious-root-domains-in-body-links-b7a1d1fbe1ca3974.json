@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b7a1d1fbe1ca3974",
+  "titulo": "Observed IOC: Malicious root domains in body links",
+  "origem": {
+    "id": "f5a6b7c8-d9e0-4f2a-9b4c-d5e6f7a8b9c0",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/observed_malicious_body_link_root_domains.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: campos de mensagem, funções ou listas da regra.",
+  "mitre": [
+    "T1566"
+  ]
+}

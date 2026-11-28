@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ddfd2641b6e0b9ea",
+  "titulo": "Docker Socket Enumeration",
+  "origem": {
+    "id": "dd983e79-22e8-44d1-9173-d57dba514cac",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/discovery_docker_socket_discovery.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1613",
+    "T1609"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Information gathering via docker.sock via a programmatic socket connection",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/information-gathering-via-docker-sock.md",
+    "motivo": "Termos do título: socket, docker. Contexto: sock. Variante de Information gathering via docker.sock. ATT&CK coincidente: T1613."
+  }
+}

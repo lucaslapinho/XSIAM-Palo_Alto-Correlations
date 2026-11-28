@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5c069005a2ce09ce",
+  "titulo": "Attachment: Cold outreach with invitation subject and not attachment",
+  "origem": {
+    "id": "883d04a9-a43d-5c9a-bb4b-b8b158e593fb",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/cold_outreach_with_invite_no_attachment.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.links, ml.nlu_classifier, regex.icontains, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

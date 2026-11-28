@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c820617330fd5ed2",
+  "titulo": "Salesforce API Anomaly Detection (RET Passthrough)",
+  "origem": {
+    "id": "Salesforce.API.Anomaly.Passthrough",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/salesforce_rules/salesforce_api_anomaly_passthrough.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Salesforce",
+  "servico": "RealtimeEvent",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Salesforce.RealtimeEvent e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1078",
+    "T1110",
+    "T1530",
+    "T1567"
+  ]
+}

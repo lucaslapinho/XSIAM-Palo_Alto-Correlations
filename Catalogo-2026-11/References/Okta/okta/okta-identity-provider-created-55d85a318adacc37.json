@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "55d85a318adacc37",
+  "titulo": "Okta Identity Provider Created",
+  "origem": {
+    "id": "969c7590-8c19-4797-8c1b-23155de6e7ac",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/identity/okta/okta_identity_provider_created.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "kelnage"
+  },
+  "plataforma": "Okta",
+  "servico": "okta",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"okta\",\"service\":\"okta\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1098.001"
+  ]
+}

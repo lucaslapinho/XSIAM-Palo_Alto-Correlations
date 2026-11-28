@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8f833293a9d4b02b",
+  "titulo": "Scheduled Task Creation Masquerading as System Processes",
+  "origem": {
+    "id": "9f8573c9-22b4-40e3-89c1-72bc2b8d49ab",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_schtasks_system_process.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Swachchhanda Shrawan Poudel (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.",
+  "mitre": [
+    "T1053.005",
+    "T1036.004",
+    "T1036.005"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Rare masquerading scheduled task created",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/rare-scheduled-task-created.md",
+    "motivo": "Termos do título: masquerading, scheduledtask, create. Variante de Rare scheduled task created."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "368df40bb6722cdf",
+  "titulo": "Security File Access via Common Utilities",
+  "origem": {
+    "id": "7efca3ad-a348-43b2-b544-c93a78a0ef92",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/discovery_security_file_access_via_common_utility.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1083",
+    "T1552",
+    "T1552.001"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8ea17eb4b1591d95",
+  "titulo": "Detect Web Access to Decommissioned S3 Bucket",
+  "origem": {
+    "id": "3a1d8f62-5b9c-4e7d-b8f3-9d6a8e2f5e1f",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/web/detect_web_access_to_decommissioned_s3_bucket.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Jose Hernandez, Splunk"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

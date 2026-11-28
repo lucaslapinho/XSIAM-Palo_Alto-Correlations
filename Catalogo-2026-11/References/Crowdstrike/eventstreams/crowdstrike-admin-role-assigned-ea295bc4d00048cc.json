@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ea295bc4d00048cc",
+  "titulo": "Crowdstrike Admin Role Assigned",
+  "origem": {
+    "id": "Crowdstrike.AdminRoleAssigned",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/crowdstrike_rules/event_stream_rules/crowdstrike_admin_role_assigned.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Crowdstrike",
+  "servico": "EventStreams",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Crowdstrike.EventStreams e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1098.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Identity assigned an Azure AD Administrator Role",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/identity-assigned-an-azure-ad-administrator-role.md",
+    "motivo": "Termos do título: assigned, role, admin. ATT&CK coincidente: T1098.003."
+  }
+}

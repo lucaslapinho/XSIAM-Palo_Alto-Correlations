@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "fd05dd75344c5339",
+  "titulo": "Impersonation using recipient domain (untrusted sender)",
+  "origem": {
+    "id": "63e5808a-ab9a-5112-bc41-545db8c0afd2",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/impersonation_recipient_domain.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: headers.auth_summary, profile.by_sender, sender.display_name, sender.email, strings.contains, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

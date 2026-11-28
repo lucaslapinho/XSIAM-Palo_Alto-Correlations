@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "83b1de8ac36663f3",
+  "titulo": "Windows Exchange Autodiscover SSRF Abuse",
+  "origem": {
+    "id": "d436f9e7-0ee7-4a47-864b-6dea2c4e2752",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/web/windows_exchange_autodiscover_ssrf_abuse.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Nathaniel Stearns, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

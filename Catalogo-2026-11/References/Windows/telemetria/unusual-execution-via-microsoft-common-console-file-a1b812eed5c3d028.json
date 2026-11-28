@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a1b812eed5c3d028",
+  "titulo": "Unusual Execution via Microsoft Common Console File",
+  "origem": {
+    "id": "e760c72b-bb1f-44f0-9f0d-37d51744ee75",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/execution_initial_access_via_msc_file.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Operador de origem sem tradutor.",
+  "mitre": [
+    "T1204",
+    "T1204.002",
+    "T1566",
+    "T1566.001",
+    "T1566.002",
+    "T1218",
+    "T1218.014"
+  ]
+}

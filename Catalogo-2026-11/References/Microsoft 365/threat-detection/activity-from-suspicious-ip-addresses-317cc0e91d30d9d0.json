@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "317cc0e91d30d9d0",
+  "titulo": "Activity from Suspicious IP Addresses",
+  "origem": {
+    "id": "a3501e8e-af9e-43c6-8cd6-9360bdaae498",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/m365/threat_detection/microsoft365_from_susp_ip_addresses.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Songer @austinsonger"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "threat_detection",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"service\":\"threat_detection\",\"product\":\"m365\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1573"
+  ]
+}

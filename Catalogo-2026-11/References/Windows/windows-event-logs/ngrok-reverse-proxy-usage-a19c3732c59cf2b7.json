@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a19c3732c59cf2b7",
+  "titulo": "Ngrok Reverse Proxy Usage",
+  "origem": {
+    "id": "6cc718a3-57ed-40e2-aa5d-5b329fa148aa",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/ngrok_reverse_proxy_usage.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Nasreddine Bencherchali, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Avaliar dependências",
+  "motivo": "Agregação, datamodel ou medidas do tstats requerem tradução específica."
+}

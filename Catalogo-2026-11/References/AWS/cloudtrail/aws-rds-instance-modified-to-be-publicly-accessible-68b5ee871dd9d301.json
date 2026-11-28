@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "68b5ee871dd9d301",
+  "titulo": "AWS RDS Instance Modified to be Publicly Accessible",
+  "origem": {
+    "id": "AWS.RDS.InstanceMadePublic",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_cloudtrail_rules/aws_rds_instance_made_public.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Panther usa enriquecimento, função auxiliar, transformação ou campo dinâmico.",
+  "mitre": [
+    "T1098",
+    "T1562.007",
+    "T1133"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "An AWS RDS instance was created from a snapshot",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-aws-rds-instance-was-created-from-a-snapshot.md",
+    "motivo": "Termos do título: rds, instance, aws. Plataforma: aws."
+  }
+}

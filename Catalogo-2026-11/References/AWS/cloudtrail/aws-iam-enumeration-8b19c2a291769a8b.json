@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8b19c2a291769a8b",
+  "titulo": "AWS IAM Enumeration",
+  "origem": {
+    "id": "15662.23265",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/cloud/aws_iam_enumeration/aws_iam_enumeration-splunk-awscloudtrail.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "IAM role-attached managed policies were listed",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/iam-role-attached-managed-policies-were-listed.md",
+    "motivo": "A enumeração IAM na origem envolve várias APIs. A página contempla a listagem de políticas gerenciadas associadas a uma role."
+  }
+}

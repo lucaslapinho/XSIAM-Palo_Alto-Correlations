@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5f26fa14b876a688",
+  "titulo": "Potential notify_on_release Container Escape Detected via Defend for Containers",
+  "origem": {
+    "id": "ef65e82c-d8b4-4895-9824-5f6bc6166804",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/cloud_defend/privilege_escalation_potential_container_escape_via_modified_notify_on_release_file.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1611"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "A contained process attempted to escape using the 'notify on release' feature",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-contained-process-attempted-to-escape-using-the-notify-on-release-feature.md",
+    "motivo": "Termos do título: notify, release, escape. Contexto: feature. ATT&CK coincidente: T1611."
+  }
+}

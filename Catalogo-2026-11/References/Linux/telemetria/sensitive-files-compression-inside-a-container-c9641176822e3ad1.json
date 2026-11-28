@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c9641176822e3ad1",
+  "titulo": "Sensitive Files Compression Inside A Container",
+  "origem": {
+    "id": "d9faf1ba-a216-4c29-b8e0-a05a9d14b027",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/credential_access_collection_sensitive_files_compression_inside_container.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1552",
+    "T1552.001",
+    "T1005",
+    "T1560",
+    "T1560.001"
+  ]
+}

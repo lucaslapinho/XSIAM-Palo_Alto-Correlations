@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "673cdd4117f453b7",
+  "titulo": "Potential Network Scan Executed From Host",
+  "origem": {
+    "id": "03c23d45-d3cb-4ad4-ab5d-b361ffe8724a",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/discovery_ping_sweep_detected.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica threshold no XSIAM.",
+  "mitre": [
+    "T1018",
+    "T1046"
+  ]
+}

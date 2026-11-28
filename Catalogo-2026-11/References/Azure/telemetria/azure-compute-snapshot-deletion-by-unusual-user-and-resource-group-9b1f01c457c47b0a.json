@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9b1f01c457c47b0a",
+  "titulo": "Azure Compute Snapshot Deletion by Unusual User and Resource Group",
+  "origem": {
+    "id": "c3d4e5f6-7a8b-9c0d-1e2f-3a4b5c6d7e8f",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/impact_azure_compute_vm_snapshot_deletion.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1485",
+    "T1490"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Azure Resource Group Deletion",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/azure-resource-group-deletion.md",
+    "motivo": "Termos do título: resource, group, azure, delete. ATT&CK coincidente: T1485. Plataforma: azure."
+  }
+}

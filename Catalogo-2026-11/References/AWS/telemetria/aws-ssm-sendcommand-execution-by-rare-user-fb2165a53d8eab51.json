@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "fb2165a53d8eab51",
+  "titulo": "AWS SSM `SendCommand` Execution by Rare User",
+  "origem": {
+    "id": "37b211e8-4e2f-440f-86d8-06cc8f158cfa",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/execution_ssm_sendcommand_by_rare_user.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1651"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "AWS SSM send command attempt",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-ssm-send-command-attempt.md",
+    "motivo": "As regras observam SendCommand. As variações públicas usam múltiplas instâncias ou atividade incomum. O escopo e os critérios da regra-fonte não foram comprovados como equivalentes."
+  }
+}

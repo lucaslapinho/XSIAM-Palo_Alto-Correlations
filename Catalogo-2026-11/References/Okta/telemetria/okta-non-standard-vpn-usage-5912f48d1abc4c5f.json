@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5912f48d1abc4c5f",
+  "titulo": "Okta Non-Standard VPN Usage",
+  "origem": {
+    "id": "58eb9f80-896c-42f8-86c6-27ab59026c9c",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/okta_non_standard_vpn_usage.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Marissa Bower, Raven Tait"
+  },
+  "plataforma": "Okta",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "SPL comentado ou com múltiplos estágios requer revisão."
+}

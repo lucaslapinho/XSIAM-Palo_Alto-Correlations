@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8cc5c776857867bb",
+  "titulo": "Link: Direct link to Dropbox Paper file",
+  "origem": {
+    "id": "0871677f-8dae-5cfc-8287-51a7b8bf3bc9",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_dropbox_paper_file.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, strings.iends_with, strings.istarts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "256fc60cb9529e6f",
+  "titulo": "AWS IAM User Console Login from Multiple Geolocations",
+  "origem": {
+    "id": "5301ac83-7a43-4c92-95e7-c372afea807d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/initial_access_console_login_iam_user_multiple_geolocations.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1078",
+    "T1078.004",
+    "T1539"
+  ]
+}

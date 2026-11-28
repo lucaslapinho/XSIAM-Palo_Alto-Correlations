@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ccbf95c97d253de0",
+  "titulo": "Service abuse: Trello board invitation with VIP impersonation",
+  "origem": {
+    "id": "fedfc94b-4a33-57e0-a891-1af92aec6ddb",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/service_abuse_trello_board_invite_vip.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.html, headers.hops, regex.icontains, regex.iextract, sender.email, strings.concat, strings.icontains, strings.iends_with, strings.replace_confusables, strings.starts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

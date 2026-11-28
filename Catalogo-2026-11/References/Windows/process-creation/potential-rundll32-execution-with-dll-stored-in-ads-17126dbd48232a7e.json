@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "17126dbd48232a7e",
+  "titulo": "Potential Rundll32 Execution With DLL Stored In ADS",
+  "origem": {
+    "id": "9248c7e1-2bf3-4661-a22c-600a8040b446",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_rundll32_ads_stored_dll_execution.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Harjot Singh, '@cyb3rjy0t'"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Regex exige validação de dialeto PCRE/RE2 para action_process_image_command_line",
+  "mitre": [
+    "T1564.004"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Rundll32.exe executes a rare unsigned module",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/rundll32-exe-executes-a-rare-unsigned-module.md",
+    "motivo": "Termos do título: rundll32, execute. Predicado-fonte e ficha nativa contêm rundll32.exe."
+  }
+}

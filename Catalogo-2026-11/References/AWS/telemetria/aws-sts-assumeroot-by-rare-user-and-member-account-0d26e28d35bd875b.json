@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0d26e28d35bd875b",
+  "titulo": "AWS STS AssumeRoot by Rare User and Member Account",
+  "origem": {
+    "id": "962a71ae-aac9-11ef-9348-f661ea17fbce",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/privilege_escalation_sts_assume_root_from_rare_user_and_member_account.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1078",
+    "T1078.004",
+    "T1548",
+    "T1548.005",
+    "T1098",
+    "T1098.003"
+  ]
+}

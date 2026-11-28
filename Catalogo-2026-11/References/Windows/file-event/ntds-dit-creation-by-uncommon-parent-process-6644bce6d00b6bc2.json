@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6644bce6d00b6bc2",
+  "titulo": "NTDS.DIT Creation By Uncommon Parent Process",
+  "origem": {
+    "id": "4e7050dd-e548-483f-b7d6-527ab4fa784d",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/file/file_event/file_event_win_ntds_dit_uncommon_parent_process.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "file_event",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campos sem equivalência no manifesto de sysmon / 11: ParentImage",
+  "mitre": [
+    "T1003.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "NTDS.dit file written by an uncommon executable",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/ntds-dit-file-written-by-an-uncommon-executable.md",
+    "motivo": "Termos do título: dit, ntds. ATT&CK coincidente: T1003.003. Plataforma: windows."
+  }
+}

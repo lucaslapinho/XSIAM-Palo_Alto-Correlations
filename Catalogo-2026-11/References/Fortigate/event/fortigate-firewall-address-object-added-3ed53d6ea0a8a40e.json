@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3ed53d6ea0a8a40e",
+  "titulo": "FortiGate - Firewall Address Object Added",
+  "origem": {
+    "id": "5c8d7b41-3812-432f-a0bb-4cfb7c31827e",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/network/fortinet/fortigate/fortinet_fortigate_new_firewall_address_object.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Marco Pedrinazzi (@pedrinazziM) (InTheCyber)"
+  },
+  "plataforma": "Fortigate",
+  "servico": "event",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"fortigate\",\"service\":\"event\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1686.002"
+  ]
+}

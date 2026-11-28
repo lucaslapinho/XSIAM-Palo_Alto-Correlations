@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ac2ad7d5350f40b5",
+  "titulo": "Suspicious Child Process of Adobe Acrobat Reader Update Service",
+  "origem": {
+    "id": "f85ce03f-d8a8-4c83-acdc-5c8cd0592be7",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/privilege_escalation_exploit_adobe_acrobat_updater.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "macOS",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1068"
+  ]
+}

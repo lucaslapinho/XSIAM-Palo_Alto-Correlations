@@ -1,0 +1,40 @@
+[
+  {
+    "rule_id": 502045,
+    "name": "CAT_WINDOWS_Internet Explorer Autorun Keys Modification [d61be917]",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 13. Campos EventData nomeados: Details, TargetObject.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 13\n| alter ev_details = json_extract_scalar(action_evtlog_data_fields, \"$.Details\")\n| alter ev_targetobject = json_extract_scalar(action_evtlog_data_fields, \"$.TargetObject\")\n| filter ((ev_targetobject != null and (ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cSoftware\\\\x5cWow6432Node\\\\x5cMicrosoft\\\\x5cInternet Explorer.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cSoftware\\\\x5cMicrosoft\\\\x5cInternet Explorer.*$\"\"\")) and (ev_targetobject != null and (ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cToolbar.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cExtensions.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cExplorer Bars.*$\"\"\")) and (not (((ev_details != null and ev_details = \"(Empty)\") or (ev_targetobject != null and (ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cExtensions\\\\x5c\\\\x7b2670000A-7350-4f3c-8081-5663EE0C6C49\\\\x7d.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cExtensions\\\\x5c\\\\x7b31D09BA0-12F5-4CCE-BE8A-2923E76605DA\\\\x7d.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cExtensions\\\\x5c\\\\x7b789FE86F-6FC4-46A1-9849-EDE0DB0C95CA\\\\x7d.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cExtensions\\\\x5c\\\\x7bA95fe080-8f5d-11d2-a20b-00aa003c157a\\\\x7d.*$\"\"\")) or (ev_targetobject != null and (ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cToolbar\\\\x5cShellBrowser\\\\x5cITBar7Layout$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cToolbar\\\\x5cShowDiscussionButton$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cToolbar\\\\x5cLocked$\"\"\"))))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/registry/registry_set/registry_set_asep_reg_keys_modification_internet_explorer.yml | Autoria Victor Sergeev, Daniil Yugoslavskiy, Gleb Sukhodolskiy, Timur Zinniatullin, oscd.community, Tim Shelton, frack113 (split)",
+    "alert_name": "CAT_WINDOWS_Internet Explorer Autorun Keys Modification [d61be917]",
+    "alert_category": "PERSISTENCE",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Internet Explorer Autorun Keys Modification. Endpoint $agent_hostname . Autoria da regra Sigma Victor Sergeev, Daniil Yugoslavskiy, Gleb Sukhodolskiy, Timur Zinniatullin, oscd.community, Tim Shelton, frack113 (split).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0003 - Persistence": [
+        "T1547.001 - Boot or Logon Autostart Execution: Registry Run Keys / Startup Folder"
+      ],
+      "TA0004 - Privilege Escalation": [
+        "T1547.001 - Boot or Logon Autostart Execution: Registry Run Keys / Startup Folder"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

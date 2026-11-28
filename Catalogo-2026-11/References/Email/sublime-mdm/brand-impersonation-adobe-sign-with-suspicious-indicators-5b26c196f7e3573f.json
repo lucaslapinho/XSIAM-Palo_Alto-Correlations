@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5b26c196f7e3573f",
+  "titulo": "Brand impersonation: Adobe Sign with suspicious indicators",
+  "origem": {
+    "id": "704d143a-7ef2-5601-9e38-e659f0f65c8c",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/brand_impersonation_adobe_sign.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.html, body.links, body.previous_threads, file.explode, headers.auth_summary, headers.hops, headers.references, regex.icontains, regex.imatch, sender.email, strings.icontains, strings.istarts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

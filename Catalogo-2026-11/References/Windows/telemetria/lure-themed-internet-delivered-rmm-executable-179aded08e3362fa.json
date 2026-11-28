@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "179aded08e3362fa",
+  "titulo": "Lure-Themed Internet-Delivered RMM Executable",
+  "origem": {
+    "id": "192b30e0-de12-4d4e-b1a5-dc1c6d4a2b0d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/execution_lure_themed_internet_delivered_rmm_executable.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1204",
+    "T1204.002",
+    "T1036",
+    "T1219",
+    "T1219.002"
+  ]
+}

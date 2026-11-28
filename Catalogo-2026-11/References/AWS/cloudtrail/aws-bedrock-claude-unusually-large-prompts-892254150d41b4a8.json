@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "892254150d41b4a8",
+  "titulo": "AWS Bedrock Claude Unusually Large Prompts",
+  "origem": {
+    "id": "95fbdd4e-1202-4971-b85a-513b2005086e",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/aws_bedrock_claude_unusually_large_prompts.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Rod Soto"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

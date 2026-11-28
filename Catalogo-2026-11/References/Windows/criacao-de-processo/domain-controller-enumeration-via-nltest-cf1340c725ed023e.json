@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cf1340c725ed023e",
+  "titulo": "Domain Controller Enumeration via nltest",
+  "origem": {
+    "id": "33360.59311",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/endpoint/domain_controller_enumeration_via_nltest/domain_controller_enumeration_via_nltest-snowflake-crowdstrikefdr_process.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Adaptação de criação de processo FDR para Cortex EDR. Homologar equivalência de coleta de imagem, argumentos e população de endpoints. Janela móvel original de duas horas.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "AI-determined combination of risky alerts under the same actor process: active directory enumeration using built in nltest exe and unsigned process running from a temporary directory",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/ai-determined-combination-of-risky-alerts-under-the-same-actor-process.md",
+    "motivo": "Termos do título: nltest, enum. Predicado-fonte e ficha nativa contêm nltest.exe. Variante de AI-determined combination of risky alerts under the same actor process."
+  }
+}

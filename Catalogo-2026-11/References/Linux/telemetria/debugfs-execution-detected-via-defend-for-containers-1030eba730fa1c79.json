@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1030eba730fa1c79",
+  "titulo": "DebugFS Execution Detected via Defend for Containers",
+  "origem": {
+    "id": "97697a52-4a76-4f0a-aa4f-25c178aae6eb",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/cloud_defend/privilege_escalation_debugfs_launched_inside_a_privileged_container.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Tipo de literal sem correspondência.",
+  "mitre": [
+    "T1611",
+    "T1006"
+  ]
+}

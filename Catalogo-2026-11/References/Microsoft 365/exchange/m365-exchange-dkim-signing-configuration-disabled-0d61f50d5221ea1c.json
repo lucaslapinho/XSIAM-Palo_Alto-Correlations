@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0d61f50d5221ea1c",
+  "titulo": "M365 Exchange DKIM Signing Configuration Disabled",
+  "origem": {
+    "id": "514121ce-c7b6-474a-8237-68ff71672379",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/o365/defense_evasion_exchange_dkim_signing_config_disabled.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Exchange",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo do Office 365 exige tradução específica: o365.audit.Parameters.Enabled",
+  "mitre": [
+    "T1484",
+    "T1562",
+    "T1562.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Exchange DKIM signing configuration disabled",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/exchange-dkim-signing-configuration-disabled.md",
+    "motivo": "Termos do título: dkim, signing, exchange, configuration, disable. Plataforma: o365."
+  }
+}

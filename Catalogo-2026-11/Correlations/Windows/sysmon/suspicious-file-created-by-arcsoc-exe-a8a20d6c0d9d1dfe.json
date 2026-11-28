@@ -1,0 +1,46 @@
+[
+  {
+    "rule_id": 501624,
+    "name": "CAT_WINDOWS_Suspicious File Created by ArcSOC.exe [a8a20d6c]",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 11. Campos EventData nomeados: Image, TargetFilename.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 11\n| alter ev_image = json_extract_scalar(action_evtlog_data_fields, \"$.Image\")\n| alter ev_targetfilename = json_extract_scalar(action_evtlog_data_fields, \"$.TargetFilename\")\n| filter ((ev_image != null and ev_image ~= \"\"\"(?is)^.*\\\\x5cArcSOC\\\\x2eexe$\"\"\") and (ev_targetfilename != null and (ev_targetfilename ~= \"\"\"(?is)^.*\\\\x2eahk$\"\"\" or ev_targetfilename ~= \"\"\"(?is)^.*\\\\x2easpx$\"\"\" or ev_targetfilename ~= \"\"\"(?is)^.*\\\\x2eau3$\"\"\" or ev_targetfilename ~= \"\"\"(?is)^.*\\\\x2ebat$\"\"\" or ev_targetfilename ~= \"\"\"(?is)^.*\\\\x2ecmd$\"\"\" or ev_targetfilename ~= \"\"\"(?is)^.*\\\\x2edll$\"\"\" or ev_targetfilename ~= \"\"\"(?is)^.*\\\\x2eexe$\"\"\" or ev_targetfilename ~= \"\"\"(?is)^.*\\\\x2ehta$\"\"\" or ev_targetfilename ~= \"\"\"(?is)^.*\\\\x2ejs$\"\"\" or ev_targetfilename ~= \"\"\"(?is)^.*\\\\x2eps1$\"\"\" or ev_targetfilename ~= \"\"\"(?is)^.*\\\\x2epy$\"\"\" or ev_targetfilename ~= \"\"\"(?is)^.*\\\\x2evbe$\"\"\" or ev_targetfilename ~= \"\"\"(?is)^.*\\\\x2evbs$\"\"\" or ev_targetfilename ~= \"\"\"(?is)^.*\\\\x2ewsf$\"\"\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/file/file_event/file_event_win_arcsoc_susp_file_created.yml | Autoria Micah Babinski",
+    "alert_name": "CAT_WINDOWS_Suspicious File Created by ArcSOC.exe [a8a20d6c]",
+    "alert_category": "EXECUTION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Suspicious File Created by ArcSOC.exe. Endpoint $agent_hostname . Autoria da regra Sigma Micah Babinski.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0002 - Execution": [
+        "T1127 - Trusted Developer Utilities Proxy Execution"
+      ],
+      "TA0011 - Command and Control": [
+        "T1105 - Ingress Tool Transfer"
+      ],
+      "TA0003 - Persistence": [
+        "T1133 - External Remote Services"
+      ],
+      "TA0001 - Initial Access": [
+        "T1133 - External Remote Services"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

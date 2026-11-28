@@ -1,0 +1,30 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5738e44f0ffefad6",
+  "titulo": "Suspicious Process Execution via Renamed PsExec Executable",
+  "origem": {
+    "id": "e2f9fdf5-8076-45ad-9427-41e0e03dc9c2",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/execution_suspicious_psexesvc.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Criação de processo em xdr_data. O pai corresponde ao processo pai registrado pelo SO. Validar cobertura do agente, campos nulos, escopo dos índices Elastic e intervalo original no Query Center.",
+  "mitre": [
+    "T1569",
+    "T1569.002",
+    "T1036",
+    "T1036.003",
+    "T1021",
+    "T1021.002"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "PsExec was executed with a suspicious command line",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/psexec-was-executed-with-a-suspicious-command-line.md",
+    "motivo": "Termos do título: psexec, execute. ATT&CK coincidente: T1569.002."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "943c8b9c9efd6caf",
+  "titulo": "Suspicious Curl from macOS Application",
+  "origem": {
+    "id": "6da6f80f-fe41-4814-8010-453e6164bd40",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/command_and_control_suspicious_curl_from_macos_application.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Operador de origem sem tradutor.",
+  "mitre": [
+    "T1071",
+    "T1071.001",
+    "T1105",
+    "T1553",
+    "T1553.001"
+  ]
+}

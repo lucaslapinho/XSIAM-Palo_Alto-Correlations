@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ce16a2dd07e529ee",
+  "titulo": "Full Disk Access Permission Check",
+  "origem": {
+    "id": "e26c0f76-2e80-445b-9e98-ab5532ccc46f",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/discovery_full_disk_access_check.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1083",
+    "T1548",
+    "T1548.006"
+  ]
+}

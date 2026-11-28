@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "865ccff076720b5d",
+  "titulo": "Msiexec Quiet Installation",
+  "origem": {
+    "id": "79a87aa6-e4bd-42fc-a5bb-5e6fbdcd62f5",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_msiexec_install_quiet.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "frack113"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: CommandLine, Image, IntegrityLevel, OriginalFileName, ParentImage.",
+  "mitre": [
+    "T1218.007"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Msiexec execution of an executable from an uncommon remote location with a specific port",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/msiexec-execution-of-an-executable-from-an-uncommon-remote-location.md",
+    "motivo": "Termos do título: msiexec. Predicado-fonte e ficha nativa contêm msiexec.exe. Variante de Msiexec execution of an executable from an uncommon remote location. ATT&CK coincidente: T1218.007."
+  }
+}

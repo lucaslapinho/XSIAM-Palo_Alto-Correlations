@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b53e41b592ddb051",
+  "titulo": "Windows Disable LogOff Button Through Registry",
+  "origem": {
+    "id": "b2fb6830-9ed1-11ec-9fcb-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_disable_logoff_button_through_registry.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Splunk, Steven Dick"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

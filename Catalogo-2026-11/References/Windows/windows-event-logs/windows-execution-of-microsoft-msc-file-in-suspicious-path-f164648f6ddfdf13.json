@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f164648f6ddfdf13",
+  "titulo": "Windows Execution of Microsoft MSC File In Suspicious Path",
+  "origem": {
+    "id": "ac30858b-7c25-4f0a-a7fa-bef036e49dc3",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_execution_of_microsoft_msc_file_in_suspicious_path.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Avaliar dependências",
+  "motivo": "Lista contém função ou expressão não mapeada."
+}

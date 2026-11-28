@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5ce91e98d2f6b3b1",
+  "titulo": "Deprecated - EggShell Backdoor Execution",
+  "origem": {
+    "id": "41824afb-d68c-4d0e-bfee-474dac1fa56e",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/_deprecated/execution_pentest_eggshell_remote_admin_tool.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "_Deprecated",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1059",
+    "T1059.006"
+  ]
+}

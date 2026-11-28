@@ -1,0 +1,40 @@
+[
+  {
+    "rule_id": 501891,
+    "name": "CAT_AWS_AWS KMS Imported Key Material Usage [c59e3b2b]",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// CloudTrail em amazon_aws_raw conforme perfil histórico do projeto. Validar tipos, campos e coleta da ação no tenant atual.\nconfig case_sensitive = false\n| dataset = amazon_aws_raw\n| filter eventSource != null and eventName != null\n| filter ((eventSource != null and eventSource = \"kms.amazonaws.com\") and (eventName != null and (eventName = \"ImportKeyMaterial\" or eventName = \"DeleteImportedKeyMaterial\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/aws/cloudtrail/aws_kms_import_key_material.yml | Autoria toopricey",
+    "alert_name": "CAT_AWS_AWS KMS Imported Key Material Usage [c59e3b2b]",
+    "alert_category": "OTHER",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra AWS KMS Imported Key Material Usage. Operação $eventName . Autoria da regra Sigma toopricey.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0040 - Impact": [
+        "T1486 - Data Encrypted for Impact"
+      ],
+      "TA0042 - Resource Development": [
+        "T1608.003 - Stage Capabilities: Install Digital Certificate"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

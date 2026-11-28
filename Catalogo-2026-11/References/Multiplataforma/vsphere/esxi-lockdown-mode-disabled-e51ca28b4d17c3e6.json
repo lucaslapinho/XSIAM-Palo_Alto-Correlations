@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e51ca28b4d17c3e6",
+  "titulo": "ESXi Lockdown Mode Disabled",
+  "origem": {
+    "id": "567050d5-fe4e-54f7-b81f-131af20f903d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/vsphere/defense_evasion_esxi_lockdown_mode_disabled.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Vsphere",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1562",
+    "T1562.001"
+  ]
+}

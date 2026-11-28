@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8742f82caafd93c5",
+  "titulo": "Attempt to Clear Kernel Ring Buffer",
+  "origem": {
+    "id": "2724808c-ba5d-48b2-86d2-0002103df753",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/defense_evasion_clear_kernel_ring_buffer.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1070",
+    "T1070.002",
+    "T1562",
+    "T1562.001"
+  ]
+}

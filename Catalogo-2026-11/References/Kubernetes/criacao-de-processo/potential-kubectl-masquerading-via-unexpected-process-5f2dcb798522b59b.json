@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5f2dcb798522b59b",
+  "titulo": "Potential Kubectl Masquerading via Unexpected Process",
+  "origem": {
+    "id": "2388c687-cb2c-4b7b-be8f-6864a2385048",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/defense_evasion_potential_kubectl_masquerading.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Tipo de literal sem correspondência.",
+  "mitre": [
+    "T1036",
+    "T1036.003",
+    "T1564",
+    "T1564.001",
+    "T1613",
+    "T1609",
+    "T1610"
+  ]
+}

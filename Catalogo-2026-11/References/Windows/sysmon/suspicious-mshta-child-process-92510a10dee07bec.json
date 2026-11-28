@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "92510a10dee07bec",
+  "titulo": "Suspicious MSHTA Child Process",
+  "origem": {
+    "id": "03cc0c25-389f-4bf8-b48d-11878079f1ca",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_mshta_susp_child_processes.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Michael Haag"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: Image, OriginalFileName, ParentImage.",
+  "mitre": [
+    "T1218.005"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Mshta.exe launched with suspicious arguments",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/mshta-exe-launched-with-suspicious-arguments.md",
+    "motivo": "Termos do título: mshta. Predicado-fonte e ficha nativa contêm mshta.exe. ATT&CK coincidente: T1218.005."
+  }
+}

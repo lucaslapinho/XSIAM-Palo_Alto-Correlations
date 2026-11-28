@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "fbccd4b7ea9de491",
+  "titulo": "Potential PowerShell Obfuscation via Character Array Reconstruction",
+  "origem": {
+    "id": "85e2d45e-a3df-4acf-83d3-21805f564ff4",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_posh_obfuscation_char_arrays.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1027",
+    "T1027.010",
+    "T1140",
+    "T1059",
+    "T1059.001"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b33528690bb5f935",
+  "titulo": "ESXi Admin Permission Assigned To Account Via ESXCLI",
+  "origem": {
+    "id": "9691f58d-92c1-4416-8bf3-2edd753ec9cf",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/process_creation/proc_creation_lnx_esxcli_permission_change_admin.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Linux",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (linux).",
+  "mitre": [
+    "T1059.012",
+    "T1098"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon esxcli virtual machine or host disruption command",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-esxcli-virtual-machine-or-host-disruption-command.md",
+    "motivo": "Termos do título: esxcli. ATT&CK coincidente: T1059.012."
+  }
+}

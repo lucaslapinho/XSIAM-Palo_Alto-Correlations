@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3b57ae626eeb5ad6",
+  "titulo": "Potential Dynamic IEX Reconstruction via Environment Variables",
+  "origem": {
+    "id": "b0c98cfb-0745-4513-b6f9-08dddb033490",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_posh_obfuscation_iex_env_vars_reconstruction.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1027",
+    "T1027.010",
+    "T1140",
+    "T1059",
+    "T1059.001"
+  ]
+}

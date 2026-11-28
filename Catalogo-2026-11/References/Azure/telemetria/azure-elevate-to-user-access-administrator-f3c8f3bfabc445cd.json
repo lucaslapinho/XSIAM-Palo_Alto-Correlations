@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f3c8f3bfabc445cd",
+  "titulo": "Azure Elevate to User Access Administrator",
+  "origem": {
+    "id": "5742.6019",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/cloud/azure_elevate_to_user_access_administrator/azure_elevate_to_user_access_administrator-splunk-azure.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem."
+}

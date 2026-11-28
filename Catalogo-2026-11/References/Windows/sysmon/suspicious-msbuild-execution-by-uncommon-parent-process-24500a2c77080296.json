@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "24500a2c77080296",
+  "titulo": "Suspicious Msbuild Execution By Uncommon Parent Process",
+  "origem": {
+    "id": "33be4333-2c6b-44f4-ae28-102cdbde0a31",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_msbuild_susp_parent_process.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "frack113"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: Image, OriginalFileName, ParentImage.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "AI-determined combination of risky alerts under the same causality: modification of Windows boot configuration using bcdedit.exe and msbuild.exe execution",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/ai-determined-combination-of-risky-alerts-under-the-same-causality.md",
+    "motivo": "Termos do título: msbuild, execute. Predicado-fonte e ficha nativa contêm msbuild.exe. Variante de AI-determined combination of risky alerts under the same causality. Plataforma: windows."
+  }
+}

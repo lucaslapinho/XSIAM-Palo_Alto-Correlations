@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e069074b1bc7b593",
+  "titulo": "DPKG Package Installed by Unusual Parent Process",
+  "origem": {
+    "id": "f4d1c0ac-aedb-4063-9fa6-cc651eb5e6ee",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_dpkg_package_installation_from_unusual_parent.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1543",
+    "T1546",
+    "T1546.016",
+    "T1574",
+    "T1195",
+    "T1195.002"
+  ]
+}

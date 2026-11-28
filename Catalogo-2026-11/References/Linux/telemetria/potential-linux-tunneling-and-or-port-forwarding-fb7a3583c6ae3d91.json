@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "fb7a3583c6ae3d91",
+  "titulo": "Potential Linux Tunneling and/or Port Forwarding",
+  "origem": {
+    "id": "6ee947e9-de7e-4281-a55d-09289bdf947e",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/command_and_control_linux_tunneling_and_port_forwarding.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Operador de origem sem tradutor.",
+  "mitre": [
+    "T1071",
+    "T1090",
+    "T1572"
+  ]
+}

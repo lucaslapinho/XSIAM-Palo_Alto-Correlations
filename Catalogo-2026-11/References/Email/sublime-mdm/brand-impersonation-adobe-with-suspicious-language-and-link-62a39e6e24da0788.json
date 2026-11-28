@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "62a39e6e24da0788",
+  "titulo": "Brand impersonation: Adobe with suspicious language and link",
+  "origem": {
+    "id": "32cc8bf1-f4d7-549f-a970-eade24b7c6ae",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/impersonation_adobe_suspicious_language_link.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.ocr, body.current_thread, body.links, file.message_screenshot, headers.auth_summary, headers.domains, headers.in_reply_to, headers.message_id, headers.references, ml.logo_detect, ml.nlu_classifier, profile.by_sender.",
+  "mitre": [
+    "T1566"
+  ]
+}

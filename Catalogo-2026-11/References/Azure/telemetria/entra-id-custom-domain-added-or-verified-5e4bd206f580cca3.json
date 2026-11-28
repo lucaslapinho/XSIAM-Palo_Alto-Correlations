@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5e4bd206f580cca3",
+  "titulo": "Entra ID Custom Domain Added or Verified",
+  "origem": {
+    "id": "7dc921db-4cd3-48ef-88bf-2bfa91f29f5c",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/resource_development_entra_id_custom_domain_added_and_verified.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1584",
+    "T1584.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Unverified domain added to Azure AD",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/unverified-domain-added-to-azure-ad.md",
+    "motivo": "Termos do título: entra, add, domain, azure. Plataforma: azure."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2940bdde66a259b9",
+  "titulo": "Linux Keylogging with Pam.d",
+  "origem": {
+    "id": "49aae26c-450e-448b-911d-b3c13d178dfc",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/auditd/lnx_auditd_keylogging_with_pam_d.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Pawel Mazur"
+  },
+  "plataforma": "Linux",
+  "servico": "auditd",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"linux\",\"service\":\"auditd\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1003",
+    "T1056.001"
+  ]
+}

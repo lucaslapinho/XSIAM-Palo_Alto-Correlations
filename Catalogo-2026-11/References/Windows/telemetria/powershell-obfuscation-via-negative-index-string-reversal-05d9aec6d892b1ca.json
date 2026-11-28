@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "05d9aec6d892b1ca",
+  "titulo": "PowerShell Obfuscation via Negative Index String Reversal",
+  "origem": {
+    "id": "9edd1804-83c7-4e48-b97d-c776b4c97564",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_posh_obfuscation_index_reversal.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1027",
+    "T1027.010",
+    "T1140",
+    "T1059",
+    "T1059.001"
+  ]
+}

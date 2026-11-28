@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "aa832a7f98f438b0",
+  "titulo": "Windows ISO LNK File Creation",
+  "origem": {
+    "id": "d7c2c09b-9569-4a9e-a8b6-6a39a99c1d32",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_iso_lnk_file_creation.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Teoderick Contreras, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

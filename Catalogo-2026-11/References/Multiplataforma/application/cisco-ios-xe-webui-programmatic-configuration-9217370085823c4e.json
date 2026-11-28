@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9217370085823c4e",
+  "titulo": "Cisco IOS XE WebUI Programmatic Configuration",
+  "origem": {
+    "id": "f9686576-a23d-4c4d-bfad-a45499dc448a",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/cisco_ios_xe_webui_programmatic_configuration.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Nasreddine Bencherchali"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Application",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

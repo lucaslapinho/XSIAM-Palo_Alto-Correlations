@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9709009a58dec200",
+  "titulo": "Entra ID Device-Bound PRT Replay via First-Party App from Unusual IP",
+  "origem": {
+    "id": "6a9fdaab-b50f-408d-b4da-54719f256d41",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/credential_access_entra_id_prt_cookie_replay_unusual_ip.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1528",
+    "T1539",
+    "T1550",
+    "T1550.001",
+    "T1078",
+    "T1078.004"
+  ]
+}

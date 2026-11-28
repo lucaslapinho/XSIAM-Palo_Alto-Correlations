@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ff6732da98a4d4b9",
+  "titulo": "Hiding Files with Attrib.exe",
+  "origem": {
+    "id": "4281cb20-2994-4580-aa63-c8b86d019934",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_attrib_hiding_files.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Sami Ruohonen"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: CommandLine, Image, OriginalFileName, ParentCommandLine, ParentImage.",
+  "mitre": [
+    "T1564.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Hidden Attribute was added to a file using attrib.exe",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/hidden-attribute-was-added-to-a-file-using-attrib-exe.md",
+    "motivo": "Termos do título: attrib, file. Predicado-fonte e ficha nativa contêm attrib.exe. ATT&CK coincidente: T1564.001."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f8015d1a9151d92c",
+  "titulo": "Disposable sender email (unsolicited)",
+  "origem": {
+    "id": "5436b3db-3f17-5100-8136-1d03fc221fca",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/disposable_sender_unsolicited.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: sender.email.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Email was received from an unknown sender using a disposable domain",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/email-was-received-from-an-unknown-sender-using-a-disposable-domain.md",
+    "motivo": "Termos do título: disposable, send, email."
+  }
+}

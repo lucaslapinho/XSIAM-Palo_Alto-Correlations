@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c90f30a46aab808f",
+  "titulo": "High Variance in RDP Session Duration",
+  "origem": {
+    "id": "a8d35ca0-ad8d-48a9-9f6c-553622dca61a",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/lmd/lateral_movement_ml_high_variance_rdp_session_duration.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Lmd",
+  "status": "Avaliar dependências",
+  "motivo": "machine_learning: mapear a fonte ECS e preservar a semântica machine_learning no XSIAM.",
+  "mitre": [
+    "T1021",
+    "T1021.001",
+    "T1210"
+  ]
+}

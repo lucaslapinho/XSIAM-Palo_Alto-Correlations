@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e73c58fbbec97c52",
+  "titulo": "Azure VNet Network Watcher Deleted",
+  "origem": {
+    "id": "323cb487-279d-4218-bcbd-a568efe930c6",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/defense_evasion_network_watcher_deletion.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1562",
+    "T1562.001",
+    "T1562.008"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Azure Network Watcher Deletion",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/azure-network-watcher-deletion.md",
+    "motivo": "Termos do título: watcher, network, azure, delete. Plataforma: azure."
+  }
+}

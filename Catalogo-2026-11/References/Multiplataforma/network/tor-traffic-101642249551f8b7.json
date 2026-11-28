@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "101642249551f8b7",
+  "titulo": "TOR Traffic",
+  "origem": {
+    "id": "ea688274-9c06-4473-b951-e4cb7a5d7a45",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/network/tor_traffic.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "David Dorsey, Bhavin Patel, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

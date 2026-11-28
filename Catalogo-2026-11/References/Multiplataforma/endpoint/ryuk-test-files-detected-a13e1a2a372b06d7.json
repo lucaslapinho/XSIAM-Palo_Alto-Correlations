@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a13e1a2a372b06d7",
+  "titulo": "Ryuk Test Files Detected",
+  "origem": {
+    "id": "57d44d70-28d9-4ed1-acf5-1c80ae2bbce3",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/ryuk_test_files_detected.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Rod Soto, Jose Hernandez, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

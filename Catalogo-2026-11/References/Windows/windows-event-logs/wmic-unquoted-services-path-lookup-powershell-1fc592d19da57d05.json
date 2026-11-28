@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1fc592d19da57d05",
+  "titulo": "WMIC Unquoted Services Path Lookup - PowerShell",
+  "origem": {
+    "id": "09658312-bc27-4a3b-91c5-e49ab9046d1b",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/powershell/powershell_script/posh_ps_wmi_unquoted_service_search.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-PowerShell/PowerShellCore no preset xdr_event_log, Event ID 4104. Campos EventData nomeados: ScriptBlockText.",
+  "mitre": [
+    "T1047"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "User discovery via WMIC query execution",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/user-discovery-via-wmi-query-execution.md",
+    "motivo": "Termos do título: wmic, query. Variante de User discovery via WMI query execution. ATT&CK coincidente: T1047."
+  }
+}

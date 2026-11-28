@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5fbe4b9f3129570a",
+  "titulo": "Communication To Uncommon Destination Ports",
+  "origem": {
+    "id": "6d8c3d20-a5e1-494f-8412-4571d716cf5c",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/network_connection/net_connection_win_susp_malware_callback_ports_uncommon.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "network_connection",
+  "status": "Avaliar dependências",
+  "motivo": "Modificador Sigma exige revisão: DestinationIp|cidr",
+  "mitre": [
+    "T1571"
+  ]
+}

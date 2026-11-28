@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "95cc9eaf600b01ca",
+  "titulo": "Open redirect: Bitrix24 URL Path",
+  "origem": {
+    "id": "e3c85e59-74c2-5f8f-b1c2-41d3950f72e0",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/open_redirect_bitrix24.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, headers.auth_summary, sender.email, strings.icontains, strings.iends_with, strings.istarts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

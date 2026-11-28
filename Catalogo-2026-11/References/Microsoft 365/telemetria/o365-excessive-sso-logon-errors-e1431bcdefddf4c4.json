@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e1431bcdefddf4c4",
+  "titulo": "O365 Excessive SSO logon errors",
+  "origem": {
+    "id": "8158ccc4-6038-11eb-ae93-0242ac130002",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/o365_excessive_sso_logon_errors.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Rod Soto, Splunk"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

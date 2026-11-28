@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5371ea9cac65dd91",
+  "titulo": "Service abuse: Square marketing with suspicious QR code",
+  "origem": {
+    "id": "079c81ff-45f6-5460-8dc5-f00dcfcdd57a",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/service_abuse_square_QR_code.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.scan_qr, file.message_screenshot, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

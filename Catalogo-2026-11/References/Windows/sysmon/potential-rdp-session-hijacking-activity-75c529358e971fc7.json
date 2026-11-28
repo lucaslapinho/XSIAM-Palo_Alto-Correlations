@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "75c529358e971fc7",
+  "titulo": "Potential RDP Session Hijacking Activity",
+  "origem": {
+    "id": "224f140f-3553-4cd1-af78-13d81bf9f7cc",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_tscon_rdp_session_hijacking.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "@juju4"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: Image, IntegrityLevel, OriginalFileName.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Possible RDP session hijacking using tscon.exe",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/possible-rdp-session-hijacking-using-tscon-exe.md",
+    "motivo": "Termos do título: hijacking, session, rdp. Predicado-fonte e ficha nativa contêm tscon.exe."
+  }
+}

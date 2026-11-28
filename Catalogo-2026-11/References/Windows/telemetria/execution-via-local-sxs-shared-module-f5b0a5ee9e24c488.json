@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f5b0a5ee9e24c488",
+  "titulo": "Execution via local SxS Shared Module",
+  "origem": {
+    "id": "a3ea12f3-0d4e-4667-8b44-4230c63f3c75",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/execution_shared_modules_local_sxs_dll.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1129",
+    "T1574",
+    "T1574.001"
+  ]
+}

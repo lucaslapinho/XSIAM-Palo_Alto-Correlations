@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cb017d3b9d89d615",
+  "titulo": "Wiz Defend Alert Passthrough Rule",
+  "origem": {
+    "id": "Wiz.Defend.Alert.Passthrough",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/wiz_rules/wiz_defend_passthrough.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Wiz",
+  "servico": "Detections",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Wiz.Detections e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

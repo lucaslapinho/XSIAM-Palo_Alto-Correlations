@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e0f906fe151bf639",
+  "titulo": "Attachment: EICAR string present",
+  "origem": {
+    "id": "592e2319-9e4f-5e3d-9b34-22259ddc3416",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_eicar.yml",
+    "licenca": "MIT",
+    "autoria": "{'twitter': 'ajpc500'}"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: file.explode, strings.icontains, strings.strings.",
+  "mitre": [
+    "T1566"
+  ]
+}

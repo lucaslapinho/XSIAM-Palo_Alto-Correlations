@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "51ca7991cb4d3944",
+  "titulo": "Link: Suspicious recipient with sender SLD as subject and free host link",
+  "origem": {
+    "id": "b8b71dbd-9f42-5382-9433-b4897a0b3011",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_suspicious_recipient_sender_sld_subject_free_host_link.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

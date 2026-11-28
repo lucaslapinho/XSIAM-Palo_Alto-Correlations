@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "89ac62bc70d2113d",
+  "titulo": "Zip A Folder With PowerShell For Staging In Temp - PowerShell",
+  "origem": {
+    "id": "71ff406e-b633-4989-96ec-bc49d825a412",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/powershell/powershell_classic/posh_pc_susp_zip_compress.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems), frack113"
+  },
+  "plataforma": "Windows",
+  "servico": "powershell-classic",
+  "status": "Avaliar dependências",
+  "motivo": "Canal, provedor ou categoria Windows sem mapeamento de esquema validado.",
+  "mitre": [
+    "T1074.001"
+  ]
+}

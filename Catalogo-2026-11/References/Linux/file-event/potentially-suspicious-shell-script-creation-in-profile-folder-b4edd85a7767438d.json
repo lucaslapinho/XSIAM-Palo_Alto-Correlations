@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b4edd85a7767438d",
+  "titulo": "Potentially Suspicious Shell Script Creation in Profile Folder",
+  "origem": {
+    "id": "13f08f54-e705-4498-91fd-cce9d9cee9f1",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/file_event/file_event_lnx_susp_shell_script_under_profile_directory.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Joseliyo Sanchez, @Joseliyo_Jstnk"
+  },
+  "plataforma": "Linux",
+  "servico": "file_event",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"linux\",\"category\":\"file_event\"} e os campos dos seletores no dataset XSIAM correspondente."
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0afb70da813afa6a",
+  "titulo": "EKS Audit Log based single sourceIP is generating multiple 403s",
+  "origem": {
+    "id": "Amazon.EKS.Audit.Multiple403",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_eks_rules/source_ip_multiple_403.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "EKS.Audit",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Amazon.EKS.Audit e tradução de função rule(event), limiar 10 e dependências utilizadas.",
+  "mitre": [
+    "T1613"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "192f6172564b60d0",
+  "titulo": "MCP Sensitive System File Search",
+  "origem": {
+    "id": "4a57877d-9c56-4a50-9ad2-620e2f0ad821",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/mcp_sensitive_system_file_search.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Rod Soto"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Application",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

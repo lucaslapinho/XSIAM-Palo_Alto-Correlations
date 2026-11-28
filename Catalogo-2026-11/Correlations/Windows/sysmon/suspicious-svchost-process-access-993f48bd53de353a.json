@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 501483,
+    "name": "CAT_WINDOWS_Suspicious Svchost Process Access [993f48bd]",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 10. Campos EventData nomeados: CallTrace, GrantedAccess, SourceImage, TargetImage.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 10\n| alter ev_calltrace = json_extract_scalar(action_evtlog_data_fields, \"$.CallTrace\")\n| alter ev_grantedaccess = json_extract_scalar(action_evtlog_data_fields, \"$.GrantedAccess\")\n| alter ev_sourceimage = json_extract_scalar(action_evtlog_data_fields, \"$.SourceImage\")\n| alter ev_targetimage = json_extract_scalar(action_evtlog_data_fields, \"$.TargetImage\")\n| filter (((ev_targetimage != null and ev_targetimage ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cSystem32\\\\x5csvchost\\\\x2eexe$\"\"\") and (ev_grantedaccess != null and ev_grantedaccess = \"0x1F3FFF\") and (ev_calltrace != null and ev_calltrace contains \"UNKNOWN\")) and (not (((ev_sourceimage != null and ev_sourceimage ~= \"\"\"(?is)^.*:\\\\x5cProgram Files\\\\x5cMicrosoft Visual Studio\\\\x5c.*$\"\"\") and (ev_sourceimage != null and ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cMSBuild\\\\x5cCurrent\\\\x5cBin\\\\x5cMSBuild\\\\x2eexe$\"\"\") and (ev_calltrace != null and (ev_calltrace contains \"Microsoft.Build.ni.dll\" or ev_calltrace contains \"System.ni.dll\"))))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_access/proc_access_win_svchost_susp_access_request.yml | Autoria Tim Burrell",
+    "alert_name": "CAT_WINDOWS_Suspicious Svchost Process Access [993f48bd]",
+    "alert_category": "TAMPERING",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Suspicious Svchost Process Access. Endpoint $agent_hostname . Autoria da regra Sigma Tim Burrell.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0112 - Defense Impairment": [
+        "T1685.001 - Disable or Modify Tools: Disable or Modify Windows Event Log"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "45da24db5f597935",
+  "titulo": "Link to auto-downloaded DMG in encrypted zip",
+  "origem": {
+    "id": "43af98d3-fa3e-5734-9f5b-61f07bc3eae1",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_download_dmg_in_encrypted_zip.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, file.explode, headers.auth_summary, ml.link_analysis, profile.by_sender, sender.email, strings.ends_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "df565b3e88045327",
+  "titulo": "Suspicious Windows Powershell Arguments",
+  "origem": {
+    "id": "83bf249e-4348-47ba-9741-1202a09556ad",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/execution_windows_powershell_susp_args.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escape de literal EQL fora do subconjunto.",
+  "mitre": [
+    "T1059",
+    "T1059.001",
+    "T1105",
+    "T1027",
+    "T1027.010",
+    "T1140"
+  ]
+}

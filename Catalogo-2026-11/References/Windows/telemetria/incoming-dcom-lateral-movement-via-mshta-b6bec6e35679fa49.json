@@ -1,0 +1,30 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b6bec6e35679fa49",
+  "titulo": "Incoming DCOM Lateral Movement via MSHTA",
+  "origem": {
+    "id": "622ecb68-fa81-4601-90b5-f8cd661e4520",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/lateral_movement_dcom_hta.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1021",
+    "T1021.003",
+    "T1218",
+    "T1218.005",
+    "T1559",
+    "T1559.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Mshta.exe launched with suspicious arguments",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/mshta-exe-launched-with-suspicious-arguments.md",
+    "motivo": "Termos do título: mshta. Predicado-fonte e ficha nativa contêm mshta.exe. ATT&CK coincidente: T1218.005."
+  }
+}

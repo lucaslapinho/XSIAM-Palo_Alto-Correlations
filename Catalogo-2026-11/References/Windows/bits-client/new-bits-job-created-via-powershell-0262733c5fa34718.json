@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0262733c5fa34718",
+  "titulo": "New BITS Job Created Via PowerShell",
+  "origem": {
+    "id": "fe3a2d49-f255-4d10-935c-bda7391108eb",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/bits_client/win_bits_client_new_job_via_powershell.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "frack113"
+  },
+  "plataforma": "Windows",
+  "servico": "Bits-Client",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Bits-Client no preset xdr_event_log, Event ID 3. Campos EventData nomeados: processPath.",
+  "mitre": [
+    "T1197"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon AT task-job creation by user",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-at-task-job-creation-by-user.md",
+    "motivo": "Termos do título: job, create."
+  }
+}

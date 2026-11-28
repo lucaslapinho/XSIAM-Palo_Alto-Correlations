@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d2a986ba0a1a9d95",
+  "titulo": "Ruby on Rails Framework Exceptions",
+  "origem": {
+    "id": "0d2c3d4c-4b48-4ac3-8f23-ea845746bb1a",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/ruby/appframework_ruby_on_rails_exceptions.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Thomas Patzke"
+  },
+  "plataforma": "Ruby_On_Rails",
+  "servico": "application",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"category\":\"application\",\"product\":\"ruby_on_rails\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1190"
+  ]
+}

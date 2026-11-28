@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0dbc0de754fbef9e",
+  "titulo": "Potential Container Discovery Via Inodes Listing",
+  "origem": {
+    "id": "43e26eb5-cd58-48d1-8ce9-a273f5d298d8",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/process_creation/proc_creation_lnx_susp_inod_listing.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Seth Hanford"
+  },
+  "plataforma": "Linux",
+  "servico": "process_creation",
+  "status": "Avaliar dependências",
+  "motivo": "Regex exige validação de dialeto PCRE/RE2 para action_process_image_command_line",
+  "mitre": [
+    "T1082"
+  ]
+}

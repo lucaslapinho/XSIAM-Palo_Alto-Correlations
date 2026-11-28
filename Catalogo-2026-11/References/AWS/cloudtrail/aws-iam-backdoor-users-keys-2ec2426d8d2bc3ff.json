@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2ec2426d8d2bc3ff",
+  "titulo": "AWS IAM Backdoor Users Keys",
+  "origem": {
+    "id": "0a5177f4-6ca9-44c2-aacf-d3f3d8b6e4d2",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/aws/cloudtrail/aws_iam_backdoor_users_keys.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "faloker"
+  },
+  "plataforma": "AWS",
+  "servico": "cloudtrail",
+  "status": "Avaliar dependências",
+  "motivo": "Modificador Sigma exige revisão: userIdentity.arn|fieldref|contains",
+  "mitre": [
+    "T1098"
+  ]
+}

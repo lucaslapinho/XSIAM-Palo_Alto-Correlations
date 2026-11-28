@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "45e1eae9ec9d4395",
+  "titulo": "Exec into Pod",
+  "origem": {
+    "id": "GCP.K8s.ExecIntoPod",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/gcp_k8s_rules/gcp_k8s_exec_into_pod.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "GCP",
+  "servico": "AuditLog",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer GCP.AuditLog e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Unusual exec into a Kubernetes Pod",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/unusual-exec-into-a-kubernetes-pod.md",
+    "motivo": "Termos do título: exec, pod. Plataforma: gcp."
+  }
+}

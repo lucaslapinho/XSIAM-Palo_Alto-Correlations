@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "be205be87cb654b8",
+  "titulo": "AWS Detect Users creating keys with encrypt policy without MFA",
+  "origem": {
+    "id": "c79c164f-4b21-4847-98f9-cf6a9f49179e",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/aws_detect_users_creating_keys_with_encrypt_policy_without_mfa.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Rod Soto, Patrick Bareiss Splunk"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

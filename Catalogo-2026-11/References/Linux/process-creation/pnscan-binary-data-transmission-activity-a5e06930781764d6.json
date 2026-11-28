@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a5e06930781764d6",
+  "titulo": "Pnscan Binary Data Transmission Activity",
+  "origem": {
+    "id": "97de11cd-4b67-4abf-9a8b-1020e670aa9e",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/process_creation/proc_creation_lnx_pnscan_binary_cli_pattern.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "David Burkett (@signalblur)"
+  },
+  "plataforma": "Linux",
+  "servico": "process_creation",
+  "status": "Avaliar dependências",
+  "motivo": "Regex exige validação de dialeto PCRE/RE2 para action_process_image_command_line",
+  "mitre": [
+    "T1046"
+  ]
+}

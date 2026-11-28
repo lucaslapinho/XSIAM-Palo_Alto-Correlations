@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "66467e5ad370f249",
+  "titulo": "Suspicious Renamed Comsvcs DLL Loaded By Rundll32",
+  "origem": {
+    "id": "8cde342c-ba48-4b74-b615-172c330f2e93",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/image_load/image_load_dll_comsvcs_load_renamed_version_by_rundll32.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 7. Campos EventData nomeados: Hashes, Image, ImageLoaded.",
+  "mitre": [
+    "T1003.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "LSASS memory dump via rundll32 comsvcs.dll",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/abusable-command-line-activity-by-untrusted-causality-actor.md",
+    "motivo": "Termos do título: comsvcs, rundll32, dll. Predicado-fonte e ficha nativa contêm comsvcs.dll. Variante de Abusable command-line activity by untrusted causality actor. ATT&CK coincidente: T1003.001. Plataforma: windows."
+  }
+}

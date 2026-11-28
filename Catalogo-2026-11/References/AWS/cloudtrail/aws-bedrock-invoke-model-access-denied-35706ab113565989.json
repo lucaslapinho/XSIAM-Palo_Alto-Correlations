@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "35706ab113565989",
+  "titulo": "AWS Bedrock Invoke Model Access Denied",
+  "origem": {
+    "id": "c53a8e62-f741-11ee-9f6e-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/aws_bedrock_invoke_model_access_denied.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Bhavin Patel, Splunk"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Unusual AWS Bedrock model access request",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/unusual-aws-bedrock-model-access-request.md",
+    "motivo": "Termos do título: model, bedrock, access, aws. Plataforma: aws."
+  }
+}

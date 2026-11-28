@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e5a31133f85aa69a",
+  "titulo": "Brand impersonation: Twitter",
+  "origem": {
+    "id": "013c32c2-fa05-5456-9c45-284e008ff6a4",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/impersonation_twitter.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.ml_topic, beta.ocr, body.current_thread, body.links, file.message_screenshot, headers.message_id, ml.logo_detect, ml.nlu_classifier, sender.display_name, sender.email, strings.contains, strings.ends_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

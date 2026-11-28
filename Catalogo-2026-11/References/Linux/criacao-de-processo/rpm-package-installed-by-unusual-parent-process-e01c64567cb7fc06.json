@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e01c64567cb7fc06",
+  "titulo": "RPM Package Installed by Unusual Parent Process",
+  "origem": {
+    "id": "8cc72fa3-70ae-4ea1-bee2-8e6aaf3c1fcf",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_rpm_package_installation_from_unusual_parent.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1543",
+    "T1546",
+    "T1546.016",
+    "T1574",
+    "T1195",
+    "T1195.002"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6b0c010cc65b7ec6",
+  "titulo": "Link: Newly registered suspicious domain with single-character HTML filename",
+  "origem": {
+    "id": "50176976-44a1-5b97-9aa8-3c7cffcc0fd0",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_new_sus_domain_single_char_html.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, network.whois, regex.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

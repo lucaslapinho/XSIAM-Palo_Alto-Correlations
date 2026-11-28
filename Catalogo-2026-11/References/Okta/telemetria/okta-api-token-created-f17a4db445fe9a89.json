@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f17a4db445fe9a89",
+  "titulo": "Okta: API Token Created",
+  "origem": {
+    "id": "9048.16104",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/application/okta_api_token_created/okta_api_token_created-snowflake-okta.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Okta",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Dataset, janela temporal ou SQL fora dos perfis CloudTrail e criação de processo.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Okta API Token Created",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/okta-api-token-created.md",
+    "motivo": "O evento selecionado é criação de API token; o Analytics descreve tokens criados. É necessário verificar se tentativas sem sucesso presentes na origem também são observadas."
+  }
+}

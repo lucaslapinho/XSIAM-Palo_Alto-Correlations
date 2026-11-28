@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c634729f8420c3da",
+  "titulo": "AWS Systems Manager SecureString Parameter Request with Decryption Flag",
+  "origem": {
+    "id": "fd332492-0bc6-11ef-b5be-f661ea17fbcc",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/credential_access_retrieve_secure_string_parameters_via_ssm.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1555",
+    "T1555.006"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "AWS SSM parameters retrieval",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-ssm-parameters-retrieval.md",
+    "motivo": "Há recuperação de parâmetros SSM. As equivalências de decriptação, tipos, listas de APIs e resultado não constam integralmente na descrição."
+  }
+}

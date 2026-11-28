@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "42af514c505582e9",
+  "titulo": "Attachment: Emotet heavily padded doc in zip file",
+  "origem": {
+    "id": "9a5332ed-0023-5d6e-89d3-bd789c3bde6f",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_emotet_heavily_padded_doc_in_zip.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: file.explode, profile.by_sender, strings.ends_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "36cbac0a156c3148",
+  "titulo": "Disable Defender AntiVirus Registry",
+  "origem": {
+    "id": "aa4f695a-3024-11ec-9987-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/disable_defender_antivirus_registry.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Rod Soto, Jose Hernandez, Michael Haag, Splunk, Steven Dick"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Disable Microsoft Defender Antivirus via registry",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/disable-microsoft-defender-antivirus-via-registry.md",
+    "motivo": "Ambos tratam desativação pelo registro. A regra lista nomes de valores, tipos e/ou dados exigidos. A ficha oficial não discrimina as chaves e os valores cobertos, por isso a equivalência integral permanece pendente."
+  }
+}

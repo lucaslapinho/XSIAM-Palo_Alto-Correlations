@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "467c3ccbd8bdad5d",
+  "titulo": "Wermgr Process Spawned CMD Or Powershell Process",
+  "origem": {
+    "id": "e8fc95bc-a107-11eb-a978-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/wermgr_process_spawned_cmd_or_powershell_process.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Agregação, datamodel ou medidas do tstats requerem tradução específica.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Microsoft HTML Application Host spawns from CMD or PowerShell",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/microsoft-html-application-host-spawns-from-cmd-or-powershell.md",
+    "motivo": "Termos do título: cmd, spawn, powershell."
+  }
+}

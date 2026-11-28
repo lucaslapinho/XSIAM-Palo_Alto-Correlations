@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "27c6dc51da4cc24a",
+  "titulo": "Entra ID Guest Account Promoted to Member",
+  "origem": {
+    "id": "30090d40-cdfd-4750-a281-0125fdf22045",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/persistence_entra_id_guest_account_promoted_to_member.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic, descambiado"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1098"
+  ]
+}

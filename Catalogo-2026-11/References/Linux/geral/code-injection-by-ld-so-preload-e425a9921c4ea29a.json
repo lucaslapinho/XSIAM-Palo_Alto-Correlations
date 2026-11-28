@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e425a9921c4ea29a",
+  "titulo": "Code Injection by ld.so Preload",
+  "origem": {
+    "id": "7e3c4651-c347-40c4-b1d4-d48590fdf684",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/builtin/lnx_ldso_preload_injection.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Christian Burkard (Nextron Systems)"
+  },
+  "plataforma": "Linux",
+  "servico": "Geral",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"linux\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1574.006"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Unusual process access to ld.so.preload file",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/unusual-process-access-to-ld-so-preload-file.md",
+    "motivo": "A regra seleciona o caminho/configuração ld.so.preload; o Analytics acrescenta a condição de acesso atípico pelo processo."
+  }
+}

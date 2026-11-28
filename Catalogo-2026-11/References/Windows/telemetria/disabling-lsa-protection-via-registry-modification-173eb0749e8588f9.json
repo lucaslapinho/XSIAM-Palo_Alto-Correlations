@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "173eb0749e8588f9",
+  "titulo": "Disabling Lsa Protection via Registry Modification",
+  "origem": {
+    "id": "37cb6756-8892-4af3-a6bd-ddc56db0069d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_lsass_ppl_disabled_registry.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1112",
+    "T1562",
+    "T1562.001",
+    "T1003",
+    "T1003.001"
+  ]
+}

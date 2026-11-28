@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f31ff6d533fdb1d7",
+  "titulo": "Shim Database File Creation",
+  "origem": {
+    "id": "6e4c4588-ba2f-42fa-97e6-9f6f548eaa33",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/shim_database_file_creation.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "David Dorsey, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

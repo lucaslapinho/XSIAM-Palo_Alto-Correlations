@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1dca41a4bea2dce4",
+  "titulo": "Detect Spike in S3 Bucket deletion",
+  "origem": {
+    "id": "e733a326-59d2-446d-b8db-14a17151aa68",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/detect_spike_in_s3_bucket_deletion.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Bhavin Patel, Splunk"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious deletion on S3 access logs bucket",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/suspicious-activity-on-logging-bucket.md",
+    "motivo": "Termos do título: s3, bucket, delete. Variante de Suspicious activity on logging bucket."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5b42a4a4b79fa6e2",
+  "titulo": "PromptOnSecureDesktop Registry Value Modified",
+  "origem": {
+    "id": "31190.56066",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/endpoint/promptonsecuredesktop_registry_value_modified/promptonsecuredesktop_registry_value_modified-snowflake-crowdstrikefdr_process.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Avaliar dependências",
+  "motivo": "Operador, escape de literal SQL ou construção fora do perfil."
+}

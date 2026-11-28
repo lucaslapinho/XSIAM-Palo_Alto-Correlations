@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3f1d56d45bfeae09",
+  "titulo": "Detect Use of cmd exe to Launch Script Interpreters",
+  "origem": {
+    "id": "b89919ed-fe5f-492c-b139-95dbb162039e",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/detect_use_of_cmd_exe_to_launch_script_interpreters.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Bhavin Patel, Mauricio Velazco, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Avaliar dependências",
+  "motivo": "Estágio SPL adicional afeta a seleção ou a agregação: `drop_dm_object_name(\"Processes\")`"
+}

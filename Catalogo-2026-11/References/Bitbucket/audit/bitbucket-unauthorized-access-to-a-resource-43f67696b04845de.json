@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "43f67696b04845de",
+  "titulo": "Bitbucket Unauthorized Access To A Resource",
+  "origem": {
+    "id": "7215374a-de4f-4b33-8ba5-70804c9251d3",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/bitbucket/audit/bitbucket_audit_unauthorized_access_detected.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Muhammad Faisal (@faisalusuf)"
+  },
+  "plataforma": "Bitbucket",
+  "servico": "audit",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"bitbucket\",\"service\":\"audit\",\"definition\":\"Requirements: \\\"Advance\\\" log level is required to receive these audit events.\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1586"
+  ]
+}

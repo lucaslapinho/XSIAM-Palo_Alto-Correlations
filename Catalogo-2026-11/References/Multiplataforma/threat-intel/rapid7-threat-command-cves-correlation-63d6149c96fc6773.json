@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "63d6149c96fc6773",
+  "titulo": "Rapid7 Threat Command CVEs Correlation",
+  "origem": {
+    "id": "3a657da0-1df2-11ef-a327-f661ea17fbcc",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/threat_intel/threat_intel_rapid7_threat_command.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Threat_Intel",
+  "status": "Avaliar dependências",
+  "motivo": "Filtros ou exceções adicionais externos à query."
+}

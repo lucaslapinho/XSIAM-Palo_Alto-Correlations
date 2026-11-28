@@ -1,0 +1,29 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4532936fd6ead31f",
+  "titulo": "Endpoint Discovery Commands Followed by IMDS Requests",
+  "origem": {
+    "id": "ee9f9ede-3537-47aa-a94a-206690cd5037",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/discovery_commands_followed_by_imds_access.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Cross-Platform",
+  "status": "Reter • revisar Analytics",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1016",
+    "T1033",
+    "T1082",
+    "T1552",
+    "T1552.005"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Cloud IMDS access followed by remote token usage",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/cloud-imds-access-followed-by-remote-token-usage.md",
+    "motivo": "Termos do título: imds, followed. Contexto: request. ATT&CK coincidente: T1552."
+  }
+}

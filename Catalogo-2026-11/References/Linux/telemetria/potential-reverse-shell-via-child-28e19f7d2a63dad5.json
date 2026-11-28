@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "28e19f7d2a63dad5",
+  "titulo": "Potential Reverse Shell via Child",
+  "origem": {
+    "id": "2138bb70-5a5e-42fd-be5e-b38edf6a6777",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/execution_shell_via_child_tcp_utility_linux.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1059",
+    "T1059.004",
+    "T1071",
+    "T1095"
+  ]
+}

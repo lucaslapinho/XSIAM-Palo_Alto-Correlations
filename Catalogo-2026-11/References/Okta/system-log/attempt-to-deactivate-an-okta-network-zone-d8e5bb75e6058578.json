@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d8e5bb75e6058578",
+  "titulo": "Attempt to Deactivate an Okta Network Zone",
+  "origem": {
+    "id": "8a5c1e5f-ad63-481e-b53a-ef959230f7f1",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/okta/defense_evasion_attempt_to_deactivate_okta_network_zone.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Okta",
+  "servico": "System Log",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Predicados keyword KQL sobre eventos okta. Confirmar dataset, capitalização e tipos de campos do payload original no tenant. Janela configurada no Query Center.",
+  "mitre": [
+    "T1484",
+    "T1484.002",
+    "T1562",
+    "T1562.007"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "A user modified an Okta network zone",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-user-modified-an-okta-network-zone.md",
+    "motivo": "A fonte explicita exclusão ou desativação da zona; a documentação descreve modificação de zona sem especificar estes códigos."
+  }
+}

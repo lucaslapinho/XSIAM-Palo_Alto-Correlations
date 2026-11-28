@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "80e8c7719ecd4130",
+  "titulo": "Unsigned Binary Loaded From Suspicious Location",
+  "origem": {
+    "id": "8289bf8c-4aca-4f5a-9db3-dc3d7afe5c10",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security_mitigations/win_security_mitigations_unsigned_dll_from_susp_location.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "Security-Mitigations",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Security-Mitigations no preset xdr_event_log, Event ID 11, 12. Campos EventData nomeados: ImageName.",
+  "mitre": [
+    "T1574.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious unsigned process loads a known PowerShell module",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/suspicious-process-loads-a-known-powershell-module.md",
+    "motivo": "Termos do título: unsigned, load. Variante de Suspicious process loads a known PowerShell module."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a170a3a3b36adc29",
+  "titulo": "MCP Postgres Suspicious Query",
+  "origem": {
+    "id": "6a168ce8-9a39-4492-9416-a67abdc56c53",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/mcp_postgres_suspicious_query.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Rod Soto"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Application",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

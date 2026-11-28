@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "46fcc9fe754b2b56",
+  "titulo": "Pluggable Authentication Module (PAM) Source Download",
+  "origem": {
+    "id": "53ef31ea-1f8a-493b-9614-df23d8277232",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_pluggable_authentication_module_source_download.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1543",
+    "T1556",
+    "T1556.003",
+    "T1105"
+  ]
+}

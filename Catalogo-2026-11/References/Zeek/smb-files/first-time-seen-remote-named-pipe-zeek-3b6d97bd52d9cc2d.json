@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3b6d97bd52d9cc2d",
+  "titulo": "First Time Seen Remote Named Pipe - Zeek",
+  "origem": {
+    "id": "021310d9-30a6-480a-84b7-eaa69aeb92bb",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/network/zeek/zeek_smb_converted_win_lm_namedpipe.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Samir Bousseaden, @neu5ron, Tim Shelton"
+  },
+  "plataforma": "Zeek",
+  "servico": "smb_files",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"zeek\",\"service\":\"smb_files\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1021.002"
+  ]
+}

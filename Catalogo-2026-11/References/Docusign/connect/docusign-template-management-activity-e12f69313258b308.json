@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e12f69313258b308",
+  "titulo": "DocuSign Template Management Activity",
+  "origem": {
+    "id": "Docusign.Connect.TemplateManagement",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/docusign_rules/docusign_template_management.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Docusign",
+  "servico": "Connect",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Docusign.Connect e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "fd647a4ecad7cdf9",
+  "titulo": "HTTP POST Request with Encoded Payload",
+  "origem": {
+    "id": "0590881d-7b81-48dd-9674-1f23f7db5d40",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/network/http_post_request_with_encoded_payload.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Raven Tait, Nasreddine Bencherchali, Onur Mustafa Erdogan, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

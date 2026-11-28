@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "67ef2e31102aabff",
+  "titulo": "Potential Direct Kubelet Access via Process Arguments Detected via Defend for Containers",
+  "origem": {
+    "id": "b4bd186b-69c6-45ad-8bef-5c35bbadeaef",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/cloud_defend/execution_potential_direct_kubelet_access_via_process_args.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1059",
+    "T1059.004",
+    "T1613",
+    "T1021"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4cbd10a92b3fc13c",
+  "titulo": "Bitsadmin to Uncommon TLD",
+  "origem": {
+    "id": "9eb68894-7476-4cd6-8752-23b51f5883a7",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/web/proxy_generic/proxy_ua_bitsadmin_susp_tld.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems), Tim Shelton"
+  },
+  "plataforma": "Proxy",
+  "servico": "proxy",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"category\":\"proxy\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1071.001",
+    "T1197"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Bitsadmin.exe persistence using command-line callback",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/bitsadmin-exe-persistence-using-command-line-callback.md",
+    "motivo": "Termos do título: bitsadmin. ATT&CK coincidente: T1197."
+  }
+}

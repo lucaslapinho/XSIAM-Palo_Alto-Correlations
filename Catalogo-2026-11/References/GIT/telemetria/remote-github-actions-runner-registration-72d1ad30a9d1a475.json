@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "72d1ad30a9d1a475",
+  "titulo": "Remote GitHub Actions Runner Registration",
+  "origem": {
+    "id": "57e118c1-19eb-4c20-93a6-8a6c30a5b48b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/execution_register_github_actions_runner.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "GIT",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1059",
+    "T1195",
+    "T1195.002",
+    "T1219"
+  ]
+}

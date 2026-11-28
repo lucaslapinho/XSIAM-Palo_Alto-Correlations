@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "451ff201257324d0",
+  "titulo": "Mimikatz Execution",
+  "origem": {
+    "id": "13473.20467",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/endpoint/mimikatz_execution/mimikatz_execution-splunk-edr.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Mimikatz command-line arguments",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/mimikatz-command-line-arguments.md",
+    "motivo": "O nativo identifica argumentos relacionados à coleta de credenciais. Conferir se a regra externa observa o binário, arquivo, argumento, acesso à memória ou outro artefato."
+  }
+}

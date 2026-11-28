@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3b563a8ec5620741",
+  "titulo": "Schtasks Creation Or Modification With SYSTEM Privileges",
+  "origem": {
+    "id": "89ca78fd-b37c-4310-b3d3-81a023f83936",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_schtasks_system.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows).",
+  "mitre": [
+    "T1053.005"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon local scheduled task creation via schtasks.exe",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-local-scheduled-task-creation-via-schtasks-exe.md",
+    "motivo": "Termos do título: schtasks, create. Predicado-fonte e ficha nativa contêm schtasks.exe. Contexto: scheduledtask."
+  }
+}

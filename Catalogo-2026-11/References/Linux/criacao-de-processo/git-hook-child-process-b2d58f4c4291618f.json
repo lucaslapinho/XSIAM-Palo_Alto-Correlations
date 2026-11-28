@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b2d58f4c4291618f",
+  "titulo": "Git Hook Child Process",
+  "origem": {
+    "id": "7ce5e1c7-6a49-45e6-a101-0720d185667f",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_git_hook_process_execution.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1543",
+    "T1546",
+    "T1574",
+    "T1059",
+    "T1059.004"
+  ]
+}

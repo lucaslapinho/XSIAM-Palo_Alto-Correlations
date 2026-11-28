@@ -1,0 +1,30 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cbbf4259a832bb8d",
+  "titulo": "Kerberos Pre-authentication Disabled for User",
+  "origem": {
+    "id": "e514d8cd-ed15-4011-84e2-d15147e059f1",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/credential_access_disable_kerberos_preauth.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1558",
+    "T1558.004",
+    "T1562",
+    "T1078",
+    "T1078.002",
+    "T1098"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Kerberos Pre-Auth Failures by User and Host",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/kerberos-pre-auth-failures-by-user-and-host.md",
+    "motivo": "Termos do título: pre, kerberos, auth."
+  }
+}

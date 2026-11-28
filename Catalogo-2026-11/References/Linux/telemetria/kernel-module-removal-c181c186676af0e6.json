@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c181c186676af0e6",
+  "titulo": "Kernel Module Removal",
+  "origem": {
+    "id": "cd66a5af-e34b-4bb0-8931-57d0a043f2ef",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/defense_evasion_kernel_module_removal.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1562",
+    "T1562.001",
+    "T1547",
+    "T1547.006"
+  ]
+}

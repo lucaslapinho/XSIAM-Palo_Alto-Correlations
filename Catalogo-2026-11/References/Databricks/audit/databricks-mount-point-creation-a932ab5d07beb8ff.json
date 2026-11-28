@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a932ab5d07beb8ff",
+  "titulo": "Databricks Mount Point Creation",
+  "origem": {
+    "id": "Databricks.Audit.MountPointCreation",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/databricks_rules/databricks_mount_point_creation.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Databricks",
+  "servico": "Audit",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Databricks.Audit e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1074",
+    "T1021"
+  ]
+}

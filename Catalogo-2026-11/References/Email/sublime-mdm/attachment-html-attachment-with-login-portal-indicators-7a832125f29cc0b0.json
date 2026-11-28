@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7a832125f29cc0b0",
+  "titulo": "Attachment: HTML attachment with login portal indicators",
+  "origem": {
+    "id": "3aabf4a7-fefa-5266-83fe-012002c9db4a",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_html_attachment_login_page.yml",
+    "licenca": "MIT",
+    "autoria": "{'twitter': 'ajpc500'}"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: file.explode, headers.auth_summary, profile.by_sender, regex.icontains, sender.email, strings.ilike, strings.strings.",
+  "mitre": [
+    "T1566"
+  ]
+}

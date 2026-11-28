@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cc88ef4f35aafef3",
+  "titulo": "Auth0 mfa factor enabled",
+  "origem": {
+    "id": "Auth0.MFA.Factor.Setting.Enabled",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/auth0_rules/auth0_mfa_factor_setting_enabled.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Auth0",
+  "servico": "Events",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Auth0.Events e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

@@ -1,0 +1,30 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0ee416775edf6930",
+  "titulo": "Windows Script Executing PowerShell",
+  "origem": {
+    "id": "f545ff26-3c94-4fd0-bd33-3c7f95a3a0fc",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/initial_access_script_executing_powershell.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: process.parent.args",
+  "mitre": [
+    "T1566",
+    "T1566.001",
+    "T1059",
+    "T1059.001",
+    "T1059.005",
+    "T1059.007"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "LOLBIN created a PSScriptPolicyTest PowerShell script file",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/lolbin-created-a-psscriptpolicytest-powershell-script-file.md",
+    "motivo": "Termos do título: script, powershell. Predicado-fonte e ficha nativa contêm powershell.exe. ATT&CK coincidente: T1059.001."
+  }
+}

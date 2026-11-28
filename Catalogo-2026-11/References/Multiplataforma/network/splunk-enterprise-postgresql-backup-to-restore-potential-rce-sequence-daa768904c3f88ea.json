@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "daa768904c3f88ea",
+  "titulo": "Splunk Enterprise PostgreSQL Backup-to-Restore Potential RCE Sequence",
+  "origem": {
+    "id": "7c7d2a89-b7e9-4e8d-bbf2-5a782fdcc803",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/network/initial_access_splunk_postgres_backup_restore_rce_sequence.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1190"
+  ]
+}

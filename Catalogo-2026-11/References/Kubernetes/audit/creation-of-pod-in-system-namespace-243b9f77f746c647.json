@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "243b9f77f746c647",
+  "titulo": "Creation Of Pod In System Namespace",
+  "origem": {
+    "id": "a80d927d-ac6e-443f-a867-e8d6e3897318",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/kubernetes/audit/kubernetes_audit_pod_in_system_namespace.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Leo Tsaousis (@laripping)"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "audit",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"category\":\"application\",\"product\":\"kubernetes\",\"service\":\"audit\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1036.005"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Kubernetes pod creation with host network for the first time in the namespace",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/kubernetes-pod-creation-with-host-network.md",
+    "motivo": "Termos do título: namespace, pod, create. Variante de Kubernetes pod creation with host network. Plataforma: k8s."
+  }
+}

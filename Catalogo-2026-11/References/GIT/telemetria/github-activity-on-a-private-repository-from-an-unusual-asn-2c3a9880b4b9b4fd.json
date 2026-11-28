@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2c3a9880b4b9b4fd",
+  "titulo": "GitHub Activity on a Private Repository from an Unusual ASN",
+  "origem": {
+    "id": "daf2e0e0-0bab-4672-bfa1-62db0ee5ec22",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/github/impact_github_repository_activity_from_unusual_asn.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "GIT",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1078",
+    "T1078.004",
+    "T1195",
+    "T1195.002",
+    "T1059",
+    "T1213",
+    "T1213.003"
+  ]
+}

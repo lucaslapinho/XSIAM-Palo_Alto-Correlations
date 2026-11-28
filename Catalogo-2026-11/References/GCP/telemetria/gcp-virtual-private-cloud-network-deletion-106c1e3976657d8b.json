@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "106c1e3976657d8b",
+  "titulo": "GCP Virtual Private Cloud Network Deletion",
+  "origem": {
+    "id": "c58c3081-2e1d-4497-8491-e73a45d1a6d6",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/gcp/defense_evasion_gcp_virtual_private_cloud_network_deleted.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "GCP",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1562",
+    "T1562.007",
+    "T1485"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "GCP Virtual Private Cloud (VPC) Network Deletion",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/gcp-virtual-private-cloud-vpc-network-deletion.md",
+    "motivo": "Termos do título: private, virtual, gcp, cloud, network. Contexto: vpc. Plataforma: gcp."
+  }
+}

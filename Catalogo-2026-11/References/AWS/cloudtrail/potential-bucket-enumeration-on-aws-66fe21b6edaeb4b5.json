@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "66fe21b6edaeb4b5",
+  "titulo": "Potential Bucket Enumeration on AWS",
+  "origem": {
+    "id": "f305fd62-beca-47da-ad95-7690a0620084",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/aws/cloudtrail/aws_enum_buckets.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Christopher Peacock @securepeacock, SCYTHE @scythe_io"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw conforme perfil histórico do projeto. Validar tipos, campos e coleta da ação no tenant atual.",
+  "mitre": [
+    "T1580",
+    "T1619"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "AWS S3 Buckets enumeration activity",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-s3-buckets-enumeration-activity.md",
+    "motivo": "Termos do título: bucket, enum, aws. ATT&CK coincidente: T1580. Plataforma: aws."
+  }
+}

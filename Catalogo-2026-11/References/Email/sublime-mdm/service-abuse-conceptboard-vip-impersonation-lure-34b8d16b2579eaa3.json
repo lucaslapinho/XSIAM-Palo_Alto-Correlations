@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "34b8d16b2579eaa3",
+  "titulo": "Service abuse: Conceptboard VIP impersonation lure",
+  "origem": {
+    "id": "cdd0bc57-0eca-5a79-8479-90bc9d54cbca",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/service_abuse_conceptboard_vip_lure.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, sender.email, strings.concat, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

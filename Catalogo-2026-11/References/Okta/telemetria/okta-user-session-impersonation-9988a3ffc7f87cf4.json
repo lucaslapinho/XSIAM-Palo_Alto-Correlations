@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9988a3ffc7f87cf4",
+  "titulo": "Okta User Session Impersonation",
+  "origem": {
+    "id": "cdbebdc1-dc97-43c6-a538-f26a20c0a911",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/okta/credential_access_user_impersonation_access.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Okta",
+  "servico": "Telemetria",
+  "status": "Ignorar • Analytics",
+  "motivo": "Predicados keyword KQL sobre eventos okta. Confirmar dataset, capitalização e tipos de campos do payload original no tenant. Janela configurada no Query Center.",
+  "mitre": [
+    "T1078",
+    "T1078.004"
+  ],
+  "analytics": {
+    "status": "Cobertura nativa documentada",
+    "detector": "Okta User Session Impersonation",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/okta-user-session-impersonation.md",
+    "motivo": "A fonte seleciona exclusivamente o início de uma impersonação de sessão Okta. O Analytics documenta o início individual da mesma operação no audit log."
+  }
+}

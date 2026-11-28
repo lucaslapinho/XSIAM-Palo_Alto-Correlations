@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8c3640290a366870",
+  "titulo": "Windows Defender Exclusion Registry Key - Write Access Requested",
+  "origem": {
+    "id": "e9c8808f-4cfb-4ba9-97d4-e5f3beaa244d",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/win_security_windows_defender_exclusions_write_access.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "@BarryShooshooga, Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "Security Events",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Security-Auditing no preset xdr_event_log, Event ID 4656, 4663. Campos EventData nomeados: AccessList, ObjectName.",
+  "mitre": [
+    "T1685"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "New addition to Windows Defender exclusion list",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/new-addition-to-windows-defender-exclusion-list.md",
+    "motivo": "A origem identifica modificação ou solicitação de escrita no objeto de registro. O Analytics trata a adição efetiva de uma exclusão; pedido de acesso e atualização sem adição ficam fora da descrição."
+  }
+}

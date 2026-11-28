@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7b8da0a42f3ffae1",
+  "titulo": "Windows Command and Scripting Interpreter Hunting Path Traversal",
+  "origem": {
+    "id": "d0026380-b3c4-4da0-ac8e-02790063ff6b",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_command_and_scripting_interpreter_hunting_path_traversal.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Michael Haag, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Avaliar dependências",
+  "motivo": "Estágio SPL adicional afeta a seleção ou a agregação: `drop_dm_object_name(\"Processes\")`"
+}

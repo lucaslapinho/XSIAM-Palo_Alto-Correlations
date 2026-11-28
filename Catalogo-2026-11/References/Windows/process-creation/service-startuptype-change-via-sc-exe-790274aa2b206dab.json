@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "790274aa2b206dab",
+  "titulo": "Service StartupType Change Via Sc.EXE",
+  "origem": {
+    "id": "85c312b7-f44d-4a51-a024-d671c40b49fc",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_sc_disable_service.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.",
+  "mitre": [
+    "T1685"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Windows service configuration modification via sc config",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/abusable-command-line-activity-by-untrusted-causality-actor.md",
+    "motivo": "Termos do título: sc, service, change. Variante de Abusable command-line activity by untrusted causality actor. Plataforma: windows."
+  }
+}

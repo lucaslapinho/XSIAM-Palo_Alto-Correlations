@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "87e8c40e5bf4d732",
+  "titulo": "Spam: Large financial amount mention from newly registered sender domain",
+  "origem": {
+    "id": "e28e1597-6a89-562e-b1e9-e551c5ac4fdd",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/spam_large_sum_mention_new_domain.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.html, ml.nlu_classifier, network.whois, regex.icontains, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

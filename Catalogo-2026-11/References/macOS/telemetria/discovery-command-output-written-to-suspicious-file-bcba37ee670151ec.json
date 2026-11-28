@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bcba37ee670151ec",
+  "titulo": "Discovery Command Output Written to Suspicious File",
+  "origem": {
+    "id": "60da1bd7-c0b9-4ba2-b487-50a672274c04",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/collection_discovery_output_written_to_suspicious_file.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1074",
+    "T1074.001",
+    "T1016",
+    "T1033",
+    "T1082"
+  ]
+}

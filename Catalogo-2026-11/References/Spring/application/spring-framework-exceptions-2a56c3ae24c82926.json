@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2a56c3ae24c82926",
+  "titulo": "Spring Framework Exceptions",
+  "origem": {
+    "id": "ae48ab93-45f7-4051-9dfe-5d30a3f78e33",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/spring/spring_application_exceptions.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Thomas Patzke"
+  },
+  "plataforma": "Spring",
+  "servico": "application",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"category\":\"application\",\"product\":\"spring\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1190"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a3f9e4901e301368",
+  "titulo": "Deprecated - SSH Process Launched From Inside A Container via Elastic Defend",
+  "origem": {
+    "id": "5c50ffa6-07f4-4cce-a1b7-c16928a2ed52",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/_deprecated/lateral_movement_ssh_process_launched_inside_container.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1021",
+    "T1021.004",
+    "T1133"
+  ]
+}

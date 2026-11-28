@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "05ea02e9b192b43d",
+  "titulo": "Azure Firewall Modified or Deleted",
+  "origem": {
+    "id": "512cf937-ea9b-4332-939c-4c2c94baadcd",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/activity_logs/azure_firewall_modified_or_deleted.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Songer @austinsonger"
+  },
+  "plataforma": "Azure",
+  "servico": "activitylogs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"activitylogs\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1686.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "An Azure Firewall was modified",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-azure-firewall-was-modified.md",
+    "motivo": "Termos do título: firewall, azure, change. ATT&CK coincidente: T1686.001. Plataforma: azure."
+  }
+}

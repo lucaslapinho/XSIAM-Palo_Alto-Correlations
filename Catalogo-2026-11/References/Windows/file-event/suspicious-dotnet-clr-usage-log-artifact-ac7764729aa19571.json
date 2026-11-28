@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ac7764729aa19571",
+  "titulo": "Suspicious DotNET CLR Usage Log Artifact",
+  "origem": {
+    "id": "e0b06658-7d1d-4cd3-bf15-03467507ff7c",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/file/file_event/file_event_win_net_cli_artefact.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "frack113, omkar72, oscd.community, Wojciech Lesicki"
+  },
+  "plataforma": "Windows",
+  "servico": "file_event",
+  "status": "Avaliar dependências",
+  "motivo": "Campos sem equivalência no manifesto de sysmon / 11: CommandLine, ParentCommandLine, ParentImage",
+  "mitre": [
+    "T1218"
+  ]
+}

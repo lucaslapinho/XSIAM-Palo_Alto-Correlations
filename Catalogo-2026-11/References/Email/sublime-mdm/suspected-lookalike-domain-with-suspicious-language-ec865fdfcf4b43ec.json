@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ec865fdfcf4b43ec",
+  "titulo": "Suspected lookalike domain with suspicious language",
+  "origem": {
+    "id": "3674ced0-691c-5faa-9ced-922e7201dc29",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/lookalike_domain_with_suspicious_language.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.links, ml.nlu_classifier, network.whois, sender.email, strings.icontains, strings.levenshtein.",
+  "mitre": [
+    "T1566"
+  ]
+}

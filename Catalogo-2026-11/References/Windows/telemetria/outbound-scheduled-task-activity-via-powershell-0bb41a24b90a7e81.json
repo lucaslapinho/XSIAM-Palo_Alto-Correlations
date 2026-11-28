@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0bb41a24b90a7e81",
+  "titulo": "Outbound Scheduled Task Activity via PowerShell",
+  "origem": {
+    "id": "5cd55388-a19c-47c7-8ec4-f41656c2fded",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/execution_scheduled_task_powershell_source.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1053",
+    "T1053.005",
+    "T1059",
+    "T1059.001",
+    "T1021",
+    "T1021.003"
+  ]
+}

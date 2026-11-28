@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "24ca3883f566324f",
+  "titulo": "Link: Job recruitment lure from unsolicited sender with suspicious hosting",
+  "origem": {
+    "id": "0d9ea49e-6393-51ee-97e8-e8efb8cebda0",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_job_recruitment_lure_with_suspicious_hosting.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.links, regex.icontains, sender.display_name, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

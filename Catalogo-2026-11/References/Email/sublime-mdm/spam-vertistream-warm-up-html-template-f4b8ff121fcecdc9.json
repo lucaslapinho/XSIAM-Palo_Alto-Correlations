@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f4b8ff121fcecdc9",
+  "titulo": "Spam: VertiStream warm-up HTML template",
+  "origem": {
+    "id": "bb688ddf-dc4e-5c45-a64a-18d02386bc69",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/spam_vertistream_warmup_template.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.html, regex.icontains, regex.imatch, strings.icount.",
+  "mitre": [
+    "T1566"
+  ]
+}

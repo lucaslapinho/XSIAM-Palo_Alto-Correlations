@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e8acf46fbedf5ae5",
+  "titulo": "RMM Software Installation from an Internet-Originated MSI",
+  "origem": {
+    "id": "7dd15e54-0e23-4e99-80e7-6651ef7ce9d5",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/command_and_control_rmm_software_installation_from_internet_originated_msi.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1105",
+    "T1219",
+    "T1219.002",
+    "T1218",
+    "T1218.007"
+  ]
+}

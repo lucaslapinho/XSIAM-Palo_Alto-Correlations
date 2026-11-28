@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ae7ebc4d585f0649",
+  "titulo": "Attachment: PDF with localhost IP in EXIF title metadata",
+  "origem": {
+    "id": "2649b4b9-5228-5b26-af5c-5b4e3b4a9926",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_pdf_localhost_ip.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.parse_exif, sender.email, strings.starts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

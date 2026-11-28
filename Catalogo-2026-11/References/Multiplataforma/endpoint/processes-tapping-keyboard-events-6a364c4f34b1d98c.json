@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6a364c4f34b1d98c",
+  "titulo": "Processes Tapping Keyboard Events",
+  "origem": {
+    "id": "2a371608-331d-4034-ae2c-21dda8f1d0ec",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/processes_tapping_keyboard_events.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Jose Hernandez, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

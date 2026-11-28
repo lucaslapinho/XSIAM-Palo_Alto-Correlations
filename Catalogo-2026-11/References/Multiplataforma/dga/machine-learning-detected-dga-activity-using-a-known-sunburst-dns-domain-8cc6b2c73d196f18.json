@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8cc6b2c73d196f18",
+  "titulo": "Machine Learning Detected DGA activity using a known SUNBURST DNS domain",
+  "origem": {
+    "id": "bcaa15ce-2d41-44d7-a322-918f9db77766",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/dga/command_and_control_ml_dga_activity_using_sunburst_domain.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Dga",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1071",
+    "T1071.004",
+    "T1568",
+    "T1568.002"
+  ]
+}

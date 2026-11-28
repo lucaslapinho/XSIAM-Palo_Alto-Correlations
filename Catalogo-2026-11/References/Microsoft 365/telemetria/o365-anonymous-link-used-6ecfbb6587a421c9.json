@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6ecfbb6587a421c9",
+  "titulo": "O365 Anonymous Link Used",
+  "origem": {
+    "id": "37545.67165",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/cloud/o365_anonymous_link_used/o365_anonymous_link_used-splunk-o365.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "User accessed SaaS resource via anonymous link",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/user-accessed-saas-resource-via-anonymous-link.md",
+    "motivo": "Termos do título: anonymous, link. Contexto: resource. Plataforma: o365."
+  }
+}

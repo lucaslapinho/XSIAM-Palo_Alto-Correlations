@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2e7aacc3c0c10091",
+  "titulo": "OneLogin User Assumed Another User",
+  "origem": {
+    "id": "62fff148-278d-497e-8ecd-ad6083231a35",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/identity/onelogin/onelogin_assumed_another_user.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Songer @austinsonger"
+  },
+  "plataforma": "OneLogin",
+  "servico": "onelogin.events",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"onelogin\",\"service\":\"onelogin.events\"} e os campos dos seletores no dataset XSIAM correspondente."
+}

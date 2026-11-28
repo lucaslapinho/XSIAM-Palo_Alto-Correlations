@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4368d4a121477835",
+  "titulo": "AWS CloudWatch Log Group Deletion",
+  "origem": {
+    "id": "68a7a5a5-a2fc-4a76-ba9f-26849de881b4",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/impact_cloudwatch_log_group_deletion.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Ignorar • Analytics",
+  "motivo": "Campo ECS requer mapeamento adicional: source.ip",
+  "mitre": [
+    "T1485",
+    "T1562",
+    "T1562.001",
+    "T1562.008"
+  ],
+  "analytics": {
+    "status": "Cobertura nativa documentada",
+    "detector": "AWS CloudWatch log group deletion",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-cloudwatch-log-group-deletion.md",
+    "motivo": "DeleteLogGroup bem-sucedido corresponde à exclusão do grupo CloudWatch. A fonte aplica restrições de cliente ou IP."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "12a6104292006c9c",
+  "titulo": "Microsoft 365 - Potential Ransomware Activity",
+  "origem": {
+    "id": "bd132164-884a-48f1-aa2d-c6d646b04c69",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/m365/threat_management/microsoft365_potential_ransomware_activity.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "austinsonger"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "threat_management",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"service\":\"threat_management\",\"product\":\"m365\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1486"
+  ]
+}

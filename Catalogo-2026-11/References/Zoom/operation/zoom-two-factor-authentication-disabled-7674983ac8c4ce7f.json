@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7674983ac8c4ce7f",
+  "titulo": "Zoom Two Factor Authentication Disabled",
+  "origem": {
+    "id": "Zoom.Two.Factor.Authentication.Disabled",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/zoom_operation_rules/zoom_two_factor_authentication_disabled.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Zoom",
+  "servico": "Operation",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Zoom.Operation e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

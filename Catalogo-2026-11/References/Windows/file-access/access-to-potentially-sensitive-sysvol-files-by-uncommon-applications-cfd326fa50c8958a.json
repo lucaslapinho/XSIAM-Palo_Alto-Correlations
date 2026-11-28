@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cfd326fa50c8958a",
+  "titulo": "Access To Potentially Sensitive Sysvol Files By Uncommon Applications",
+  "origem": {
+    "id": "d51694fe-484a-46ac-92d6-969e76d60d10",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/file/file_access/file_access_win_susp_gpo_files.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "frack113"
+  },
+  "plataforma": "Windows",
+  "servico": "file_access",
+  "status": "Avaliar dependências",
+  "motivo": "Canal, provedor ou categoria Windows sem mapeamento de esquema validado.",
+  "mitre": [
+    "T1552.006"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7b798510cac2acb2",
+  "titulo": "AWS EC2 Startup Script Modified on Stopped Instance",
+  "origem": {
+    "id": "84578867-02bf-475e-9815-6e8e0d798253",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/aws_ec2_startup_script_modified_on_stopped_instance.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Maria Jose Erquiaga"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "AWS EC2 instance exported into S3",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-ec2-instance-exported-into-s3.md",
+    "motivo": "Termos do título: ec2, instance, aws. Contexto: stopped. Plataforma: aws."
+  }
+}

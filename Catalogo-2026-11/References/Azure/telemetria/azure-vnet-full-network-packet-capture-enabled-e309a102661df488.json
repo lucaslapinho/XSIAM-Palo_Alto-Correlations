@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e309a102661df488",
+  "titulo": "Azure VNet Full Network Packet Capture Enabled",
+  "origem": {
+    "id": "3ad77ed4-4dcf-4c51-8bfc-e3f7ce316b2f",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/credential_access_network_full_network_packet_capture_detected.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Austin Songer"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1040"
+  ]
+}

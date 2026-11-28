@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d6806fe5667e7172",
+  "titulo": "MFA Disabled",
+  "origem": {
+    "id": "Standard.MFADisabled",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/standard_rules/mfa_disabled.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "SaaS",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Atlassian.Audit, GitHub.Audit, Zendesk.Audit, Okta.SystemLog e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1556"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "MFA device was removed/deactivated from an IAM user",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/mfa-device-was-removed-deactivated-from-an-iam-user.md",
+    "motivo": "Termos do título: mfa, disable."
+  }
+}

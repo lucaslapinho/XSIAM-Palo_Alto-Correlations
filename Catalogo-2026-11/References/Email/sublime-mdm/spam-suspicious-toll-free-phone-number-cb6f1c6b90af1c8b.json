@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cb6f1c6b90af1c8b",
+  "titulo": "Spam: Suspicious toll-free phone number",
+  "origem": {
+    "id": "d9766109-6574-5fd8-9c07-d606d3ce82d2",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/sus_tollfree_number.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, regex.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

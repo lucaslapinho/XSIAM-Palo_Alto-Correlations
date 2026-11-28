@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cb035344722ac477",
+  "titulo": "Detect Port Security Violation",
+  "origem": {
+    "id": "2de3d5b8-a4fa-45c5-8540-6d071c194d24",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/network/detect_port_security_violation.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mikael Bjerkeland, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

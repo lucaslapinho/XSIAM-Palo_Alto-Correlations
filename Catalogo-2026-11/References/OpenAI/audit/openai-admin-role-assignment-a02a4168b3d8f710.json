@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a02a4168b3d8f710",
+  "titulo": "OpenAI Admin Role Assignment",
+  "origem": {
+    "id": "OpenAI.Admin.Role.Assignment",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/openai_rules/openai_admin_role_assignment.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "OpenAI",
+  "servico": "Audit",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer OpenAI.Audit e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1098",
+    "T1078",
+    "T1098.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious Azure AD Administrator Role assignment",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/identity-assigned-an-azure-ad-administrator-role.md",
+    "motivo": "Termos do título: assignment, role, admin. Variante de Identity assigned an Azure AD Administrator Role. ATT&CK coincidente: T1098.003."
+  }
+}

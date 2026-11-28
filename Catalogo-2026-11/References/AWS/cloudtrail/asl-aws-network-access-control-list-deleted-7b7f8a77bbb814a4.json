@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7b7f8a77bbb814a4",
+  "titulo": "ASL AWS Network Access Control List Deleted",
+  "origem": {
+    "id": "e010ddf5-e9a5-44e5-bdd6-0c919ba8fc8b",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/asl_aws_network_access_control_list_deleted.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Patrick Bareiss, Splunk"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "AWS network ACL rule deletion",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-network-acl-rule-deletion.md",
+    "motivo": "As fontes verificam a direção de entrada da ACL. A documentação não explicita esse filtro nem as ações exatas que determinam o resultado."
+  }
+}

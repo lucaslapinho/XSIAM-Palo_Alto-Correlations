@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3aacdb45cf284b4c",
+  "titulo": "Disabling Windows Defender Security Settings via PowerShell",
+  "origem": {
+    "id": "c8cccb06-faf2-4cd5-886e-2c9636cfcb87",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_disabling_windows_defender_powershell.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: ?process.pe.original_file_name",
+  "mitre": [
+    "T1562",
+    "T1562.001",
+    "T1059",
+    "T1059.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Disable Microsoft Defender Antivirus via registry",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/disable-microsoft-defender-antivirus-via-registry.md",
+    "motivo": "O Analytics usa o registro para detectar desativação do antivírus. Comparar o componente afetado e o método efetivo da regra externa."
+  }
+}

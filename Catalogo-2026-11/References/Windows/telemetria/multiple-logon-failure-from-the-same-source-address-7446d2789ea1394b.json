@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7446d2789ea1394b",
+  "titulo": "Multiple Logon Failure from the same Source Address",
+  "origem": {
+    "id": "48b6edfc-079d-4907-b43c-baffa243270d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/credential_access_bruteforce_multiple_logon_failure_same_srcip.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1110",
+    "T1110.001",
+    "T1110.003"
+  ]
+}

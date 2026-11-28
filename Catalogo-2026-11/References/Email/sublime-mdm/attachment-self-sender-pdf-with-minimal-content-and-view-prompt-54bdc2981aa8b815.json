@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "54bdc2981aa8b815",
+  "titulo": "Attachment: Self-sender PDF with minimal content and view prompt",
+  "origem": {
+    "id": "07670a8c-4e64-5807-8c9e-97171c076884",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_pdf_view_prompt.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, file.explode, sender.email, strings.starts_with, strings.strings.",
+  "mitre": [
+    "T1566"
+  ]
+}

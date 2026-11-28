@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a7e4882ffbc6bb3d",
+  "titulo": "Link: Suspicious Office 365 app authorization (OAuth) link",
+  "origem": {
+    "id": "13a8c430-3e62-5c8f-86b5-3722599bead4",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_office365_suspicious_app_authorization.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.links, strings.icontains, strings.ilike, strings.scan_base64.",
+  "mitre": [
+    "T1566"
+  ]
+}

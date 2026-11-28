@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1b7b2ca90beb3bf9",
+  "titulo": "CodeIntegrity - Unsigned Image Loaded",
+  "origem": {
+    "id": "c92c24e7-f595-493f-9c98-53d5142f5c18",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/code_integrity/win_codeintegrity_unsigned_image_loaded.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "CodeIntegrity",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-CodeIntegrity no preset xdr_event_log, Event ID 3037.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Globally uncommon unsigned image side loaded to a signed process",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/globally-uncommon-image-load-from-a-signed-process.md",
+    "motivo": "Termos do título: image, unsigned, load. Variante de Globally uncommon image load from a signed process."
+  }
+}

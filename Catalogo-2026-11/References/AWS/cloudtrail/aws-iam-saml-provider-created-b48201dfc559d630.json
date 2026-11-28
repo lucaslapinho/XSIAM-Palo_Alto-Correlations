@@ -1,0 +1,30 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b48201dfc559d630",
+  "titulo": "AWS IAM SAML Provider Created",
+  "origem": {
+    "id": "a80ffc40-a256-475a-a86a-74361930cdb1",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/persistence_iam_saml_provider_created.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw; confirmar projeção de campos e tipos do JSON. Semântica de event.outcome segundo o pipeline aws.cloudtrail da Elastic; aplicar intervalo original no Query Center.",
+  "mitre": [
+    "T1078",
+    "T1078.004",
+    "T1098",
+    "T1098.001",
+    "T1484",
+    "T1484.002"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "An AWS SAML provider was modified",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-aws-saml-provider-was-modified.md",
+    "motivo": "Termos do título: saml, provider, aws. Plataforma: aws."
+  }
+}

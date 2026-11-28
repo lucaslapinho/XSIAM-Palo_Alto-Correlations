@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ffb3c97a358da870",
+  "titulo": "Service Installed By Unusual Client - Security",
+  "origem": {
+    "id": "c4e92a97-a9ff-4392-9d2d-7a4c642768ca",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/win_security_service_installation_by_unusal_client.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Tim Rauch (Nextron Systems), Elastic (idea)"
+  },
+  "plataforma": "Windows",
+  "servico": "security",
+  "status": "Avaliar dependências",
+  "motivo": "Confirmar escopo de EventID nas alternativas da condição.",
+  "mitre": [
+    "T1543"
+  ]
+}

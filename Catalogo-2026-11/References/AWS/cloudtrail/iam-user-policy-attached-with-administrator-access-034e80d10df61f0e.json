@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "034e80d10df61f0e",
+  "titulo": "IAM User Policy Attached with Administrator Access",
+  "origem": {
+    "id": "AWS.IAM.AttachAdminUserPolicy",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_cloudtrail_rules/aws_iam_attach_admin_user_policy.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo CloudTrail sem equivalência escalar validada: requestParameters.policyArn",
+  "mitre": [
+    "T1078"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Administrative IAM policy was attached to role",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/iam-policy-was-attached-to-role.md",
+    "motivo": "Termos do título: attached, iam, admin, policy. Variante de IAM policy was attached to role. Plataforma: aws."
+  }
+}

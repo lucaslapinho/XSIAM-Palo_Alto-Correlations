@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b40ede7952b09624",
+  "titulo": "Windows Defender Threat Detection Service Disabled",
+  "origem": {
+    "id": "6c0a7755-6d31-44fa-80e1-133e57752680",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/system/service_control_manager/win_system_defender_disabled.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Ján Trenčanský, frack113"
+  },
+  "plataforma": "Windows",
+  "servico": "System",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer o dataset microsoft_windows_raw e ingestão do canal System com event_id e provider_name. Conferir chaves do payload em event_data/user_data: param1, param2.",
+  "mitre": [
+    "T1685"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Disable Microsoft Defender Antivirus via registry",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/disable-microsoft-defender-antivirus-via-registry.md",
+    "motivo": "O Analytics usa o registro para detectar desativação do antivírus. Comparar o componente afetado e o método efetivo da regra externa."
+  }
+}

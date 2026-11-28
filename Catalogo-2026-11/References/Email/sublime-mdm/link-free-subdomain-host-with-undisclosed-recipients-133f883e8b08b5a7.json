@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "133f883e8b08b5a7",
+  "titulo": "Link: Free subdomain host with undisclosed recipients",
+  "origem": {
+    "id": "c23d979d-de80-599d-b0ca-c7fef217885e",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/recipients_undisclosed_free_subdomain_host.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.links, headers.hops, ml.nlu_classifier, profile.by_sender, strings.istarts_with."
+}

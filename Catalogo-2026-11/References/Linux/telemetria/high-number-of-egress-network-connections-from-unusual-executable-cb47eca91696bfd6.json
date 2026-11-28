@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cb47eca91696bfd6",
+  "titulo": "High Number of Egress Network Connections from Unusual Executable",
+  "origem": {
+    "id": "1fa350e0-0aa2-4055-bf8f-ab8b59233e59",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/command_and_control_frequent_egress_netcon_from_sus_executable.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1071",
+    "T1564",
+    "T1564.001"
+  ]
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 502358,
+    "name": "CAT_WINDOWS_Suspicious Program Names [f1d61914]",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Telemetria de início de processo Cortex EDR (windows).\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter agent_os_type = ENUM.AGENT_OS_WINDOWS\n| filter event_type = ENUM.PROCESS and event_sub_type = ENUM.PROCESS_START\n| filter (((action_process_image_path != null and (action_process_image_path ~= \"\"\"(?is)^.*\\\\x5cCVE-202.*$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*\\\\x5cCVE202.*$\"\"\")) or (action_process_image_path != null and (action_process_image_path ~= \"\"\"(?is)^.*\\\\x5cpoc\\\\x2eexe$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*\\\\x5cartifact\\\\x2eexe$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*\\\\x5cartifact64\\\\x2eexe$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*\\\\x5cartifact_protected\\\\x2eexe$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*\\\\x5cartifact32\\\\x2eexe$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*\\\\x5cartifact32big\\\\x2eexe$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*obfuscated\\\\x2eexe$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*obfusc\\\\x2eexe$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*\\\\x5cmeterpreter$\"\"\"))) or (action_process_image_command_line != null and (action_process_image_command_line contains \"inject.ps1\" or action_process_image_command_line contains \"Invoke-CVE\" or action_process_image_command_line contains \"pupy.ps1\" or action_process_image_command_line contains \"payload.ps1\" or action_process_image_command_line contains \"beacon.ps1\" or action_process_image_command_line contains \"PowerView.ps1\" or action_process_image_command_line contains \"bypass.ps1\" or action_process_image_command_line contains \"obfuscated.ps1\" or action_process_image_command_line contains \"obfusc.ps1\" or action_process_image_command_line contains \"obfus.ps1\" or action_process_image_command_line contains \"obfs.ps1\" or action_process_image_command_line contains \"evil.ps1\" or action_process_image_command_line contains \"MiniDogz.ps1\" or action_process_image_command_line contains \"_enc.ps1\" or action_process_image_command_line ~= \"\"\"(?is)^.*\\\\x5cshell\\\\x2eps1.*$\"\"\" or action_process_image_command_line ~= \"\"\"(?is)^.*\\\\x5crshell\\\\x2eps1.*$\"\"\" or action_process_image_command_line contains \"revshell.ps1\" or action_process_image_command_line ~= \"\"\"(?is)^.*\\\\x5cav\\\\x2eps1.*$\"\"\" or action_process_image_command_line ~= \"\"\"(?is)^.*\\\\x5cav_test\\\\x2eps1.*$\"\"\" or action_process_image_command_line contains \"adrecon.ps1\" or action_process_image_command_line contains \"mimikatz.ps1\" or action_process_image_command_line ~= \"\"\"(?is)^.*\\\\x5cPowerUp_.*$\"\"\" or action_process_image_command_line contains \"powerup.ps1\" or action_process_image_command_line ~= \"\"\"(?is)^.*\\\\x5cTemp\\\\x5ca\\\\x2eps1.*$\"\"\" or action_process_image_command_line ~= \"\"\"(?is)^.*\\\\x5cTemp\\\\x5cp\\\\x2eps1.*$\"\"\" or action_process_image_command_line ~= \"\"\"(?is)^.*\\\\x5cTemp\\\\x5c1\\\\x2eps1.*$\"\"\" or action_process_image_command_line contains \"Hound.ps1\" or action_process_image_command_line contains \"encode.ps1\" or action_process_image_command_line contains \"powercat.ps1\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_susp_progname.yml | Autoria Florian Roth (Nextron Systems)",
+    "alert_name": "CAT_WINDOWS_Suspicious Program Names [f1d61914]",
+    "alert_category": "EXECUTION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Suspicious Program Names. Endpoint $agent_hostname . Autoria da regra Sigma Florian Roth (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0002 - Execution": [
+        "T1059 - Command and Scripting Interpreter"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e91655d6be1f917c",
+  "titulo": "Attachment: Dropbox image lure with no Dropbox domains in links",
+  "origem": {
+    "id": "500eee2d-d793-5450-a87f-825ce27c897d",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_dropbox_image_suspicious_links.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, file.explode, profile.by_sender, strings.ilike.",
+  "mitre": [
+    "T1566"
+  ]
+}

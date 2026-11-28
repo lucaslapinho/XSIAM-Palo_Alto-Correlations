@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5eea951e8dd1796f",
+  "titulo": "Suspicious Execution via Scheduled Task",
+  "origem": {
+    "id": "5d1d6907-0747-4d5d-9b24-e4a18853dc0a",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/persistence_suspicious_scheduled_task_runtime.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: process.parent.args",
+  "mitre": [
+    "T1053",
+    "T1053.005"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Rare signed process execution by scheduled task",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-signed-process-execution-by-scheduled-task.md",
+    "motivo": "Termos do título: scheduledtask, execute. Variante de Uncommon signed process execution by scheduled task. ATT&CK coincidente: T1053."
+  }
+}

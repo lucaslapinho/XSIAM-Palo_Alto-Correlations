@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b2cb92f48f6df0e1",
+  "titulo": "Potential Remote Command Execution In Pod Container",
+  "origem": {
+    "id": "a1b0ca4e-7835-413e-8471-3ff2b8a66be6",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/kubernetes/audit/kubernetes_audit_exec_into_container.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Leo Tsaousis (@laripping)"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "audit",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"category\":\"application\",\"product\":\"kubernetes\",\"service\":\"audit\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1609"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Command execution in a Kubernetes pod for the first time",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/command-execution-in-a-kubernetes-pod.md",
+    "motivo": "Termos do título: pod, command, execute. Contexto: container. Variante de Command execution in a Kubernetes pod. ATT&CK coincidente: T1609. Plataforma: k8s."
+  }
+}

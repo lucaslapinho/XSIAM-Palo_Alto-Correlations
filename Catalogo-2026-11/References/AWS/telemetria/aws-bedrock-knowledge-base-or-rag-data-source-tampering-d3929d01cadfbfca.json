@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d3929d01cadfbfca",
+  "titulo": "AWS Bedrock Knowledge Base or RAG Data Source Tampering",
+  "origem": {
+    "id": "7811b5f7-9e07-4999-87aa-a950365cd327",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/impact_bedrock_knowledge_base_or_rag_data_source_poisoning.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1565",
+    "T1565.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Unusual AI RAG Knowledge Base Modification",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/unusual-ai-rag-knowledge-base-modification.md",
+    "motivo": "Termos do título: rag, knowledge, base. ATT&CK coincidente: T1565.001. Plataforma: aws."
+  }
+}

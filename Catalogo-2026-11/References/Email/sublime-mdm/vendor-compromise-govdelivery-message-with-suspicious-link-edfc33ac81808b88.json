@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "edfc33ac81808b88",
+  "titulo": "Vendor compromise: GovDelivery message with suspicious link",
+  "origem": {
+    "id": "0d2d5172-de93-5452-872e-68db64b089ce",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/govdelivery_compromise.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, headers.auth_summary, headers.domains, ml.link_analysis, network.whois, regex.extract, regex.icontains, sender.email, strings.icontains, strings.parse_url.",
+  "mitre": [
+    "T1566"
+  ]
+}

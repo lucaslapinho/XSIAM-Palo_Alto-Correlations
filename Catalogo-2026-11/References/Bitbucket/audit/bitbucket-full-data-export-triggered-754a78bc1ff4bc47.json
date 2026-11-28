@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "754a78bc1ff4bc47",
+  "titulo": "Bitbucket Full Data Export Triggered",
+  "origem": {
+    "id": "195e1b9d-bfc2-4ffa-ab4e-35aef69815f8",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/bitbucket/audit/bitbucket_audit_full_data_export_triggered.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Muhammad Faisal (@faisalusuf)"
+  },
+  "plataforma": "Bitbucket",
+  "servico": "audit",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"bitbucket\",\"service\":\"audit\",\"definition\":\"Requirements: \\\"Advance\\\" log level is required to receive these audit events.\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1213.003"
+  ]
+}

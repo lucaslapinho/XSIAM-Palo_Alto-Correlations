@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3669a2f448fe8d11",
+  "titulo": "Curl File Upload To File Sharing Websites",
+  "origem": {
+    "id": "e328cc73-f92a-42fb-b3fa-7c2cffda981a",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_curl_upload_file_sharing_websites.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Swachchhanda Shrawan Poudel (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Avaliar dependências",
+  "motivo": "Regex exige validação de dialeto PCRE/RE2 para action_process_image_command_line",
+  "mitre": [
+    "T1567.002"
+  ]
+}

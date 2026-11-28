@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1691e5c191afa70a",
+  "titulo": "Direct Process Execution via Background Utility",
+  "origem": {
+    "id": "9dc1d59c-fc5f-4a73-8ca6-1473eabdff2a",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/execution_setsid_nohup_disown_direct_process_execution.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1059",
+    "T1059.004",
+    "T1036",
+    "T1036.009",
+    "T1564"
+  ]
+}

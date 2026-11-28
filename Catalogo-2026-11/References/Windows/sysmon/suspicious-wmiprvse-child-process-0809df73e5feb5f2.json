@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0809df73e5feb5f2",
+  "titulo": "Suspicious WmiPrvSE Child Process",
+  "origem": {
+    "id": "8a582fe2-0882-4b89-a82a-da6b2dc32937",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_wmiprvse_susp_child_processes.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Vadim Khrykov (ThreatIntel), Cyb3rEng, Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: CommandLine, Image, ParentImage.",
+  "mitre": [
+    "T1047",
+    "T1204.002",
+    "T1218.010"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "WmiPrvSe.exe Rare Child Command Line",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/wmiprvse-exe-rare-child-command-line.md",
+    "motivo": "Termos do título: wmiprvse, child. Predicado-fonte e ficha nativa contêm wmiprvse.exe. ATT&CK coincidente: T1047."
+  }
+}

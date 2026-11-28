@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c958b83732b73aa4",
+  "titulo": "Addition of SID History to Active Directory Object",
+  "origem": {
+    "id": "2632954e-db1c-49cb-9936-67d1ef1d17d2",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/win_security_susp_add_sid_history.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Thomas Patzke, @atc_project (improvements)"
+  },
+  "plataforma": "Windows",
+  "servico": "Security",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer o dataset microsoft_windows_raw e ingestão do canal Security com event_id e provider_name. Conferir chaves do payload em event_data/user_data: SidHistory.",
+  "mitre": [
+    "T1134.005"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "User added SID History to an account",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/user-added-sid-history-to-an-account.md",
+    "motivo": "A origem inclui o evento 4766 de falha de adição e mudanças de SidHistory em 4738. O detector oficial descreve a adição realizada."
+  }
+}

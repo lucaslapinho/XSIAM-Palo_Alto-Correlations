@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f49bc2d673fd2759",
+  "titulo": "Invoke-Obfuscation Obfuscated IEX Invocation - Security",
+  "origem": {
+    "id": "fd0f5778-d3cb-4c9a-9695-66759d04702a",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/win_security_invoke_obfuscation_obfuscated_iex_services_security.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Daniel Bohannon (@Mandiant/@FireEye), oscd.community"
+  },
+  "plataforma": "Windows",
+  "servico": "security",
+  "status": "Avaliar dependências",
+  "motivo": "Regex exige validação de dialeto PCRE/RE2 para ev_servicefilename",
+  "mitre": [
+    "T1027"
+  ]
+}

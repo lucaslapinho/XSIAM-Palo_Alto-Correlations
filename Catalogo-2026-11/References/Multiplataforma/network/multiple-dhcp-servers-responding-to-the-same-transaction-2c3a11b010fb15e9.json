@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2c3a11b010fb15e9",
+  "titulo": "Multiple DHCP Servers Responding to the Same Transaction",
+  "origem": {
+    "id": "44b8d933-8fed-485d-a0af-bd97d0093439",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/network/credential_access_dhcp_multiple_servers_same_transaction.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1557",
+    "T1557.003",
+    "T1203"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "65944d5d2dd1df51",
+  "titulo": "Invoke-Obfuscation Via Use Rundll32 - PowerShell Module",
+  "origem": {
+    "id": "88a22f69-62f9-4b8a-aa00-6b0212f2f05a",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/powershell/powershell_module/posh_pm_invoke_obfuscation_via_use_rundll32.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nikita Nazarov, oscd.community"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-PowerShell/PowerShellCore no preset xdr_event_log, Event ID 4103. Campos EventData nomeados: Payload.",
+  "mitre": [
+    "T1027",
+    "T1059.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Rundll32.exe executes a rare unsigned module",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/rundll32-exe-executes-a-rare-unsigned-module.md",
+    "motivo": "Termos do título: rundll32, module."
+  }
+}

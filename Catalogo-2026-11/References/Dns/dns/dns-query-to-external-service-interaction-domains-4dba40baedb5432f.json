@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4dba40baedb5432f",
+  "titulo": "DNS Query to External Service Interaction Domains",
+  "origem": {
+    "id": "aff715fa-4dd5-497a-8db3-910bea555566",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/network/dns/net_dns_external_service_interaction_domains.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems), Matt Kelly (list of domains)"
+  },
+  "plataforma": "Dns",
+  "servico": "dns",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"category\":\"dns\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1190",
+    "T1595.002"
+  ]
+}

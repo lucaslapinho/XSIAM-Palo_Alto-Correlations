@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0a8067d2efb0fbbd",
+  "titulo": "AWS SecurityHub Findings Evasion",
+  "origem": {
+    "id": "a607e1fe-74bf-4440-a3ec-b059b9103157",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/aws/cloudtrail/aws_securityhub_finding_evasion.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Sittikorn S"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw conforme perfil histórico do projeto. Validar tipos, campos e coleta da ação no tenant atual.",
+  "mitre": [
+    "T1685"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "AWS SecurityHub findings were modified",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-securityhub-findings-were-modified.md",
+    "motivo": "O Analytics descreve alteração de achados SecurityHub. As buscas consideram diferentes APIs, incluindo alterações de insights."
+  }
+}

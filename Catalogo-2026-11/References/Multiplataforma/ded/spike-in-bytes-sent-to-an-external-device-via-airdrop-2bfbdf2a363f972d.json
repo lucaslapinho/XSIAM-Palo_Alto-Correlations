@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2bfbdf2a363f972d",
+  "titulo": "Spike in Bytes Sent to an External Device via Airdrop",
+  "origem": {
+    "id": "e92c99b6-c547-4bb6-b244-2f27394bc849",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/ded/exfiltration_ml_high_bytes_written_to_external_device_airdrop.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Ded",
+  "status": "Avaliar dependências",
+  "motivo": "machine_learning: mapear a fonte ECS e preservar a semântica machine_learning no XSIAM.",
+  "mitre": [
+    "T1011",
+    "T1011.001"
+  ]
+}

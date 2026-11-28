@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c642162b5db151f5",
+  "titulo": "Disable UAC Remote Restriction",
+  "origem": {
+    "id": "9928b732-210e-11ec-b65e-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/disable_uac_remote_restriction.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Splunk, Steven Dick"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

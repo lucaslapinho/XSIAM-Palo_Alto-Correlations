@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2c1c3aca9485ef6c",
+  "titulo": "Firewall Rule Deleted Via Netsh.EXE",
+  "origem": {
+    "id": "1a5fefe6-734f-452e-a07d-fc1c35bce4b2",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_netsh_fw_delete_rule.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "frack113"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: CommandLine, Image, OriginalFileName, ParentImage.",
+  "mitre": [
+    "T1686.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "An uncommon iptables firewall rule deletion",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/iptables-configuration-command-was-executed.md",
+    "motivo": "Termos do título: firewall, rule, delete. Variante de Iptables configuration command was executed."
+  }
+}

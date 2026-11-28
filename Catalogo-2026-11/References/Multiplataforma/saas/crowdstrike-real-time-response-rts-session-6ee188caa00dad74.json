@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6ee188caa00dad74",
+  "titulo": "Crowdstrike Real Time Response (RTS) Session",
+  "origem": {
+    "id": "Crowdstrike.RealTimeResponse.Session",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/crowdstrike_rules/crowdstrike_real_time_response_session.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "SaaS",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Crowdstrike.Unknown, Crowdstrike.FDREvent e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

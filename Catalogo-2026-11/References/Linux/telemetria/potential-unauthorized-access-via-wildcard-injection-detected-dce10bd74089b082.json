@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "dce10bd74089b082",
+  "titulo": "Potential Unauthorized Access via Wildcard Injection Detected",
+  "origem": {
+    "id": "4a99ac6f-9a54-4ba5-a64f-6eb65695841b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/privilege_escalation_chown_chmod_unauthorized_file_read.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1068",
+    "T1003",
+    "T1003.008",
+    "T1222",
+    "T1222.002"
+  ]
+}

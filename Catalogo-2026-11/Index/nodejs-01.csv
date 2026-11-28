@@ -1,0 +1,2 @@
+id_catalogo,titulo,fonte,status,arquivo,licenca,autoria,url_origem
+3810005367bb6594,Potential RCE Exploitation Attempt In NodeJS,Sigma Rules,Avaliar dependências,References/Nodejs/application/potential-rce-exploitation-attempt-in-nodejs-3810005367bb6594.json,DRL-1.1,Moti Harmats,https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/nodejs/nodejs_rce_exploitation_attempt.yml

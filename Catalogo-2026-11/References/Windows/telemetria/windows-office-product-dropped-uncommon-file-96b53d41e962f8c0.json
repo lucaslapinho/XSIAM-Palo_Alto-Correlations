@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "96b53d41e962f8c0",
+  "titulo": "Windows Office Product Dropped Uncommon File",
+  "origem": {
+    "id": "7ac0fced-9eae-4381-a748-90dcd1aa9393",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_office_product_dropped_uncommon_file.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Michael Haag, Splunk, TheLawsOfChaos, Github"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

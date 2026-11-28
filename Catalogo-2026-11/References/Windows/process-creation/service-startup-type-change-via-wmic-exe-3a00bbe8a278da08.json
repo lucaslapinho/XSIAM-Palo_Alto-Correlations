@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3a00bbe8a278da08",
+  "titulo": "Service Startup Type Change Via Wmic.EXE",
+  "origem": {
+    "id": "c0514f28-fdae-42df-b886-06e2b2bc5b37",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_wmic_service_startup_change.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Swachchhanda Shrawan Poudel (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.",
+  "mitre": [
+    "T1047",
+    "T1685"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "User modification via WMIC query execution",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/user-discovery-via-wmi-query-execution.md",
+    "motivo": "Termos do título: wmic, change. Variante de User discovery via WMI query execution. ATT&CK coincidente: T1047."
+  }
+}

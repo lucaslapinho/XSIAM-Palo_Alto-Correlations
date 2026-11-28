@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3e572e0b6958f839",
+  "titulo": "Python Path File (pth) Creation",
+  "origem": {
+    "id": "7f65f984-5642-4291-a0a0-2bbefce4c617",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_pth_file_creation.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1546",
+    "T1546.018",
+    "T1574",
+    "T1059",
+    "T1059.004",
+    "T1059.006"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ba87a9d9debc7f01",
+  "titulo": "Brand impersonation: Stripe notification",
+  "origem": {
+    "id": "3ffd2b03-ed17-575a-a9ef-ead2ee6fe660",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/brand_impersonation_stripe_notification.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, headers.auth_summary, network.whois, profile.by_sender, regex.icontains, sender.display_name, sender.email, strings.ilevenshtein, strings.ilike.",
+  "mitre": [
+    "T1566"
+  ]
+}

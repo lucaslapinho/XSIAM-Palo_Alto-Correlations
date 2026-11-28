@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "013d92b15f8115a3",
+  "titulo": "WSReset UAC Bypass",
+  "origem": {
+    "id": "8b5901bc-da63-11eb-be43-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/wsreset_uac_bypass.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Steven Dick, Teoderick Contreras, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

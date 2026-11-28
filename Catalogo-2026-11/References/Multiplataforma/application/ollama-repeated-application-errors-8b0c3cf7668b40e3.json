@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8b0c3cf7668b40e3",
+  "titulo": "Ollama Repeated Application Errors",
+  "origem": {
+    "id": "e0fff27e-ee9b-4b8d-b247-f93a93cefa71",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/ollama_repeated_application_errors.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Rod Soto, Nasreddine Bencherchali, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Application",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

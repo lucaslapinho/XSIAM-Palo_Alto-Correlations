@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8caa4c7e4fbf0df0",
+  "titulo": "Potential Privacy Control Bypass via TCCDB Modification",
+  "origem": {
+    "id": "eea82229-b002-470e-a9e1-00be38b14d32",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/defense_evasion_privacy_controls_tcc_database_modification.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic, Massimo Bertocchi"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Tipo de literal sem correspondência.",
+  "mitre": [
+    "T1548",
+    "T1548.006",
+    "T1562",
+    "T1562.001"
+  ]
+}

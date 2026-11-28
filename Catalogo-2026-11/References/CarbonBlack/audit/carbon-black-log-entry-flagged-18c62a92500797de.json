@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "18c62a92500797de",
+  "titulo": "Carbon Black Log Entry Flagged",
+  "origem": {
+    "id": "CarbonBlack.Audit.Flagged",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/carbonblack_rules/cb_audit_flagged.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "CarbonBlack",
+  "servico": "Audit",
+  "status": "Avaliar dependências",
+  "motivo": "Requer CarbonBlack.Audit e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1110"
+  ]
+}

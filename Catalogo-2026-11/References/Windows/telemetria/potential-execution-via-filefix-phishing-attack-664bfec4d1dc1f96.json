@@ -1,0 +1,35 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "664bfec4d1dc1f96",
+  "titulo": "Potential Execution via FileFix Phishing Attack",
+  "origem": {
+    "id": "7dc45430-7407-4790-b89e-c857c3f6bf23",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/execution_windows_phish_clickfix.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: process.parent.args",
+  "mitre": [
+    "T1059",
+    "T1059.001",
+    "T1059.003",
+    "T1204",
+    "T1204.002",
+    "T1204.004",
+    "T1218",
+    "T1218.005",
+    "T1566",
+    "T1566.001",
+    "T1566.002"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Possible phishing attack via Microsoft Teams",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/possible-phishing-attack-via-microsoft-teams.md",
+    "motivo": "Termos do título: attack, phish. ATT&CK coincidente: T1566."
+  }
+}

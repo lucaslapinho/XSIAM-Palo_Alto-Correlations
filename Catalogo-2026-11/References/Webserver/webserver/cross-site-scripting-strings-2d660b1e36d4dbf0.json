@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2d660b1e36d4dbf0",
+  "titulo": "Cross Site Scripting Strings",
+  "origem": {
+    "id": "65354b83-a2ea-4ea6-8414-3ab38be0d409",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/web/webserver_generic/web_xss_in_access_logs.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Saw Win Naung, Nasreddine Bencherchali"
+  },
+  "plataforma": "Webserver",
+  "servico": "webserver",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"category\":\"webserver\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1189"
+  ]
+}

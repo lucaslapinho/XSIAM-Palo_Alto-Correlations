@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "98bf2e80a18fb315",
+  "titulo": "Attachment: HTML with obfuscation and recipient's email in JavaScript strings",
+  "origem": {
+    "id": "1aff486b-527c-597c-9ca9-3be37210fd97",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_html_recipient_in_javascript_identifiers.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: file.explode, strings.contains, strings.icontains, strings.like, strings.strings.",
+  "mitre": [
+    "T1566"
+  ]
+}

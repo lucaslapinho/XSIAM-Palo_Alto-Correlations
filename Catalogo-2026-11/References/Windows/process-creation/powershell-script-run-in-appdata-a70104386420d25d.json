@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a70104386420d25d",
+  "titulo": "PowerShell Script Run in AppData",
+  "origem": {
+    "id": "ac175779-025a-4f12-98b0-acdaeb77ea85",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_powershell_susp_ps_appdata.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems), Jonhnathan Ribeiro, oscd.community"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows).",
+  "mitre": [
+    "T1059.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "LOLBIN created a PSScriptPolicyTest PowerShell script file",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/lolbin-created-a-psscriptpolicytest-powershell-script-file.md",
+    "motivo": "Termos do título: script, powershell. Predicado-fonte e ficha nativa contêm powershell.exe. ATT&CK coincidente: T1059.001."
+  }
+}

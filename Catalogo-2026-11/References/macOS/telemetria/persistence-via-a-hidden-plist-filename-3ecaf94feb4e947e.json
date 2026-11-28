@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3ecaf94feb4e947e",
+  "titulo": "Persistence via a Hidden Plist Filename",
+  "origem": {
+    "id": "e3f5a566-df31-40cc-987c-24bc4bb94ba5",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/persistence_hidden_plist_filename.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1547",
+    "T1543",
+    "T1543.001",
+    "T1647",
+    "T1564",
+    "T1564.001"
+  ]
+}

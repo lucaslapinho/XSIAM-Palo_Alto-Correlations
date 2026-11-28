@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "69ef230a3a7ec8df",
+  "titulo": "Remote Access Tool - Team Viewer Session Started On MacOS Host",
+  "origem": {
+    "id": "f459ccb4-9805-41ea-b5b2-55e279e2424a",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/macos/process_creation/proc_creation_macos_remote_access_tools_teamviewer_incoming_connection.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Josh Nickels, Qi Nan"
+  },
+  "plataforma": "macOS",
+  "servico": "process_creation",
+  "status": "Avaliar dependências",
+  "motivo": "Campos sem equivalência nativa verificada: ParentImage",
+  "mitre": [
+    "T1133"
+  ]
+}

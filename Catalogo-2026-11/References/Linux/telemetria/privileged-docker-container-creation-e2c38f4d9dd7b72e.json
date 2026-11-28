@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e2c38f4d9dd7b72e",
+  "titulo": "Privileged Docker Container Creation",
+  "origem": {
+    "id": "a80d96cd-1164-41b3-9852-ef58724be496",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/execution_potentially_overly_permissive_container_creation.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1059",
+    "T1059.004",
+    "T1609",
+    "T1610",
+    "T1611"
+  ]
+}

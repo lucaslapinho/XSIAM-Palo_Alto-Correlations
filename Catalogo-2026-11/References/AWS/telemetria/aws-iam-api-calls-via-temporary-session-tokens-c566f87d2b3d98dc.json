@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c566f87d2b3d98dc",
+  "titulo": "AWS IAM API Calls via Temporary Session Tokens",
+  "origem": {
+    "id": "c70d9f0d-8cb6-4cfc-85df-a95c1ccf4eab",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/persistence_iam_api_calls_via_user_session_token.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1098",
+    "T1078",
+    "T1078.004"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c590434f45fa94d2",
+  "titulo": "Windows Defender Exclusions Added via PowerShell",
+  "origem": {
+    "id": "2c17e5d7-08b9-43b2-b58a-0270d65ac85b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_defender_exclusion_via_powershell.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: ?process.pe.original_file_name",
+  "mitre": [
+    "T1562",
+    "T1562.001",
+    "T1562.006",
+    "T1059",
+    "T1059.001"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "New addition to Windows Defender exclusion list",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/new-addition-to-windows-defender-exclusion-list.md",
+    "motivo": "A fonte detecta comandos que tentam configurar exclusões. O detector do agente observa adição efetiva na lista do Defender pelo registro. Uma tentativa sem alteração pode satisfazer a origem."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2bddef050a5efa74",
+  "titulo": "Office Macro File Creation From Suspicious Process",
+  "origem": {
+    "id": "b1c50487-1967-4315-a026-6491686d860e",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/file/file_event/file_event_win_office_macro_files_from_susp_process.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "frack113, Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "file_event",
+  "status": "Avaliar dependências",
+  "motivo": "Campos sem equivalência no manifesto de sysmon / 11: ParentImage",
+  "mitre": [
+    "T1566.001"
+  ]
+}

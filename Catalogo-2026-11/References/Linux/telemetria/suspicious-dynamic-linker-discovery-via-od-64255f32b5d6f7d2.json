@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "64255f32b5d6f7d2",
+  "titulo": "Suspicious Dynamic Linker Discovery via od",
+  "origem": {
+    "id": "0369e8a6-0fa7-4e7a-961a-53180a4c966e",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/discovery_dynamic_linker_via_od.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1057",
+    "T1083",
+    "T1574",
+    "T1574.006"
+  ]
+}

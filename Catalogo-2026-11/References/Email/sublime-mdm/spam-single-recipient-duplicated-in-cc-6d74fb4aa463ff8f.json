@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6d74fb4aa463ff8f",
+  "titulo": "Spam: Single recipient duplicated in cc",
+  "origem": {
+    "id": "387cacc9-c696-5a23-aa9d-5d0aa45082ff",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/spam_single_recipient_duplicated_in_cc.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.links, headers.auth_summary, headers.hops, headers.in_reply_to, headers.references, profile.by_sender, regex.icontains, regex.imatch, sender.email, strings.ilike.",
+  "mitre": [
+    "T1566"
+  ]
+}

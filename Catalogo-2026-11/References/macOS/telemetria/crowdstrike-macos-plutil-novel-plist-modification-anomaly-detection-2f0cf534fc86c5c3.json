@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2f0cf534fc86c5c3",
+  "titulo": "CrowdStrike MacOS plutil Novel Plist Modification (Anomaly Detection)",
+  "origem": {
+    "id": "Crowdstrike.Macos.Plutil.NewFiles",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/crowdstrike_rules/crowdstrike_macos_plutil_newfiles.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Reproduzir consulta agendada ou sequência, parâmetros de tempo e chaves conservados em configuracao_origem_json.",
+  "mitre": [
+    "T1547.011"
+  ]
+}

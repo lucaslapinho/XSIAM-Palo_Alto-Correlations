@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b8b220492e26daee",
+  "titulo": "Anomalous Windows Process Creation",
+  "origem": {
+    "id": "0b29cab4-dbbd-4a3f-9e8e-1287c7c11ae5",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/ml/persistence_ml_windows_anomalous_process_creation.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "machine_learning: mapear a fonte ECS e preservar a semântica machine_learning no XSIAM.",
+  "mitre": [
+    "T1543",
+    "T1059",
+    "T1203",
+    "T1204",
+    "T1204.002"
+  ]
+}

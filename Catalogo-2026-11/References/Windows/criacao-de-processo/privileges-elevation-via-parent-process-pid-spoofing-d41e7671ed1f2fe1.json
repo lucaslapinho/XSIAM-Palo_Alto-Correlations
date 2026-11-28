@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d41e7671ed1f2fe1",
+  "titulo": "Privileges Elevation via Parent Process PID Spoofing",
+  "origem": {
+    "id": "26b01043-4f04-4d2f-882a-5a1d2e95751b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/privilege_escalation_via_ppid_spoofing.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1134",
+    "T1134.002",
+    "T1134.004"
+  ]
+}

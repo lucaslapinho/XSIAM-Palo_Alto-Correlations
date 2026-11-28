@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4f581f6423c27118",
+  "titulo": "Potential Sidecar Injection Into Running Deployment",
+  "origem": {
+    "id": "ad9012a6-e518-4432-9890-f3b82b8fc71f",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/kubernetes/audit/kubernetes_audit_sidecar_injection.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Leo Tsaousis (@laripping)"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "audit",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"category\":\"application\",\"product\":\"kubernetes\",\"service\":\"audit\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1609"
+  ]
+}

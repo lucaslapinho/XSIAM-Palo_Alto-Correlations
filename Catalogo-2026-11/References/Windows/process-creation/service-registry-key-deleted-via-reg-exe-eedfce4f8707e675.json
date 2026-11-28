@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "eedfce4f8707e675",
+  "titulo": "Service Registry Key Deleted Via Reg.EXE",
+  "origem": {
+    "id": "05b2aa93-1210-42c8-8d9a-2fcc13b284f5",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_reg_delete_services.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.",
+  "mitre": [
+    "T1685"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Image file execution options (IFEO) registry key set using reg.exe",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/image-file-execution-options-ifeo-registry-key-set.md",
+    "motivo": "Termos do título: reg, key, registry. Predicado-fonte e ficha nativa contêm reg.exe. Variante de Image file execution options (IFEO) registry key set."
+  }
+}

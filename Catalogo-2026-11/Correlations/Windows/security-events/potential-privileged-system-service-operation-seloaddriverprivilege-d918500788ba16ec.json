@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 502084,
+    "name": "CAT_WINDOWS_Potential Privileged System Service Operation - SeLoadDriverPrivilege [d9185007]",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Security-Auditing no preset xdr_event_log, Event ID 4673. Campos EventData nomeados: PrivilegeList, ProcessName, Service.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Security-Auditing\"\n| alter ev_privilegelist = json_extract_scalar(action_evtlog_data_fields, \"$.PrivilegeList\")\n| alter ev_processname = json_extract_scalar(action_evtlog_data_fields, \"$.ProcessName\")\n| alter ev_service = json_extract_scalar(action_evtlog_data_fields, \"$.Service\")\n| filter (((action_evtlog_event_id != null and action_evtlog_event_id = 4673) and (ev_privilegelist != null and ev_privilegelist = \"SeLoadDriverPrivilege\") and (ev_service != null and ev_service = \"-\")) and (not (((ev_processname != null and (ev_processname ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cexplorer\\\\x2eexe$\"\"\" or ev_processname ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cHelpPane\\\\x2eexe$\"\"\" or ev_processname ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cImmersiveControlPanel\\\\x5cSystemSettings\\\\x2eexe$\"\"\" or ev_processname ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSystem32\\\\x5cDism\\\\x2eexe$\"\"\" or ev_processname ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSystem32\\\\x5cfltMC\\\\x2eexe$\"\"\" or ev_processname ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSystem32\\\\x5cmmc\\\\x2eexe$\"\"\" or ev_processname ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSystem32\\\\x5crundll32\\\\x2eexe$\"\"\" or ev_processname ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSystem32\\\\x5cRuntimeBroker\\\\x2eexe$\"\"\" or ev_processname ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSystem32\\\\x5cShellHost\\\\x2eexe$\"\"\" or ev_processname ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSystem32\\\\x5csvchost\\\\x2eexe$\"\"\" or ev_processname ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSystem32\\\\x5cSystemSettingsBroker\\\\x2eexe$\"\"\" or ev_processname ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSystem32\\\\x5cwimserv\\\\x2eexe$\"\"\")) or (ev_processname != null and ev_processname ~= \"\"\"(?is)^C:\\\\x5cProgram Files\\\\x5cWindowsApps\\\\x5cMicrosoft.*$\"\"\")))) and (not (((ev_processname != null and (ev_processname ~= \"\"\"(?is)^.*\\\\x5cAppData\\\\x5cLocal\\\\x5cMicrosoft\\\\x5cTeams\\\\x5ccurrent\\\\x5cTeams\\\\x2eexe$\"\"\" or ev_processname ~= \"\"\"(?is)^.*\\\\x5cGoogle\\\\x5cChrome\\\\x5cApplication\\\\x5cchrome\\\\x2eexe$\"\"\" or ev_processname ~= \"\"\"(?is)^.*\\\\x5cprocexp\\\\x2eexe$\"\"\" or ev_processname ~= \"\"\"(?is)^.*\\\\x5cprocexp64\\\\x2eexe$\"\"\" or ev_processname ~= \"\"\"(?is)^.*\\\\x5cprocexp64a\\\\x2eexe$\"\"\" or ev_processname ~= \"\"\"(?is)^.*\\\\x5cprocmon\\\\x2eexe$\"\"\" or ev_processname ~= \"\"\"(?is)^.*\\\\x5cprocmon64\\\\x2eexe$\"\"\" or ev_processname ~= \"\"\"(?is)^.*\\\\x5cprocmon64a\\\\x2eexe$\"\"\")) or ((ev_processname != null and (ev_processname ~= \"\"\"(?is)^C:\\\\x5cProgram Files \\\\x28x86\\\\x29\\\\x5cDropbox\\\\x5c.*$\"\"\" or ev_processname ~= \"\"\"(?is)^C:\\\\x5cProgram Files\\\\x5cDropbox\\\\x5c.*$\"\"\")) and (ev_processname != null and ev_processname ~= \"\"\"(?is)^.*\\\\x5cDropbox\\\\x2eexe$\"\"\"))))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/win_security_user_driver_loaded.yml | Autoria xknow (@xknow_infosec), xorxes (@xor_xes)",
+    "alert_name": "CAT_WINDOWS_Potential Privileged System Service Operation - SeLoadDriverPrivilege [d9185007]",
+    "alert_category": "TAMPERING",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Potential Privileged System Service Operation - SeLoadDriverPrivilege. Endpoint $agent_hostname . Autoria da regra Sigma xknow (@xknow_infosec), xorxes (@xor_xes).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0112 - Defense Impairment": [
+        "T1685 - Disable or Modify Tools"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

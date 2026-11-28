@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2ad4a78a2a80288c",
+  "titulo": "Azure WireServer Unusual Process Connection",
+  "origem": {
+    "id": "2dba3edf-1e23-4ead-a76f-458ef2060d24",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/credential_access_azure_wireserver_unusual_process_connection.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1552",
+    "T1552.005",
+    "T1082",
+    "T1580"
+  ]
+}

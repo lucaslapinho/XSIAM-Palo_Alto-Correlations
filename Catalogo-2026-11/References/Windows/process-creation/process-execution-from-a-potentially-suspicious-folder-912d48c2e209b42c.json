@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "912d48c2e209b42c",
+  "titulo": "Process Execution From A Potentially Suspicious Folder",
+  "origem": {
+    "id": "3dfd06d2-eaf4-4532-9555-68aca59f57c4",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_susp_execution_path.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems), Tim Shelton"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows).",
+  "mitre": [
+    "T1036"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Rare unsigned process execution from a suspicious folder by scheduled task",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/rare-unsigned-process-execution-by-scheduled-task.md",
+    "motivo": "Termos do título: folder, execute. Variante de Rare unsigned process execution by scheduled task."
+  }
+}

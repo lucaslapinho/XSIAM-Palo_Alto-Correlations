@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a7b4d13fbfe0943b",
+  "titulo": "Truth Social infrastructure abuse via link redirect",
+  "origem": {
+    "id": "aaaa30a8-34f8-57c1-b374-ec7ea15a8dda",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/infrastructure_abuse_ts.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, headers.auth_summary, profile.by_sender, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

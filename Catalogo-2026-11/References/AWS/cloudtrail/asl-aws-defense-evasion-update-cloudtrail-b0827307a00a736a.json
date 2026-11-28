@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b0827307a00a736a",
+  "titulo": "ASL AWS Defense Evasion Update Cloudtrail",
+  "origem": {
+    "id": "f3eb471c-16d0-404d-897c-7653f0a78cba",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/asl_aws_defense_evasion_update_cloudtrail.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Patrick Bareiss, Splunk"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "AWS CloudTrail modification",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-cloudtrail-modification.md",
+    "motivo": "A busca aceita chamadas UpdateTrail sem exigir sucesso. O Analytics descreve alteração realizada."
+  }
+}

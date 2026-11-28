@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "91e161306a12094f",
+  "titulo": "Unusual Network Destination Domain Name",
+  "origem": {
+    "id": "17e68559-b274-4948-ad0b-f8415bb31126",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/ml/ml_packetbeat_rare_server_domain.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Ml",
+  "status": "Avaliar dependências",
+  "motivo": "machine_learning: mapear a fonte ECS e preservar a semântica machine_learning no XSIAM.",
+  "mitre": [
+    "T1566",
+    "T1566.001",
+    "T1566.002",
+    "T1071",
+    "T1071.001",
+    "T1071.004",
+    "T1105",
+    "T1041"
+  ]
+}

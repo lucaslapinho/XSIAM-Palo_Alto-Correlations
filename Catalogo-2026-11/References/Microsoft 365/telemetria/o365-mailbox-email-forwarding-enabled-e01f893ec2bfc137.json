@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e01f893ec2bfc137",
+  "titulo": "O365 Mailbox Email Forwarding Enabled",
+  "origem": {
+    "id": "0b6bc75c-05d1-4101-9fc3-97e706168f24",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/o365_mailbox_email_forwarding_enabled.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Patrick Bareiss, Mauricio Velazco, Splunk"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Exchange user mailbox forwarding",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/exchange-user-mailbox-forwarding.md",
+    "motivo": "Ambas tratam do encaminhamento da caixa; a fonte testa parâmetros alternativos ou presença da configuração, enquanto o Analytics documenta encaminhamento SMTP configurado."
+  }
+}

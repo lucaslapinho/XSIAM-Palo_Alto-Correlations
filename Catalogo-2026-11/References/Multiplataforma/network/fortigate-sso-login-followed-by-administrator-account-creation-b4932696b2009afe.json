@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b4932696b2009afe",
+  "titulo": "FortiGate SSO Login Followed by Administrator Account Creation",
+  "origem": {
+    "id": "e3a7b1c2-5d9f-4e8a-b6c3-2f1d4e5a6b7c",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/network/persistence_fortigate_sso_login_followed_by_admin_creation.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1136",
+    "T1136.001",
+    "T1190"
+  ]
+}

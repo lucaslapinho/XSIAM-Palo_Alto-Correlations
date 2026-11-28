@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8f0b098dedd0851e",
+  "titulo": "Detect mshta inline hta execution",
+  "origem": {
+    "id": "a0873b32-5b68-11eb-ae93-0242ac130002",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/detect_mshta_inline_hta_execution.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Bhavin Patel, Michael Haag, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Agregação, datamodel ou medidas do tstats requerem tradução específica.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Mshta.exe launched with suspicious arguments",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/mshta-exe-launched-with-suspicious-arguments.md",
+    "motivo": "Termos do título: mshta, execute. Contexto: argument."
+  }
+}

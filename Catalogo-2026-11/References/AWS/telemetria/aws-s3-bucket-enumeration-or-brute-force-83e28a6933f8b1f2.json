@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "83e28a6933f8b1f2",
+  "titulo": "AWS S3 Bucket Enumeration or Brute Force",
+  "origem": {
+    "id": "5f0234fd-7f21-42af-8391-511d5fd11d5c",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/impact_aws_s3_bucket_enumeration_or_brute_force.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica threshold no XSIAM.",
+  "mitre": [
+    "T1657",
+    "T1580",
+    "T1619",
+    "T1530"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "AWS S3 Buckets enumeration activity",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-s3-buckets-enumeration-activity.md",
+    "motivo": "Termos do título: s3, bucket, enum, aws. ATT&CK coincidente: T1580. Plataforma: aws."
+  }
+}

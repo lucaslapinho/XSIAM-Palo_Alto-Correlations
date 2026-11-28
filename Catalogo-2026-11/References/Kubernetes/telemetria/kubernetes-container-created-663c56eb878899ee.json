@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "663c56eb878899ee",
+  "titulo": "Kubernetes Container Created",
+  "origem": {
+    "id": "6841.8052",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/application/kubernetes_container_created/kubernetes_container_created-splunk-api.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "A Kubernetes ephemeral container was created",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-kubernetes-ephemeral-container-was-created.md",
+    "motivo": "Termos do título: container, kubernete, create. Plataforma: k8s."
+  }
+}

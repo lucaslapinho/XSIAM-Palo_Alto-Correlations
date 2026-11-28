@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "98c0f9a018a29727",
+  "titulo": "Set Suspicious Files as System Files Using Attrib.EXE",
+  "origem": {
+    "id": "efec536f-72e8-4656-8960-5e85d091345b",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_attrib_system_susp_paths.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.",
+  "mitre": [
+    "T1564.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Hidden Attribute was added to a file using attrib.exe",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/hidden-attribute-was-added-to-a-file-using-attrib-exe.md",
+    "motivo": "Termos do título: attrib, file. Predicado-fonte e ficha nativa contêm attrib.exe. Contexto: set. ATT&CK coincidente: T1564.001."
+  }
+}

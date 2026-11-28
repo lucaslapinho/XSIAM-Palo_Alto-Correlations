@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "39d4dfe610b87b29",
+  "titulo": "Linux Process Hooking via GDB",
+  "origem": {
+    "id": "66c058f3-99f4-4d18-952b-43348f2577a0",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/credential_access_gdb_process_hooking.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1003",
+    "T1003.007",
+    "T1055",
+    "T1055.008"
+  ]
+}

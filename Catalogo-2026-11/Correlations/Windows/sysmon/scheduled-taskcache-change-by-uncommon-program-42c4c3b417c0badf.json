@@ -1,0 +1,46 @@
+[
+  {
+    "rule_id": 500650,
+    "name": "CAT_WINDOWS_Scheduled TaskCache Change by Uncommon Program [42c4c3b4]",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 13. Campos EventData nomeados: Details, Image, TargetObject, User.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 13\n| alter ev_details = json_extract_scalar(action_evtlog_data_fields, \"$.Details\")\n| alter ev_image = json_extract_scalar(action_evtlog_data_fields, \"$.Image\")\n| alter ev_targetobject = json_extract_scalar(action_evtlog_data_fields, \"$.TargetObject\")\n| alter ev_user = json_extract_scalar(action_evtlog_data_fields, \"$.User\")\n| filter ((ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*SOFTWARE\\\\x5cMicrosoft\\\\x5cWindows NT\\\\x5cCurrentVersion\\\\x5cSchedule\\\\x5cTaskCache\\\\x5c.*$\"\"\") and (not (((ev_details != null and ev_details = \"(Empty)\") or ev_details = null or (ev_targetobject != null and (ev_targetobject ~= \"\"\"(?is)^.*Microsoft\\\\x5cWindows\\\\x5cUpdateOrchestrator.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*Microsoft\\\\x5cWindows\\\\x5cSoftwareProtectionPlatform\\\\x5cSvcRestartTask\\\\x5cIndex.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*Microsoft\\\\x5cWindows\\\\x5cFlighting\\\\x5cOneSettings\\\\x5cRefreshCache\\\\x5cIndex.*$\"\"\")) or (ev_image != null and ev_image ~= \"\"\"(?is)^.*C:\\\\x5cWindows\\\\x5cSystem32\\\\x5cMoUsoCoreWorker\\\\x2eexe$\"\"\") or ((ev_user != null and (ev_user contains \"AUTHORI\" or ev_user contains \"AUTORI\")) and (ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*SOFTWARE\\\\x5cMicrosoft\\\\x5cWindows NT\\\\x5cCurrentVersion\\\\x5cSchedule\\\\x5cTaskCache\\\\x5cTree\\\\x5cMicrosoft\\\\x5cSD$\"\"\") and (ev_details != null and ev_details = \"Binary Data\")) or (ev_image != null and ev_image ~= \"\"\"(?is)^.*C:\\\\x5cWindows\\\\x5cSystem32\\\\x5cservices\\\\x2eexe$\"\"\") or ((ev_image != null and ev_image ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5c.*$\"\"\") and (ev_image != null and ev_image ~= \"\"\"(?is)^.*\\\\x5cTiWorker\\\\x2eexe$\"\"\")) or (ev_image != null and ev_image ~= \"\"\"(?is)^C:\\\\x5cWINDOWS\\\\x5csystem32\\\\x5csvchost\\\\x2eexe$\"\"\") or ((ev_image != null and ev_image ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cMicrosoft\\\\x2eNET\\\\x5cFramework.*$\"\"\") and (ev_image != null and ev_image ~= \"\"\"(?is)^.*\\\\x5cngen\\\\x2eexe$\"\"\") and (ev_targetobject != null and (ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cMicrosoft\\\\x5cWindows NT\\\\x5cCurrentVersion\\\\x5cSchedule\\\\x5cTaskCache\\\\x5cTasks\\\\x5c\\\\x7bB66B135D-DA06-4FC4-95F8-7458E1D10129\\\\x7d.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cMicrosoft\\\\x5cWindows NT\\\\x5cCurrentVersion\\\\x5cSchedule\\\\x5cTaskCache\\\\x5cTree\\\\x5cMicrosoft\\\\x5cWindows\\\\x5c\\\\x2eNET Framework\\\\x5c\\\\x2eNET Framework NGEN.*$\"\"\"))) or (ev_image != null and (ev_image ~= \"\"\"(?is)^C:\\\\x5cProgram Files\\\\x5cMicrosoft Office\\\\x5croot\\\\x5cIntegration\\\\x5cIntegrator\\\\x2eexe$\"\"\" or ev_image ~= \"\"\"(?is)^C:\\\\x5cProgram Files \\\\x28x86\\\\x29\\\\x5cMicrosoft Office\\\\x5croot\\\\x5cIntegration\\\\x5cIntegrator\\\\x2eexe$\"\"\" or ev_image ~= \"\"\"(?is)^C:\\\\x5cProgram Files\\\\x5cCommon Files\\\\x5cmicrosoft shared\\\\x5cClickToRun\\\\x5cOfficeC2RClient\\\\x2eexe$\"\"\" or ev_image ~= \"\"\"(?is)^C:\\\\x5cProgram Files \\\\x28x86\\\\x29\\\\x5cCommon Files\\\\x5cmicrosoft shared\\\\x5cClickToRun\\\\x5cOfficeC2RClient\\\\x2eexe$\"\"\")) or (ev_image != null and ev_image ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSystem32\\\\x5cmsiexec\\\\x2eexe$\"\"\") or ((ev_image != null and ev_image ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cexplorer\\\\x2eexe$\"\"\") and (ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cMicrosoft\\\\x5cWindows NT\\\\x5cCurrentVersion\\\\x5cSchedule\\\\x5cTaskCache\\\\x5cTree\\\\x5cMicrosoft\\\\x5cWindows\\\\x5cPLA\\\\x5cServer Manager Performance Monitor\\\\x5c.*$\"\"\")) or (ev_image != null and ev_image = \"System\") or (ev_image != null and ev_image ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSystem32\\\\x5cRuntimeBroker\\\\x2eexe$\"\"\")))) and (not ((((ev_image != null and (ev_image ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSystem32\\\\x5c.*$\"\"\" or ev_image ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSysWOW64\\\\x5c.*$\"\"\" or ev_image ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cWinSxS\\\\x5c.*$\"\"\")) and (ev_image != null and ev_image ~= \"\"\"(?is)^.*\\\\x5ccontainerworker\\\\x2eexe$\"\"\") and (ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cWindows\\\\x5cContainers\\\\x5cLayers\\\\x5c.*$\"\"\")) or (ev_image != null and (ev_image ~= \"\"\"(?is)^C:\\\\x5cProgram Files \\\\x28x86\\\\x29\\\\x5cDropbox\\\\x5cUpdate\\\\x5cDropboxUpdate\\\\x2eexe$\"\"\" or ev_image ~= \"\"\"(?is)^C:\\\\x5cProgram Files\\\\x5cDropbox\\\\x5cUpdate\\\\x5cDropboxUpdate\\\\x2eexe$\"\"\")) or (ev_image != null and (ev_image ~= \"\"\"(?is)^.*C:\\\\x5cProgram Files \\\\x28x86\\\\x29\\\\x5cMicrosoft\\\\x5cEdgeUpdate\\\\x5cMicrosoftEdgeUpdate\\\\x2eexe$\"\"\" or ev_image ~= \"\"\"(?is)^.*C:\\\\x5cProgram Files\\\\x5cMicrosoft\\\\x5cEdgeUpdate\\\\x5cMicrosoftEdgeUpdate\\\\x2eexe$\"\"\")) or (ev_image != null and (ev_image ~= \"\"\"(?is)^.*C:\\\\x5cProgram Files \\\\x28x86\\\\x29\\\\x5cMicrosoft OneDrive\\\\x5cOneDrive\\\\x2eexe$\"\"\" or ev_image ~= \"\"\"(?is)^.*C:\\\\x5cProgram Files\\\\x5cMicrosoft OneDrive\\\\x5cOneDrive\\\\x2eexe$\"\"\"))))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/registry/registry_set/registry_set_taskcache_entry.yml | Autoria Syed Hasan (@syedhasan009)",
+    "alert_name": "CAT_WINDOWS_Scheduled TaskCache Change by Uncommon Program [42c4c3b4]",
+    "alert_category": "EXECUTION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Scheduled TaskCache Change by Uncommon Program. Endpoint $agent_hostname . Autoria da regra Sigma Syed Hasan (@syedhasan009).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0002 - Execution": [
+        "T1053 - Scheduled Task/Job",
+        "T1053.005 - Scheduled Task/Job: Scheduled Task"
+      ],
+      "TA0003 - Persistence": [
+        "T1053 - Scheduled Task/Job",
+        "T1053.005 - Scheduled Task/Job: Scheduled Task"
+      ],
+      "TA0004 - Privilege Escalation": [
+        "T1053 - Scheduled Task/Job",
+        "T1053.005 - Scheduled Task/Job: Scheduled Task"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

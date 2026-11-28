@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8f1c35dce5db5229",
+  "titulo": "Link: RTL text reversal with recipient email in URL",
+  "origem": {
+    "id": "dbf5de4c-e105-5ca8-aa28-429fbdb61df4",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_rtl_text_contains_email.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.html, regex.icontains, strings.contains, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

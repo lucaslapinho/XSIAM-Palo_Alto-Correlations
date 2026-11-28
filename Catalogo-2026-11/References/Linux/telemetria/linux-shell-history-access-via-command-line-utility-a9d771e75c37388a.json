@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a9d771e75c37388a",
+  "titulo": "Linux Shell History Access Via Command Line Utility",
+  "origem": {
+    "id": "0e4c2544-b27a-4a2d-b9be-cac8efe515fb",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/linux_shell_history_access_via_command_line_utility.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Raven Tait, Splunk"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon Linux shell command execution accessing history (e.g. bash history or login records)",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-linux-shell-command-execution.md",
+    "motivo": "Termos do título: history, shell, linux, access. Contexto: record, bash. Variante de Uncommon Linux shell command execution. Plataforma: linux."
+  }
+}

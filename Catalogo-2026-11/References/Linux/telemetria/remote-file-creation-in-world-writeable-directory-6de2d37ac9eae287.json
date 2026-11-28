@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6de2d37ac9eae287",
+  "titulo": "Remote File Creation in World Writeable Directory",
+  "origem": {
+    "id": "3e528511-7316-4a6e-83da-61b5f1c07fd4",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/lateral_movement_remote_file_creation_world_writeable_dir.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1021",
+    "T1021.004",
+    "T1570",
+    "T1105"
+  ]
+}

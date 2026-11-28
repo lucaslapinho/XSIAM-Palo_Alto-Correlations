@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "af5928577c5cdf37",
+  "titulo": "Potential Redis CONFIG SET Cron Directory Persistence (RedisRaider)",
+  "origem": {
+    "id": "29e57265-d358-420a-b1cd-845e8a1fd70d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/network/persistence_potential_redis_config_set_cron_persistence.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1053",
+    "T1053.003",
+    "T1496"
+  ]
+}

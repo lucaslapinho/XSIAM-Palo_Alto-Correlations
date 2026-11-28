@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5d8ebce7d673b99a",
+  "titulo": "Service abuse: Coursera callback scam",
+  "origem": {
+    "id": "ea4293c3-8b11-58ba-85f0-0a03af2b21ed",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/service_abuse_coursera_callback.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.links, ml.nlu_classifier, network.whois, regex.extract, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

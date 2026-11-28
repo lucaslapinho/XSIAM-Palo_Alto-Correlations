@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a2bf468501a7d36a",
+  "titulo": "Link: New login detected notification",
+  "origem": {
+    "id": "448f5b67-77bb-50c6-97ae-c4e2ffe5d352",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_new_login_notification_green.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.html, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

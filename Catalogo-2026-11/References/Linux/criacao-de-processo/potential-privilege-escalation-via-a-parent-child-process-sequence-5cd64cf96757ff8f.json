@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5cd64cf96757ff8f",
+  "titulo": "Potential Privilege Escalation via a Parent/Child Process Sequence",
+  "origem": {
+    "id": "9679c838-ec24-4e3a-bf0b-68a9878828c3",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/privilege_escalation_potential_privesc_via_general_sequence_parent_child.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1548",
+    "T1548.001"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5ea1bcfab0802260",
+  "titulo": "AWS Instance_Attribute Modifications",
+  "origem": {
+    "id": "28461.53278",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/cloud/aws_instance_attribute_modifications/aws_instance_attribute_modifications-snowflake-awscloudtrail.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo ou função sem contrato comprovado: cloud_service",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "A cloud snapshot of AWS database or storage was modified or shared",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-cloud-snapshot-of-aws-database-or-storage-was-modified-or-shared.md",
+    "motivo": "Há modificações ou compartilhamentos de snapshot. A origem possui condições de conta, ACL, API, resultado ou sequência diferentes da descrição publicada."
+  }
+}

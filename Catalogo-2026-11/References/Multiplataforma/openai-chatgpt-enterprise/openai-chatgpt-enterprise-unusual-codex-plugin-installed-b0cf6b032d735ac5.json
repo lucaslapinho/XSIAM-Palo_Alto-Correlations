@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b0cf6b032d735ac5",
+  "titulo": "OpenAI ChatGPT Enterprise Unusual Codex Plugin Installed",
+  "origem": {
+    "id": "8f7fbc33-3fcc-4bf7-bd92-853f9c0f3a3c",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/openai_chatgpt_enterprise/persistence_openai_chatgpt_enterprise_codex_plugin_installed.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Openai_Chatgpt_Enterprise",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1176",
+    "T1213"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7e38903b131013d3",
+  "titulo": "Linux Bind Mount with Chroot",
+  "origem": {
+    "id": "33451.59370",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/endpoint/linux_bind_mount_with_chroot/linux_bind_mount_with_chroot-snowflake-crowdstrikefdr_process.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Operador, escape de literal SQL ou construção fora do perfil."
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "91969308d76a9bb0",
+  "titulo": "Remote Access Tool - Renamed MeshAgent Execution - MacOS",
+  "origem": {
+    "id": "bd3b5eaa-439d-4a42-8f35-a49f5c8a2582",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/macos/process_creation/proc_creation_macos_remote_access_tools_renamed_meshagent_execution.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Norbert Jaśniewicz (AlphaSOC)"
+  },
+  "plataforma": "macOS",
+  "servico": "process_creation",
+  "status": "Avaliar dependências",
+  "motivo": "Campos sem equivalência nativa verificada: OriginalFileName",
+  "mitre": [
+    "T1219.002",
+    "T1036.003"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "dba05289845b1b38",
+  "titulo": "Link: Mismatched hyperlink with randomized domain via Foxmail",
+  "origem": {
+    "id": "4ac968bc-8a5a-5234-9ceb-a03c99811b6e",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_mismatched_domain_foxmail.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, headers.mailer, ml.nlu_classifier, regex.imatch, regex.match, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

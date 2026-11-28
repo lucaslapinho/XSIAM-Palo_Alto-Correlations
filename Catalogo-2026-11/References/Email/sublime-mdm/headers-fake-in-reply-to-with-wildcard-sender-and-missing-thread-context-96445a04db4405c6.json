@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "96445a04db4405c6",
+  "titulo": "Headers: Fake in-reply-to with wildcard sender and missing thread context",
+  "origem": {
+    "id": "89da670a-4b03-52f7-891c-48820bb2362a",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/headers_reply_to_wildcard_sender.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.previous_threads, headers.in_reply_to, sender.email, strings.count.",
+  "mitre": [
+    "T1566"
+  ]
+}

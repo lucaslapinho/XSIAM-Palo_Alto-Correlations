@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "13434c7511e1d413",
+  "titulo": "DNS TOR Proxies",
+  "origem": {
+    "id": "a8322756-015c-42e7-afb1-436e85ed3ff5",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/network/zeek/zeek_dns_torproxy.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Saw Winn Naung , Azure-Sentinel"
+  },
+  "plataforma": "Zeek",
+  "servico": "dns",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"service\":\"dns\",\"product\":\"zeek\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1048"
+  ]
+}

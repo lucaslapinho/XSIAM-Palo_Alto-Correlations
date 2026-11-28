@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7cfedd21490abb28",
+  "titulo": "Deprecated - AWS ElastiCache Security Group Created",
+  "origem": {
+    "id": "7b3da11a-60a2-412e-8aa7-011e1eb9ed47",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/_deprecated/defense_evasion_elasticache_security_group_creation.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Austin Songer"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Referência • regra descontinuada",
+  "motivo": "A fonte marca esta regra como descontinuada.",
+  "mitre": [
+    "T1562",
+    "T1562.007"
+  ]
+}

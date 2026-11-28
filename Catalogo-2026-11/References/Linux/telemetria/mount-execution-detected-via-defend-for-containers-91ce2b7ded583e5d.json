@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "91ce2b7ded583e5d",
+  "titulo": "Mount Execution Detected via Defend for Containers",
+  "origem": {
+    "id": "41f7da9e-4e9f-4a81-9b58-40d725d83bc0",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/cloud_defend/privilege_escalation_mount_launched_inside_a_privileged_container.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Tipo de literal sem correspondência.",
+  "mitre": [
+    "T1611"
+  ]
+}

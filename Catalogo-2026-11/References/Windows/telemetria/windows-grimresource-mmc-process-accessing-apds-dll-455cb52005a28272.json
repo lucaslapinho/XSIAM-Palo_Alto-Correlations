@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "455cb52005a28272",
+  "titulo": "Windows GrimResource - MMC Process Accessing APDS DLL",
+  "origem": {
+    "id": "872d1651-7838-4b47-ad3e-ef5e63453a7f",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_grimresource___mmc_process_accessing_apds_dll.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Raven Tait, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Estágio SPL adicional afeta a seleção ou a agregação: fillnull"
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5267c01d961db1c1",
+  "titulo": "Snyk System SSO Settings Changed",
+  "origem": {
+    "id": "Snyk.System.SSO",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/snyk_rules/snyk_system_sso.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Snyk",
+  "servico": "GroupAudit",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Snyk.GroupAudit e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

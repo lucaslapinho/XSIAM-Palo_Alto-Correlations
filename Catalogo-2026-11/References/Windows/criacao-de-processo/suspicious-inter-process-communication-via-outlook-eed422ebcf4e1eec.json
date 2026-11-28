@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "eed422ebcf4e1eec",
+  "titulo": "Suspicious Inter-Process Communication via Outlook",
+  "origem": {
+    "id": "1dee0500-4aeb-44ca-b24b-4a285d7b6ba1",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/collection_email_outlook_mailbox_via_com.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1114",
+    "T1114.001",
+    "T1559",
+    "T1559.001"
+  ]
+}

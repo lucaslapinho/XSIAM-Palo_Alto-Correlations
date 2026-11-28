@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6519038e6871ade2",
+  "titulo": "AWS EC2 EBS Snapshot Access Removed",
+  "origem": {
+    "id": "713e0f5f-caf7-4dc2-88a7-3561f61f262a",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/impact_ec2_ebs_snapshot_access_removed.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1485",
+    "T1490",
+    "T1578",
+    "T1578.005"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "AWS EBS snapshot deletion",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-ebs-snapshot-deletion.md",
+    "motivo": "Termos do título: ebs, snapshot, delete, aws. ATT&CK coincidente: T1490. Plataforma: aws."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1a6acf7f3494b819",
+  "titulo": "Brand impersonation: Microsoft logo or suspicious language with open redirect",
+  "origem": {
+    "id": "27b8d8d8-a117-5d34-b4b0-9adb7c7c971e",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/body_microsoft_logo_open_redirect.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, file.explode, headers.in_reply_to, headers.references, ml.logo_detect, sender.email, strings.icontains, strings.ilike, strings.starts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

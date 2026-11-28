@@ -1,0 +1,30 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0a2bf870ad784fc9",
+  "titulo": "Command Shell Activity Started via RunDLL32",
+  "origem": {
+    "id": "9ccf3ce0-0057-440a-91f5-870c6ad39093",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/execution_command_shell_via_rundll32.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: process.parent.args",
+  "mitre": [
+    "T1059",
+    "T1059.001",
+    "T1059.003",
+    "T1552",
+    "T1218",
+    "T1218.011"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Rundll32.exe spawns conhost.exe",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/rundll32-exe-spawns-conhost-exe.md",
+    "motivo": "Termos do título: rundll32. Predicado-fonte e ficha nativa contêm rundll32.exe. ATT&CK coincidente: T1218.011."
+  }
+}

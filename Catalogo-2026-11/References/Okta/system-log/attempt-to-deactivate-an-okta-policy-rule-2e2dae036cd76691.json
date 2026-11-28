@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2e2dae036cd76691",
+  "titulo": "Attempt to Deactivate an Okta Policy Rule",
+  "origem": {
+    "id": "cc92c835-da92-45c9-9f29-b4992ad621a0",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/okta/defense_evasion_okta_attempt_to_deactivate_okta_policy_rule.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Okta",
+  "servico": "System Log",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Predicados keyword KQL sobre eventos okta. Confirmar dataset, capitalização e tipos de campos do payload original no tenant. Janela configurada no Query Center.",
+  "mitre": [
+    "T1556",
+    "T1562",
+    "T1562.007"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "A user modified an Okta policy rule",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-user-modified-an-okta-policy-rule.md",
+    "motivo": "A fonte explicita ações de política. O Analytics descreve modificação da regra sem enumerar todos os códigos de operação nem tentativas com falha."
+  }
+}

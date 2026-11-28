@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "68429aafde93803d",
+  "titulo": "Attachment: PDF file with low reputation links to suspicious filetypes (unsolicited)",
+  "origem": {
+    "id": "6144f880-a4f0-5776-b7cc-2f89d3bb5000",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_pdf_with_low_reputation_link_to_suspicious_files.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, file.explode, ml.nlu_classifier, profile.by_sender, regex.contains.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a29f98ecec98d40b",
+  "titulo": "Linux Firewall Rule Creation or Modification",
+  "origem": {
+    "id": "c7395bb9-9b71-49e6-aeb4-dc70b8229b97",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/defense_evasion_linux_firewall_rule_creation_or_modification.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1562",
+    "T1562.004"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Linux system firewall was modified",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/linux-system-firewall-was-modified.md",
+    "motivo": "Termos do título: firewall, linux, change. Plataforma: linux."
+  }
+}

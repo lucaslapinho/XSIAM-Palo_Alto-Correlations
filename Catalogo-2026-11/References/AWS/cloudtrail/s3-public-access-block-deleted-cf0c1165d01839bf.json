@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cf0c1165d01839bf",
+  "titulo": "S3 Public Access Block Deleted",
+  "origem": {
+    "id": "AWS.S3.DeletePublicAccessBlock",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_cloudtrail_rules/aws_s3_delete_public_access_block.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Ignorar • Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw. 4 testes Panther reproduzidos em avaliador local do predicado. Validar coleta da ação no tenant. Configurações de alerta/deduplicação pertencem ao agendamento.",
+  "mitre": [
+    "T1562",
+    "T1190"
+  ],
+  "analytics": {
+    "status": "Cobertura nativa documentada",
+    "detector": "Bucket's block public access setting disabled or deleted",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/bucket-s-block-public-access-setting-disabled-or-deleted.md",
+    "motivo": "A função Panther exige sucesso de s3:DeleteBucketPublicAccessBlock em um bucket; o detector cobre a exclusão e a desativação desse controle. Fonte requerida: AWS Audit Log."
+  }
+}

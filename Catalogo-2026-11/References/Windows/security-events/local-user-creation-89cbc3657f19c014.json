@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "89cbc3657f19c014",
+  "titulo": "Local User Creation",
+  "origem": {
+    "id": "66b6be3d-55d0-4f47-9855-d69df21740ea",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/win_security_user_creation.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Patrick Bareiss"
+  },
+  "plataforma": "Windows",
+  "servico": "Security Events",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Security-Auditing no preset xdr_event_log, Event ID 4720.",
+  "mitre": [
+    "T1136.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Local user account creation by a machine account",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/local-user-account-creation-by-a-machine-account.md",
+    "motivo": "Termos do título: local, create. Plataforma: windows."
+  }
+}

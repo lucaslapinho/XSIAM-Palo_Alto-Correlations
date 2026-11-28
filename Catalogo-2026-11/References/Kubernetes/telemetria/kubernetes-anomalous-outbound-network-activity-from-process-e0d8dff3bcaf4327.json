@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e0d8dff3bcaf4327",
+  "titulo": "Kubernetes Anomalous Outbound Network Activity from Process",
+  "origem": {
+    "id": "dd6afee6-e0a3-4028-a089-f47dd2842c22",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/kubernetes_anomalous_outbound_network_activity_from_process.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Matthew Moore, Splunk"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

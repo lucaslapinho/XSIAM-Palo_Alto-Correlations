@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "896116eee4c22319",
+  "titulo": "Okta Potentially Stolen Session",
+  "origem": {
+    "id": "Okta.PotentiallyStolenSession",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/okta_rules/okta_potentially_stolen_session.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Okta",
+  "servico": "SystemLog",
+  "status": "Avaliar dependências",
+  "motivo": "A função Panther usa lógica além das comparações estáticas de campos do audit log.",
+  "mitre": [
+    "T1539"
+  ]
+}

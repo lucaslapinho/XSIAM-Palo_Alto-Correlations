@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "27a6e340fc1d4c94",
+  "titulo": "Link: Self-sender with IP geolocation check and suspicious link behavior",
+  "origem": {
+    "id": "fa708c3c-c40f-5b0d-b9c4-e9512fb32629",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_self_sender_ip_check.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, headers.return_path, ml.link_analysis, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

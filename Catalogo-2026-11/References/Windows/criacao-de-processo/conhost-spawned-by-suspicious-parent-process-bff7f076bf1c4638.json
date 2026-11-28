@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bff7f076bf1c4638",
+  "titulo": "Conhost Spawned By Suspicious Parent Process",
+  "origem": {
+    "id": "05b358de-aa6d-4f6c-89e6-78f74018b43b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/execution_via_hidden_shell_conhost.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: process.parent.args",
+  "mitre": [
+    "T1059",
+    "T1036",
+    "T1055"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Conhost.exe spawned a suspicious child process",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/conhost-exe-spawned-a-suspicious-cmd-process.md",
+    "motivo": "Termos do título: conhost, spawn. Predicado-fonte e ficha nativa contêm conhost.exe. Variante de Conhost.exe spawned a suspicious cmd process."
+  }
+}

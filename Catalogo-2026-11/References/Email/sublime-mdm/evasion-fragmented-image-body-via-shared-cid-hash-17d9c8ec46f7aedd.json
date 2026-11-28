@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "17d9c8ec46f7aedd",
+  "titulo": "Evasion: Fragmented image body via shared CID hash",
+  "origem": {
+    "id": "80ce2ce8-29f2-5d64-b5b8-6d9e782c8a09",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/evasion_fragmented_image_body_shared_cid.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.html, regex.iextract, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "50672efb0045eba6",
+  "titulo": "Privilege Escalation via Rogue Named Pipe Impersonation",
+  "origem": {
+    "id": "76ddb638-abf7-42d5-be22-4a70b0bf7241",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/privilege_escalation_via_rogue_named_pipe.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1134",
+    "T1134.001"
+  ]
+}

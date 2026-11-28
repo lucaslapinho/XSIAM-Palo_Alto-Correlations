@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b17e14eeab518fca",
+  "titulo": "Potential THC Tool Downloaded",
+  "origem": {
+    "id": "2ddc468e-b39b-4f5b-9825-f3dcb0e998ea",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/lateral_movement_ssh_it_worm_download.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1021",
+    "T1021.004",
+    "T1563",
+    "T1563.001",
+    "T1105"
+  ]
+}

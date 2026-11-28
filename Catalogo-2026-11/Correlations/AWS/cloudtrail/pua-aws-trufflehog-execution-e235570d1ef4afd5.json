@@ -1,0 +1,38 @@
+[
+  {
+    "rule_id": 502189,
+    "name": "CAT_AWS_PUA - AWS TruffleHog Execution [e235570d]",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// CloudTrail em amazon_aws_raw conforme perfil histórico do projeto. Validar tipos, campos e coleta da ação no tenant atual.\nconfig case_sensitive = false\n| dataset = amazon_aws_raw\n| filter eventSource != null and eventName != null\n| filter (userAgent != null and userAgent = \"TruffleHog\")",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/aws/cloudtrail/aws_cloudtrail_pua_trufflehog.yml | Autoria Swachchhanda Shrawan Poudel (Nextron Systems)",
+    "alert_name": "CAT_AWS_PUA - AWS TruffleHog Execution [e235570d]",
+    "alert_category": "CREDENTIAL_ACCESS",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra PUA - AWS TruffleHog Execution. Operação $eventName . Autoria da regra Sigma Swachchhanda Shrawan Poudel (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0006 - Credential Access": [
+        "T1555 - Credentials from Password Stores",
+        "T1003 - OS Credential Dumping"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

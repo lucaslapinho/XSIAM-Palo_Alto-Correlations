@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d41e6031144bc5ff",
+  "titulo": "Microsoft365 Brute Force Login by User",
+  "origem": {
+    "id": "Microsoft365.Brute.Force.Login.by.User",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/microsoft_rules/microsoft365_brute_force_login_by_user.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Audit.AzureActiveDirectory",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Microsoft365.Audit.AzureActiveDirectory e tradução de função rule(event), limiar 10 e dependências utilizadas.",
+  "mitre": [
+    "T1110"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "VPN login Brute-Force attempt",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/vpn-login-brute-force-attempt.md",
+    "motivo": "Termos do título: bruteforce, login. ATT&CK coincidente: T1110."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1c76f3168eb6b78a",
+  "titulo": "Okta Multiple Users Failing To Authenticate From Ip",
+  "origem": {
+    "id": "de365ffa-42f5-46b5-b43f-fa72290b8218",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/okta_multiple_users_failing_to_authenticate_from_ip.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Mauricio Velazco, Splunk"
+  },
+  "plataforma": "Okta",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

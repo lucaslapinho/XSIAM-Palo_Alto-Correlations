@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7520dbc6a2c90e16",
+  "titulo": "Telnet Authentication Bypass via User Environment Variable",
+  "origem": {
+    "id": "eb3150eb-e9fb-4a64-a0fc-aa66cdd35632",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/initial_access_telnet_auth_bypass_envar_auditd.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1190",
+    "T1210",
+    "T1068"
+  ]
+}

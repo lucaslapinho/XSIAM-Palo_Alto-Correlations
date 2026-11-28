@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "347fccd544fe1489",
+  "titulo": "SAM Database File Access Attempt",
+  "origem": {
+    "id": "57551656-ebdb-11eb-afdf-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/sam_database_file_access_attempt.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Mauricio Velazco, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Log Security 4663",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Estágio SPL adicional afeta a seleção ou a agregação: stats",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Unusual ADConnect database file access",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/unusual-adconnect-database-file-access.md",
+    "motivo": "Termos do título: database, access, file."
+  }
+}

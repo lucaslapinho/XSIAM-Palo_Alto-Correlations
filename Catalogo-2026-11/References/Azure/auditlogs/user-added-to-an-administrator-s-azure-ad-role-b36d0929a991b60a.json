@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b36d0929a991b60a",
+  "titulo": "User Added to an Administrator's Azure AD Role",
+  "origem": {
+    "id": "ebbeb024-5b1d-4e16-9c0c-917f86c708a7",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/audit_logs/azure_ad_user_added_to_admin_role.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Raphaël CALVET, @MetallicHack"
+  },
+  "plataforma": "Azure",
+  "servico": "auditlogs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"auditlogs\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1098.003",
+    "T1078"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious Azure AD Administrator Role assignment",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/identity-assigned-an-azure-ad-administrator-role.md",
+    "motivo": "Termos do título: role, entra, admin, azure. Variante de Identity assigned an Azure AD Administrator Role. ATT&CK coincidente: T1098.003. Plataforma: azure."
+  }
+}

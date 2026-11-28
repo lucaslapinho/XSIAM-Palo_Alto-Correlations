@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b7e2ab8594b1fa7b",
+  "titulo": "Windows Steal Authentication Certificates - ESC1 Authentication",
+  "origem": {
+    "id": "f0306acf-a6ab-437a-bbc6-8628f8d5c97e",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_steal_authentication_certificates___esc1_authentication.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Steven Dick"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Estágio SPL adicional afeta a seleção ou a agregação: stats"
+}

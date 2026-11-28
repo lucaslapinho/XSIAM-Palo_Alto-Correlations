@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a0db9aa4defa3567",
+  "titulo": "Kubernetes Process with Resource Ratio Anomalies",
+  "origem": {
+    "id": "0d42b295-0f1f-4183-b75e-377975f47c65",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/kubernetes_process_with_resource_ratio_anomalies.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Matthew Moore, Splunk"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9794b972d4f25f58",
+  "titulo": "O365 Inbox Rules",
+  "origem": {
+    "id": "6497.7276",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/cloud/o365_inbox_rules/o365_inbox_rules-splunk-o365.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Azure mailbox rule creation",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/azure-mailbox-rule-creation.md",
+    "motivo": "A fonte abrange criação e modificação/ativação ou condições específicas dos parâmetros; o Analytics descreve somente criação de regra."
+  }
+}

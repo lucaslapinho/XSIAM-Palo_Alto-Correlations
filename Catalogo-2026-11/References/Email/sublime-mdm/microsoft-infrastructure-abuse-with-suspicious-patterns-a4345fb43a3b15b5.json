@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a4345fb43a3b15b5",
+  "titulo": "Microsoft infrastructure abuse with suspicious patterns",
+  "origem": {
+    "id": "cfe8e804-39ec-546f-9144-f721b95d9df1",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/ms_infrastructure_abuse.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, headers.hops, headers.return_path, regex.icontains, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

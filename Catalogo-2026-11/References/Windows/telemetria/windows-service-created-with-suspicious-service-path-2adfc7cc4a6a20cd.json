@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2adfc7cc4a6a20cd",
+  "titulo": "Windows Service Created with Suspicious Service Path",
+  "origem": {
+    "id": "429141be-8311-11eb-adb6-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_service_created_with_suspicious_service_path.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Mauricio Velazco, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "750e78945b3ef70c",
+  "titulo": "IIS Worker (W3WP) Spawn Command Line",
+  "origem": {
+    "id": "6108.14643",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/endpoint/iis_worker_w3wp_spawn_command_line/iis_worker_w3wp_spawn_command_line-snowflake-crowdstrikefdr_process.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ou função sem contrato comprovado: parent_process_name"
+}

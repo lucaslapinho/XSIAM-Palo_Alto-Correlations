@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "93938b6ac62d5d50",
+  "titulo": "Mailbox Export to Exchange Webserver",
+  "origem": {
+    "id": "516376b4-05cd-4122-bae0-ad7641c38d48",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/msexchange/win_exchange_proxyshell_mailbox_export.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems), Rich Warren, Christian Burkard (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "msexchange-management",
+  "status": "Avaliar dependências",
+  "motivo": "Busca por palavra sem campo exige o evento original completo.",
+  "mitre": [
+    "T1505.003"
+  ]
+}

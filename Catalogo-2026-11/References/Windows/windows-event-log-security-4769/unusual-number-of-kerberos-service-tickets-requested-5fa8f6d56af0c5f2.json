@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5fa8f6d56af0c5f2",
+  "titulo": "Unusual Number of Kerberos Service Tickets Requested",
+  "origem": {
+    "id": "eb3e6702-8936-11ec-98fe-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/unusual_number_of_kerberos_service_tickets_requested.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mauricio Velazco, Dean Luxton, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Log Security 4769",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Estágio SPL adicional afeta a seleção ou a agregação: bucket",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Weakly-Encrypted Kerberos Ticket Requested",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/weakly-encrypted-kerberos-ticket-requested.md",
+    "motivo": "Termos do título: requested, ticket, kerberos."
+  }
+}

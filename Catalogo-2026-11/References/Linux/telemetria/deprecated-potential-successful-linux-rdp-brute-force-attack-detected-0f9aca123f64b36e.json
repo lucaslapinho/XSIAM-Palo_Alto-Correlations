@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0f9aca123f64b36e",
+  "titulo": "Deprecated - Potential Successful Linux RDP Brute Force Attack Detected",
+  "origem": {
+    "id": "521fbe5c-a78d-4b6b-a323-f978b0e4c4c0",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/_deprecated/credential_access_potential_successful_linux_rdp_bruteforce.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1110",
+    "T1110.001",
+    "T1110.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Possible external RDP Brute-Force",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/possible-external-rdp-brute-force.md",
+    "motivo": "Termos do título: bruteforce, rdp. Contexto: attack. ATT&CK coincidente: T1110.001."
+  }
+}

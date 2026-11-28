@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "15d8231f7a08c54d",
+  "titulo": "AWS Route 53 Domain Transferred to Another Account",
+  "origem": {
+    "id": "b056de1a-6e6e-4e40-a67e-97c9808cf41b",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/aws/cloudtrail/aws_route_53_domain_transferred_to_another_account.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Elastic, Austin Songer @austinsonger"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw conforme perfil histórico do projeto. Validar tipos, campos e coleta da ação no tenant atual.",
+  "mitre": [
+    "T1098"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "An AWS Route 53 domain was transferred to another AWS account",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-aws-route-53-domain-was-transferred-to-another-aws-account.md",
+    "motivo": "A regra não verifica sucesso e especifica route53.amazonaws.com. O Analytics descreve transferência concluída, e o serviço de transferência precisa ser conferido na origem."
+  }
+}

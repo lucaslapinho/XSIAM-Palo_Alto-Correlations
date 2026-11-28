@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "96b4ee597c5ec984",
+  "titulo": "SMTP to the Internet on Port 26/TCP",
+  "origem": {
+    "id": "d7e62693-aab9-4f66-a21a-3d79ecdd603d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/network/command_and_control_smtp_to_the_internet_port_26.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1071",
+    "T1071.003",
+    "T1571",
+    "T1048"
+  ]
+}

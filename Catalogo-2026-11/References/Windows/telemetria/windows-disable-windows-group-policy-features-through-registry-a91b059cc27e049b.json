@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a91b059cc27e049b",
+  "titulo": "Windows Disable Windows Group Policy Features Through Registry",
+  "origem": {
+    "id": "63a449ae-9f04-11ec-945e-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_disable_windows_group_policy_features_through_registry.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Steven Dick, Teoderick Contreras, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

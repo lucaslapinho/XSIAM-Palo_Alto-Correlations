@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "60f6bbbf197d5ce5",
+  "titulo": "All Rules Have Been Deleted From The Windows Firewall Configuration",
+  "origem": {
+    "id": "79609c82-a488-426e-abcf-9f341a39365d",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/firewall_as/win_firewall_as_delete_all_rules.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "frack113, Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "firewall-as",
+  "status": "Avaliar dependências",
+  "motivo": "EventID de firewall-as ausente no manifesto verificado: 2059",
+  "mitre": [
+    "T1686.003"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b86199b9c531efb8",
+  "titulo": "Suspicious Kerberos Ticket Request via PowerShell Script - ScriptBlock",
+  "origem": {
+    "id": "a861d835-af37-4930-bcd6-5b178bfb54df",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/powershell/powershell_script/posh_ps_request_kerberos_ticket.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "frack113"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-PowerShell/PowerShellCore no preset xdr_event_log, Event ID 4104. Campos EventData nomeados: ScriptBlockText.",
+  "mitre": [
+    "T1558.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Weakly-Encrypted Kerberos Ticket Requested",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/weakly-encrypted-kerberos-ticket-requested.md",
+    "motivo": "Termos do título: ticket, kerberos. Contexto: request. ATT&CK coincidente: T1558.003."
+  }
+}

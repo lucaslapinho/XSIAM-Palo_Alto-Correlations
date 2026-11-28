@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "414b9fdfa5426f11",
+  "titulo": "Suspicious SIP Check by macOS Application",
+  "origem": {
+    "id": "1615230f-beb7-48d8-9b3f-6d10674703bf",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/discovery_suspicious_sip_check.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1082",
+    "T1497",
+    "T1497.001"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3974d1cc7edfb1f2",
+  "titulo": "Modification of WDigest Security Provider",
+  "origem": {
+    "id": "d703a5af-d5b0-43bd-8ddb-7a5d500b7da5",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/credential_access_mod_wdigest_security_provider.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1003",
+    "T1003.001",
+    "T1112"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "21cb1d86d0ba1ffb",
+  "titulo": "Azure Automation Runbook Deleted",
+  "origem": {
+    "id": "Azure.MonitorActivity.Automation.RunbookDeleted",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/azure_activity_rules/azure_automation_runbook_deleted.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Azure",
+  "servico": "MonitorActivity",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Azure.MonitorActivity e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1070"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Azure Automation Runbook Deletion",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/azure-automation-runbook-deletion.md",
+    "motivo": "Termos do título: runbook, automation, azure, delete. Plataforma: azure."
+  }
+}

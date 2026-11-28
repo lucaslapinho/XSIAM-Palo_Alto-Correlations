@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8b4331c5336c6ac3",
+  "titulo": "Amazon EKS Kubernetes Pod scan detection",
+  "origem": {
+    "id": "dbfca1dd-b8e5-4ba4-be0e-e565e5d62002",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/amazon_eks_kubernetes_pod_scan_detection.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Rod Soto, Splunk"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

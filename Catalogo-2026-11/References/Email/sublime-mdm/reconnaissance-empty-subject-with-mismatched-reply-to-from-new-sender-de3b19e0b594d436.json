@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "de3b19e0b594d436",
+  "titulo": "Reconnaissance: Empty subject with mismatched reply-to from new sender",
+  "origem": {
+    "id": "12f4bd45-a236-55c9-b16a-1bff6070e250",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/recon_empty_subject_reply-to_mismatch.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: headers.reply_to, profile.by_sender_email, sender.email."
+}

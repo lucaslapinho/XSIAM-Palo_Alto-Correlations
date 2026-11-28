@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e39796f6973e0528",
+  "titulo": "Attachment: ICS calendar invite with photo/file share lure",
+  "origem": {
+    "id": "efe0c574-5a46-534e-ac32-eeca22486f62",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_ics_invite_photo_document_share.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.file, headers.auth_summary, ml.nlu_classifier, regex.icontains, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

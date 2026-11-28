@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "71c788fd3f159986",
+  "titulo": "M365 SharePoint Site Administrator Added",
+  "origem": {
+    "id": "98ebd6a1-77db-4fe1-b4fd-1bd3c737b780",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/o365/privilege_escalation_sharepoint_site_collection_admin_added.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic, Austin Songer"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "SharePoint",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Predicados keyword KQL sobre eventos o365. Confirmar dataset, capitalização e tipos de campos do payload original no tenant. Janela configurada no Query Center.",
+  "mitre": [
+    "T1098",
+    "T1098.003"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "SharePoint Site Collection admin group addition",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/sharepoint-site-collection-admin-group-addition.md",
+    "motivo": "A regra auditada inclui SharePoint e OneDrive. O Analytics descreve a adição em SharePoint e a variação de site pessoal; confirmar as duas rotas de telemetria."
+  }
+}

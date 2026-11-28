@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "49306ff92313a8d0",
+  "titulo": "OpenCanary - MSSQL Login Attempt Via SQLAuth",
+  "origem": {
+    "id": "3ec9a16d-0b4f-4967-9542-ebf38ceac7dd",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/opencanary/opencanary_mssql_login_sqlauth.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Security Onion Solutions"
+  },
+  "plataforma": "Opencanary",
+  "servico": "application",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"category\":\"application\",\"product\":\"opencanary\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1003",
+    "T1213"
+  ]
+}

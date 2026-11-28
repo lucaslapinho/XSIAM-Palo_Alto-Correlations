@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "304144cff8a15b0b",
+  "titulo": "AWS EFS Fileshare Mount Modified or Deleted",
+  "origem": {
+    "id": "6a7ba45c-63d8-473e-9736-2eaabff79964",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/aws/cloudtrail/aws_efs_fileshare_mount_modified_or_deleted.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Songer @austinsonger"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw conforme perfil histórico do projeto. Validar tipos, campos e coleta da ação no tenant atual.",
+  "mitre": [
+    "T1485"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "An AWS EFS File-share mount was deleted",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-aws-efs-file-share-mount-was-deleted.md",
+    "motivo": "A regra aceita DeleteMountTarget sem declarar sucesso. A documentação descreve a exclusão efetiva do ponto de montagem."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b776695574b55b54",
+  "titulo": "Spoolsv Writing a DLL",
+  "origem": {
+    "id": "d5bf5cf2-da71-11eb-92c2-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/spoolsv_writing_a_dll.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mauricio Velazco, Michael Haag, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

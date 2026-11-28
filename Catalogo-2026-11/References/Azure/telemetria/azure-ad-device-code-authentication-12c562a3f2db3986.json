@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "12c562a3f2db3986",
+  "titulo": "Azure AD Device Code Authentication",
+  "origem": {
+    "id": "d68d8732-6f7e-4ee5-a6eb-737f2b990b91",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/azure_ad_device_code_authentication.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mauricio Velazco, Gowthamaraj Rajendran,  Splunk"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious Entra ID Device Code Authentication Flow",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/suspicious-entra-id-device-code-authentication-flow.md",
+    "motivo": "Termos do título: code, entra, auth, azure. Plataforma: azure."
+  }
+}

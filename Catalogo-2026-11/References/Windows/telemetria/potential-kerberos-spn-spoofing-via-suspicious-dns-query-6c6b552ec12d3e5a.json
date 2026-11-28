@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6c6b552ec12d3e5a",
+  "titulo": "Potential Kerberos SPN Spoofing via Suspicious DNS Query",
+  "origem": {
+    "id": "99ac5005-8a9e-4625-a0af-5f7bb447204b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/credential_access_kerberos_coerce_dns.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1557",
+    "T1557.001",
+    "T1187"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Possible Kerberos relay attack",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/possible-kerberos-relay-attack.md",
+    "motivo": "Termos do título: kerberos. Contexto: relay, attack. Plataforma: windows."
+  }
+}

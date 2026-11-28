@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ca4c56f3c10ad730",
+  "titulo": "Azure VNet Firewall Policy Deleted",
+  "origem": {
+    "id": "e02bd3ea-72c6-4181-ac2b-0f83d17ad969",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/defense_evasion_network_firewall_policy_deletion.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1562",
+    "T1562.007"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "An Azure Firewall policy deletion",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-azure-firewall-policy-deletion.md",
+    "motivo": "Termos do título: firewall, policy, azure, delete. Plataforma: azure."
+  }
+}

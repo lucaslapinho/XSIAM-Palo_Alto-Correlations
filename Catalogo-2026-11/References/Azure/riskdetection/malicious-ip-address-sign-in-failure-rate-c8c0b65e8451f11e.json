@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c8c0b65e8451f11e",
+  "titulo": "Malicious IP Address Sign-In Failure Rate",
+  "origem": {
+    "id": "a3f55ebd-0c01-4ed6-adc0-8fb76d8cd3cd",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/identity_protection/azure_identity_protection_malicious_ip_address.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Mark Morowczynski '@markmorow', Gloria Lee, '@gleeiamglo'"
+  },
+  "plataforma": "Azure",
+  "servico": "riskdetection",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"riskdetection\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1090"
+  ]
+}

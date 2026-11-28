@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8fb587abf84314b8",
+  "titulo": "AWS STS GetSessionToken by IAM User",
+  "origem": {
+    "id": "AWS.STS.GetSessionToken.Misuse",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_cloudtrail_rules/aws_sts_getsessiontoken_misuse.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw. 4 testes Panther reproduzidos em avaliador local do predicado. Validar coleta da ação no tenant. Configurações de alerta/deduplicação pertencem ao agendamento.",
+  "mitre": [
+    "T1550.001",
+    "T1548"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "AWS STS temporary credentials were generated",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-sts-temporary-credentials-were-generated.md",
+    "motivo": "A fonte identifica especificamente GetSessionToken por IAMUser. A lista de operações STS considerada pelo Analytics não é publicada."
+  }
+}

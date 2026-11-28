@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "fb6b1ac4db8cc39f",
+  "titulo": "Potential Modification of Accessibility Binaries",
+  "origem": {
+    "id": "7405ddf1-6c8e-41ce-818f-48bea6bcaed8",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/persistence_priv_escalation_via_accessibility_features.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: user.name",
+  "mitre": [
+    "T1546",
+    "T1546.008"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "44370b6861dec70c",
+  "titulo": "Link: Commonly Abused Web Service redirecting to ZIP file",
+  "origem": {
+    "id": "a1132f52-101c-5675-baa2-fc14c49a2315",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_commonly_abused_web_service_redirecting_to_zip_file.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, ml.link_analysis, network.whois, strings.iends_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

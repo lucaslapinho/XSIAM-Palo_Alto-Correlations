@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "aacba8db55cb5afc",
+  "titulo": "Entra ID Service Principal Created",
+  "origem": {
+    "id": "60b6b72f-0fbc-47e7-9895-9ba7627a8b50",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/persistence_entra_id_service_principal_created.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1136",
+    "T1136.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "A Service Principal was created in Azure",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-service-principal-was-created-in-azure.md",
+    "motivo": "Termos do título: principal, azure, service, create. Plataforma: azure."
+  }
+}

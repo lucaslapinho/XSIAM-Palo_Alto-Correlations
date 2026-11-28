@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5e99a808fa770ae4",
+  "titulo": "Google Workspace Application Removed",
+  "origem": {
+    "id": "ee2803f0-71c8-4831-b48b-a1fc57601ee4",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/gcp/gworkspace/admin/gcp_gworkspace_application_removed.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Songer"
+  },
+  "plataforma": "GCP",
+  "servico": "google_workspace.admin",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"gcp\",\"service\":\"google_workspace.admin\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "A Google Workspace user was removed from a group",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-google-workspace-user-was-removed-from-a-group.md",
+    "motivo": "Termos do título: gworkspace, delete. Plataforma: gws."
+  }
+}

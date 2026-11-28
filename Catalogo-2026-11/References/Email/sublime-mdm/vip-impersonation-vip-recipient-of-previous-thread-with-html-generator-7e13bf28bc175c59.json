@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7e13bf28bc175c59",
+  "titulo": "VIP impersonation: VIP recipient of previous thread with HTML generator",
+  "origem": {
+    "id": "77839c4f-2c61-5360-ade4-a32a211340e0",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/vip_impersonation_prev_thread_html_generator.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.html, body.previous_threads, regex.icontains, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

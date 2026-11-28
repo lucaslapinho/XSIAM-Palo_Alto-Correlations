@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "17aae4223bc6c57b",
+  "titulo": "ESXi Host Prepared for an Unsigned Install",
+  "origem": {
+    "id": "12c56e4a-8d36-5dab-a5b6-5322db31c901",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/vsphere/defense_evasion_esxi_ssh_execinstalledonly_forced_vib.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Vsphere",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1562",
+    "T1562.001",
+    "T1553",
+    "T1553.006",
+    "T1021",
+    "T1021.004"
+  ]
+}

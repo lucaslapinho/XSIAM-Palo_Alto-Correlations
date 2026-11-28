@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7503c4828aa5c980",
+  "titulo": "Entra ID Device-Bound PRT from Unusual Device IP",
+  "origem": {
+    "id": "9e8d9bb5-6d3a-4431-a0d0-8d0475e726a4",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/credential_access_entra_id_prt_from_unusual_device_ip.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1528",
+    "T1539",
+    "T1550",
+    "T1550.001",
+    "T1078",
+    "T1078.004"
+  ]
+}

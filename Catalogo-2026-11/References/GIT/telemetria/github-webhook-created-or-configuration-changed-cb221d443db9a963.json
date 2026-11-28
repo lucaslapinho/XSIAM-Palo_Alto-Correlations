@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cb221d443db9a963",
+  "titulo": "GitHub Webhook Created or Configuration Changed",
+  "origem": {
+    "id": "ac34a5d9-352e-434a-8a17-dc55a49ee740",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/github/collection_github_webhook_created_or_modified.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "GIT",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1213",
+    "T1213.003",
+    "T1567",
+    "T1567.004"
+  ]
+}

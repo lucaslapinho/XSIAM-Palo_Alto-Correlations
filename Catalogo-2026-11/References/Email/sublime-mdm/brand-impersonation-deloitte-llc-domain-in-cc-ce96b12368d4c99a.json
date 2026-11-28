@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ce96b12368d4c99a",
+  "titulo": "Brand impersonation: Deloitte LLC domain in CC",
+  "origem": {
+    "id": "372f5c7f-eb89-56c7-897b-1ec30bfb26d3",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/brand_impersonation_deloitte_in_cc.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.previous_threads.",
+  "mitre": [
+    "T1566"
+  ]
+}

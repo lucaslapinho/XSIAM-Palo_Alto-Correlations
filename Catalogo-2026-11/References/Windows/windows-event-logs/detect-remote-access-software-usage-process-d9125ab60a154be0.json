@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d9125ab60a154be0",
+  "titulo": "Detect Remote Access Software Usage Process",
+  "origem": {
+    "id": "ffd5e001-2e34-48f4-97a2-26dc4bb08178",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/detect_remote_access_software_usage_process.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Steven Dick, Sebastian Wurl, Onur Mustafa Erdogan, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Avaliar dependências",
+  "motivo": "Agregação, datamodel ou medidas do tstats requerem tradução específica."
+}

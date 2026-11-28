@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0b616f9ce00cc530",
+  "titulo": "Suspicious Download and Execute Pattern via Curl/Wget",
+  "origem": {
+    "id": "a2d9e2f3-0f43-4c7a-bcd9-9acfc0d723aa",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/process_creation/proc_creation_lnx_curl_wget_exec_tmp.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Aayush Gupta"
+  },
+  "plataforma": "Linux",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (linux).",
+  "mitre": [
+    "T1059.004",
+    "T1203"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon Node.js package process execution using curl or wget",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-node-js-package-process-execution.md",
+    "motivo": "Termos do título: wget, curl, execute. Variante de Uncommon Node.js package process execution."
+  }
+}

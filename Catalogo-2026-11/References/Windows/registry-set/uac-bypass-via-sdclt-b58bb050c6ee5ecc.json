@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b58bb050c6ee5ecc",
+  "titulo": "UAC Bypass via Sdclt",
+  "origem": {
+    "id": "5b872a46-3b90-45c1-8419-f675db8053aa",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/registry/registry_set/registry_set_uac_bypass_sdclt.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Omer Yampel, Christian Burkard (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "registry_set",
+  "status": "Avaliar dependências",
+  "motivo": "Regex exige validação de dialeto PCRE/RE2 para ev_details",
+  "mitre": [
+    "T1548.002"
+  ]
+}

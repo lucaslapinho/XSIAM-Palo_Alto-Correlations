@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ec7c5234d9e1e487",
+  "titulo": "Linux Auditd File Permission Modification Via Chmod",
+  "origem": {
+    "id": "5f1d2ea7-eec0-4790-8b24-6875312ad492",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/linux_auditd_file_permission_modification_via_chmod.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Splunk, Ivar Nygård"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

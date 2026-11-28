@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9f1bcb8b88a63560",
+  "titulo": "Kubernetes Pod with Dangerous Linux Capabilities",
+  "origem": {
+    "id": "Kubernetes.Pod.Dangerous.Capabilities",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/kubernetes_rules/k8s_pod_dangerous_capabilities.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "SaaS",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Amazon.EKS.Audit, Azure.MonitorActivity, GCP.AuditLog e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1611",
+    "T1068"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0751e7af5e10dc5f",
+  "titulo": "First Occurrence of a Web Server Segmentation Fault",
+  "origem": {
+    "id": "98dd5283-970b-40a9-bc12-61661b25b514",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/impact_first_occurrence_web_server_segmentation_fault.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Cross-Platform",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1499",
+    "T1499.004",
+    "T1190"
+  ]
+}

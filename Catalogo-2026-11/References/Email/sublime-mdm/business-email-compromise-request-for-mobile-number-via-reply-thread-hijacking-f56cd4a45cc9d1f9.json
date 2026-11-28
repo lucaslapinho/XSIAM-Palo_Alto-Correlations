@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f56cd4a45cc9d1f9",
+  "titulo": "Business Email Compromise: Request for mobile number via reply thread hijacking",
+  "origem": {
+    "id": "0282f346-7175-5d9c-9b10-a3e99462d263",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/body_bec_mobile_solicitation_reply_thread.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.previous_threads, headers.auth_summary, headers.in_reply_to, headers.references, ml.nlu_classifier, profile.by_sender, regex.icontains, sender.display_name, sender.email, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a997a133029708fa",
+  "titulo": "Link: URL shortener chaining to workers.dev redirect",
+  "origem": {
+    "id": "6d8aca1f-d235-5afa-9b7e-fbe4475f6201",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_url_shortner_workers_dev.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, ml.link_analysis.",
+  "mitre": [
+    "T1566"
+  ]
+}

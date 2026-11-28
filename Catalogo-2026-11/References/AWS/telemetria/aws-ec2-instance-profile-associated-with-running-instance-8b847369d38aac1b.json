@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8b847369d38aac1b",
+  "titulo": "AWS EC2 Instance Profile Associated with Running Instance",
+  "origem": {
+    "id": "e5f9a1b2-3c4d-4e6f-a7b8-9c0d1e2f3a4b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/privilege_escalation_ec2_instance_profile_associated_with_running_instance.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo ECS requer mapeamento adicional: aws.cloudtrail.user_identity.invoked_by",
+  "mitre": [
+    "T1548",
+    "T1548.005",
+    "T1078",
+    "T1078.004"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "IAM instance profile was associated with EC2 instance",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/iam-instance-profile-was-associated-with-ec2-instance.md",
+    "motivo": "O Analytics descreve associação de perfil à instância. A origem também seleciona substituição do perfil ou outras operações EC2."
+  }
+}

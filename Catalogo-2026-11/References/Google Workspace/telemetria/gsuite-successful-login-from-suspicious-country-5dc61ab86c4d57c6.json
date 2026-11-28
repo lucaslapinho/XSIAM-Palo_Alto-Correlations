@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5dc61ab86c4d57c6",
+  "titulo": "GSUITE Successful login from Suspicious Country",
+  "origem": {
+    "id": "12380.17457",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/cloud/gsuite_successful_login_from_suspicious_country/gsuite_successful_login_from_suspicious_country-splunk-gsuite.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Google Workspace",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "A service account successfully logged in from a new country or ASN",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-user-logged-in-from-an-abnormal-country-or-asn.md",
+    "motivo": "Termos do título: country, success, login. Variante de A user logged in from an abnormal country or ASN."
+  }
+}

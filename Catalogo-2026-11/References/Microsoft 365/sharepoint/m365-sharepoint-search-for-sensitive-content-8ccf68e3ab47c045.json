@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8ccf68e3ab47c045",
+  "titulo": "M365 SharePoint Search for Sensitive Content",
+  "origem": {
+    "id": "4f2654e4-125b-11f1-af7d-f661ea17fbce",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/o365/discovery_sharepoint_sensitive_term_search.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "SharePoint",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1619",
+    "T1213",
+    "T1213.002",
+    "T1530"
+  ]
+}

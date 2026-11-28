@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7fcb5b36f10274cf",
+  "titulo": "BEC/Fraud: Job scam fake thread or plaintext pivot to freemail",
+  "origem": {
+    "id": "ce21c151-90c2-5573-b19e-3dcbcfc0a195",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/body_job_scam_freemail_pivot.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.html, body.links, headers.in_reply_to, headers.references, ml.nlu_classifier, regex.extract, regex.icontains, sender.email, strings.ilike, strings.parse_email.",
+  "mitre": [
+    "T1566"
+  ]
+}

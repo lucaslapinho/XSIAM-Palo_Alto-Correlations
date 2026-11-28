@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7bfdebe8f400cc3b",
+  "titulo": "New Cron File Created",
+  "origem": {
+    "id": "6c4e2f43-d94d-4ead-b64d-97e53fa2bd05",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/file_event/file_event_lnx_susp_cron_file_created.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Roberto Rodriguez (Cyb3rWard0g), OTR (Open Threat Research), MSTIC"
+  },
+  "plataforma": "Linux",
+  "servico": "file_event",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"linux\",\"category\":\"file_event\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1053.003"
+  ]
+}

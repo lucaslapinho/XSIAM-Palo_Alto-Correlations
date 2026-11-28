@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "739a3f90f08edff7",
+  "titulo": "Attempt to Modify an Okta Policy",
+  "origem": {
+    "id": "6731fbf2-8f28-49ed-9ab9-9a918ceb5a45",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/okta/defense_evasion_okta_attempt_to_modify_okta_policy.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Okta",
+  "servico": "System Log",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Predicados keyword KQL sobre eventos okta. Confirmar dataset, capitalização e tipos de campos do payload original no tenant. Janela configurada no Query Center.",
+  "mitre": [
+    "T1484",
+    "T1556",
+    "T1562",
+    "T1562.007"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "A user modified an Okta policy rule",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-user-modified-an-okta-policy-rule.md",
+    "motivo": "Termos do título: okta, policy, change. ATT&CK coincidente: T1484, T1556. Plataforma: okta."
+  }
+}

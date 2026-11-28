@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "08f5f42f7e1878c6",
+  "titulo": "Webshell Remote Command Execution",
+  "origem": {
+    "id": "c0d3734d-330f-4a03-aae2-65dacc6a8222",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/auditd/syscall/lnx_auditd_web_rce.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Ilyas Ochkov, Beyu Denis, oscd.community"
+  },
+  "plataforma": "Linux",
+  "servico": "auditd",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"linux\",\"service\":\"auditd\",\"definition\":\"Required auditd configuration:\\n-a always,exit -F arch=b32 -S execve -F euid=33 -k detect_execve_www\\n-a always,exit -F arch=b64 -S execve -F euid=33 -k detect_execve_www\\n-a always,exit -F arch=b32 -S execveat -F euid=33 -k detect_execve_www\\n-a always,exit -F arch=b64 -S execveat -F euid=33 -k detect_execve_www\\nChange the number \\\"33\\\" to the ID of your WebServer user. Default: www-data:x:33:33\\n\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1505.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Web server CGO executed a process following a potential Webshell dropped",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/web-server-cgo-executed-a-process-following-a-potential-webshell-dropped.md",
+    "motivo": "Termos do título: webshell, execute. Contexto: web. ATT&CK coincidente: T1505.003."
+  }
+}

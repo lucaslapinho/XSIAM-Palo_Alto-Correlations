@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7c28f21b3eaa0ae0",
+  "titulo": "Potential Protocol Tunneling via Cloudflared",
+  "origem": {
+    "id": "d6e1b3f0-8a2c-4e7d-b5f9-1c0e3a6d8b2f",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/command_and_control_tunnel_cloudflared.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: ?process.pe.original_file_name",
+  "mitre": [
+    "T1090",
+    "T1090.002",
+    "T1572"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bd61258683feefd4",
+  "titulo": "Script Execution via Microsoft HTML Application",
+  "origem": {
+    "id": "181f6b23-3799-445e-9589-0018328a9e46",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_script_via_html_app.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Operador de origem sem tradutor.",
+  "mitre": [
+    "T1218",
+    "T1218.005",
+    "T1218.011",
+    "T1059",
+    "T1059.005",
+    "T1059.007"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Microsoft HTML Application Host spawns from CMD or PowerShell",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/microsoft-html-application-host-spawns-from-cmd-or-powershell.md",
+    "motivo": "Termos do título: html, application, microsoft. ATT&CK coincidente: T1218.005."
+  }
+}

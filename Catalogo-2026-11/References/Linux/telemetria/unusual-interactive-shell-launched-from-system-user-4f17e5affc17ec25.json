@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4f17e5affc17ec25",
+  "titulo": "Unusual Interactive Shell Launched from System User",
+  "origem": {
+    "id": "9c5b2382-19d2-4b5d-8f14-9e1631a3acdb",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/defense_evasion_interactive_shell_from_system_user.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1078",
+    "T1078.003",
+    "T1564",
+    "T1564.002",
+    "T1059",
+    "T1059.004"
+  ]
+}

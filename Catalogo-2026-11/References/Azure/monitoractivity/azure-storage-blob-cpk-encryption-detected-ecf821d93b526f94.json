@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ecf821d93b526f94",
+  "titulo": "Azure Storage Blob CPK Encryption Detected",
+  "origem": {
+    "id": "Azure.MonitorActivity.Storage.Blob.CPKEncryptionDetected",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/azure_activity_rules/azure_storage_blob_cpk_encryption_detected.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Azure",
+  "servico": "MonitorActivity",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Azure.MonitorActivity e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1486",
+    "T1490"
+  ]
+}

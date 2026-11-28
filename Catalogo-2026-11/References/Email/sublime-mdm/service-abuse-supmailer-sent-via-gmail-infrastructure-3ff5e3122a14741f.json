@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3ff5e3122a14741f",
+  "titulo": "Service abuse: Supmailer sent via Gmail infrastructure",
+  "origem": {
+    "id": "b0b8b538-7bad-56da-94a1-2a53e8af0248",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/service_abuse_supmailer_gmail_infrax.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: headers.hops, headers.mailer, headers.return_path, strings.ilike.",
+  "mitre": [
+    "T1566"
+  ]
+}

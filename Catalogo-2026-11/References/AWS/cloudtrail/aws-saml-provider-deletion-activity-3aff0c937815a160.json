@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3aff0c937815a160",
+  "titulo": "AWS SAML Provider Deletion Activity",
+  "origem": {
+    "id": "ccd6a6c8-bb4e-4a91-9d2a-07e632819374",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/aws/cloudtrail/aws_delete_saml_provider.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Ivan Saakov"
+  },
+  "plataforma": "AWS",
+  "servico": "cloudtrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo CloudTrail sem equivalência escalar validada: status",
+  "mitre": [
+    "T1078.004",
+    "T1531"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "An AWS SAML provider was modified",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-aws-saml-provider-was-modified.md",
+    "motivo": "Termos do título: saml, provider, aws. Plataforma: aws."
+  }
+}

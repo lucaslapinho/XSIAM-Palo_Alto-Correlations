@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "27f91944253fbef0",
+  "titulo": "Git Hook Command Execution",
+  "origem": {
+    "id": "dc61f382-dc0c-4cc0-a845-069f2a071704",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_git_hook_execution.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1543",
+    "T1546",
+    "T1574",
+    "T1059",
+    "T1059.004"
+  ]
+}

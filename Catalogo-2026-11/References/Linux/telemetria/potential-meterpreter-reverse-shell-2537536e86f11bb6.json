@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2537536e86f11bb6",
+  "titulo": "Potential Meterpreter Reverse Shell",
+  "origem": {
+    "id": "5c895b4f-9133-4e68-9e23-59902175355c",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/execution_shell_via_meterpreter_linux.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1059",
+    "T1059.004",
+    "T1071",
+    "T1016",
+    "T1082",
+    "T1087",
+    "T1087.001"
+  ]
+}

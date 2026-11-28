@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ba54d87e3255682f",
+  "titulo": "Okta ThreatInsight Threat Detected",
+  "origem": {
+    "id": "140504ae-5fe2-4d65-b2bc-a211813fbca6",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/okta_threatinsight_threat_detected.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Mauricio Velazco, Splunk"
+  },
+  "plataforma": "Okta",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Okta Reported Threat Detected",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/okta-reported-threat-detected.md",
+    "motivo": "O sinal original é o evento de ameaça detectada no Okta. O Analytics documenta uma janela de três horas e variação por repetição no IP; equivalência de emissão individual pendente."
+  }
+}

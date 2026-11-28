@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7bbb762539252e92",
+  "titulo": "Enumeration of Users or Groups via Built-in Commands",
+  "origem": {
+    "id": "6e9b351e-a531-4bdc-b73e-7034d6eed7ff",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/discovery_users_domain_built_in_commands.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Tipo de literal sem correspondência.",
+  "mitre": [
+    "T1069",
+    "T1069.001",
+    "T1069.002",
+    "T1087",
+    "T1087.001",
+    "T1087.002"
+  ]
+}

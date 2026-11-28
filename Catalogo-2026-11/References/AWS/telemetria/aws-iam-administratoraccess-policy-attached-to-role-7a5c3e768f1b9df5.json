@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7a5c3e768f1b9df5",
+  "titulo": "AWS IAM AdministratorAccess Policy Attached to Role",
+  "origem": {
+    "id": "dde13d58-bc39-4aa0-87fd-b4bdbf4591da",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/privilege_escalation_iam_administratoraccess_policy_attached_to_role.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1098",
+    "T1098.003"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "IAM policy was attached to role",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/iam-policy-was-attached-to-role.md",
+    "motivo": "A origem exige AdministratorAccess; a descrição da variante administrativa não especifica os ARNs de políticas que fazem disparar o detector."
+  }
+}

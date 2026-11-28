@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e62d275df13038e1",
+  "titulo": "Relevant Anti-Virus Signature Keywords In Application Log",
+  "origem": {
+    "id": "78bc5783-81d9-4d73-ac97-59f6db4f72a8",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/application/Other/win_av_relevant_match.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems), Arnim Rupp"
+  },
+  "plataforma": "Windows",
+  "servico": "application",
+  "status": "Avaliar dependências",
+  "motivo": "Busca por palavra sem campo exige o evento original completo.",
+  "mitre": [
+    "T1588"
+  ]
+}

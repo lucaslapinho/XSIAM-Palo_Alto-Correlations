@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a03626dc02fcb2d1",
+  "titulo": "OpenCanary - SSH Login Attempt",
+  "origem": {
+    "id": "ff7139bc-fdb1-4437-92f2-6afefe8884cb",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/opencanary/opencanary_ssh_login_attempt.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Security Onion Solutions"
+  },
+  "plataforma": "Opencanary",
+  "servico": "application",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"category\":\"application\",\"product\":\"opencanary\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1133",
+    "T1021",
+    "T1078"
+  ]
+}

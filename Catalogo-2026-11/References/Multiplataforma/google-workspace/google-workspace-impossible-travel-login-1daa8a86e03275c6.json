@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1daa8a86e03275c6",
+  "titulo": "Google Workspace Impossible Travel Login",
+  "origem": {
+    "id": "aff74d85-5bfa-4ff1-ace2-4e3995a37cfa",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/google_workspace/initial_access_google_workspace_login_impossible_travel.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Google_Workspace",
+  "status": "Reter • revisar Analytics",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1078",
+    "T1078.004",
+    "T1528",
+    "T1557"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Possible Impossible Travel Pattern - SSO",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/possible-impossible-travel-pattern-sso.md",
+    "motivo": "Termos do título: travel, impossible. Contexto: pattern. ATT&CK coincidente: T1078. Plataforma: gws."
+  }
+}

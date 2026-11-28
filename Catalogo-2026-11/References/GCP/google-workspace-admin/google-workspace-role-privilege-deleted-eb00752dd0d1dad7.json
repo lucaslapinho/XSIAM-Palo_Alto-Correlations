@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "eb00752dd0d1dad7",
+  "titulo": "Google Workspace Role Privilege Deleted",
+  "origem": {
+    "id": "bf638ef7-4d2d-44bb-a1dc-a238252e6267",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/gcp/gworkspace/admin/gcp_gworkspace_role_privilege_deleted.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Songer"
+  },
+  "plataforma": "GCP",
+  "servico": "google_workspace.admin",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"gcp\",\"service\":\"google_workspace.admin\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "A Google Workspace Role privilege was deleted",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-google-workspace-role-privilege-was-deleted.md",
+    "motivo": "Termos do título: gworkspace, privilege, role, delete. Plataforma: gws."
+  }
+}

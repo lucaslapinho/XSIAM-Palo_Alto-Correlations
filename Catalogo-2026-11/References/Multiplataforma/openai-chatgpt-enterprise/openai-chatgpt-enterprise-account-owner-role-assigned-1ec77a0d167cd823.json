@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1ec77a0d167cd823",
+  "titulo": "OpenAI ChatGPT Enterprise Account Owner Role Assigned",
+  "origem": {
+    "id": "109e5d9f-3436-4ea9-8660-1810b5d40237",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/openai_chatgpt_enterprise/persistence_openai_chatgpt_enterprise_account_owner_role_assigned.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Openai_Chatgpt_Enterprise",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1098",
+    "T1098.003"
+  ]
+}

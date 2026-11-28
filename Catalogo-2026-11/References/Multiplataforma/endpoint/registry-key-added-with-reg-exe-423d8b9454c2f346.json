@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "423d8b9454c2f346",
+  "titulo": "Registry key added with reg.exe",
+  "origem": {
+    "id": "6732.18712",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/endpoint/registry_key_added_with_reg/registry_key_added_with_reg-splunk-edr.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Image file execution options (IFEO) registry key set using reg.exe",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/image-file-execution-options-ifeo-registry-key-set.md",
+    "motivo": "Termos do título: reg, key, registry. Predicado-fonte e ficha nativa contêm reg.exe. Variante de Image file execution options (IFEO) registry key set."
+  }
+}

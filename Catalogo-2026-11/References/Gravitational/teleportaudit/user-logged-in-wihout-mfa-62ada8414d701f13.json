@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "62ada8414d701f13",
+  "titulo": "User Logged in wihout MFA",
+  "origem": {
+    "id": "Teleport.LocalUserLoginWithoutMFA",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/gravitational_teleport_rules/teleport_local_user_login_without_mfa.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Gravitational",
+  "servico": "TeleportAudit",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Gravitational.TeleportAudit e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1078"
+  ]
+}

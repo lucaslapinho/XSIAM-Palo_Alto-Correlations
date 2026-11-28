@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 501747,
+    "name": "CAT_WINDOWS_HackTool - Certify Execution [b4f25ac0]",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para Description, OriginalFileName.\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter agent_os_type = ENUM.AGENT_OS_WINDOWS\n| filter event_type = ENUM.PROCESS and event_sub_type = ENUM.PROCESS_START\n| alter pe_description = action_process_file_info -> description\n| alter pe_original_name = action_process_file_info -> original_name\n| filter (((action_process_image_path != null and action_process_image_path ~= \"\"\"(?is)^.*\\\\x5cCertify\\\\x2eexe$\"\"\") or (pe_original_name != null and pe_original_name = \"Certify.exe\") or (pe_description != null and pe_description contains \"Certify\")) or ((action_process_image_command_line != null and (action_process_image_command_line contains \".exe cas \" or action_process_image_command_line contains \".exe find \" or action_process_image_command_line contains \".exe pkiobjects \" or action_process_image_command_line contains \".exe request \" or action_process_image_command_line contains \".exe download \")) and (action_process_image_command_line != null and (action_process_image_command_line contains \" /vulnerable\" or action_process_image_command_line contains \" /template:\" or action_process_image_command_line contains \" /altname:\" or action_process_image_command_line contains \" /domain:\" or action_process_image_command_line contains \" /path:\" or action_process_image_command_line contains \" /ca:\"))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_hktl_certify.yml | Autoria pH-T (Nextron Systems)",
+    "alert_name": "CAT_WINDOWS_HackTool - Certify Execution [b4f25ac0]",
+    "alert_category": "CREDENTIAL_ACCESS",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra HackTool - Certify Execution. Endpoint $agent_hostname . Autoria da regra Sigma pH-T (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0006 - Credential Access": [
+        "T1649 - Steal or Forge Authentication Certificates"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

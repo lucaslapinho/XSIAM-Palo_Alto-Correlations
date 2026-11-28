@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "599247bb5208ede3",
+  "titulo": "Remote DLL Load Via Rundll32.EXE",
+  "origem": {
+    "id": "f40017b3-cb2e-4335-ab5d-3babf679c1de",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/image_load/image_load_rundll32_remote_share_load.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 7. Campos EventData nomeados: Image, ImageLoaded.",
+  "mitre": [
+    "T1204.002"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "LSASS memory dump via rundll32 comsvcs.dll",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/abusable-command-line-activity-by-untrusted-causality-actor.md",
+    "motivo": "Termos do título: rundll32, dll. Variante de Abusable command-line activity by untrusted causality actor. Plataforma: windows."
+  }
+}

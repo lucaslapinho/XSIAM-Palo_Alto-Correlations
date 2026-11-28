@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "fe1214853fc4c876",
+  "titulo": "MongoDB 2FA Disabled",
+  "origem": {
+    "id": "MongoDB.2FA.Disabled",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/mongodb_rules/mongodb_2fa_disabled.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "MongoDB",
+  "servico": "OrganizationEvent",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MongoDB.OrganizationEvent e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

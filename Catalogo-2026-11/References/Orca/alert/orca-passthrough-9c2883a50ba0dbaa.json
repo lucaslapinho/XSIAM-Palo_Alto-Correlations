@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9c2883a50ba0dbaa",
+  "titulo": "Orca Passthrough",
+  "origem": {
+    "id": "Orca.Passthrough",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/orca_rules/orca_passthrough.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Orca",
+  "servico": "Alert",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Orca.Alert e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

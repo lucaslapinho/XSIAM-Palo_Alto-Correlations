@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "95a39f1bf517df14",
+  "titulo": "Attachment: Fake secure message and suspicious indicators",
+  "origem": {
+    "id": "20a34d94-61b7-5f8c-8070-47edce70e5de",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_credential_phishing_secure_message.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.links, file.explode, headers.auth_summary, headers.domains, headers.hops, ml.nlu_classifier, profile.by_sender, sender.email, strings.contains, strings.icontains, strings.strings.",
+  "mitre": [
+    "T1566"
+  ]
+}

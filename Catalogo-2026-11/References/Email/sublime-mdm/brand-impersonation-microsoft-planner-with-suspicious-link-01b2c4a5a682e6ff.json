@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "01b2c4a5a682e6ff",
+  "titulo": "Brand impersonation: Microsoft Planner with suspicious link",
+  "origem": {
+    "id": "ea363c08-479f-5437-9b5d-3d9e07098200",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/brand_impersonation_ms_planner.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.parse_exif, body.current_thread, body.links, headers.auth_summary, headers.in_reply_to, headers.references, ml.nlu_classifier, profile.by_sender, regex.icontains, sender.email, strings.icontains, strings.ilike.",
+  "mitre": [
+    "T1566"
+  ]
+}

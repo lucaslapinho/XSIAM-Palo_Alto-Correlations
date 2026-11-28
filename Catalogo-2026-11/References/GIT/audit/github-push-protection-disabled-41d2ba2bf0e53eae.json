@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "41d2ba2bf0e53eae",
+  "titulo": "Github Push Protection Disabled",
+  "origem": {
+    "id": "ccd55945-badd-4bae-936b-823a735d37dd",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/github/audit/github_push_protection_disabled.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Muhammad Faisal (@faisalusuf)"
+  },
+  "plataforma": "GIT",
+  "servico": "audit",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"github\",\"service\":\"audit\",\"definition\":\"Requirements: The audit log streaming feature must be enabled to be able to receive such logs. You can enable following the documentation here: https://docs.github.com/en/enterprise-cloud@latest/admin/monitoring-activity-in-your-enterprise/reviewing-audit-logs-for-your-enterprise/streaming-the-audit-log-for-your-enterprise#setting-up-audit-log-streaming\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1685"
+  ]
+}

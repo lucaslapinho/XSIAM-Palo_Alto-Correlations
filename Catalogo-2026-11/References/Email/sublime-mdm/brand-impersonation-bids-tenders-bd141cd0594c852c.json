@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bd141cd0594c852c",
+  "titulo": "Brand impersonation: Bids & Tenders",
+  "origem": {
+    "id": "a525a341-3bd1-5acc-8275-0a8a3a5c532b",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/brand_impersonation_bids_tenders.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, ml.link_analysis, sender.email, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

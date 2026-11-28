@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ee831b66826c2083",
+  "titulo": "User Logged in as root",
+  "origem": {
+    "id": "Teleport.RootLogin",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/gravitational_teleport_rules/teleport_root_login.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Gravitational",
+  "servico": "TeleportAudit",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Gravitational.TeleportAudit e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1059"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3e76007f5fa0d00b",
+  "titulo": "Attachment: Potential sandbox evasion in Office file",
+  "origem": {
+    "id": "1c591681-3f02-5d1e-be08-fc1e6793c68b",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_potential_sandbox_evasion_in_office_file.yml",
+    "licenca": "MIT",
+    "autoria": "{'twitter': 'ajpc500'}"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: file.explode, strings.ilike, strings.strings.",
+  "mitre": [
+    "T1566"
+  ]
+}

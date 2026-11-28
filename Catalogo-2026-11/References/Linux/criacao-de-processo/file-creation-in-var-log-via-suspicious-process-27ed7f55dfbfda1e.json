@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "27ed7f55dfbfda1e",
+  "titulo": "File Creation in /var/log via Suspicious Process",
+  "origem": {
+    "id": "ddf26e25-3e30-42b2-92db-bde8eb82ad67",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/defense_evasion_var_log_file_creation_by_unsual_process.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1070",
+    "T1070.002",
+    "T1564",
+    "T1564.001",
+    "T1059",
+    "T1059.004"
+  ]
+}

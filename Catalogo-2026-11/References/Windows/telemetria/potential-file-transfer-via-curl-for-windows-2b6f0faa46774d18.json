@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2b6f0faa46774d18",
+  "titulo": "Potential File Transfer via Curl for Windows",
+  "origem": {
+    "id": "2e0051cb-51f8-492f-9d90-174e16b5e96b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/command_and_control_tool_transfer_via_curl.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: ?user.id",
+  "mitre": [
+    "T1071",
+    "T1071.001",
+    "T1105",
+    "T1567"
+  ]
+}

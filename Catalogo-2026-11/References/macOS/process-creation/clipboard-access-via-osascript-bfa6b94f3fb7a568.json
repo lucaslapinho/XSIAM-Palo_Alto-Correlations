@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bfa6b94f3fb7a568",
+  "titulo": "Clipboard Access Via OSAScript",
+  "origem": {
+    "id": "7794fa3c-edea-4cff-bec7-267dd4770fd7",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/macos/process_creation/proc_creation_macos_clipboard_access_via_osascript.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Sohan G (D4rkCiph3r)"
+  },
+  "plataforma": "macOS",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campos sem equivalência nativa verificada: ParentImage",
+  "mitre": [
+    "T1115",
+    "T1059.002"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "AppleScript process executed with a rare command line performing clipboard access",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/applescript-process-executed-with-a-rare-command-line.md",
+    "motivo": "Termos do título: clipboard, access. Variante de AppleScript process executed with a rare command line. ATT&CK coincidente: T1059.002."
+  }
+}

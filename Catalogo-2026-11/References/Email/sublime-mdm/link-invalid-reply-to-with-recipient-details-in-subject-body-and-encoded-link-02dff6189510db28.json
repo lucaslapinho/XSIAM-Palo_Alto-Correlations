@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "02dff6189510db28",
+  "titulo": "Link: Invalid reply-to with recipient details in subject, body, and encoded link",
+  "origem": {
+    "id": "aebbc685-7cbf-56ee-ae32-1a49ddd9dcd6",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_invalid_replyto_with_recipient_details.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, headers.reply_to, strings.icontains, strings.scan_base64.",
+  "mitre": [
+    "T1566"
+  ]
+}

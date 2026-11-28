@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "40dab076fe423a08",
+  "titulo": "Potential LSASS Clone Creation via PssCaptureSnapShot",
+  "origem": {
+    "id": "a16612dd-b30e-4d41-86a0-ebe70974ec00",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/credential_access_via_snapshot_lsass_clone_creation.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "EQL não limita todos os ramos a início de processo.",
+  "mitre": [
+    "T1003",
+    "T1003.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Executable created to disk by lsass.exe",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/executable-created-to-disk-by-lsass-exe.md",
+    "motivo": "Termos do título: lsass, create. Predicado-fonte e ficha nativa contêm lsass.exe. Plataforma: windows."
+  }
+}

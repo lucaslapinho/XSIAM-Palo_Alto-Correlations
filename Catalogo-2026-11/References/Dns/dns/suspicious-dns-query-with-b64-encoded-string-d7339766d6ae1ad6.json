@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d7339766d6ae1ad6",
+  "titulo": "Suspicious DNS Query with B64 Encoded String",
+  "origem": {
+    "id": "4153a907-2451-4e4f-a578-c52bb6881432",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/network/dns/net_dns_susp_b64_queries.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Dns",
+  "servico": "dns",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"category\":\"dns\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1048.003",
+    "T1071.004"
+  ]
+}

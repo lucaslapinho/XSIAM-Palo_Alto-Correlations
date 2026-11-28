@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2431368baa02a6a3",
+  "titulo": "Suspicious Execution from INET Cache",
+  "origem": {
+    "id": "dca6b4b0-ae70-44eb-bb7a-ce6db502ee78",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/initial_access_execution_from_inetcache.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: process.args",
+  "mitre": [
+    "T1566",
+    "T1566.001",
+    "T1105",
+    "T1204",
+    "T1204.002"
+  ]
+}

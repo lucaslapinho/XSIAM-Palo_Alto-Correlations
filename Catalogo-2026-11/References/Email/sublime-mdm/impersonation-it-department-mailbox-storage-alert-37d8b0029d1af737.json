@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "37d8b0029d1af737",
+  "titulo": "Impersonation: IT Department mailbox storage alert",
+  "origem": {
+    "id": "1a1753f3-4658-59bc-9e28-0c8ed6e87e9a",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/impersonation_it_mailbox_alert.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.html, body.previous_threads, strings.contains.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b0c04976f7350a53",
+  "titulo": "Suspicious Process Created Via Wmic.EXE",
+  "origem": {
+    "id": "3c89a1e8-0fba-449e-8f1b-8409d6267ec8",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_wmic_susp_process_creation.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems), Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows).",
+  "mitre": [
+    "T1047"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Remote command execution via wmic.exe",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/remote-command-execution-via-wmic-exe.md",
+    "motivo": "Termos do título: wmic. ATT&CK coincidente: T1047."
+  }
+}

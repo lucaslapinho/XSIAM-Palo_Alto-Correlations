@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6b87284f01f479e1",
+  "titulo": "Suspicious AWS S3 Connection via Script Interpreter",
+  "origem": {
+    "id": "05f2b649-dc03-4e9a-8c4e-6762469e8249",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/command_and_control_aws_s3_connection_via_script.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1102",
+    "T1567",
+    "T1567.002",
+    "T1059",
+    "T1059.002",
+    "T1059.006",
+    "T1059.007"
+  ]
+}

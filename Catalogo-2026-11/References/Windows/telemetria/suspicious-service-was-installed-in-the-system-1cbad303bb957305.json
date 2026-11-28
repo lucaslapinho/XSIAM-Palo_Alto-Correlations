@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1cbad303bb957305",
+  "titulo": "Suspicious Service was Installed in the System",
+  "origem": {
+    "id": "da87eee1-129c-4661-a7aa-57d0b9645fad",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/persistence_service_windows_service_winlog.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1543",
+    "T1543.003",
+    "T1569",
+    "T1569.002"
+  ]
+}

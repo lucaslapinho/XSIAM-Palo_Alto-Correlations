@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d4f6970666caef1b",
+  "titulo": "Attachment: Embedded Javascript in SVG file",
+  "origem": {
+    "id": "f70293bc-b6da-5dbd-8756-e3ca282aba35",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_svg_embedded_js.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.scan_base64, file.explode, file.parse_text, regex.icontains, strings.ilike, strings.strings.",
+  "mitre": [
+    "T1566"
+  ]
+}

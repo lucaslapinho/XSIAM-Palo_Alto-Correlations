@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a055394b1144329a",
+  "titulo": "Spam/fraud: Predatory journal/research paper request",
+  "origem": {
+    "id": "263ca56b-d31b-5b38-b00e-c1c45e5e96bb",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/predatory_academic_journal.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.ml_topic, body.current_thread, body.html, body.links, body.previous_threads, headers.auth_summary, headers.domains, headers.hops, headers.message_id, ml.nlu_classifier, network.whois, regex.count.",
+  "mitre": [
+    "T1566"
+  ]
+}

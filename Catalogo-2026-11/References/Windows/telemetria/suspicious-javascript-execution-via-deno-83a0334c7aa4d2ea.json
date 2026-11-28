@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "83a0334c7aa4d2ea",
+  "titulo": "Suspicious JavaScript Execution via Deno",
+  "origem": {
+    "id": "ff18d24b-2ba6-4691-a17f-75c4380d0965",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/execution_susp_javascript_via_deno.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: ?process.pe.original_file_name",
+  "mitre": [
+    "T1059",
+    "T1059.007",
+    "T1105",
+    "T1027"
+  ]
+}

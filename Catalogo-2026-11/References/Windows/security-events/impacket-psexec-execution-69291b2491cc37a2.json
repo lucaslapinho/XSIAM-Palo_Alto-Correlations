@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "69291b2491cc37a2",
+  "titulo": "Impacket PsExec Execution",
+  "origem": {
+    "id": "32d56ea1-417f-44ff-822b-882873f5f43b",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/win_security_impacket_psexec.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Bhabesh Raj"
+  },
+  "plataforma": "Windows",
+  "servico": "Security Events",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Security-Auditing no preset xdr_event_log, Event ID 5145. Campos EventData nomeados: RelativeTargetName, ShareName.",
+  "mitre": [
+    "T1021.002"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "PsExec was executed with a suspicious command line",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/psexec-was-executed-with-a-suspicious-command-line.md",
+    "motivo": "Termos do título: psexec, execute."
+  }
+}

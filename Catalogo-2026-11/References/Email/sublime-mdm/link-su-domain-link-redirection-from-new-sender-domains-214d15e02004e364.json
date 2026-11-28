@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "214d15e02004e364",
+  "titulo": "Link: .su domain link redirection from new sender domains",
+  "origem": {
+    "id": "8c0d84f6-bb81-5c6d-9dec-1124c326a109",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_su_redirect.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, ml.link_analysis, profile.by_sender_email.",
+  "mitre": [
+    "T1566"
+  ]
+}

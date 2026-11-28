@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "871c6e355090cc31",
+  "titulo": "Attachment: Base64 encoded bash command in filename",
+  "origem": {
+    "id": "819f69c8-91c2-5261-8c13-d177c46bff66",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_base64_encoded_bash_command_in_filename.yml",
+    "licenca": "MIT",
+    "autoria": "{'twitter': 'vector_sec'}"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.scan_base64, file.expand_archives, regex.icontains, strings.contains, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

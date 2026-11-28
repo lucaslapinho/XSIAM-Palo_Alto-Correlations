@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6e4dc99ae098296a",
+  "titulo": "Duo Admin SSO SAML Requirement Disabled",
+  "origem": {
+    "id": "Duo.Admin.SSO.SAML.Requirement.Disabled",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/duo_rules/duo_admin_sso_saml_requirement_disabled.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Duo",
+  "servico": "Administrator",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Duo.Administrator e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "01179fb37bf23ecf",
+  "titulo": "Okta user failed number challenge",
+  "origem": {
+    "id": "20627.36743",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/authentication/okta_user_failed_number_challenge/okta_user_failed_number_challenge-snowflake-okta.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Okta",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Dataset, janela temporal ou SQL fora dos perfis CloudTrail e criação de processo."
+}

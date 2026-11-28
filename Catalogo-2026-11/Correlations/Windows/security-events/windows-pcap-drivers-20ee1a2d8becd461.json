@@ -1,0 +1,40 @@
+[
+  {
+    "rule_id": 500308,
+    "name": "CAT_WINDOWS_Windows Pcap Drivers [20ee1a2d]",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Security-Auditing no preset xdr_event_log, Event ID 4697. Campos EventData nomeados: ServiceFileName.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Security-Auditing\"\n| alter ev_servicefilename = json_extract_scalar(action_evtlog_data_fields, \"$.ServiceFileName\")\n| filter ((action_evtlog_event_id != null and action_evtlog_event_id = 4697) and (ev_servicefilename != null and (ev_servicefilename contains \"pcap\" or ev_servicefilename contains \"npcap\" or ev_servicefilename contains \"npf\" or ev_servicefilename contains \"nm3\" or ev_servicefilename contains \"ndiscap\" or ev_servicefilename contains \"nmnt\" or ev_servicefilename contains \"windivert\" or ev_servicefilename contains \"USBPcap\" or ev_servicefilename contains \"pktmon\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/win_security_pcap_drivers.yml | Autoria Cian Heasley",
+    "alert_name": "CAT_WINDOWS_Windows Pcap Drivers [20ee1a2d]",
+    "alert_category": "CREDENTIAL_ACCESS",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Windows Pcap Drivers. Endpoint $agent_hostname . Autoria da regra Sigma Cian Heasley.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0006 - Credential Access": [
+        "T1040 - Network Sniffing"
+      ],
+      "TA0007 - Discovery": [
+        "T1040 - Network Sniffing"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

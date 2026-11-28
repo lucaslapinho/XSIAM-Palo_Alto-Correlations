@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4f7e9c0b29fd512f",
+  "titulo": "AWS Bedrock Delete Knowledge Base",
+  "origem": {
+    "id": "8b4e3d62-f743-11ee-9f6e-acde48001123",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/aws_bedrock_delete_knowledge_base.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Bhavin Patel, Splunk"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious AI Knowledge Base Modification",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/unusual-ai-knowledge-base-modification.md",
+    "motivo": "Termos do título: knowledge, base. Contexto: ai. Variante de Unusual AI Knowledge Base Modification. Plataforma: aws."
+  }
+}

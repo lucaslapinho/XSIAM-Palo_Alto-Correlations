@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "546bcc2fcc0a5984",
+  "titulo": "Brand impersonation: Ripple",
+  "origem": {
+    "id": "68b39736-70e0-5bf7-8a0a-3e2206552251",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/impersonation_ripple.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: regex.imatch, sender.display_name, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

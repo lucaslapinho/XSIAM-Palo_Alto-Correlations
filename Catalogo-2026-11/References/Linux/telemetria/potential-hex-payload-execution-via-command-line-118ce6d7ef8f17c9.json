@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "118ce6d7ef8f17c9",
+  "titulo": "Potential Hex Payload Execution via Command-Line",
+  "origem": {
+    "id": "1d0027d4-6717-4a37-bad8-531d8e9fe53f",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/defense_evasion_hex_payload_execution_via_commandline.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Token incompatível na expressão.",
+  "mitre": [
+    "T1027",
+    "T1027.010",
+    "T1140",
+    "T1059",
+    "T1059.004",
+    "T1204",
+    "T1204.002"
+  ]
+}

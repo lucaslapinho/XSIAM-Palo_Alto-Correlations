@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d4c04efac5530f80",
+  "titulo": "MacOS AppleScript Shell Execution and Compilation",
+  "origem": {
+    "id": "ceee1f2b-4b40-4721-b91e-40d1134e9dc4",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/macos_applescript_shell_execution_and_compilation.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Radka Viskova, Splunk"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon macOS shell command execution executed an AppleScript",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-macos-shell-command-execution.md",
+    "motivo": "Termos do título: applescript, macos, shell, execute. Variante de Uncommon macOS shell command execution. Plataforma: macos."
+  }
+}

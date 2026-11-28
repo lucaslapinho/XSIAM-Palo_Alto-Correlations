@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "de187b90dd53ed13",
+  "titulo": "Unsupported macOS version",
+  "origem": {
+    "id": "Osquery.UnsupportedMacOS",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/osquery_rules/osquery_outdated_macos.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Osquery",
+  "servico": "Differential",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Osquery.Differential e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

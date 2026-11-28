@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1c7988a2e22b1f5f",
+  "titulo": "FortiGate - New VPN SSL Web Portal Added",
+  "origem": {
+    "id": "2bfb6216-0c31-4d20-8501-2629b29a3fa2",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/network/fortinet/fortigate/fortinet_fortigate_new_vpn_ssl_web_portal.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Marco Pedrinazzi (@pedrinazziM) (InTheCyber)"
+  },
+  "plataforma": "Fortigate",
+  "servico": "event",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"fortigate\",\"service\":\"event\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1133"
+  ]
+}

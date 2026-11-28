@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "fb166beb737bf31c",
+  "titulo": "High Mean of Process Arguments in an RDP Session",
+  "origem": {
+    "id": "36c48a0c-c63a-4cbc-aee1-8cac87db31a9",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/lmd/lateral_movement_ml_high_mean_rdp_process_args.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Lmd",
+  "status": "Avaliar dependências",
+  "motivo": "machine_learning: mapear a fonte ECS e preservar a semântica machine_learning no XSIAM.",
+  "mitre": [
+    "T1021",
+    "T1021.001",
+    "T1210"
+  ]
+}

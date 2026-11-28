@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cce2ab06030f8c15",
+  "titulo": "Brand impersonation: DigitalOcean",
+  "origem": {
+    "id": "7f2f0e97-b89f-54dd-9167-cbf1e55b112b",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/impersonation_digital_ocean.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: profile.by_sender, sender.display_name, sender.email, strings.ilevenshtein, strings.ilike.",
+  "mitre": [
+    "T1566"
+  ]
+}

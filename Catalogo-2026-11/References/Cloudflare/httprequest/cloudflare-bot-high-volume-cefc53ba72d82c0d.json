@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cefc53ba72d82c0d",
+  "titulo": "Cloudflare Bot High Volume",
+  "origem": {
+    "id": "Cloudflare.HttpRequest.BotHighVolume",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/cloudflare_rules/cloudflare_httpreq_bot_high_volume.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Cloudflare",
+  "servico": "HttpRequest",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Cloudflare.HttpRequest e tradução de função rule(event), limiar 7560 e dependências utilizadas."
+}

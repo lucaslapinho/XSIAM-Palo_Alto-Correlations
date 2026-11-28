@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2b3e83727776121f",
+  "titulo": "ESXi Storage Information Discovery Via ESXCLI",
+  "origem": {
+    "id": "f41dada5-3f56-4232-8503-3fb7f9cf2d60",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/process_creation/proc_creation_lnx_esxcli_storage_discovery.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems), Cedric Maurugeon"
+  },
+  "plataforma": "Linux",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (linux).",
+  "mitre": [
+    "T1033",
+    "T1007",
+    "T1059.012"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon esxcli storage command",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-esxcli-storage-command.md",
+    "motivo": "Termos do título: esxcli, storage. ATT&CK coincidente: T1059.012."
+  }
+}

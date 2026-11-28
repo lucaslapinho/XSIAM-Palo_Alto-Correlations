@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "47be757344731bbb",
+  "titulo": "GCP Vertex AI Jailbreak Prompt Heuristics",
+  "origem": {
+    "id": "42cc9ad9-4ad1-4702-8abc-7d55096f6ee0",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/gcp_vertexai/defense_evasion_gcp_vertexai_jailbreak_prompt_heuristics.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "GCP",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1562"
+  ]
+}

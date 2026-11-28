@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5a5d63da92ffeccd",
+  "titulo": "Attachment: ICS calendar invite with financial lure and suspicious link",
+  "origem": {
+    "id": "30cf1a7f-76d7-518a-bbd7-5308b87a1730",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_ics_financial_lure.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.file, body.links, headers.auth_summary, network.whois, regex.icontains, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f62077b0e847ad87",
+  "titulo": "O365 Bypass MFA via Trusted IP",
+  "origem": {
+    "id": "c783dd98-c703-4252-9e8a-f19d9f66949e",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/o365_bypass_mfa_via_trusted_ip.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Bhavin Patel, Mauricio Velazco, Splunk"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

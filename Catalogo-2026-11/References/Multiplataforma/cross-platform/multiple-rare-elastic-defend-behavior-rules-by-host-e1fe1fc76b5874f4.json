@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e1fe1fc76b5874f4",
+  "titulo": "Multiple Rare Elastic Defend Behavior Rules by Host",
+  "origem": {
+    "id": "c4f7a2b1-5d8e-4c3a-9b6e-2f1a0d8c7e5b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/multiple_elastic_defend_behavior_rules_same_host_prevalence.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Cross-Platform",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM."
+}

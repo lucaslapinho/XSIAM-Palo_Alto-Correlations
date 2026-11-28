@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5836309b8bc9ee91",
+  "titulo": "Spoolsv Suspicious Loaded Modules",
+  "origem": {
+    "id": "a5e451f8-da81-11eb-b245-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/spoolsv_suspicious_loaded_modules.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mauricio Velazco, Michael Haag, Teoderick Contreras, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

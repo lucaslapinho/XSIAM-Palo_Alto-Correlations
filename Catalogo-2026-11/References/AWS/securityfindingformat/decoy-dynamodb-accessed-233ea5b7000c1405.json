@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "233ea5b7000c1405",
+  "titulo": "Decoy DynamoDB Accessed",
+  "origem": {
+    "id": "Decoy.DynamoDB.Accessed",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_securityfinding_rules/decoy_dynamodb_accessed.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "SecurityFindingFormat",
+  "status": "Avaliar dependências",
+  "motivo": "Requer AWS.SecurityFindingFormat e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

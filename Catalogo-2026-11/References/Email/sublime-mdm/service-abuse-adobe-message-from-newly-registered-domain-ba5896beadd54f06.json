@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ba5896beadd54f06",
+  "titulo": "Service abuse: Adobe message from newly registered domain",
+  "origem": {
+    "id": "9f7abbfe-5ecf-5686-a070-c1a465a1af80",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/service_abuse_adobe_message_from_new_domain.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, network.whois, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

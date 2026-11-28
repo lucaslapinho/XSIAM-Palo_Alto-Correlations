@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "345712e0c4364440",
+  "titulo": "Attachment: QR code with encoded recipient targeting and redirect indicators",
+  "origem": {
+    "id": "5d51e565-ea18-501e-87a6-37cdda705631",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_qr_with_recipient_targeting_and_redir_struct.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.scan_qr, file.explode, regex.contains, strings.icontains, strings.scan_base64.",
+  "mitre": [
+    "T1566"
+  ]
+}

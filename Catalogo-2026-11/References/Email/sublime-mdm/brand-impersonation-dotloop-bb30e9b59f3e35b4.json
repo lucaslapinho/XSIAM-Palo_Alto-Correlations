@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bb30e9b59f3e35b4",
+  "titulo": "Brand impersonation: Dotloop",
+  "origem": {
+    "id": "f997581a-ca08-5b21-8a52-ee0ca78fcea5",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/impersonation_dotloop.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.html, headers.auth_summary, profile.by_sender, sender.display_name, sender.email, strings.contains, strings.icontains, strings.ilike, strings.replace_confusables.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "65d6b27551ebadc0",
+  "titulo": "Impersonation: Human Resources with link or attachment and engaging language",
+  "origem": {
+    "id": "8c95a6a8-50d3-5697-a379-c00bda8e1922",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/impersonation_human_resources.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.ml_topic, body.current_thread, body.links, file.explode, headers.auth_summary, headers.hops, headers.in_reply_to, headers.references, ml.nlu_classifier, profile.by_sender, profile.by_sender_email, regex.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

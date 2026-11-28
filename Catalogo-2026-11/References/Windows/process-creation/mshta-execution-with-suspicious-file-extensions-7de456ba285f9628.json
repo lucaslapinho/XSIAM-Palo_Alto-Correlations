@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7de456ba285f9628",
+  "titulo": "MSHTA Execution with Suspicious File Extensions",
+  "origem": {
+    "id": "cc7abbd0-762b-41e3-8a26-57ad50d2eea3",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_mshta_susp_execution.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Diego Perez (@darkquassar), Markus Neis, Swisscom (Improve Rule), Swachchhanda Shrawan Poudel (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.",
+  "mitre": [
+    "T1140",
+    "T1218.005",
+    "T1059.007"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Mshta.exe launched with suspicious arguments",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/mshta-exe-launched-with-suspicious-arguments.md",
+    "motivo": "Termos do título: mshta, execute. Predicado-fonte e ficha nativa contêm mshta.exe. ATT&CK coincidente: T1218.005."
+  }
+}

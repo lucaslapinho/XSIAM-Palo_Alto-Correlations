@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b71d4902d2c1de6e",
+  "titulo": "Unusual Process Execution Path - Alternate Data Stream",
+  "origem": {
+    "id": "4bd1c1af-79d4-4d37-9efa-6e0240640242",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_unusual_dir_ads.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Tipo de literal sem correspondência.",
+  "mitre": [
+    "T1564",
+    "T1564.004"
+  ]
+}

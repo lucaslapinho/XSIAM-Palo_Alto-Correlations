@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a4f7aa50b533ff63",
+  "titulo": "FortiGate Administrator Account Creation from Unusual Source",
+  "origem": {
+    "id": "d08ba1ed-a0a3-4fe0-9c02-e643b9a25a03",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/network/persistence_fortigate_admin_creation_unusual_source.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1136",
+    "T1136.001"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6fe09bdd4e43541a",
+  "titulo": "Open redirect: Toradex",
+  "origem": {
+    "id": "fc9231ab-8d4b-565a-82c9-6660fc71a6e1",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/open_redirect_toradex.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, regex.icontains, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

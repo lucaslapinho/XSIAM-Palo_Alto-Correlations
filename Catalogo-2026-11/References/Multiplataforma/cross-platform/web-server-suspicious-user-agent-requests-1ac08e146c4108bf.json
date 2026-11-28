@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1ac08e146c4108bf",
+  "titulo": "Web Server Suspicious User Agent Requests",
+  "origem": {
+    "id": "a1b7ffa4-bf80-4bf1-86ad-c3f4dc718b35",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/reconnaissance_web_server_unusual_user_agents.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Cross-Platform",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1595",
+    "T1595.001",
+    "T1595.002",
+    "T1595.003",
+    "T1110"
+  ]
+}

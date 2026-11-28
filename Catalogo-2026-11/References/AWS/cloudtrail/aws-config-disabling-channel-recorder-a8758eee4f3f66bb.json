@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a8758eee4f3f66bb",
+  "titulo": "AWS Config Disabling Channel/Recorder",
+  "origem": {
+    "id": "07330162-dba1-4746-8121-a9647d49d297",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/aws/cloudtrail/aws_config_disable_recording.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "vitaliy0x1"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw conforme perfil histórico do projeto. Validar tipos, campos e coleta da ação no tenant atual.",
+  "mitre": [
+    "T1685.002"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "AWS Config Recorder stopped",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-config-recorder-stopped.md",
+    "motivo": "A origem considera StopConfigurationRecorder e DeleteDeliveryChannel. O Analytics citado descreve apenas o recorder parado."
+  }
+}

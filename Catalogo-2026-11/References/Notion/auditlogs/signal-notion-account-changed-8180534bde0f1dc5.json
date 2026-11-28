@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8180534bde0f1dc5",
+  "titulo": "Signal - Notion Account Changed",
+  "origem": {
+    "id": "Notion.AccountChange",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/notion_rules/notion_account_changed.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Notion",
+  "servico": "AuditLogs",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Notion.AuditLogs e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

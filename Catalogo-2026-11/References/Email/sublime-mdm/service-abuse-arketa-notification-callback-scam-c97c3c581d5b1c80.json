@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c97c3c581d5b1c80",
+  "titulo": "Service abuse: Arketa notification callback scam",
+  "origem": {
+    "id": "d254019b-9120-571d-9baa-e4d13407fa23",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/service_abuse_arketa_callback.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, ml.nlu_classifier, regex.icontains, sender.email, strings.ilike, strings.replace_confusables.",
+  "mitre": [
+    "T1566"
+  ]
+}

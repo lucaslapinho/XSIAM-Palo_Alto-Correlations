@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8b051a35c1a0995b",
+  "titulo": "ESXi Syslog Remote Host Reset",
+  "origem": {
+    "id": "9bd3bba8-e4c3-5670-9553-4d91e19ec328",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/vsphere/defense_evasion_esxi_syslog_loghost_reset.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Vsphere",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1562",
+    "T1562.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon ESXi syslog configuration change",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-esxcli-logging-or-time-configuration-command.md",
+    "motivo": "Termos do título: syslog, esxi. Variante de Uncommon esxcli logging or time configuration command."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "062947e0b7e3b6c7",
+  "titulo": "AWS Bedrock AgentCore Resource Created with IAM Execution Role",
+  "origem": {
+    "id": "2d8f6e1a-4b7c-4f9d-8e3a-1c5d2f8b9a0e",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/privilege_escalation_bedrock_agentcore_resource_created_with_role.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS requer mapeamento adicional: aws.cloudtrail.request_parameters",
+  "mitre": [
+    "T1078",
+    "T1078.004",
+    "T1098"
+  ]
+}

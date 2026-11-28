@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f8e79522531233d6",
+  "titulo": "Windows Firewall Settings Have Been Changed",
+  "origem": {
+    "id": "00bb5bd5-1379-4fcf-a965-a5b6f7478064",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/firewall_as/win_firewall_as_setting_change.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "frack113, Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "firewall-as",
+  "status": "Avaliar dependências",
+  "motivo": "EventID de firewall-as ausente no manifesto verificado: 2082, 2083",
+  "mitre": [
+    "T1686.003"
+  ]
+}

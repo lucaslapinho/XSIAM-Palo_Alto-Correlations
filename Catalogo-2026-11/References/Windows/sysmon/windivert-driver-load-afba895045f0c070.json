@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "afba895045f0c070",
+  "titulo": "WinDivert Driver Load",
+  "origem": {
+    "id": "679085d5-f427-4484-9f58-1dc30a7c426d",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/driver_load/driver_load_win_windivert.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 6. Campos EventData nomeados: Hashes, ImageLoaded.",
+  "mitre": [
+    "T1599.001",
+    "T1557.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Known malicious driver loaded",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-driver-loaded.md",
+    "motivo": "Termos do título: driver, load. Variante de Uncommon driver loaded."
+  }
+}

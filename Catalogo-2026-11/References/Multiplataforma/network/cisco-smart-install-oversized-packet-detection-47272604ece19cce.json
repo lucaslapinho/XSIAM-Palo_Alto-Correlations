@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "47272604ece19cce",
+  "titulo": "Cisco Smart Install Oversized Packet Detection",
+  "origem": {
+    "id": "3b8d2b4f-4e1e-4a9e-9b43-8a7a3a9c7e21",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/network/cisco_smart_install_oversized_packet_detection.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Bhavin Patel, Michael Haag, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

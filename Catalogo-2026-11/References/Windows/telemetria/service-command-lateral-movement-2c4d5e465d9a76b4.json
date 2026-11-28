@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2c4d5e465d9a76b4",
+  "titulo": "Service Command Lateral Movement",
+  "origem": {
+    "id": "d61cbcf8-1bc1-4cff-85ba-e7b21c5beedc",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/lateral_movement_cmd_service.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1021",
+    "T1021.002",
+    "T1543",
+    "T1543.003",
+    "T1569",
+    "T1569.002"
+  ]
+}

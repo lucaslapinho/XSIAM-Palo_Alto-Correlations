@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "39a4c2a65eddae3a",
+  "titulo": "Azure Active Directory Hybrid Health AD FS New Server",
+  "origem": {
+    "id": "288a39fc-4914-4831-9ada-270e9dc12cb4",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/activity_logs/azure_aadhybridhealth_adfs_new_server.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Roberto Rodriguez (Cyb3rWard0g), OTR (Open Threat Research), MSTIC"
+  },
+  "plataforma": "Azure",
+  "servico": "activitylogs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"activitylogs\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1578"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "A New Server was Added to an Azure Active Directory Hybrid Health ADFS Environment",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-new-server-was-added-to-an-azure-active-directory-hybrid-health-adfs-environment.md",
+    "motivo": "Termos do título: hybrid, health, entra, server, azure. Contexto: fs, adfs, ad. Plataforma: azure."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9686ada364118b20",
+  "titulo": "Extortion / sextortion in attachment from untrusted sender",
+  "origem": {
+    "id": "3cb8d32c-7c35-5cf9-9a8c-5cb6a1c3bd62",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_extortion.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.html, body.links, file.explode, file.parse_text, headers.hops, ml.nlu_classifier, profile.by_sender, regex.icontains, sender.email, strings.icontains."
+}

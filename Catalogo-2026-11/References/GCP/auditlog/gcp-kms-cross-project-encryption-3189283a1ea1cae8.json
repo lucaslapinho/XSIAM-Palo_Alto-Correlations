@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3189283a1ea1cae8",
+  "titulo": "GCP KMS Cross-Project Encryption",
+  "origem": {
+    "id": "GCP.KMS.CrossProjectEncryption",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/gcp_audit_rules/gcp_kms_cross_project_encryption.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "GCP",
+  "servico": "AuditLog",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer GCP.AuditLog e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Unusual cross projects activity",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/unusual-cross-projects-activity.md",
+    "motivo": "Termos do título: project, cross. Plataforma: gcp."
+  }
+}

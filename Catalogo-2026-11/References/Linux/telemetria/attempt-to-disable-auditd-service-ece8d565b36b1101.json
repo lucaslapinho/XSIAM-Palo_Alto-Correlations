@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ece8d565b36b1101",
+  "titulo": "Attempt to Disable Auditd Service",
+  "origem": {
+    "id": "6a058ed6-4e9f-49f3-8f8e-f32165ae7ebf",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/defense_evasion_attempt_to_disable_auditd_service.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1562",
+    "T1562.001",
+    "T1489"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "799190d053e8209b",
+  "titulo": "Active Directory Replication from Non Machine Account - DcSync Indicator",
+  "origem": {
+    "id": "17d619c1-e020-4347-957e-1d1207455c93",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/win_security_ad_replication_non_machine_account.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Roberto Rodriguez @Cyb3rWard0g"
+  },
+  "plataforma": "Windows",
+  "servico": "Security Events",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Security-Auditing no preset xdr_event_log, Event ID 4662. Campos EventData nomeados: Properties, SubjectDomainName, SubjectUserName.",
+  "mitre": [
+    "T1003.006"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Potential DCSync by an unusual user",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/potential-dcsync-by-an-unusual-user.md",
+    "motivo": "A origem seleciona replicação no 4662 e exclui contas de máquina. O Analytics condiciona o sinal a um usuário incomum. Os critérios de raridade e as exclusões não são equivalentes."
+  }
+}

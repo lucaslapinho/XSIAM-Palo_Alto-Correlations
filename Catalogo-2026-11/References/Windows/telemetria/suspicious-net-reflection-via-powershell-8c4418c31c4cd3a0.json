@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8c4418c31c4cd3a0",
+  "titulo": "Suspicious .NET Reflection via PowerShell",
+  "origem": {
+    "id": "e26f042e-c590-4e82-8e05-41e81bd822ad",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_posh_assembly_load.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Filtros ou exceções adicionais externos à query.",
+  "mitre": [
+    "T1055",
+    "T1055.001",
+    "T1055.002",
+    "T1140",
+    "T1620",
+    "T1059",
+    "T1059.001"
+  ]
+}

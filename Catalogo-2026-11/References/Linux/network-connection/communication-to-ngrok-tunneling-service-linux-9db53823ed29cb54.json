@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9db53823ed29cb54",
+  "titulo": "Communication To Ngrok Tunneling Service - Linux",
+  "origem": {
+    "id": "19bf6fdb-7721-4f3d-867f-53467f6a5db6",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/network_connection/net_connection_lnx_ngrok_tunnel.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Linux",
+  "servico": "network_connection",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"linux\",\"category\":\"network_connection\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1567",
+    "T1568.002",
+    "T1572",
+    "T1090",
+    "T1102"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f2d472dc0c65fb3f",
+  "titulo": "Changes To PIM Settings",
+  "origem": {
+    "id": "db6c06c4-bf3b-421c-aa88-15672b88c743",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/audit_logs/azure_pim_change_settings.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Mark Morowczynski '@markmorow', Yochana Henderson, '@Yochana-H'"
+  },
+  "plataforma": "Azure",
+  "servico": "auditlogs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"auditlogs\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1078.004"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Azure AD PIM role settings change",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/azure-ad-pim-role-settings-change.md",
+    "motivo": "Termos do título: pim, setting, change. Plataforma: azure."
+  }
+}

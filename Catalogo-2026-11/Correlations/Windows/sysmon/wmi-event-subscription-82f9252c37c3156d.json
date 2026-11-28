@@ -1,0 +1,40 @@
+[
+  {
+    "rule_id": 501263,
+    "name": "CAT_WINDOWS_WMI Event Subscription [82f9252c]",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 19, 20, 21.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id in (19, 20, 21)\n| filter (action_evtlog_event_id != null and (action_evtlog_event_id = 19 or action_evtlog_event_id = 20 or action_evtlog_event_id = 21))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/wmi_event/sysmon_wmi_event_subscription.yml | Autoria Tom Ueltschi (@c_APT_ure)",
+    "alert_name": "CAT_WINDOWS_WMI Event Subscription [82f9252c]",
+    "alert_category": "PRIVILEGE_ESCALATION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra WMI Event Subscription. Endpoint $agent_hostname . Autoria da regra Sigma Tom Ueltschi (@c_APT_ure).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0004 - Privilege Escalation": [
+        "T1546.003 - Event Triggered Execution: Windows Management Instrumentation Event Subscription"
+      ],
+      "TA0003 - Persistence": [
+        "T1546.003 - Event Triggered Execution: Windows Management Instrumentation Event Subscription"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

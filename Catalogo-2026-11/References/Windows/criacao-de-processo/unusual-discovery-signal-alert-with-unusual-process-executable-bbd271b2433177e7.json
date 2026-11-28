@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bbd271b2433177e7",
+  "titulo": "Unusual Discovery Signal Alert with Unusual Process Executable",
+  "origem": {
+    "id": "72ed9140-fe9d-4a34-a026-75b50e484b17",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/discovery_signal_unusual_discovery_signal_proc_executable.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM."
+}

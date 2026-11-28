@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "04b96c854339f13b",
+  "titulo": "Suspicious Email Delivered In Microsoft 365",
+  "origem": {
+    "id": "3569aefd-e535-4391-8c18-24bd01a21eaf",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/m365/audit/microsoft365_suspicious_email_delivered.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Marco Pedrinazzi (@pedrinazziM) (InTheCyber)"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "audit",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"service\":\"audit\",\"product\":\"m365\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1566.001",
+    "T1566.002"
+  ]
+}

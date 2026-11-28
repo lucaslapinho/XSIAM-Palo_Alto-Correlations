@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "df963d028df1a333",
+  "titulo": "Kubernetes Events Deleted",
+  "origem": {
+    "id": "33c27b4e-8ec6-406f-b8e5-345dc024aa97",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/kubernetes/defense_evasion_events_deleted.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1070",
+    "T1070.004"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Azure Kubernetes events were deleted",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/azure-kubernetes-events-were-deleted.md",
+    "motivo": "Termos do título: kubernete, delete. Plataforma: k8s."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "38a215c4e4cbc549",
+  "titulo": "Suspicious Invocation of Shell via Rsync",
+  "origem": {
+    "id": "297241f3-8108-4b3a-8c15-2dda9f844594",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/process_creation/proc_creation_lnx_rsync_shell_spawn.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth"
+  },
+  "plataforma": "Linux",
+  "servico": "process_creation",
+  "status": "Avaliar dependências",
+  "motivo": "Campos sem equivalência nativa verificada: ParentImage",
+  "mitre": [
+    "T1059",
+    "T1203"
+  ]
+}

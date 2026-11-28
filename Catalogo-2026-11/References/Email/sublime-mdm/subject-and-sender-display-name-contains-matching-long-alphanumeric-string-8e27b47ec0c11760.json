@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8e27b47ec0c11760",
+  "titulo": "Subject and sender display name contains matching long alphanumeric string",
+  "origem": {
+    "id": "a8a0c831-b7f7-5534-bc4a-f01ca879a619",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/suspicious_matching_subject_sender_display_name.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: regex.iextract, sender.display_name, strings.contains.",
+  "mitre": [
+    "T1566"
+  ]
+}

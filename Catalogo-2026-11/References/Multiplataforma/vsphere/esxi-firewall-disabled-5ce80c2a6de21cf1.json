@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5ce80c2a6de21cf1",
+  "titulo": "ESXi Firewall Disabled",
+  "origem": {
+    "id": "b6900df3-1021-575e-a540-94f3b89687f7",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/vsphere/defense_evasion_esxi_firewall_disabled.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Vsphere",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1562",
+    "T1562.004"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "The Linux system firewall was disabled",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/the-linux-system-firewall-was-disabled.md",
+    "motivo": "Termos do título: firewall, disable."
+  }
+}

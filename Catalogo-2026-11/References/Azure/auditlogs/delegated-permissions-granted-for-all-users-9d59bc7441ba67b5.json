@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9d59bc7441ba67b5",
+  "titulo": "Delegated Permissions Granted For All Users",
+  "origem": {
+    "id": "a6355fbe-f36f-45d8-8efc-ab42465cbc52",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/audit_logs/azure_app_delegated_permissions_all_users.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Bailey Bercik '@baileybercik', Mark Morowczynski '@markmorow'"
+  },
+  "plataforma": "Azure",
+  "servico": "auditlogs",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"auditlogs\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1528"
+  ]
+}

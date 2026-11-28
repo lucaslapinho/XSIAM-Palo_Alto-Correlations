@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a0f7bad29596ae39",
+  "titulo": "Microsoft Graph Application Directory Reconnaissance with Denied Requests",
+  "origem": {
+    "id": "ed66918f-5fb0-4cb2-a684-47e5d72e0a50",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/discovery_graph_application_directory_reconnaissance.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1069",
+    "T1069.003",
+    "T1087",
+    "T1087.004"
+  ]
+}

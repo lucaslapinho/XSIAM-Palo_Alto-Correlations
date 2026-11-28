@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f344820bc8555b3a",
+  "titulo": "File Time Attribute Change - Linux",
+  "origem": {
+    "id": "b3cec4e7-6901-4b0d-a02d-8ab2d8eb818b",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/auditd/execve/lnx_auditd_change_file_time_attr.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Igor Fits, oscd.community"
+  },
+  "plataforma": "Linux",
+  "servico": "auditd",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"linux\",\"service\":\"auditd\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1070.006"
+  ]
+}

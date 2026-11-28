@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f840c07d6c70d215",
+  "titulo": "NTDS Dump via Wbadmin",
+  "origem": {
+    "id": "d93e61db-82d6-4095-99aa-714988118064",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/credential_access_wbadmin_ntds.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: ?process.pe.original_file_name",
+  "mitre": [
+    "T1003",
+    "T1003.002",
+    "T1003.003",
+    "T1006"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious dump of ntds.dit using Shadow Copy with ntdsutil/vssadmin",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/suspicious-dump-of-ntds-dit-using-shadow-copy-with-ntdsutil-vssadmin.md",
+    "motivo": "Termos do título: ntds, dump. Contexto: dit. ATT&CK coincidente: T1003.003. Plataforma: windows."
+  }
+}

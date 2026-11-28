@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "02172929e2cf1b54",
+  "titulo": "Auth0 New Admin Invited",
+  "origem": {
+    "id": "Auth0.NewAdmin.Invitation",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/auth0_rules/auth0_new_admin_invited.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Auth0",
+  "servico": "Events",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Auth0.Events e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1136"
+  ]
+}

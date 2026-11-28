@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "51158402f36c861e",
+  "titulo": "Suspicious Interpreter Execution Detected via Defend for Containers",
+  "origem": {
+    "id": "cd24c340-b778-44bd-ab69-2f739bd70ce1",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/cloud_defend/execution_suspicious_interactive_interpreter_command_execution.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1059",
+    "T1059.004",
+    "T1059.006",
+    "T1059.011",
+    "T1071",
+    "T1071.001",
+    "T1095",
+    "T1140"
+  ]
+}

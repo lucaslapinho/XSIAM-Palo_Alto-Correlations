@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2e291c42b1743099",
+  "titulo": "Lsass Memory Dump via Comsvcs DLL",
+  "origem": {
+    "id": "a49fa4d5-11db-418c-8473-1e014a8dd462",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_access/proc_access_win_lsass_dump_comsvcs_dll.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Roberto Rodriguez (Cyb3rWard0g), OTR (Open Threat Research)"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 10. Campos EventData nomeados: CallTrace, SourceImage, TargetImage.",
+  "mitre": [
+    "T1003.001"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Memory dumping with comsvcs.dll",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/memory-dumping-with-comsvcs-dll.md",
+    "motivo": "A origem usa rastros de acesso a processo ou padrões da linha de comando com comsvcs. A ficha nativa descreve dump realizado; a abrangência de variantes, falhas e fonte da telemetria difere. Fonte requerida: XDR Agent."
+  }
+}

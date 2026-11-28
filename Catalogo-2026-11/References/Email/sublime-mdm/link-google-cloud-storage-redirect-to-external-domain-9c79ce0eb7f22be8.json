@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9c79ce0eb7f22be8",
+  "titulo": "Link: Google Cloud Storage redirect to external domain",
+  "origem": {
+    "id": "c687f8bc-0e07-5c22-93d7-7dcf2d7986e8",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_storage_google_la_redirect.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, ml.link_analysis.",
+  "mitre": [
+    "T1566"
+  ]
+}

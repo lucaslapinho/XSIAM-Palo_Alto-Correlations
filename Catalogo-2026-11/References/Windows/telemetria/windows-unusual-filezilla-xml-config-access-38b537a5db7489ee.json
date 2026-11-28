@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "38b537a5db7489ee",
+  "titulo": "Windows Unusual FileZilla XML Config Access",
+  "origem": {
+    "id": "47dc0426-cbe4-4253-8b86-1a983c3f9951",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_unusual_filezilla_xml_config_access.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo extraído do Splunk requer mapeamento: file_path"
+}

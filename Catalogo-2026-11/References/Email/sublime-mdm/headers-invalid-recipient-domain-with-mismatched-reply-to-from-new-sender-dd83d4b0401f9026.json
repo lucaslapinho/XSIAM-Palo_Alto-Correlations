@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "dd83d4b0401f9026",
+  "titulo": "Headers: Invalid recipient domain with mismatched reply-to from new sender",
+  "origem": {
+    "id": "f375ded1-a60e-58db-af3b-ef4983883196",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/headers_invalid_rcpt_reply-to_mismatch_new.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: headers.reply_to, profile.by_sender_email, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f4388c0de62942bb",
+  "titulo": "Link: JavaScript obfuscation with Telegram bot integration",
+  "origem": {
+    "id": "032a4485-be40-5f61-843c-1e5c6400eedb",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_javascript_obfuscation_with_telegram_bot_integration.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, ml.link_analysis, regex.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

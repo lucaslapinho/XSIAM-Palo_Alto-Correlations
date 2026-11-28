@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a3937e0a67516a07",
+  "titulo": "Spoofing: Hidden Outlook headers in self-addressed forwards",
+  "origem": {
+    "id": "2560b979-c51f-5469-b78f-4a347e8db470",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/spoofing_hiding_outlook_headers_self_sender.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.html, headers.auth_summary, ml.nlu_classifier, regex.icontains, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

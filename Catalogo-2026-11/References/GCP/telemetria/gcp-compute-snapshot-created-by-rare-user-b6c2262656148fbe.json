@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b6c2262656148fbe",
+  "titulo": "GCP Compute Snapshot Created by Rare User",
+  "origem": {
+    "id": "ddf5265a-9b04-4d5c-9d28-12cbfed37136",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/gcp/defense_evasion_gcp_compute_snapshot_created_by_rare_user.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "GCP",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1578",
+    "T1578.001"
+  ]
+}

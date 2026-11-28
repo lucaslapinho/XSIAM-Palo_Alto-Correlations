@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b527f92cddfed928",
+  "titulo": "Service abuse: Adobe share containing newly observed email address domain",
+  "origem": {
+    "id": "35605b1f-f640-53ae-8dfb-59ecba1d0e09",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/service_abuse_adobe_newly_observed_email_domain.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, sender.email, strings.istarts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

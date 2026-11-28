@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "63dcec90c996db36",
+  "titulo": "GSuite Login Type",
+  "origem": {
+    "id": "GSuite.LoginType",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/gsuite_activityevent_rules/gsuite_login_type.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Google Workspace",
+  "servico": "ActivityEvent",
+  "status": "Avaliar dependências",
+  "motivo": "Requer GSuite.ActivityEvent e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1078"
+  ]
+}

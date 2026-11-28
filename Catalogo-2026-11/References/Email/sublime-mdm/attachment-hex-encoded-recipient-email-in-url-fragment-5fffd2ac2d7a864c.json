@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5fffd2ac2d7a864c",
+  "titulo": "Attachment: Hex-encoded recipient email in URL fragment",
+  "origem": {
+    "id": "5637ad1e-2fbb-5856-9530-c6a0181d9134",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_rcpt_hex_encoded_fragment.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: file.explode, strings.decode_hex.",
+  "mitre": [
+    "T1566"
+  ]
+}

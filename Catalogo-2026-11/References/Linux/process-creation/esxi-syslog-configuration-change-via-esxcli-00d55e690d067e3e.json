@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "00d55e690d067e3e",
+  "titulo": "ESXi Syslog Configuration Change Via ESXCLI",
+  "origem": {
+    "id": "38eb1dbb-011f-40b1-a126-cf03a0210563",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/process_creation/proc_creation_lnx_esxcli_syslog_config_change.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Cedric Maurugeon"
+  },
+  "plataforma": "Linux",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (linux).",
+  "mitre": [
+    "T1685",
+    "T1690",
+    "T1059.012"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon ESXi syslog configuration change",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-esxcli-logging-or-time-configuration-command.md",
+    "motivo": "Termos do título: syslog, esxi, configuration, change. Contexto: esxcli. Variante de Uncommon esxcli logging or time configuration command. ATT&CK coincidente: T1059.012, T1685."
+  }
+}

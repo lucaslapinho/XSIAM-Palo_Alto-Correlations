@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8d419c73bfbcabcd",
+  "titulo": "Potential Ransomware Behavior - Note Files by System",
+  "origem": {
+    "id": "1397e1b9-0c90-4d24-8d7b-80598eb9bc9a",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/impact_high_freq_file_renames_by_kernel.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1485",
+    "T1486",
+    "T1021",
+    "T1021.002",
+    "T1570"
+  ]
+}

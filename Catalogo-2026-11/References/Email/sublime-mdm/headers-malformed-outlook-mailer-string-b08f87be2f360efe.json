@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b08f87be2f360efe",
+  "titulo": "Headers: Malformed Outlook mailer string",
+  "origem": {
+    "id": "b3318772-815b-56b4-970b-4bb793f7a6f4",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/headers_malformed_mailer_string.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: headers.mailer, regex.imatch, strings.istarts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

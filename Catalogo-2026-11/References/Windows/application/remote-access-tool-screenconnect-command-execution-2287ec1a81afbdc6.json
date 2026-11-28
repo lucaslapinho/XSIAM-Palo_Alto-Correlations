@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2287ec1a81afbdc6",
+  "titulo": "Remote Access Tool - ScreenConnect Command Execution",
+  "origem": {
+    "id": "076ebe48-cc05-4d8f-9d41-89245cd93a14",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/application/screenconnect/win_app_remote_access_tools_screenconnect_command_exec.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Ali Alwashali"
+  },
+  "plataforma": "Windows",
+  "servico": "application",
+  "status": "Avaliar dependências",
+  "motivo": "Canal, provedor ou categoria Windows sem mapeamento de esquema validado.",
+  "mitre": [
+    "T1059.003"
+  ]
+}

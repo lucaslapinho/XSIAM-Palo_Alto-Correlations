@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d5b69b709f454b05",
+  "titulo": "ESXi Encryption Settings Modified",
+  "origem": {
+    "id": "dbbbe26f-83fe-4ee3-8b77-ccf7fbd416c8",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/esxi_encryption_settings_modified.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Raven Tait, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Application",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon ESXi software integrity setting change",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-esxcli-software-management-command.md",
+    "motivo": "Termos do título: esxi, setting, change. Contexto: integrity. Variante de Uncommon esxcli software management command."
+  }
+}

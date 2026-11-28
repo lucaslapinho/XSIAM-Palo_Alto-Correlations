@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c3b1130edc74efa1",
+  "titulo": "Hidden Local User Creation",
+  "origem": {
+    "id": "7b449a5e-1db5-4dd0-a2dc-4e3a67282538",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/win_security_hidden_user_creation.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Christian Burkard (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "Security Events",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Security-Auditing no preset xdr_event_log, Event ID 4720. Campos EventData nomeados: TargetUserName.",
+  "mitre": [
+    "T1136.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious hidden user created",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/suspicious-hidden-user-created.md",
+    "motivo": "Termos do título: hidden, create. Plataforma: windows."
+  }
+}

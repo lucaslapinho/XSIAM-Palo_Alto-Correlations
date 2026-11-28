@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "abae070815076367",
+  "titulo": "Link: SVG with embedded recipient data",
+  "origem": {
+    "id": "a67ff913-f8cf-58af-a159-7ae20f6c063d",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_svg_rcpt_address.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, strings.icontains, strings.iends_with, strings.scan_base64.",
+  "mitre": [
+    "T1566"
+  ]
+}

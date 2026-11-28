@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6ea29ac58330d274",
+  "titulo": "AWS Bedrock AgentCore Execution Role Used Outside Its Runtime",
+  "origem": {
+    "id": "ee066db8-4f2f-42d3-8ebd-ea25cd9bdc73",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/privilege_escalation_bedrock_agentcore_execution_role_used_outside_runtime.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1078",
+    "T1078.004",
+    "T1552",
+    "T1552.005"
+  ]
+}

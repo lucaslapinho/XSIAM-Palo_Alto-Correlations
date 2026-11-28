@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e3cb33cfd61556ae",
+  "titulo": "Windows System Discovery Using Qwinsta",
+  "origem": {
+    "id": "2e765c1b-144a-49f0-93d0-1df4287cca04",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_system_discovery_using_qwinsta.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Estágio SPL adicional afeta a seleção ou a agregação: `drop_dm_object_name(\"Processes\")`",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Remote Desktop session enumeration via qwinsta",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/abusable-command-line-activity-by-untrusted-causality-actor.md",
+    "motivo": "Termos do título: qwinsta, enum. Contexto: session. Variante de Abusable command-line activity by untrusted causality actor."
+  }
+}

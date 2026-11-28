@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2fdeb578c2a97b88",
+  "titulo": "Dumping of Sensitive Hives Via Reg.EXE",
+  "origem": {
+    "id": "fd877b94-9bb5-4191-bb25-d79cbd93c167",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_reg_dumping_sensitive_hives.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Teymur Kheirkhabarov, Endgame, JHasenbusch, Daniil Yugoslavskiy, oscd.community, frack113"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Regex exige validação de dialeto PCRE/RE2 para action_process_image_command_line",
+  "mitre": [
+    "T1003.002",
+    "T1003.004",
+    "T1003.005"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon sensitive registry hive dump by reg.exe lolbin process",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-sensitive-registry-hive-dump.md",
+    "motivo": "Termos do título: hive, reg, dump. Predicado-fonte e ficha nativa contêm reg.exe. Variante de Uncommon sensitive registry hive dump."
+  }
+}

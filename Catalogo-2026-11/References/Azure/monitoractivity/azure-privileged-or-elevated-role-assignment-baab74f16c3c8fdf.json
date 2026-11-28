@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "baab74f16c3c8fdf",
+  "titulo": "Azure Privileged or Elevated Role Assignment",
+  "origem": {
+    "id": "Azure.MonitorActivity.RoleAssignment.PrivilegedOrElevated",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/azure_activity_rules/azure_role_assignment_privileged_or_elevated.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Azure",
+  "servico": "MonitorActivity",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Azure.MonitorActivity e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1098",
+    "T1098.003",
+    "T1078.004"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious Azure AD Administrator Role assignment",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/identity-assigned-an-azure-ad-administrator-role.md",
+    "motivo": "Termos do título: assignment, role, azure. Variante de Identity assigned an Azure AD Administrator Role. ATT&CK coincidente: T1098.003. Plataforma: azure."
+  }
+}

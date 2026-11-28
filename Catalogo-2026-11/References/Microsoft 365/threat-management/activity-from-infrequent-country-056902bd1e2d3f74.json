@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "056902bd1e2d3f74",
+  "titulo": "Activity from Infrequent Country",
+  "origem": {
+    "id": "0f2468a2-5055-4212-a368-7321198ee706",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/m365/threat_management/microsoft365_activity_from_infrequent_country.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Songer @austinsonger"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "threat_management",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"service\":\"threat_management\",\"product\":\"m365\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1573"
+  ]
+}

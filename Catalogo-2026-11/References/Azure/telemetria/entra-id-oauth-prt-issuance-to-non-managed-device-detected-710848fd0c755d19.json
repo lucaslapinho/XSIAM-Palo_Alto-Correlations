@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "710848fd0c755d19",
+  "titulo": "Entra ID OAuth PRT Issuance to Non-Managed Device Detected",
+  "origem": {
+    "id": "40e60816-5122-11f0-9caa-f661ea17fbcd",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/persistence_entra_id_rt_to_prt_transition_from_user_device.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1078",
+    "T1078.004",
+    "T1098",
+    "T1098.005",
+    "T1528",
+    "T1550",
+    "T1550.001"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "95cf090a8db95089",
+  "titulo": "S3 Bucket Logging Disabled",
+  "origem": {
+    "id": "AWS.S3.DisableBucketLogging",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_cloudtrail_rules/aws_s3_disable_bucket_logging.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Ignorar • Analytics",
+  "motivo": "Campo CloudTrail sem equivalência escalar validada: requestParameters.logging",
+  "mitre": [
+    "T1562",
+    "T1485"
+  ],
+  "analytics": {
+    "status": "Cobertura nativa documentada",
+    "detector": "An identity disabled bucket logging",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-identity-disabled-bucket-logging.md",
+    "motivo": "PutBucketLogging com sucesso e requestParameters.logging vazio corresponde a desativar o registro de acesso do bucket. Fonte requerida: AWS Audit Log."
+  }
+}

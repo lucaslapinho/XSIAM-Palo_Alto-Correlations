@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0bed3ace4bae6091",
+  "titulo": "Kubernetes User Exec into Pod",
+  "origem": {
+    "id": "14de811c-d60f-11ec-9fd7-f661ea17fbce",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/kubernetes/execution_user_exec_to_pod.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1609"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Unusual exec into a Kubernetes Pod",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/unusual-exec-into-a-kubernetes-pod.md",
+    "motivo": "Termos do título: exec, pod, kubernete. ATT&CK coincidente: T1609. Plataforma: k8s."
+  }
+}

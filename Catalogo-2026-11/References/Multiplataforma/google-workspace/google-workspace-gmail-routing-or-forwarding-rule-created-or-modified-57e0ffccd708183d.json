@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "57e0ffccd708183d",
+  "titulo": "Google Workspace Gmail Routing or Forwarding Rule Created or Modified",
+  "origem": {
+    "id": "9510add4-3392-11ed-bd01-f661ea17fbce",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/google_workspace/collection_google_workspace_custom_gmail_route_created_or_modified.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Google_Workspace",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1114",
+    "T1114.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Gmail routing settings changed",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/gmail-routing-settings-changed.md",
+    "motivo": "Termos do título: routing, gmail, change. Contexto: setting. ATT&CK coincidente: T1114. Plataforma: gws."
+  }
+}

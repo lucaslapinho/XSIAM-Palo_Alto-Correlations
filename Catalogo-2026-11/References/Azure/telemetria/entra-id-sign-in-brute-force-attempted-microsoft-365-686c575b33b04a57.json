@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "686c575b33b04a57",
+  "titulo": "Entra ID Sign-in Brute Force Attempted (Microsoft 365)",
+  "origem": {
+    "id": "35ab3cfa-6c67-11ef-ab4d-f661ea17fbcc",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/credential_access_entra_id_signin_brute_force_microsoft_365.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1110",
+    "T1110.001",
+    "T1110.003",
+    "T1110.004"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "VPN login Brute-Force attempt",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/vpn-login-brute-force-attempt.md",
+    "motivo": "Termos do título: bruteforce, login. ATT&CK coincidente: T1110, T1110.001."
+  }
+}

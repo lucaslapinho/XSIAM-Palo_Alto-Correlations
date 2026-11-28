@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6e0db1ff6899b067",
+  "titulo": "Attachment: Calendar file with invisible Unicode characters",
+  "origem": {
+    "id": "050fceac-98fa-564c-8d3f-34778949dae0",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_ics_with_invisible_unicode_characters.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, file.explode, regex.icontains, strings.raw.",
+  "mitre": [
+    "T1566"
+  ]
+}

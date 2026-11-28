@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "15829c5da93729d3",
+  "titulo": "Potential Persistence Via Netsh Helper DLL",
+  "origem": {
+    "id": "56321594-9087-49d9-bf10-524fe8479452",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_netsh_helper_dll_persistence.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Victor Sergeev, oscd.community"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.",
+  "mitre": [
+    "T1546.007"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Manipulation of netsh helper DLLs Registry keys",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/manipulation-of-netsh-helper-dlls-registry-keys.md",
+    "motivo": "Termos do título: helper, netsh. Contexto: persistence. ATT&CK coincidente: T1546.007."
+  }
+}

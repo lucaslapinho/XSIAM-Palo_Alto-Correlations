@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2e87d0cb2180999b",
+  "titulo": "Brand impersonation: Adobe Acrobat Sign PDF phishing file format template",
+  "origem": {
+    "id": "d2b1dee3-868e-5ac7-b729-fefc67b7d02f",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/brand_impersonation_adobe_sign_pdf_file_format_template.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.ocr, ml.logo_detect, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

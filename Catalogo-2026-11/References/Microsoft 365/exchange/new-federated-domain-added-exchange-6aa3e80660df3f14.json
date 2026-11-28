@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6aa3e80660df3f14",
+  "titulo": "New Federated Domain Added - Exchange",
+  "origem": {
+    "id": "42127bdd-9133-474f-a6f1-97b6c08a4339",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/m365/exchange/microsoft365_new_federated_domain_added_exchange.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Splunk Threat Research Team (original rule), '@ionsor (rule)'"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "exchange",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"service\":\"exchange\",\"product\":\"m365\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1136.003"
+  ]
+}

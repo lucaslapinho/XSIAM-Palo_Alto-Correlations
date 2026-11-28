@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4148b2bfa69f0b8d",
+  "titulo": "AWS IAM S3Browser User or AccessKey Creation",
+  "origem": {
+    "id": "db014773-d9d9-4792-91e5-133337c0ffee",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/aws/cloudtrail/aws_iam_s3browser_user_or_accesskey_creation.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "daniel.bohannon@permiso.io (@danielhbohannon)"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw conforme perfil histórico do projeto. Validar tipos, campos e coleta da ação no tenant atual.",
+  "mitre": [
+    "T1059.009",
+    "T1078.004"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "AWS user creation",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-user-creation.md",
+    "motivo": "O catálogo inclui criação de usuário e uma variante para IP desconhecido. A lógica-fonte tem cobertura ou qualificação própria; a documentação não estabelece que toda criação dispare."
+  }
+}

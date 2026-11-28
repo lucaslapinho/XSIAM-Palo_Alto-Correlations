@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "57fe15b15c5102d0",
+  "titulo": "Potential Kubeletctl Execution",
+  "origem": {
+    "id": "f7a131f8-44b7-4957-99a4-e6c54d93d816",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/discovery_potential_kubeletctl_execution.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1613",
+    "T1059",
+    "T1059.004",
+    "T1609"
+  ]
+}

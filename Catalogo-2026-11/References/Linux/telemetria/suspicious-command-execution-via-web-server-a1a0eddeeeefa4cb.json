@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a1a0eddeeeefa4cb",
+  "titulo": "Suspicious Command Execution via Web Server",
+  "origem": {
+    "id": "6148b9f5-5b12-4704-9ef7-f4b4c5dd9bb5",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_webserver_suspicious_command_execution.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Token incompatível na expressão.",
+  "mitre": [
+    "T1505",
+    "T1505.003",
+    "T1190",
+    "T1059"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon Linux shell command execution executed from within a web server",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-linux-shell-command-execution.md",
+    "motivo": "Termos do título: web, server, command, execute. Variante de Uncommon Linux shell command execution. ATT&CK coincidente: T1059. Plataforma: linux."
+  }
+}

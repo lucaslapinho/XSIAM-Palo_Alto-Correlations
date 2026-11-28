@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "12e41732ebf751bc",
+  "titulo": "Unusual Azure Activity Logs Event for a User",
+  "origem": {
+    "id": "81892f44-4946-4b27-95d3-1d8929b114a7",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/ml_azure_rare_method_by_user.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "machine_learning: mapear a fonte ECS e preservar a semântica machine_learning no XSIAM.",
+  "mitre": [
+    "T1078",
+    "T1078.004",
+    "T1021",
+    "T1021.007",
+    "T1041"
+  ]
+}

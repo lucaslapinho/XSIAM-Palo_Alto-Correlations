@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a9901dcd59215aa5",
+  "titulo": "AWS Bedrock AgentCore Gateway Tool Invocation Failure Burst",
+  "origem": {
+    "id": "61458f1a-a6d3-4303-aa14-496c3a96971b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws_bedrock_agentcore/initial_access_bedrock_agentcore_gateway_repeated_tool_invocation_failures.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica threshold no XSIAM.",
+  "mitre": [
+    "T1190"
+  ]
+}

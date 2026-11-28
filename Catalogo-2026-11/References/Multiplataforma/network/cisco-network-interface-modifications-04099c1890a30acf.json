@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "04099c1890a30acf",
+  "titulo": "Cisco Network Interface Modifications",
+  "origem": {
+    "id": "61ae09c2-079e-44b1-8be0-74e35c5a679e",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/network/cisco_network_interface_modifications.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Bhavin Patel, Michael Haag, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "559aee9342b5088f",
+  "titulo": "Business Email Compromise (BEC) attempt from untrusted sender (French/Français)",
+  "origem": {
+    "id": "b7d1e096-d9cc-5a79-9753-5d9565794433",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/francais_business_email_compromise_new_sender.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.links, headers.auth_summary, headers.in_reply_to, headers.references, ml.nlu_classifier, profile.by_sender, regex.icontains, regex.imatch, sender.email, strings.istarts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

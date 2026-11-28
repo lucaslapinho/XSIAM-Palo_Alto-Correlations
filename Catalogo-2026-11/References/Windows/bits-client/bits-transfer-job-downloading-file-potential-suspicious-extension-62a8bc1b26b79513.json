@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "62a8bc1b26b79513",
+  "titulo": "BITS Transfer Job Downloading File Potential Suspicious Extension",
+  "origem": {
+    "id": "b85e5894-9b19-4d86-8c87-a2f3b81f0521",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/bits_client/win_bits_client_new_transfer_saving_susp_extensions.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "frack113"
+  },
+  "plataforma": "Windows",
+  "servico": "bits-client",
+  "status": "Avaliar dependências",
+  "motivo": "EventID de bits-client ausente no manifesto verificado: 16403",
+  "mitre": [
+    "T1197"
+  ]
+}

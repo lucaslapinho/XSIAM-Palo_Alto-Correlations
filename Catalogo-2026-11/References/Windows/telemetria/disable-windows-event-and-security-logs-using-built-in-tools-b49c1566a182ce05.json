@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b49c1566a182ce05",
+  "titulo": "Disable Windows Event and Security Logs Using Built-in Tools",
+  "origem": {
+    "id": "4de76544-f0e5-486a-8f84-eae0b6063cdc",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_disabling_windows_logs.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic, Ivan Ninichuck, Austin Songer"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: ?process.pe.original_file_name",
+  "mitre": [
+    "T1070",
+    "T1070.001",
+    "T1562",
+    "T1562.002",
+    "T1562.006"
+  ]
+}

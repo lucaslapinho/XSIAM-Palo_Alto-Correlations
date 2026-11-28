@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "602ca393580d80de",
+  "titulo": "AWS Bedrock Foundation Model Enumeration Followed by Invocation via Long-Term Key",
+  "origem": {
+    "id": "a17f2e5f-de52-49e8-9d86-ccfe91cd54d4",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/discovery_bedrock_model_recon_and_invocation_via_long_term_key.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1526",
+    "T1078",
+    "T1078.004"
+  ]
+}

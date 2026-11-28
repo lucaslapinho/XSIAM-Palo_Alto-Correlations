@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e2537563cbcd33e8",
+  "titulo": "AWS GetFederationToken Followed by Console Login via Federation Exchange",
+  "origem": {
+    "id": "065a9a1b-9e48-45a1-8fa5-72373245847c",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/credential_access_get_federation_token_followed_by_console_login_via_federation_exchange.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1606"
+  ]
+}

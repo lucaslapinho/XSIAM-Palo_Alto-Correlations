@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "acabf3d823c7c760",
+  "titulo": "Brand impersonation: SiriusXM",
+  "origem": {
+    "id": "70eb3792-cd7a-5369-b1c3-65a3b772de00",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/brand_impersonation_siriusxm.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, headers.auth_summary, profile.by_sender, regex.contains, regex.icontains, sender.display_name, sender.email, strings.ilevenshtein, strings.ilike, strings.istarts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

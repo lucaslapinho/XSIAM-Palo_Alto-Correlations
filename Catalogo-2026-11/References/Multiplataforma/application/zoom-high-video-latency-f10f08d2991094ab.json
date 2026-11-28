@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f10f08d2991094ab",
+  "titulo": "Zoom High Video Latency",
+  "origem": {
+    "id": "6ad6b548-adfa-452c-aa77-9ff94877e832",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/zoom_high_video_latency.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Marissa Bower, Raven Tait"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Application",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

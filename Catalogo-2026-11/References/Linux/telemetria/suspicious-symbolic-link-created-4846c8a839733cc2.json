@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4846c8a839733cc2",
+  "titulo": "Suspicious Symbolic Link Created",
+  "origem": {
+    "id": "8a024633-c444-45c0-a4fe-78128d8c1ab6",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/privilege_escalation_linux_suspicious_symbolic_link.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1548",
+    "T1574",
+    "T1003",
+    "T1003.008"
+  ]
+}

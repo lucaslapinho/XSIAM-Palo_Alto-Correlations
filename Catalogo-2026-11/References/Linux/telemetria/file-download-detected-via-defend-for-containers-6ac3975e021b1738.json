@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6ac3975e021b1738",
+  "titulo": "File Download Detected via Defend for Containers",
+  "origem": {
+    "id": "a8b08d2d-6dfe-453f-87d1-11d5fc3ec746",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/cloud_defend/command_and_control_interactive_file_download_from_internet.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1071",
+    "T1071.001",
+    "T1105",
+    "T1059",
+    "T1059.004"
+  ]
+}

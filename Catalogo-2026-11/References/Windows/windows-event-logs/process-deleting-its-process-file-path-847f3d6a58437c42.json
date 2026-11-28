@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "847f3d6a58437c42",
+  "titulo": "Process Deleting Its Process File Path",
+  "origem": {
+    "id": "f7eda4bc-871c-11eb-b110-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/process_deleting_its_process_file_path.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

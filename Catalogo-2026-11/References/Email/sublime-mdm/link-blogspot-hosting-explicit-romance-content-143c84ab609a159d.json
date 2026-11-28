@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "143c84ab609a159d",
+  "titulo": "Link: Blogspot hosting explicit romance content",
+  "origem": {
+    "id": "132e88c5-7aaf-5ec1-a70b-3e2f3b01a7a9",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_blogspot_explicit_romance_content.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.links, ml.nlu_classifier.",
+  "mitre": [
+    "T1566"
+  ]
+}

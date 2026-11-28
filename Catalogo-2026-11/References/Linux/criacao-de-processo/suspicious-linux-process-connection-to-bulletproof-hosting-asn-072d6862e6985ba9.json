@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "072d6862e6985ba9",
+  "titulo": "Suspicious Linux Process Connection to Bulletproof Hosting ASN",
+  "origem": {
+    "id": "01d8b52c-61b0-4a28-96cf-14d5b3c01e05",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/command_and_control_connection_to_bulletproof_hosting_asn.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1071",
+    "T1059",
+    "T1059.004"
+  ]
+}

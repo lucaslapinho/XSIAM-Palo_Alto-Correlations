@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 500165,
+    "name": "CAT_WINDOWS_Removal of Potential COM Hijacking Registry Keys [12c47707]",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 12. Campos EventData nomeados: EventType, Image, TargetObject.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 12\n| alter ev_eventtype = json_extract_scalar(action_evtlog_data_fields, \"$.EventType\")\n| alter ev_image = json_extract_scalar(action_evtlog_data_fields, \"$.Image\")\n| alter ev_targetobject = json_extract_scalar(action_evtlog_data_fields, \"$.TargetObject\")\n| filter ev_eventtype in (\"DeleteKey\", \"DeleteValue\")\n| filter ((ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cshell\\\\x5copen\\\\x5ccommand$\"\"\") and (not (((ev_image != null and ev_image ~= \"\"\"(?is)^.*C:\\\\x5cWindows\\\\x5cexplorer\\\\x2eexe$\"\"\") or (ev_image != null and ev_image ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5csystem32\\\\x5csvchost\\\\x2eexe$\"\"\") or (ev_image != null and (ev_image ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSystem32\\\\x5cmsiexec\\\\x2eexe$\"\"\" or ev_image ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSysWOW64\\\\x5cmsiexec\\\\x2eexe$\"\"\")) or (ev_image != null and (ev_image ~= \"\"\"(?is)^C:\\\\x5cProgram Files\\\\x5c.*$\"\"\" or ev_image ~= \"\"\"(?is)^C:\\\\x5cProgram Files \\\\x28x86\\\\x29\\\\x5c.*$\"\"\")) or (ev_image != null and ev_image ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSystem32\\\\x5cOpenWith\\\\x2eexe$\"\"\")))) and (not ((((ev_image != null and ev_image ~= \"\"\"(?is)^.*\\\\x5cDropbox\\\\x2eexe$\"\"\") and (ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cDropbox\\\\x2e.*$\"\"\")) or ((ev_image != null and ev_image ~= \"\"\"(?is)^.*\\\\x5cAppData\\\\x5cLocal\\\\x5cTemp\\\\x5cWireshark_uninstaller\\\\x2eexe$\"\"\") and (ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cwireshark-capture-file\\\\x5c.*$\"\"\")) or ((ev_image != null and ev_image contains \"peazip\") and (ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cPeaZip\\\\x2e.*$\"\"\")) or ((ev_image != null and ev_image ~= \"\"\"(?is)^.*\\\\x5cEverything\\\\x2eexe$\"\"\") and (ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cEverything\\\\x2e.*$\"\"\")) or (ev_image != null and ev_image ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cInstaller\\\\x5cMSI.*$\"\"\") or ((ev_image != null and ev_image ~= \"\"\"(?is)^C:\\\\x5cProgram Files \\\\x28x86\\\\x29\\\\x5cJava\\\\x5c.*$\"\"\") and (ev_image != null and ev_image ~= \"\"\"(?is)^.*\\\\x5cinstaller\\\\x2eexe$\"\"\") and (ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cClasses\\\\x5cWOW6432Node\\\\x5cCLSID\\\\x5c\\\\x7b4299124F-F2C3-41b4-9C73-9236B2AD0E8F\\\\x7d.*$\"\"\")) or (ev_image != null and ev_image ~= \"\"\"(?is)^.*\\\\x5cMicrosoft\\\\x5cEdgeUpdate\\\\x5cInstall.*$\"\"\") or ((ev_image != null and (ev_image ~= \"\"\"(?is)^C:\\\\x5cProgram Files \\\\x28x86\\\\x29\\\\x5cAvira\\\\x5cAntivirus\\\\x5c$\"\"\" or ev_image ~= \"\"\"(?is)^C:\\\\x5cProgram Files\\\\x5cAvira\\\\x5cAntivirus\\\\x5c$\"\"\")) and (ev_targetobject != null and (ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cCLSID\\\\x5c\\\\x7b305CA226-D286-468e-B848-2B2E8E697B74\\\\x7d\\\\x5cShell\\\\x5cOpen\\\\x5cCommand$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cAntiVir\\\\x2eKeyfile\\\\x5cshell\\\\x5copen\\\\x5ccommand$\"\"\"))) or ((ev_image != null and (ev_image ~= \"\"\"(?is)^.*AppData\\\\x5cLocal\\\\x5cTemp.*$\"\"\" and ev_image ~= \"\"\"(?is)^.*\\\\x5csetup\\\\x2eexe.*$\"\"\")) or (ev_image != null and (ev_image ~= \"\"\"(?is)^.*\\\\x5cTemp\\\\x5cis-.*$\"\"\" and ev_image ~= \"\"\"(?is)^.*\\\\x5ctarget\\\\x2etmp.*$\"\"\"))) or (ev_image != null and ev_image ~= \"\"\"(?is)^.*\\\\x5cninite\\\\x2eexe$\"\"\") or ((ev_image != null and ev_image ~= \"\"\"(?is)^.*\\\\x5creg\\\\x2eexe$\"\"\") and (ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cDiscord\\\\x5cshell\\\\x5copen\\\\x5ccommand$\"\"\")) or ((ev_image != null and ev_image ~= \"\"\"(?is)^.*\\\\x5cSpotify\\\\x2eexe$\"\"\") and (ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cSpotify\\\\x5cshell\\\\x5copen\\\\x5ccommand$\"\"\")) or ((ev_image != null and ev_image ~= \"\"\"(?is)^.*C:\\\\x5ceclipse\\\\x5ceclipse\\\\x2eexe$\"\"\") and (ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*_Classes\\\\x5ceclipse\\\\x2b.*$\"\"\")) or (ev_image != null and (ev_image ~= \"\"\"(?is)^.*\\\\x5cTemp.*$\"\"\" and ev_image ~= \"\"\"(?is)^.*\\\\x5cTeamViewer.*$\"\"\"))))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/registry/registry_delete/registry_delete_removal_com_hijacking_registry_key.yml | Autoria Roberto Rodriguez (Cyb3rWard0g), OTR (Open Threat Research)",
+    "alert_name": "CAT_WINDOWS_Removal of Potential COM Hijacking Registry Keys [12c47707]",
+    "alert_category": "PERSISTENCE",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Removal of Potential COM Hijacking Registry Keys. Endpoint $agent_hostname . Autoria da regra Sigma Roberto Rodriguez (Cyb3rWard0g), OTR (Open Threat Research).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0003 - Persistence": [
+        "T1112 - Modify Registry"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

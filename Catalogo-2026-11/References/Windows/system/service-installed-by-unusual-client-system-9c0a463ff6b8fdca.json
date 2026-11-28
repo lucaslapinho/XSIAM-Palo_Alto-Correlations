@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9c0a463ff6b8fdca",
+  "titulo": "Service Installed By Unusual Client - System",
+  "origem": {
+    "id": "71c276aa-49cd-43d2-b920-2dcd3e6962d5",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/system/service_control_manager/win_system_service_install_sups_unusal_client.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Tim Rauch (Nextron Systems), Elastic (idea)"
+  },
+  "plataforma": "Windows",
+  "servico": "system",
+  "status": "Avaliar dependências",
+  "motivo": "Canal, provedor ou categoria Windows sem mapeamento de esquema validado.",
+  "mitre": [
+    "T1543"
+  ]
+}

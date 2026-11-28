@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "542b4d5bea50ef04",
+  "titulo": "SIP Provider Modification",
+  "origem": {
+    "id": "f2c7b914-eda3-40c2-96ac-d23ef91776ca",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_sip_provider_mod.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1553",
+    "T1553.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "An AWS SAML provider was modified",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-aws-saml-provider-was-modified.md",
+    "motivo": "Termos do título: provider, change."
+  }
+}

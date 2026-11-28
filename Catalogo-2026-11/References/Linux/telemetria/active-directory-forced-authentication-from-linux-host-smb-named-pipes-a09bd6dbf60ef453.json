@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a09bd6dbf60ef453",
+  "titulo": "Active Directory Forced Authentication from Linux Host - SMB Named Pipes",
+  "origem": {
+    "id": "c24e9a43-f67e-431d-991b-09cdb83b3c0c",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/credential_access_forced_authentication_pipes.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1187"
+  ]
+}

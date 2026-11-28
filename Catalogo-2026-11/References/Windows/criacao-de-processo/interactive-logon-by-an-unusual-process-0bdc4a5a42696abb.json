@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0bdc4a5a42696abb",
+  "titulo": "Interactive Logon by an Unusual Process",
+  "origem": {
+    "id": "61766ef9-48a5-4247-ad74-3349de7eb2ad",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/privilege_escalation_make_token_local.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1134",
+    "T1134.002",
+    "T1134.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Interactive login by a machine account",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/interactive-login-by-a-machine-account.md",
+    "motivo": "Termos do título: interactive, login."
+  }
+}

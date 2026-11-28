@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0ff9f110ea50f613",
+  "titulo": "AWS S3 Bucket Policy Added to Share with External Account",
+  "origem": {
+    "id": "e8c9ff14-fd1e-11ee-a0df-f661ea17fbce",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/exfiltration_s3_bucket_policy_added_for_external_account_access.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1537",
+    "T1530",
+    "T1098"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Foreign account was granted permissions to S3 bucket via resource-based policy",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/foreign-account-was-granted-permissions-to-s3-bucket-via-resource-based-policy.md",
+    "motivo": "A origem usa condição de política indicando conta externa. O Analytics publica uma variação com indicadores suspeitos, de abrangência incerta para todas as correspondências."
+  }
+}

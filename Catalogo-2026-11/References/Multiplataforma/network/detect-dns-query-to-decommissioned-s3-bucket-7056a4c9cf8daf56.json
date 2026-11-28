@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7056a4c9cf8daf56",
+  "titulo": "Detect DNS Query to Decommissioned S3 Bucket",
+  "origem": {
+    "id": "2f1c5fd1-4b8a-4f5d-a0e9-7d6a8e2f5e1e",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/network/detect_dns_query_to_decommissioned_s3_bucket.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Jose Hernandez, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

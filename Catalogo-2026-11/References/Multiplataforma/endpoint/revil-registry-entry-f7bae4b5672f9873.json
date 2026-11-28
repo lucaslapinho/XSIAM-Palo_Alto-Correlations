@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f7bae4b5672f9873",
+  "titulo": "Revil Registry Entry",
+  "origem": {
+    "id": "e3d3f57a-c381-11eb-9e35-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/revil_registry_entry.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Steven Dick, Teoderick Contreras, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

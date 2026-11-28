@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "10328fa911a74ccb",
+  "titulo": "Suspicious Network Communication With IPFS",
+  "origem": {
+    "id": "eb6c2004-1cef-427f-8885-9042974e5eb6",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/web/proxy_generic/proxy_susp_ipfs_cred_harvest.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Gavin Knapp"
+  },
+  "plataforma": "Proxy",
+  "servico": "proxy",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"category\":\"proxy\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1056"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "dc0048b3c7a682dd",
+  "titulo": "Windows Multiple Disabled Users Failed To Authenticate Wth Kerberos",
+  "origem": {
+    "id": "98f22d82-9d62-11eb-9fcf-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_multiple_disabled_users_failed_to_authenticate_wth_kerberos.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mauricio Velazco, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Estágio SPL adicional afeta a seleção ou a agregação: bucket",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Kerberos Pre-Auth Failures by User and Host",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/kerberos-pre-auth-failures-by-user-and-host.md",
+    "motivo": "Termos do título: kerberos, fail, auth."
+  }
+}

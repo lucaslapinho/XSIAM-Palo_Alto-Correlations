@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8b778a16cc6a7a1e",
+  "titulo": "Catbox.moe link from untrusted source",
+  "origem": {
+    "id": "d6041a8b-55a9-5016-b214-ba021f4eba64",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_catbox.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, headers.auth_summary, sender.email, strings.iends_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

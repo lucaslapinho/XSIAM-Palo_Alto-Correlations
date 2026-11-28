@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f78ecd48af4636aa",
+  "titulo": "GCP iam.roles.update Privilege Escalation",
+  "origem": {
+    "id": "GCP.iam.roles.update.Privilege.Escalation",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/gcp_audit_rules/gcp_iam_roles_update_privilege_escalation.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "GCP",
+  "servico": "AuditLog",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer GCP.AuditLog e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "GCP IAM Role Deletion",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/gcp-iam-role-deletion.md",
+    "motivo": "Termos do título: iam, role, gcp. Plataforma: gcp."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a91e656d10a16c19",
+  "titulo": "Several Failed Protected Branch Force Pushes by User",
+  "origem": {
+    "id": "8bd1c36a-2c4f-4801-a43d-ba696c13ffc2",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/github/impact_high_number_of_failed_protected_branch_force_pushes_by_user.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "GIT",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1485",
+    "T1565",
+    "T1565.001",
+    "T1020",
+    "T1567",
+    "T1567.001"
+  ]
+}

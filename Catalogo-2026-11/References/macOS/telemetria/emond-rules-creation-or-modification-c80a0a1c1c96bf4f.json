@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c80a0a1c1c96bf4f",
+  "titulo": "Emond Rules Creation or Modification",
+  "origem": {
+    "id": "a6bf4dd4-743e-4da8-8c03-3ebd753a6c90",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/persistence_emond_rules_file_creation.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic, Massimo Bertocchi"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1546",
+    "T1546.014"
+  ]
+}

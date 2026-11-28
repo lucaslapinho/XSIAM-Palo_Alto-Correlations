@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6faa4a97a4e2ce04",
+  "titulo": "Deprecated - Potential Non-Standard Port SSH connection",
+  "origem": {
+    "id": "bc8ca7e0-92fd-4b7c-b11e-ee0266b8d9c9",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/_deprecated/command_and_control_non_standard_ssh_port.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "_Deprecated",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1571"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon Linux remote shell command execution via non-SSH or SSH on a non-standard port",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-linux-remote-shell-command-execution.md",
+    "motivo": "Termos do título: standard, port, ssh, non. Variante de Uncommon Linux remote shell command execution. ATT&CK coincidente: T1571. Plataforma: linux."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d20c248033a1a34d",
+  "titulo": "Azure Compute Snapshot Created by Unusual Source ASN",
+  "origem": {
+    "id": "5505f93b-3f3d-4986-89c6-0ade2aa5db94",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/defense_evasion_azure_compute_snapshot_created_by_unusual_identity.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1578",
+    "T1578.001"
+  ]
+}

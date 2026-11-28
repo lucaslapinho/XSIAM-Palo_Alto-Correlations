@@ -1,0 +1,29 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c5936029b453ae15",
+  "titulo": "Communication To Ngrok Tunneling Service Initiated",
+  "origem": {
+    "id": "1d08ac94-400d-4469-a82f-daee9a908849",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/network_connection/net_connection_win_domain_ngrok_tunnel.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 3. Campos EventData nomeados: DestinationHostname.",
+  "mitre": [
+    "T1567",
+    "T1568.002",
+    "T1572",
+    "T1090",
+    "T1102"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon communication from an npm package to an external host via a tunneling service",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-communication-from-an-npm-package-to-an-external-host.md",
+    "motivo": "Termos do título: tunneling, communication, service. Contexto: initiated. Variante de Uncommon communication from an npm package to an external host. ATT&CK coincidente: T1572."
+  }
+}

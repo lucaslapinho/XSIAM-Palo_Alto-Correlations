@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d6fb2fd251cc8e54",
+  "titulo": "Potential Protocol Tunneling via Yuze",
+  "origem": {
+    "id": "e7f2c4a1-9b3d-5e8f-c6a0-2d1b4e7f8c3a",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/command_and_control_tunnel_yuze.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Tipo de literal sem correspondência.",
+  "mitre": [
+    "T1090",
+    "T1572",
+    "T1218",
+    "T1218.011"
+  ]
+}

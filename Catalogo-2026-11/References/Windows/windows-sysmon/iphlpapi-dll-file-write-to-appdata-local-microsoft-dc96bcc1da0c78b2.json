@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "dc96bcc1da0c78b2",
+  "titulo": "iphlpapi.dll File Write to Appdata_Local_Microsoft",
+  "origem": {
+    "id": "32477.57725",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/endpoint/iphlpapi_file_write_to_appdata_local_microsoft/iphlpapi_file_write_to_appdata_local_microsoft-splunk-sysmon.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Sysmon",
+  "status": "Avaliar dependências",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem."
+}

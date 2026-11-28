@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2d7ae7a328ef0885",
+  "titulo": "OpenAI ChatGPT Enterprise Impossible Travel Login",
+  "origem": {
+    "id": "b9e509ba-ca0f-450a-8577-0b0a1098d598",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/openai_chatgpt_enterprise/initial_access_openai_chatgpt_enterprise_impossible_travel_login.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Openai_Chatgpt_Enterprise",
+  "status": "Reter • revisar Analytics",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1078",
+    "T1078.004"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Possible Impossible Travel Pattern - SSO",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/possible-impossible-travel-pattern-sso.md",
+    "motivo": "Termos do título: travel, impossible. Contexto: pattern. ATT&CK coincidente: T1078."
+  }
+}

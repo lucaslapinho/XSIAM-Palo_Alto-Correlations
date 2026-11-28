@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "04ddf69dded87653",
+  "titulo": "PowerShell Script with Token Impersonation Capabilities",
+  "origem": {
+    "id": "11dd9713-0ec6-4110-9707-32daae1ee68c",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/privilege_escalation_posh_token_impersonation.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1134",
+    "T1134.001",
+    "T1134.002",
+    "T1059",
+    "T1059.001",
+    "T1106"
+  ]
+}

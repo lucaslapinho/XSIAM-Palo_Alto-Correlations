@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3bb19dfa02598e61",
+  "titulo": "Cisco Secure Firewall - Citrix NetScaler Memory Overread Attempt",
+  "origem": {
+    "id": "93db24a0-fd21-45d7-9daf-84afd5a8cca2",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/network/cisco_secure_firewall___citrix_netscaler_memory_overread_attempt.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Nasreddine Bencherchali, Splunk, Talos NTDR"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

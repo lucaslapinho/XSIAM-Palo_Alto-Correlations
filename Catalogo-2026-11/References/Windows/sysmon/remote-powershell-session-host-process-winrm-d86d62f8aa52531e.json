@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d86d62f8aa52531e",
+  "titulo": "Remote PowerShell Session Host Process (WinRM)",
+  "origem": {
+    "id": "734f8d9b-42b8-41b2-bcf5-abaf49d5a3c8",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_winrm_remote_powershell_session_process.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Roberto Rodriguez @Cyb3rWard0g"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: Image, ParentImage.",
+  "mitre": [
+    "T1059.001",
+    "T1021.006"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Rare WinRM Session",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/rare-winrm-session.md",
+    "motivo": "Termos do título: winrm, session. ATT&CK coincidente: T1021.006."
+  }
+}

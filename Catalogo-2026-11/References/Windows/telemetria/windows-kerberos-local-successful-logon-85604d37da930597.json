@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "85604d37da930597",
+  "titulo": "Windows Kerberos Local Successful Logon",
+  "origem": {
+    "id": "8309c3a8-4d34-48ae-ad66-631658214653",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_kerberos_local_successful_logon.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Estágio SPL adicional afeta a seleção ou a agregação: fillnull",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Possible Kerberos relay attack",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/possible-kerberos-relay-attack.md",
+    "motivo": "Termos do título: kerberos. Contexto: relay, attack. Plataforma: windows."
+  }
+}

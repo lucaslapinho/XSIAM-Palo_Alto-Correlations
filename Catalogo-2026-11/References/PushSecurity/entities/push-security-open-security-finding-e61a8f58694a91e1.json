@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e61a8f58694a91e1",
+  "titulo": "Push Security Open Security Finding",
+  "origem": {
+    "id": "Push.Security.Open.Security.Finding",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/push_security_rules/push_security_open_security_finding.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "PushSecurity",
+  "servico": "Entities",
+  "status": "Avaliar dependências",
+  "motivo": "Requer PushSecurity.Entities e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

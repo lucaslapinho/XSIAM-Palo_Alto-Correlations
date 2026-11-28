@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a89b6555ac75f942",
+  "titulo": "BEC: Tax document request",
+  "origem": {
+    "id": "4834a45e-6d70-5ad9-9043-024eea995e95",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/tax_w2_impersonation.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, headers.auth_summary, headers.reply_to, ml.nlu_classifier, regex.icontains, sender.email, strings.icontains, strings.replace_confusables.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6461d272435d7b83",
+  "titulo": "Alternate Data Stream Creation/Execution at Volume Root Directory",
+  "origem": {
+    "id": "ff6cf8b9-b76c-4cc1-ac1b-4935164d1029",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_root_dir_ads_creation.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1564",
+    "T1564.004"
+  ]
+}

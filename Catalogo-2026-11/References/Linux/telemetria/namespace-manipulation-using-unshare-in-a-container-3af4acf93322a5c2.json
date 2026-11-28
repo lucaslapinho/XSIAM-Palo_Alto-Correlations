@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3af4acf93322a5c2",
+  "titulo": "Namespace Manipulation Using Unshare in a Container",
+  "origem": {
+    "id": "9e5dbd3b-5e19-4648-a1cf-c2649c91b015",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/cloud_defend/privilege_escalation_unshare_namespace_manip.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1543",
+    "T1611"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "18b92e800b8ec9fd",
+  "titulo": "High Process Termination Frequency",
+  "origem": {
+    "id": "17cd75b2-8666-11eb-9ab4-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/high_process_termination_frequency.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

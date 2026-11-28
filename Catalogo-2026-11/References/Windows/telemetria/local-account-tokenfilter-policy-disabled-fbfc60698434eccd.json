@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "fbfc60698434eccd",
+  "titulo": "Local Account TokenFilter Policy Disabled",
+  "origem": {
+    "id": "07b1ef73-1fde-4a49-a34a-5dd40011b076",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_persistence_account_tokenfilterpolicy.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1112",
+    "T1548",
+    "T1548.002",
+    "T1562",
+    "T1550",
+    "T1550.002"
+  ]
+}

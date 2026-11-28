@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0af87e1ecc910f06",
+  "titulo": "Process Creating LNK file in Suspicious Location",
+  "origem": {
+    "id": "5d814af1-1041-47b5-a9ac-d754e82e9a26",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/process_creating_lnk_file_in_suspicious_location.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Jose Hernandez, Michael Haag, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6d2006ecb2a02ecc",
+  "titulo": "Google Workspace MFA Disabled",
+  "origem": {
+    "id": "780601d1-6376-4f2a-884e-b8d45599f78c",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/gcp/gworkspace/admin/gcp_gworkspace_mfa_disabled.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Songer"
+  },
+  "plataforma": "GCP",
+  "servico": "google_workspace.admin",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"gcp\",\"service\":\"google_workspace.admin\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "MFA Disabled for Google Workspace",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/mfa-disabled-for-google-workspace.md",
+    "motivo": "A origem inclui desligamento da obrigatoriedade ou permissão de uso da MFA na organização. A ficha não especifica a cobertura distinta de ENFORCE_STRONG_AUTHENTICATION e ALLOW_STRONG_AUTHENTICATION. Fonte requerida: Google Workspace Audit Logs."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "fd1db5278f71cb8a",
+  "titulo": "Attacker Tools On Endpoint",
+  "origem": {
+    "id": "a51bfe1a-94f0-48cc-b4e4-16a110145893",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/attacker_tools_on_endpoint.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Bhavin Patel, Splunk, sventec, Github Community"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Avaliar dependências",
+  "motivo": "Agregação, datamodel ou medidas do tstats requerem tradução específica."
+}

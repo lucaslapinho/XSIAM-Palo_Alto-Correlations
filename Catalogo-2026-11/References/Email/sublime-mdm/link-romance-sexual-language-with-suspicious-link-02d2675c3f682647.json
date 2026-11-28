@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "02d2675c3f682647",
+  "titulo": "Link: Romance/Sexual Language With Suspicious Link",
+  "origem": {
+    "id": "d5694cae-bee8-588e-8123-2c3e3459118b",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_romance_suspicious.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.links, body.previous_threads, headers.reply_to, ml.link_analysis, ml.nlu_classifier, network.whois, sender.email, strings.concat, strings.iends_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

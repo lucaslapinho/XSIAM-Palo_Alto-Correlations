@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bbb92a8086b16181",
+  "titulo": "Cloud Compute Instance Created With Previously Unseen Instance Type",
+  "origem": {
+    "id": "c6ddbf53-9715-49f3-bb4c-fb2e8a309cda",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/cloud_compute_instance_created_with_previously_unseen_instance_type.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "David Dorsey, Splunk"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "A cloud compute instance was created in a dormant region",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/compute-activity-in-dormant-cloud-region.md",
+    "motivo": "Termos do título: compute, instance, cloud, create. Variante de Compute activity in dormant cloud region."
+  }
+}

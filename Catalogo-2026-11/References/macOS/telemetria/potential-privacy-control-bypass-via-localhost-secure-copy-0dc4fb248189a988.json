@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0dc4fb248189a988",
+  "titulo": "Potential Privacy Control Bypass via Localhost Secure Copy",
+  "origem": {
+    "id": "c02c8b9f-5e1d-463c-a1b0-04edcdfe1a3d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/defense_evasion_privilege_escalation_privacy_pref_sshd_fulldiskaccess.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1548",
+    "T1005"
+  ]
+}

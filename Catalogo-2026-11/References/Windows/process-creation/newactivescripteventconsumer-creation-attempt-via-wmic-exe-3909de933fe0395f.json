@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3909de933fe0395f",
+  "titulo": "NewActiveScriptEventConsumer Creation Attempt via Wmic.EXE",
+  "origem": {
+    "id": "ebef4391-1a81-4761-a40a-1db446c0e625",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_wmic_eventconsumer_creation.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.",
+  "mitre": [
+    "T1546.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "WMI command-line discovery via wmic",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/abusable-command-line-activity-by-untrusted-causality-actor.md",
+    "motivo": "Termos do título: wmic. Contexto: wmi. Variante de Abusable command-line activity by untrusted causality actor."
+  }
+}

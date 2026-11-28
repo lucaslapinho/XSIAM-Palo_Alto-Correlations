@@ -1,0 +1,30 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b3990de264c2e86f",
+  "titulo": "Execution from Unusual Directory - Command Line",
+  "origem": {
+    "id": "cff92c41-2225-4763-b4ce-6f71e5bda5e6",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/execution_from_unusual_path_cmdline.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: process.args",
+  "mitre": [
+    "T1059",
+    "T1059.001",
+    "T1059.003",
+    "T1036",
+    "T1036.005",
+    "T1218",
+    "T1218.003",
+    "T1218.004",
+    "T1218.005",
+    "T1218.009",
+    "T1218.010",
+    "T1218.011"
+  ]
+}

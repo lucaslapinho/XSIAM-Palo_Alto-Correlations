@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6acb1a71b743bf1c",
+  "titulo": "Reconnaissance: Fake-reply lure with Webex subject tag",
+  "origem": {
+    "id": "67698e63-6cf6-5991-ac23-4b6e55fc4c82",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/recon_fake_reply_webex_tag.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.previous_threads, headers.in_reply_to, regex.imatch."
+}

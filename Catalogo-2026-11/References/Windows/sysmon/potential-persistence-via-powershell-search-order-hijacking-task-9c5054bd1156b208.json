@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9c5054bd1156b208",
+  "titulo": "Potential Persistence Via Powershell Search Order Hijacking - Task",
+  "origem": {
+    "id": "b66474aa-bd92-4333-a16c-298155b120df",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_schtasks_powershell_persistence.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "pH-T (Nextron Systems), Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: CommandLine, ParentCommandLine, ParentImage.",
+  "mitre": [
+    "T1053.005",
+    "T1059.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Possible DLL Search Order Hijacking",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/possible-dll-search-order-hijacking.md",
+    "motivo": "Termos do título: order, hijacking, query."
+  }
+}

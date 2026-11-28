@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6d67d9da87099099",
+  "titulo": "Azure AD New Custom Domain Added",
+  "origem": {
+    "id": "30c47f45-dd6a-4720-9963-0bca6c8686ef",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/azure_ad_new_custom_domain_added.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mauricio Velazco, Gowthamaraj Rajendran, Splunk"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Rare unverified domain addition to Azure AD",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/unverified-domain-added-to-azure-ad.md",
+    "motivo": "Termos do título: entra, add, domain, azure. Contexto: unverified. Variante de Unverified domain added to Azure AD. Plataforma: azure."
+  }
+}

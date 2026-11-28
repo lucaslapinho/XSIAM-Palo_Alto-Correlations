@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "477cfa5083e2b2d2",
+  "titulo": "Azure Firewall Rule Collection Modified or Deleted",
+  "origem": {
+    "id": "025c9fe7-db72-49f9-af0d-31341dd7dd57",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/activity_logs/azure_firewall_rule_collection_modified_or_deleted.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Songer @austinsonger"
+  },
+  "plataforma": "Azure",
+  "servico": "activitylogs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"activitylogs\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1686.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "An Azure Firewall rule collection group was modified or deleted",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-azure-firewall-rule-collection-group-was-modified-or-deleted.md",
+    "motivo": "Termos do título: collect, firewall, rule, azure, delete. ATT&CK coincidente: T1686.001. Plataforma: azure."
+  }
+}

@@ -1,0 +1,43 @@
+[
+  {
+    "rule_id": 501456,
+    "name": "CAT_WINDOWS_Remote Access Tool Services Have Been Installed - Security [96462804]",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Security-Auditing no preset xdr_event_log, Event ID 4697. Campos EventData nomeados: ServiceName.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Security-Auditing\"\n| alter ev_servicename = json_extract_scalar(action_evtlog_data_fields, \"$.ServiceName\")\n| filter ((action_evtlog_event_id != null and action_evtlog_event_id = 4697) and (ev_servicename != null and (ev_servicename contains \"AmmyyAdmin\" or ev_servicename contains \"AnyDesk\" or ev_servicename contains \"Atera\" or ev_servicename contains \"BASupportExpressSrvcUpdater\" or ev_servicename contains \"BASupportExpressStandaloneService\" or ev_servicename contains \"chromoting\" or ev_servicename contains \"GoToAssist\" or ev_servicename contains \"GoToMyPC\" or ev_servicename contains \"jumpcloud\" or ev_servicename contains \"LMIGuardianSvc\" or ev_servicename contains \"LogMeIn\" or ev_servicename contains \"monblanking\" or ev_servicename contains \"Parsec\" or ev_servicename contains \"RManService\" or ev_servicename contains \"RPCPerformanceService\" or ev_servicename contains \"RPCService\" or ev_servicename contains \"SplashtopRemoteService\" or ev_servicename contains \"SSUService\" or ev_servicename contains \"TeamViewer\" or ev_servicename contains \"TightVNC\" or ev_servicename contains \"vncserver\" or ev_servicename contains \"Zoho\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/win_security_service_install_remote_access_software.yml | Autoria Connor Martin, Nasreddine Bencherchali (Nextron Systems)",
+    "alert_name": "CAT_WINDOWS_Remote Access Tool Services Have Been Installed - Security [96462804]",
+    "alert_category": "PERSISTENCE",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Remote Access Tool Services Have Been Installed - Security. Endpoint $agent_hostname . Autoria da regra Sigma Connor Martin, Nasreddine Bencherchali (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0003 - Persistence": [
+        "T1543.003 - Create or Modify System Process: Windows Service"
+      ],
+      "TA0004 - Privilege Escalation": [
+        "T1543.003 - Create or Modify System Process: Windows Service"
+      ],
+      "TA0002 - Execution": [
+        "T1569.002 - System Services: Service Execution"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

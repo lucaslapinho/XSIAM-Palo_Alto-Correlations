@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "70bd09708ff6829b",
+  "titulo": "Deprecated - Network Connection via Sudo Binary",
+  "origem": {
+    "id": "30e1e9f2-eb9c-439f-aff6-1e3068e99384",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/_deprecated/privilege_escalation_netcon_via_sudo_binary.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1055",
+    "T1055.008",
+    "T1548",
+    "T1548.003"
+  ]
+}

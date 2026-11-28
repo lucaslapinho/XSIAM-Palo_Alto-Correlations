@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "637bb32cedbc5f86",
+  "titulo": "AWS CloudWatch Log Stream Deletion",
+  "origem": {
+    "id": "d624f0ae-3dd1-4856-9aad-ccfe4d4bfa17",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/impact_cloudwatch_log_stream_deletion.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Ignorar • Analytics",
+  "motivo": "Campo ECS requer mapeamento adicional: source.ip",
+  "mitre": [
+    "T1485",
+    "T1562",
+    "T1562.001",
+    "T1562.008"
+  ],
+  "analytics": {
+    "status": "Cobertura nativa documentada",
+    "detector": "AWS CloudWatch log stream deletion",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-cloudwatch-log-stream-deletion.md",
+    "motivo": "DeleteLogStream bem-sucedido corresponde à exclusão de stream do CloudWatch. A fonte restringe IP e agente."
+  }
+}

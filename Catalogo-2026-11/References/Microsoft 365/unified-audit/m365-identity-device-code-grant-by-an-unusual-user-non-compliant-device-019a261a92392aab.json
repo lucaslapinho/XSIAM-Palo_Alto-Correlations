@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "019a261a92392aab",
+  "titulo": "M365 Identity Device Code Grant by an Unusual User (Non-Compliant Device)",
+  "origem": {
+    "id": "7e2abdb3-c7b0-4e11-ba2f-6657602800a1",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/o365/initial_access_identity_oauth_device_code_grant_unusual_user_noncompliant_device.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Unified Audit",
+  "status": "Avaliar dependências",
+  "motivo": "KQL exige tipo query simples sem filtros externos.",
+  "mitre": [
+    "T1078",
+    "T1078.004",
+    "T1566",
+    "T1566.002",
+    "T1550",
+    "T1550.001"
+  ]
+}

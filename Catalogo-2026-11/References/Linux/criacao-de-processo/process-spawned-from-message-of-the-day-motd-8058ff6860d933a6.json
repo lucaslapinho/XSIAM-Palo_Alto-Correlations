@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8058ff6860d933a6",
+  "titulo": "Process Spawned from Message-of-the-Day (MOTD)",
+  "origem": {
+    "id": "4ec47004-b34a-42e6-8003-376a123ea447",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_message_of_the_day_execution.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Operador de origem sem tradutor.",
+  "mitre": [
+    "T1037",
+    "T1059",
+    "T1059.004",
+    "T1059.006",
+    "T1059.011"
+  ]
+}

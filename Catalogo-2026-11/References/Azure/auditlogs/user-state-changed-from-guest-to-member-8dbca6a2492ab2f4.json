@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8dbca6a2492ab2f4",
+  "titulo": "User State Changed From Guest To Member",
+  "origem": {
+    "id": "8dee7a0d-43fd-4b3c-8cd1-605e189d195e",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/audit_logs/azure_guest_to_member.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "MikeDuddington, '@dudders1'"
+  },
+  "plataforma": "Azure",
+  "servico": "auditlogs",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"auditlogs\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1078.004"
+  ]
+}

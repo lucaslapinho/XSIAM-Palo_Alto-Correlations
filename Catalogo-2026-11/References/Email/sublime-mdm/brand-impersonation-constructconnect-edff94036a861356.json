@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "edff94036a861356",
+  "titulo": "Brand impersonation: ConstructConnect",
+  "origem": {
+    "id": "1a088f99-e9a9-5ec5-a64e-84399a5c1eb9",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/brand_impersonation_constructconnect.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, ml.link_analysis, sender.email, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

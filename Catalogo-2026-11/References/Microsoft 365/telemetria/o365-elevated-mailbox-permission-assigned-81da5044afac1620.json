@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "81da5044afac1620",
+  "titulo": "O365 Elevated Mailbox Permission Assigned",
+  "origem": {
+    "id": "2246c142-a678-45f8-8546-aaed7e0efd30",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/o365_elevated_mailbox_permission_assigned.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Patrick Bareiss, Mauricio Velazco, Splunk"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Exchange mailbox delegation permissions added",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/exchange-mailbox-delegation-permissions-added.md",
+    "motivo": "A fonte especifica direitos e condições particulares sobre delegação. O Analytics documenta adição de delegação com janela de quatro horas; não especifica todos os direitos ou a mesma granularidade."
+  }
+}

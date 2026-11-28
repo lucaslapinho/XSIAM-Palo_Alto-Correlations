@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4ed075cd91a563aa",
+  "titulo": "NetScaler Superuser Binding Followed by Authentication Control Removal",
+  "origem": {
+    "id": "8d99345f-7e67-4d50-9958-eca162251133",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/network/persistence_netscaler_superuser_binding_followed_by_authentication_control_removal.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1098",
+    "T1556",
+    "T1556.004"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4603b4f54d69af9e",
+  "titulo": "Azure Blob Storage Container Access Level Modified",
+  "origem": {
+    "id": "2636aa6c-88b5-4337-9c31-8d0192a8ef45",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/discovery_storage_blob_container_access_modification.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1619",
+    "T1222",
+    "T1537"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Azure Blob Container Access Level Modification",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/azure-blob-container-access-level-modification.md",
+    "motivo": "Termos do título: blob, level, container, azure, access. ATT&CK coincidente: T1222. Plataforma: azure."
+  }
+}

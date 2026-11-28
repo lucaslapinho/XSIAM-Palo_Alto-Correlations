@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9362b791e776cd39",
+  "titulo": "Windows Firewall Disabled via PowerShell",
+  "origem": {
+    "id": "12f6b752-042d-483e-bf9c-915a6d06ad75",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_powershell_disable_firewall.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Tim Rauch, Elastic (idea)"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.",
+  "mitre": [
+    "T1685"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious disablement of the Windows Firewall",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/suspicious-disablement-of-the-windows-firewall.md",
+    "motivo": "O Analytics descreve o firewall desativado. Conferir tentativa versus alteração efetivada, perfil de rede e origem do evento."
+  }
+}

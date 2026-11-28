@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "355d9e6951340689",
+  "titulo": "Deprecated - AWS RDS Security Group Creation",
+  "origem": {
+    "id": "378f9024-8a0c-46a5-aa08-ce147ac73a4e",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/_deprecated/persistence_rds_group_creation.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic, Austin Songer"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw; confirmar projeção de campos e tipos do JSON. Semântica de event.outcome segundo o pipeline aws.cloudtrail da Elastic; aplicar intervalo original no Query Center.",
+  "mitre": [
+    "T1136",
+    "T1136.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "An AWS RDS instance was created from a snapshot",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-aws-rds-instance-was-created-from-a-snapshot.md",
+    "motivo": "Termos do título: rds, aws, create. Plataforma: aws."
+  }
+}

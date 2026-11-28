@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6072afc512c61454",
+  "titulo": "WinRM Spawning a Process",
+  "origem": {
+    "id": "a081836a-ba4d-11eb-8593-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/deprecated/winrm_spawning_a_process.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Drew Church, Michael Haag, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Referência • regra descontinuada",
+  "motivo": "A fonte marca esta regra como descontinuada."
+}

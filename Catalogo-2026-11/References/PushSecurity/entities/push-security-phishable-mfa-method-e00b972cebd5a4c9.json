@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e00b972cebd5a4c9",
+  "titulo": "Push Security Phishable MFA Method",
+  "origem": {
+    "id": "Push.Security.Phishable.MFA.Method",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/push_security_rules/push_security_phishable_mfa_method.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "PushSecurity",
+  "servico": "Entities",
+  "status": "Avaliar dependências",
+  "motivo": "Requer PushSecurity.Entities e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1fd1326d83b1877c",
+  "titulo": "Link to auto-download of a suspicious file type (unsolicited)",
+  "origem": {
+    "id": "67ae2152-ac52-52d4-bec2-6bbc4a488df9",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_download_suspicious_file.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.parse_exif, body.links, file.explode, ml.link_analysis, profile.by_sender, strings.icontains, strings.ilike.",
+  "mitre": [
+    "T1566"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Email with file-sharing link containing auto-download parameter",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/email-with-file-sharing-link-containing-auto-download-parameter.md",
+    "motivo": "Termos do título: auto, download, link, file."
+  }
+}

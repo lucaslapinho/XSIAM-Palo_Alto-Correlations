@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d949008b08903488",
+  "titulo": "Entra ID OAuth Device Code Sign-in to Azure AD Graph Enumeration",
+  "origem": {
+    "id": "aa04377a-19b5-4940-952f-aad173790d23",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/credential_access_device_code_signin_aad_graph_enum.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1528",
+    "T1078",
+    "T1078.004",
+    "T1069",
+    "T1069.003",
+    "T1087",
+    "T1087.004",
+    "T1526"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6ea14cd24c9eece0",
+  "titulo": "Log4Shell JNDI Payload Injection with Outbound Connection",
+  "origem": {
+    "id": "69afee44-5c91-11ec-bf1f-497c9a704a72",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/web/log4shell_jndi_payload_injection_with_outbound_connection.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Jose Hernandez"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Web",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

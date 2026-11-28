@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e42c2d078108581e",
+  "titulo": "Body HTML: Recipient SLD in HTML class",
+  "origem": {
+    "id": "d395e41d-534f-5a55-9dce-57f5d0856bf7",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/recipient_sld_html_class.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.html, headers.auth_summary, headers.in_reply_to, headers.references, sender.email, strings.concat, strings.istarts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

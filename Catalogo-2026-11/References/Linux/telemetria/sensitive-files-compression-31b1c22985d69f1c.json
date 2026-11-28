@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "31b1c22985d69f1c",
+  "titulo": "Sensitive Files Compression",
+  "origem": {
+    "id": "6b84d470-9036-4cc0-a27c-6d90bbfe81ab",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/credential_access_collection_sensitive_files.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic, Massimo Bertocchi"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1552",
+    "T1552.001",
+    "T1005",
+    "T1560",
+    "T1560.001"
+  ]
+}

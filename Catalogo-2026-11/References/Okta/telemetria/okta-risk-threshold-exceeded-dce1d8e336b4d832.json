@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "dce1d8e336b4d832",
+  "titulo": "Okta Risk Threshold Exceeded",
+  "origem": {
+    "id": "d8b967dd-657f-4d88-93b5-c588bcd7218c",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/okta_risk_threshold_exceeded.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Bhavin Patel, Splunk"
+  },
+  "plataforma": "Okta",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

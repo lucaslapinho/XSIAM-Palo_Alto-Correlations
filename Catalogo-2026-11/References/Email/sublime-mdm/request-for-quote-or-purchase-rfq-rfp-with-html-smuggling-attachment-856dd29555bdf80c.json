@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "856dd29555bdf80c",
+  "titulo": "Request for Quote or Purchase (RFQ|RFP) with HTML smuggling attachment",
+  "origem": {
+    "id": "a47a5755-a698-5daf-98b5-21cdcf893ee2",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/suspicious_request_for_quote_html_smuggling.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, file.explode, ml.nlu_classifier, regex.icontains, strings.ilike, strings.like, strings.strings.",
+  "mitre": [
+    "T1566"
+  ]
+}

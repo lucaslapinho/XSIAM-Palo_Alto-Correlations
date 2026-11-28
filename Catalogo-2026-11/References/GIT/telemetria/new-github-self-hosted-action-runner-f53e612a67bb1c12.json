@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f53e612a67bb1c12",
+  "titulo": "New GitHub Self Hosted Action Runner",
+  "origem": {
+    "id": "40c34c8a-b0bc-43bc-83aa-d2b76bf129e1",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/github/initial_access_github_register_self_hosted_runner.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "GIT",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1195",
+    "T1195.001",
+    "T1195.002"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "df26987f1bd82188",
+  "titulo": "Schedule Task Creation From Env Variable Or Potentially Suspicious Path Via Schtasks.EXE",
+  "origem": {
+    "id": "81325ce1-be01-4250-944f-b4789644556f",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_schtasks_env_folder.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: CommandLine, Image, ParentCommandLine.",
+  "mitre": [
+    "T1053.005"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon local scheduled task creation via schtasks.exe",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-local-scheduled-task-creation-via-schtasks-exe.md",
+    "motivo": "Termos do título: schtasks, create. Predicado-fonte e ficha nativa contêm schtasks.exe."
+  }
+}

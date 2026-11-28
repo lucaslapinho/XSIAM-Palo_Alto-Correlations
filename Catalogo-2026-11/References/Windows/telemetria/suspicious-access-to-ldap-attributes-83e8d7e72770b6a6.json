@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "83e8d7e72770b6a6",
+  "titulo": "Suspicious Access to LDAP Attributes",
+  "origem": {
+    "id": "68ad737b-f90a-4fe5-bda6-a68fa460044e",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/discovery_high_number_ad_properties.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1069",
+    "T1069.002",
+    "T1087",
+    "T1087.002",
+    "T1482"
+  ]
+}

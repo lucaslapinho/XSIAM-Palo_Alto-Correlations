@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "fc4a63d1dffe6a38",
+  "titulo": "Push Security App Banner Acknowledged",
+  "origem": {
+    "id": "Push.Security.App.Banner.Acknowledged",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/push_security_rules/push_security_app_banner_acknowledged.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "PushSecurity",
+  "servico": "Activity",
+  "status": "Avaliar dependências",
+  "motivo": "Requer PushSecurity.Activity e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

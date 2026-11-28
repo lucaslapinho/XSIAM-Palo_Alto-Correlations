@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8492de5db29d0838",
+  "titulo": "Cisco Umbrella Domain Name Fuzzy Matching",
+  "origem": {
+    "id": "CiscoUmbrella.DNS.FuzzyMatching",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/cisco_umbrella_dns_rules/fuzzy_matching_domains.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "CiscoUmbrella",
+  "servico": "DNS",
+  "status": "Avaliar dependências",
+  "motivo": "Requer CiscoUmbrella.DNS e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

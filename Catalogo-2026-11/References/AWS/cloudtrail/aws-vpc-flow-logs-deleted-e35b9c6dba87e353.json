@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e35b9c6dba87e353",
+  "titulo": "AWS VPC Flow Logs Deleted",
+  "origem": {
+    "id": "e386b9b5-af12-450e-afff-761730fb8a98",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/aws/cloudtrail/aws_cloudtrail_vpc_flow_logs_deleted.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Ivan Saakov"
+  },
+  "plataforma": "AWS",
+  "servico": "cloudtrail",
+  "status": "Ignorar • Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw conforme perfil histórico do projeto. Validar tipos, campos e coleta da ação no tenant atual.",
+  "analytics": {
+    "status": "Cobertura nativa documentada",
+    "detector": "AWS Flow Logs deletion",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-flow-logs-deletion.md",
+    "motivo": "DeleteFlowLogs bem-sucedido corresponde à exclusão de Flow Logs. A detecção Elastic também exclui automação conhecida."
+  }
+}

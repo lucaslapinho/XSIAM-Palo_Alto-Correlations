@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8b221083749e2b7e",
+  "titulo": "Sublime Flagged an Email",
+  "origem": {
+    "id": "Sublime.Message.Flagged",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/sublime_rules/sublime_message_flagged.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Sublime",
+  "servico": "MessageEvent",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Sublime.MessageEvent e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

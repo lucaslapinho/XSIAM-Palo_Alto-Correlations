@@ -1,0 +1,2 @@
+id_catalogo,titulo,fonte,status,arquivo,licenca,autoria,url_origem
+a6e426ef9a56ee99,Potential Server Side Template Injection In Velocity,Sigma Rules,Avaliar dependências,References/Velocity/application/potential-server-side-template-injection-in-velocity-a6e426ef9a56ee99.json,DRL-1.1,Moti Harmats,https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/velocity/velocity_ssti_injection.yml

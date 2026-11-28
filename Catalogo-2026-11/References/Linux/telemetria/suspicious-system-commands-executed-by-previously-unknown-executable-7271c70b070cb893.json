@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7271c70b070cb893",
+  "titulo": "Suspicious System Commands Executed by Previously Unknown Executable",
+  "origem": {
+    "id": "e9001ee6-2d00-4d2f-849e-b8b1fb05234c",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/execution_suspicious_executable_running_system_commands.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1059",
+    "T1059.004",
+    "T1016",
+    "T1033",
+    "T1049",
+    "T1057",
+    "T1082",
+    "T1083"
+  ]
+}

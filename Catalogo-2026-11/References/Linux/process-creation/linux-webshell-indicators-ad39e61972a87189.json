@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ad39e61972a87189",
+  "titulo": "Linux Webshell Indicators",
+  "origem": {
+    "id": "818f7b24-0fba-4c49-a073-8b755573b9c7",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/process_creation/proc_creation_lnx_webshell_detection.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems), Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Linux",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campos sem equivalência nativa verificada: ParentCommandLine, ParentImage",
+  "mitre": [
+    "T1505.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Possible webshell file written by a web server process",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/possible-webshell-file-written-by-a-web-server-process.md",
+    "motivo": "Termos do título: webshell. Contexto: web. ATT&CK coincidente: T1505.003."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7cc3ec9f3d934d24",
+  "titulo": "PowerShell Share Enumeration Script",
+  "origem": {
+    "id": "4c59cff1-b78a-41b8-a9f1-4231984d1fb6",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/discovery_posh_invoke_sharefinder.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1135",
+    "T1059",
+    "T1059.001",
+    "T1106",
+    "T1039"
+  ]
+}

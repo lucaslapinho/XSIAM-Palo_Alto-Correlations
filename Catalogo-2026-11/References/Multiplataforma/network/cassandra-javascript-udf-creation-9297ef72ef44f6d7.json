@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9297ef72ef44f6d7",
+  "titulo": "Cassandra JavaScript UDF Creation",
+  "origem": {
+    "id": "b3e2c2ad-9a81-4638-bf12-7ca2feed66a2",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/network/execution_cassandra_javascript_udf_creation.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1059",
+    "T1059.007"
+  ]
+}

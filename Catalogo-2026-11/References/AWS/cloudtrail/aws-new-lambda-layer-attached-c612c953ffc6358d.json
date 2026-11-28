@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c612c953ffc6358d",
+  "titulo": "AWS New Lambda Layer Attached",
+  "origem": {
+    "id": "97fbabf8-8e1b-47a2-b7d5-a418d2b95e3d",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/aws/cloudtrail/aws_new_lambda_layer_attached.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Songer"
+  },
+  "plataforma": "AWS",
+  "servico": "cloudtrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo CloudTrail sem equivalência escalar validada: requestParameters.layers",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "An AWS Lambda function was modified",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-aws-lambda-function-was-modified.md",
+    "motivo": "O Analytics descreve alteração de Lambda, sem explicitar predicados de camada, versão, identidade e APIs de cada regra-fonte."
+  }
+}

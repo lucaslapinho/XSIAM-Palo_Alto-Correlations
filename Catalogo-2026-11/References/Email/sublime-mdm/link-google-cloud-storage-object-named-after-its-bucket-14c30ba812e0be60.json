@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "14c30ba812e0be60",
+  "titulo": "Link: Google Cloud Storage object named after its bucket",
+  "origem": {
+    "id": "2cfbd7e8-2b09-5163-9838-5c89fdb09155",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_storage_google_echo_bucket.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, regex.extract, regex.match, strings.concat, strings.starts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

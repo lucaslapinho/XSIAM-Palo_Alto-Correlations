@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "96b6c60fb85d226f",
+  "titulo": "Suspicious Windows Defender Folder Exclusion Added Via Reg.EXE",
+  "origem": {
+    "id": "48917adc-a28e-4f5d-b729-11e75da8941f",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_reg_defender_exclusion.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "frack113"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows).",
+  "mitre": [
+    "T1685"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "New addition to Windows Defender exclusion list",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/new-addition-to-windows-defender-exclusion-list.md",
+    "motivo": "A fonte detecta comandos que tentam configurar exclusões. O detector do agente observa adição efetiva na lista do Defender pelo registro. Uma tentativa sem alteração pode satisfazer a origem."
+  }
+}

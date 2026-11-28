@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5a2e8cfbb915e880",
+  "titulo": "Thinkst Canary DCRC",
+  "origem": {
+    "id": "Thinkst.CanaryDCRC",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/thinkstcanary_rules/thinkst_canary_dcrc.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "ThinkstCanary",
+  "servico": "Alert",
+  "status": "Avaliar dependências",
+  "motivo": "Requer ThinkstCanary.Alert e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

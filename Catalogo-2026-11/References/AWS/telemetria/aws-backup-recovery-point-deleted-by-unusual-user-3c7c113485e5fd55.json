@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3c7c113485e5fd55",
+  "titulo": "AWS Backup Recovery Point Deleted by Unusual User",
+  "origem": {
+    "id": "042b35f3-afa6-4441-92b2-ef41976b48a3",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/impact_backup_recovery_point_deleted.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1490"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "AWS Backup recovery point deletion",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-backup-recovery-point-deletion.md",
+    "motivo": "O evento de exclusão se sobrepõe, mas a regra Elastic exige nova combinação de conta, usuário e cofre em janela histórica de cinco dias."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "450e706700dddbeb",
+  "titulo": "O365 Auto Forward",
+  "origem": {
+    "id": "5723.5996",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/cloud/o365_auto_forward/o365_auto_forward-splunk-o365.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Exchange user mailbox forwarding",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/exchange-user-mailbox-forwarding.md",
+    "motivo": "Ambas tratam do encaminhamento da caixa; a fonte testa parâmetros alternativos ou presença da configuração, enquanto o Analytics documenta encaminhamento SMTP configurado."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "287a1c5eb5f2f09f",
+  "titulo": "Splunk User Enumeration Attempt",
+  "origem": {
+    "id": "25625cb4-1c4d-4463-b0f9-7cb462699cde",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/splunk_user_enumeration_attempt.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Lou Stella, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Application",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

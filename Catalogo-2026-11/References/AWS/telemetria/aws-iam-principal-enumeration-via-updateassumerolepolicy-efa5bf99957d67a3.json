@@ -1,0 +1,29 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "efa5bf99957d67a3",
+  "titulo": "AWS IAM Principal Enumeration via UpdateAssumeRolePolicy",
+  "origem": {
+    "id": "ea248a02-bc47-4043-8e94-2885b19b2636",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/discovery_iam_principal_enumeration_via_update_assume_role_policy.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica threshold no XSIAM.",
+  "mitre": [
+    "T1069",
+    "T1069.003",
+    "T1087",
+    "T1087.004",
+    "T1110"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "IAM role trust policy modification",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/iam-role-trust-policy-modification.md",
+    "motivo": "O Analytics descreve a atualização da relação de confiança. O autor da chamada, a exposição solicitada, o resultado ou o histórico têm condições próprias na origem."
+  }
+}

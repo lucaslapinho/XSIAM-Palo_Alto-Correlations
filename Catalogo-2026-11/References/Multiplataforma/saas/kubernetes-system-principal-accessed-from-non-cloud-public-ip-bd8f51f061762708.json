@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bd8f51f061762708",
+  "titulo": "Kubernetes System Principal Accessed from Non-Cloud Public IP",
+  "origem": {
+    "id": "Kubernetes.System.Principal.PublicIP",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/kubernetes_rules/k8s_system_principal_public_ip.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "SaaS",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Amazon.EKS.Audit, Azure.MonitorActivity, GCP.AuditLog e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1190",
+    "T1528",
+    "T1021.007"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Kubernetes service account activity outside the cluster from non-cloud IP",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/kubernetes-service-account-activity-outside-the-cluster.md",
+    "motivo": "Termos do título: non, ip, cloud, kubernete. Contexto: cluster. Variante de Kubernetes service account activity outside the cluster. Plataforma: azure, gcp, k8s."
+  }
+}

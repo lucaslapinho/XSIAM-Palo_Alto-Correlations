@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ea096a2aa639d383",
+  "titulo": "Suspicious File Made Executable via Chmod Inside A Container",
+  "origem": {
+    "id": "30d94e59-e5c7-4828-bc4f-f5809ad1ffe1",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/execution_file_made_executable_via_chmod_inside_container.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1059",
+    "T1222",
+    "T1222.002",
+    "T1548",
+    "T1548.001"
+  ]
+}

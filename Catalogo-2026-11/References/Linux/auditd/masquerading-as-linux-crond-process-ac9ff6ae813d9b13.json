@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ac9ff6ae813d9b13",
+  "titulo": "Masquerading as Linux Crond Process",
+  "origem": {
+    "id": "9d4548fa-bba0-4e88-bd66-5d5bf516cda0",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/auditd/execve/lnx_auditd_masquerading_crond.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Timur Zinniatullin, oscd.community"
+  },
+  "plataforma": "Linux",
+  "servico": "auditd",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"linux\",\"service\":\"auditd\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1036.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Masquerading as the Linux crond process",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/masquerading-as-the-linux-crond-process.md",
+    "motivo": "Termos do título: crond, masquerading, linux. Plataforma: linux."
+  }
+}

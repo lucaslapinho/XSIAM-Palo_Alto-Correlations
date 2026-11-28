@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cb66bb6a35c3825d",
+  "titulo": "VIP impersonation: Invoice fraud with mobile device sign-off",
+  "origem": {
+    "id": "7b3b9dcb-adcf-5335-813b-51f1a42cb4d6",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/vip_impersonation_prev_thread_iphone_signoff.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.previous_threads, ml.nlu_classifier, regex.icontains, sender.display_name, sender.email, strings.icontains, strings.iends_with, strings.istarts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

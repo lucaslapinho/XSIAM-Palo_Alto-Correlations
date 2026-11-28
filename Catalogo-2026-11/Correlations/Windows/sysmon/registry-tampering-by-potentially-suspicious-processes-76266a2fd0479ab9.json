@@ -1,0 +1,40 @@
+[
+  {
+    "rule_id": 501144,
+    "name": "CAT_WINDOWS_Registry Tampering by Potentially Suspicious Processes [76266a2f]",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 12, 13, 14. Campos EventData nomeados: Details, Image, TargetObject.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id in (12, 13, 14)\n| alter ev_details = json_extract_scalar(action_evtlog_data_fields, \"$.Details\")\n| alter ev_image = json_extract_scalar(action_evtlog_data_fields, \"$.Image\")\n| alter ev_targetobject = json_extract_scalar(action_evtlog_data_fields, \"$.TargetObject\")\n| filter ((ev_image != null and (ev_image ~= \"\"\"(?is)^.*\\\\x5cmshta\\\\x2eexe$\"\"\" or ev_image ~= \"\"\"(?is)^.*\\\\x5cwscript\\\\x2eexe$\"\"\" or ev_image ~= \"\"\"(?is)^.*\\\\x5ccscript\\\\x2eexe$\"\"\")) and (not (((ev_details != null and ev_details = \"Binary Data\") or ev_details = null or ((ev_image != null and ev_image ~= \"\"\"(?is)^.*\\\\x5cwscript\\\\x2eexe$\"\"\") and (ev_targetobject != null and (ev_targetobject ~= \"\"\"(?is)^.*SOFTWARE\\\\x5cMicrosoft\\\\x5cWindows NT\\\\x5cCurrentVersion\\\\x5cNotifications\\\\x5cData\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cServices\\\\x5cbam\\\\x5cState\\\\x5cUserSettings\\\\x5cS-1-.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*Software\\\\x5cMicrosoft\\\\x5cWindows Script\\\\x5cSettings\\\\x5cTelemetry\\\\x5cwscript\\\\x2eexe\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*Software\\\\x5cMicrosoft\\\\x5cWindows\\\\x5cCurrentVersion\\\\x5cInternet Settings\\\\x5c.*$\"\"\"))) or ((ev_image != null and ev_image ~= \"\"\"(?is)^.*\\\\x5cwscript\\\\x2eexe$\"\"\") and (ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cwscript\\\\x2eexe.*$\"\"\"))))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/registry/registry_event/registry_event_susp_process_registry_modification.yml | Autoria Swachchhanda Shrawan Poudel (Nextron Systems)",
+    "alert_name": "CAT_WINDOWS_Registry Tampering by Potentially Suspicious Processes [76266a2f]",
+    "alert_category": "PERSISTENCE",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Registry Tampering by Potentially Suspicious Processes. Endpoint $agent_hostname . Autoria da regra Sigma Swachchhanda Shrawan Poudel (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0003 - Persistence": [
+        "T1112 - Modify Registry"
+      ],
+      "TA0002 - Execution": [
+        "T1059.005 - Command and Scripting Interpreter: Visual Basic"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

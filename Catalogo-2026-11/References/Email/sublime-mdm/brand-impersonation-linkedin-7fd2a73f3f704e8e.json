@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7fd2a73f3f704e8e",
+  "titulo": "Brand impersonation: LinkedIn",
+  "origem": {
+    "id": "1a0cde6d-ce91-575f-a6a4-7a88b12f2ca4",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/impersonation_linkedin.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, headers.message_id, headers.reply_to, headers.return_path, ml.nlu_classifier, network.whois, regex.icontains, sender.display_name, sender.email, strings.icontains, strings.ilevenshtein, strings.ilike.",
+  "mitre": [
+    "T1566"
+  ]
+}

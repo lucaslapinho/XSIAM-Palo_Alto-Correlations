@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b09ae52445cbbab5",
+  "titulo": "AWS Suspicious User Agent Fingerprint",
+  "origem": {
+    "id": "f80ea920-f6f5-4c8a-9761-84ac97ec0cb2",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/initial_access_suspicious_user_agent_detected_in_cloudtrail.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1078",
+    "T1078.004"
+  ]
+}

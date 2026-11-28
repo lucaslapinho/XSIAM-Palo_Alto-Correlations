@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "33f8ef4426a22dcc",
+  "titulo": "Attachment: Suspicious use of Unicode tag characters in ICS File",
+  "origem": {
+    "id": "56a0d5c9-a9d5-5fef-84af-c9340cd08e3f",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/evasion_unicode_tag_chars_ics_attachment.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: file.parse_text, regex.contains, regex.count.",
+  "mitre": [
+    "T1566"
+  ]
+}

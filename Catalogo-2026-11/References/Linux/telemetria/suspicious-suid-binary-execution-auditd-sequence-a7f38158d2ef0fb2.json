@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a7f38158d2ef0fb2",
+  "titulo": "Suspicious SUID Binary Execution (Auditd Sequence)",
+  "origem": {
+    "id": "50eba7ec-d3f0-474c-a7f4-0906b68e350f",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/privilege_escalation_suspicious_suid_binary_execution_auditd_sequence.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1548",
+    "T1548.001",
+    "T1548.003"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cfe7e7aa47d7f7fe",
+  "titulo": "Attachment: ICS calendar invite with encoded recipient in link",
+  "origem": {
+    "id": "5eec6885-f7f3-5793-8109-e284e7080833",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_ics_rcpt_encoded_fragment.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.file, strings.decode_hex, strings.scan_base64.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6d9e0965ae09894e",
+  "titulo": "Windows Script Execution from Archive",
+  "origem": {
+    "id": "30f9d940-7d55-4fff-a8b9-4715d20eb204",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/execution_scripts_archive_file.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: process.args",
+  "mitre": [
+    "T1059",
+    "T1059.005",
+    "T1059.007",
+    "T1204",
+    "T1204.002"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "55b824b865c2ad31",
+  "titulo": "Container Runtime CLI Execution with Suspicious Arguments",
+  "origem": {
+    "id": "86b3a245-03de-49a5-ab57-ae44d8f064da",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/execution_container_runtime_cli_suspicious_arguments.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1609",
+    "T1611"
+  ]
+}

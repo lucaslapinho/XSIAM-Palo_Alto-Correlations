@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7e3cfbe566f89b2b",
+  "titulo": "Gatekeeper Override and Execution",
+  "origem": {
+    "id": "8154d01d-04d1-4695-bcbb-95a1bb606355",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/defense_evasion_gatekeeper_override_and_execution.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1553",
+    "T1553.001",
+    "T1562",
+    "T1562.001",
+    "T1204",
+    "T1204.002"
+  ]
+}

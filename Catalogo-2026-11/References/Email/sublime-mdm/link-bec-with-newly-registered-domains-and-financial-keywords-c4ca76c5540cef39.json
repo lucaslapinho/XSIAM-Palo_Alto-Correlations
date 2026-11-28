@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c4ca76c5540cef39",
+  "titulo": "Link: BEC with newly registered domains and financial keywords",
+  "origem": {
+    "id": "fee020b6-4a01-5ed3-a924-b5aa4415d3e9",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_previous_thread_invoice.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, headers.auth_summary, ml.nlu_classifier, network.whois, regex.icontains, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

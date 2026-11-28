@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "97cc398b9b81c95a",
+  "titulo": "Microsoft Build Engine Started an Unusual Process",
+  "origem": {
+    "id": "9d110cb3-5f4b-4c9a-b9f5-53f0a1707ae6",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_execution_msbuild_started_unusal_process.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1027",
+    "T1027.004",
+    "T1127",
+    "T1127.001",
+    "T1059",
+    "T1059.001"
+  ]
+}

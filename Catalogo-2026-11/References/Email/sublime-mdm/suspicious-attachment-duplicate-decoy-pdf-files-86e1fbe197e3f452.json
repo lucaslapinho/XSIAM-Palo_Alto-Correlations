@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "86e1fbe197e3f452",
+  "titulo": "Suspicious attachment: Duplicate decoy PDF files",
+  "origem": {
+    "id": "79b9b2e7-295f-59d2-97fb-4f5fe13bc869",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/suspicious_attachment_duplicate_decoy_pdf_attachments.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, file.explode.",
+  "mitre": [
+    "T1566"
+  ]
+}

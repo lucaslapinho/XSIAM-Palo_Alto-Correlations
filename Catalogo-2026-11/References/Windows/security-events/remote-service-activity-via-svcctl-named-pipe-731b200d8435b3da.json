@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "731b200d8435b3da",
+  "titulo": "Remote Service Activity via SVCCTL Named Pipe",
+  "origem": {
+    "id": "586a8d6b-6bfe-4ad9-9d78-888cd2fe50c3",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/win_security_svcctl_remote_service.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Samir Bousseaden"
+  },
+  "plataforma": "Windows",
+  "servico": "Security Events",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Security-Auditing no preset xdr_event_log, Event ID 5145. Campos EventData nomeados: AccessList, RelativeTargetName, ShareName.",
+  "mitre": [
+    "T1021.002"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Rare Remote Service (SVCCTL) RPC activity",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/rare-remote-service-svcctl-rpc-activity.md",
+    "motivo": "Termos do título: svcctl, remote, service."
+  }
+}

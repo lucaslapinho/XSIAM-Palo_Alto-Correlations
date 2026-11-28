@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b283edad66334c31",
+  "titulo": "AWS Lambda Event Source Mapping Creation",
+  "origem": {
+    "id": "5619545b-9738-408c-bdb5-a2807e19133e",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/persistence_lambda_event_source_mapping_created.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw; confirmar projeção de campos e tipos do JSON. Semântica de event.outcome segundo o pipeline aws.cloudtrail da Elastic; aplicar intervalo original no Query Center.",
+  "mitre": [
+    "T1546",
+    "T1648",
+    "T1578",
+    "T1578.005"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "An AWS Lambda Function was created",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-aws-lambda-function-was-created.md",
+    "motivo": "Termos do título: lambda, aws, create. Contexto: function. ATT&CK coincidente: T1648. Plataforma: aws."
+  }
+}

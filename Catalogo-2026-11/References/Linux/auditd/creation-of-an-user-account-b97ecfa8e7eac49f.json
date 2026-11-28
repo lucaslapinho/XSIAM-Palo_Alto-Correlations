@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b97ecfa8e7eac49f",
+  "titulo": "Creation Of An User Account",
+  "origem": {
+    "id": "759d0d51-bc99-4b5e-9add-8f5b2c8e7512",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/auditd/syscall/lnx_auditd_create_account.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Marie Euler, Pawel Mazur"
+  },
+  "plataforma": "Linux",
+  "servico": "auditd",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"linux\",\"service\":\"auditd\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1136.001"
+  ]
+}

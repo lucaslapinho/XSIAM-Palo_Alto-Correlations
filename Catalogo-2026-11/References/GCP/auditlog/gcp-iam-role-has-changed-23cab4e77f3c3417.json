@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "23cab4e77f3c3417",
+  "titulo": "GCP IAM Role Has Changed",
+  "origem": {
+    "id": "GCP.IAM.CustomRoleChanges",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/gcp_audit_rules/gcp_iam_custom_role_changes.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "GCP",
+  "servico": "AuditLog",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer GCP.AuditLog e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1078"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "GCP IAM Role Deletion",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/gcp-iam-role-deletion.md",
+    "motivo": "Termos do título: iam, role, gcp. Plataforma: gcp."
+  }
+}

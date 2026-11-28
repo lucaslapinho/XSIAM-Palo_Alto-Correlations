@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "50d65093c06ec934",
+  "titulo": "Auth0 Brute Force",
+  "origem": {
+    "id": "Auth0.Brute.Force",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/auth0_rules/auth0_login_brute_force.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Auth0_Rules",
+  "status": "Avaliar dependências",
+  "motivo": "Reproduzir consulta agendada ou sequência, parâmetros de tempo e chaves conservados em configuracao_origem_json."
+}

@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c40594dd5160bcf8",
+  "titulo": "Suspicious Schtasks Execution AppData Folder",
+  "origem": {
+    "id": "c5c00f49-b3f9-45a6-997e-cfdecc6e1967",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_schtasks_appdata_local_system.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "pH-T (Nextron Systems), Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: CommandLine, Image, ParentImage.",
+  "mitre": [
+    "T1053.005",
+    "T1059.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Scheduled task management via schtasks",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/abusable-command-line-activity-by-untrusted-causality-actor.md",
+    "motivo": "Termos do título: schtasks. Variante de Abusable command-line activity by untrusted causality actor. ATT&CK coincidente: T1053.005."
+  }
+}

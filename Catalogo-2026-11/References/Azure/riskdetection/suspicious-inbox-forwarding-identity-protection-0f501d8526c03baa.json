@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0f501d8526c03baa",
+  "titulo": "Suspicious Inbox Forwarding Identity Protection",
+  "origem": {
+    "id": "27e4f1d6-ae72-4ea0-8a67-77a73a289c3d",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/identity_protection/azure_identity_protection_inbox_forwarding_rule.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Mark Morowczynski '@markmorow', Gloria Lee, '@gleeiamglo'"
+  },
+  "plataforma": "Azure",
+  "servico": "riskdetection",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"riskdetection\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1114.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Exchange inbox forwarding rule configured",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/exchange-inbox-forwarding-rule-configured.md",
+    "motivo": "Termos do título: inbox, forwarding. ATT&CK coincidente: T1114.003."
+  }
+}

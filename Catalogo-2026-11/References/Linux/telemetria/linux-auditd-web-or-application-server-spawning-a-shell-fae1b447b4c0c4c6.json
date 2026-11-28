@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "fae1b447b4c0c4c6",
+  "titulo": "Linux Auditd Web or Application Server Spawning a Shell",
+  "origem": {
+    "id": "59a644b2-51eb-4995-9fc5-b0ff08926d73",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/linux_auditd_web_or_application_server_spawning_a_shell.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Raven Tait, Nasreddine Bencherchali, Onur Mustafa Erdogan, Splunk"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

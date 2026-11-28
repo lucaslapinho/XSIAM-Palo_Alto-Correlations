@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0c4f2ed934b00fbd",
+  "titulo": "Suspicious WerFault Child Process",
+  "origem": {
+    "id": "ac5012b8-8da8-440b-aaaf-aedafdea2dff",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_masquerading_suspicious_werfault_childproc.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: process.parent.args",
+  "mitre": [
+    "T1036",
+    "T1546",
+    "T1546.012"
+  ]
+}

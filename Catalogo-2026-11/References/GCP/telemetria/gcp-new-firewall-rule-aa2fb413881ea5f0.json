@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "aa2fb413881ea5f0",
+  "titulo": "GCP: New Firewall Rule",
+  "origem": {
+    "id": "5396.18521",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/cloud/gcp_new_firewall_rule/gcp_new_firewall_rule-snowflake-gcpaudit.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "GCP",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Dataset, janela temporal ou SQL fora dos perfis CloudTrail e criação de processo.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "GCP Firewall Rule creation",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/gcp-firewall-rule-creation.md",
+    "motivo": "Termos do título: firewall, rule, gcp. Plataforma: gcp."
+  }
+}

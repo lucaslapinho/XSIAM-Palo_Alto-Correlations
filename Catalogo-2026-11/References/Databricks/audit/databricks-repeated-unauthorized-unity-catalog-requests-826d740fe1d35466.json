@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "826d740fe1d35466",
+  "titulo": "Databricks Repeated Unauthorized Unity Catalog Requests",
+  "origem": {
+    "id": "Databricks.Audit.RepeatedUnauthorizedUCRequests",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/databricks_rules/databricks_repeated_unauthorized_uc_requests.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Databricks",
+  "servico": "Audit",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Databricks.Audit e tradução de função rule(event), limiar 26 e dependências utilizadas.",
+  "mitre": [
+    "T1087"
+  ]
+}

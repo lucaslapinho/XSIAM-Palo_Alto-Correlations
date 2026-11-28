@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7c707e96df72acff",
+  "titulo": "Spamhaus: Mail transiting an ASN-DROP listed network",
+  "origem": {
+    "id": "55f3399c-2e62-5658-a8c6-c1ede0ae8419",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/observed_malicious_headers_ips_spamhaus_asndrop.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: headers.auth_summary, headers.ips, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5c67ea27285b6652",
+  "titulo": "Azure Run Command Correlated with Process Execution",
+  "origem": {
+    "id": "ebbc1959-3309-4abf-b6cb-2bee3dbc9a7b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/execution_azure_vm_run_command_powershell_unrestricted_script.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1059",
+    "T1059.001",
+    "T1651"
+  ]
+}

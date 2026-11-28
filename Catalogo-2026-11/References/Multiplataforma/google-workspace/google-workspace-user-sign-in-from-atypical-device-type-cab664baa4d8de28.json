@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cab664baa4d8de28",
+  "titulo": "Google Workspace User Sign-in from Atypical Device Type",
+  "origem": {
+    "id": "e0916edd-ea8c-49d2-882e-2cf6af161dd7",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/google_workspace/persistence_google_workspace_device_registration_atypical_device.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Google_Workspace",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1098",
+    "T1098.005",
+    "T1078",
+    "T1078.004"
+  ]
+}

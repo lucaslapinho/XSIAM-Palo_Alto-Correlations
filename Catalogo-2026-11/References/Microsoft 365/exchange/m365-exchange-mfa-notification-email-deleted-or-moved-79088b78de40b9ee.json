@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "79088b78de40b9ee",
+  "titulo": "M365 Exchange MFA Notification Email Deleted or Moved",
+  "origem": {
+    "id": "c9636a6e-125e-11f1-9cd3-f661ea17fbce",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/o365/defense_evasion_mfa_notification_email_deleted.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Exchange",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1070",
+    "T1070.008",
+    "T1098",
+    "T1098.005"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Sensitive Exchange sent messages moved to deleted items from unusual source",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/user-moved-exchange-sent-messages-to-deleted-items.md",
+    "motivo": "Termos do título: moved, exchange, delete. Contexto: items. Variante de User moved Exchange sent messages to deleted items. ATT&CK coincidente: T1070.008. Plataforma: o365."
+  }
+}

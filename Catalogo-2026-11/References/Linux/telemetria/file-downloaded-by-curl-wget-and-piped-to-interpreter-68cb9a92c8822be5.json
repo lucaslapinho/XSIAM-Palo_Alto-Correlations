@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "68cb9a92c8822be5",
+  "titulo": "File Downloaded by Curl/Wget and Piped to Interpreter",
+  "origem": {
+    "id": "3ebdc01e-7788-4845-8e7a-c8a671ad46ea",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/execution_payload_downloaded_by_curl_wget_and_piped_to_interpreter.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1059",
+    "T1059.004",
+    "T1071"
+  ]
+}

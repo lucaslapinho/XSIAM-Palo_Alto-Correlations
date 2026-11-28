@@ -6,7 +6,11 @@ Import-ready, documented, and sanitized Cortex XSIAM correlation rules organized
 
 Import-ready and sanitized Palo Alto Cortex XSIAM correlation rules organized by technology vendor for the Detection Engineering community.
 
-## Overview
+## November 2026 rule catalogue
+
+The [November 2026 catalogue](Catalogo-2026-11/) adds 2,514 standalone correlation candidates and 52 conditional integrations, sorted by platform and service. The catalogue also records the disposition of the remaining 9,407 source rules, including native Analytics coverage and items requiring review. All new correlations are disabled by default and await tenant validation.
+
+## Original collection
 
 The repository contains 146 standalone correlation rules across 20 vendors. Every rule is stored as a single-element JSON array so it can be reviewed and imported independently.
 All rules are delivered with `is_enabled: false` to prevent activation before environment-specific review and testing.

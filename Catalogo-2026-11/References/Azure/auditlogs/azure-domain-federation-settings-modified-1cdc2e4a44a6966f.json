@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1cdc2e4a44a6966f",
+  "titulo": "Azure Domain Federation Settings Modified",
+  "origem": {
+    "id": "352a54e1-74ba-4929-9d47-8193d67aba1e",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/audit_logs/azure_federation_modified.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Songer"
+  },
+  "plataforma": "Azure",
+  "servico": "auditlogs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"auditlogs\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1078"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Azure domain federation settings modification attempt",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/azure-domain-federation-settings-modification-attempt.md",
+    "motivo": "Termos do título: federation, setting, domain, azure, change. Plataforma: azure."
+  }
+}

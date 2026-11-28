@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f1f7af0ac30aa86f",
+  "titulo": "Service abuse: Callback phishing via Microsoft Teams invite",
+  "origem": {
+    "id": "13e35e5f-6d1e-5844-96a4-41a42f7e06a3",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/callback_phishing_msteams_invite.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.links, regex.icontains, sender.email, strings.iends_with, strings.ilike, strings.replace_confusables.",
+  "mitre": [
+    "T1566"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Possible phishing attack via Microsoft Teams",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/possible-phishing-attack-via-microsoft-teams.md",
+    "motivo": "Termos do título: teams, phish, microsoft. ATT&CK coincidente: T1566."
+  }
+}

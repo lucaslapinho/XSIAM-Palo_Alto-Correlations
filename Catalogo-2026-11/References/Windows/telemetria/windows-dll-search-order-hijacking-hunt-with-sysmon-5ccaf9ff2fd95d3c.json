@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5ccaf9ff2fd95d3c",
+  "titulo": "Windows DLL Search Order Hijacking Hunt with Sysmon",
+  "origem": {
+    "id": "79c7d1fc-64c7-91be-a616-ccda752efe81",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_dll_search_order_hijacking_hunt_with_sysmon.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Possible DLL Search Order Hijacking",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/possible-dll-search-order-hijacking.md",
+    "motivo": "Termos do título: order, hijacking, query, dll."
+  }
+}

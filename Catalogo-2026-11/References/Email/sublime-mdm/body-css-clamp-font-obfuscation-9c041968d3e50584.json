@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9c041968d3e50584",
+  "titulo": "Body: CSS clamp() font obfuscation",
+  "origem": {
+    "id": "0eaf1193-22e2-5cc2-845c-4f8f26b48ab2",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/body_css_clamp.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.html, file.parse_eml, regex.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

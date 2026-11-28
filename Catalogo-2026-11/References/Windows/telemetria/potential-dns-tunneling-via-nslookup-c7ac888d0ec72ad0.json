@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c7ac888d0ec72ad0",
+  "titulo": "Potential DNS Tunneling via NsLookup",
+  "origem": {
+    "id": "3a59fc81-99d3-47ea-8cd6-d48d561fca20",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/command_and_control_dns_tunneling_nslookup.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1071",
+    "T1071.004",
+    "T1572"
+  ]
+}

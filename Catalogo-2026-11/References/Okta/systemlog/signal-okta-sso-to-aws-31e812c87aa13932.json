@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "31e812c87aa13932",
+  "titulo": "SIGNAL - Okta SSO to AWS",
+  "origem": {
+    "id": "Okta.SSO.to.AWS",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/okta_rules/okta_sso_to_aws.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Okta",
+  "servico": "SystemLog",
+  "status": "Avaliar dependências",
+  "motivo": "A função Panther usa lógica além das comparações estáticas de campos do audit log."
+}

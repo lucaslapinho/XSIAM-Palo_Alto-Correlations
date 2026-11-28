@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b524295be0944d73",
+  "titulo": "M365 Identity OAuth Phishing via First-Party Microsoft Application",
+  "origem": {
+    "id": "929d0766-204b-11f0-9c1f-f661ea17fbcd",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/o365/initial_access_identity_oauth_phishing_via_first_party_microsoft_application.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Unified Audit",
+  "status": "Avaliar dependências",
+  "motivo": "Literal KQL sem equivalência exata.",
+  "mitre": [
+    "T1078",
+    "T1078.004",
+    "T1566",
+    "T1566.002"
+  ]
+}

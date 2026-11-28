@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e67203936b9cfc6d",
+  "titulo": "Privilege Escalation via Windir Environment Variable",
+  "origem": {
+    "id": "d563aaba-2e72-462b-8658-3e5ea22db3a6",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/privilege_escalation_rogue_windir_environment_var.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1574",
+    "T1574.007",
+    "T1112"
+  ]
+}

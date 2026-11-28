@@ -1,0 +1,29 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9f24eb3fde4f47c7",
+  "titulo": "M365 SharePoint/OneDrive File Access via PowerShell",
+  "origem": {
+    "id": "491651da-125b-11f1-af7d-f661ea17fbce",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/o365/collection_sharepoint_file_download_via_powershell.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "SharePoint",
+  "status": "Reter • revisar Analytics",
+  "motivo": "KQL exige tipo query simples sem filtros externos.",
+  "mitre": [
+    "T1213",
+    "T1213.002",
+    "T1530",
+    "T1059",
+    "T1059.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Massive files editing in Microsoft SharePoint or OneDrive",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/massive-files-editing-in-microsoft-sharepoint-or-onedrive.md",
+    "motivo": "Termos do título: onedrive, sharepoint, file. Contexto: microsoft. Plataforma: o365."
+  }
+}

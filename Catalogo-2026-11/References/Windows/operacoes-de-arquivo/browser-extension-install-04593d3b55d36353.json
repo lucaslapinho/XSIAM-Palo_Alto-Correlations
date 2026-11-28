@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "04593d3b55d36353",
+  "titulo": "Browser Extension Install",
+  "origem": {
+    "id": "f97504ac-1053-498f-aeaa-c6d01e76b379",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/persistence_browser_extension_install.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Operacoes de Arquivo",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Criação/exclusão de arquivo no xdr_data com operação explícita. Processo mapeado ao ator da operação de arquivo. Confirmar cobertura de auditoria, ações registradas e retenção no tenant.",
+  "mitre": [
+    "T1176",
+    "T1176.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Browser Extension Installed",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/browser-extension-installed.md",
+    "motivo": "Termos do título: extension, browser. Contexto: installed. ATT&CK coincidente: T1176.001."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "793f509f30240049",
+  "titulo": "Potential SAP NetWeaver WebShell Creation",
+  "origem": {
+    "id": "f7d588ba-e4b0-442e-879d-7ec39fbd69c5",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/execution_sap_netweaver_jsp_webshell.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Cross-Platform",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1059",
+    "T1059.007",
+    "T1203",
+    "T1505",
+    "T1505.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Possible webshell file written by a web server process",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/possible-webshell-file-written-by-a-web-server-process.md",
+    "motivo": "Termos do título: webshell. ATT&CK coincidente: T1505.003."
+  }
+}

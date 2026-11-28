@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "153f385251f1f4da",
+  "titulo": "Attachment: Oversized guest-list calendar invite with voicemail lure",
+  "origem": {
+    "id": "b2bb7bed-1aed-50d3-8969-c62b7f472e9c",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_ics_large_guest_voicemail.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.file, body.current_thread, headers.auth_summary, ml.nlu_classifier, sender.email, strings.contains.",
+  "mitre": [
+    "T1566"
+  ]
+}

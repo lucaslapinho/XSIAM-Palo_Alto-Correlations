@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2739d654bbcaa757",
+  "titulo": "Windows Sensitive Registry Hive Dump Via CommandLine",
+  "origem": {
+    "id": "5aaff29d-0cce-405b-9ee8-5d06b49d045e",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_sensitive_registry_hive_dump_via_commandline.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Patrick Bareiss, Nasreddine Bencherchali, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Tipo de literal sem correspondência.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon sensitive registry hive dump",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-sensitive-registry-hive-dump.md",
+    "motivo": "Termos do título: hive, dump, registry."
+  }
+}

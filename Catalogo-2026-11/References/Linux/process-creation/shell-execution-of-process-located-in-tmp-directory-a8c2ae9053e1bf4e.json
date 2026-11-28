@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a8c2ae9053e1bf4e",
+  "titulo": "Shell Execution Of Process Located In Tmp Directory",
+  "origem": {
+    "id": "2fade0b6-7423-4835-9d4f-335b39b83867",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/process_creation/proc_creation_lnx_susp_shell_child_process_from_parent_tmp_folder.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Joseliyo Sanchez, @Joseliyo_Jstnk"
+  },
+  "plataforma": "Linux",
+  "servico": "process_creation",
+  "status": "Avaliar dependências",
+  "motivo": "Campos sem equivalência nativa verificada: ParentImage"
+}

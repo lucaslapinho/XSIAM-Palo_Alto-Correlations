@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5803a7447957304f",
+  "titulo": "Potential NTLM Relay Attack against a Computer Account",
+  "origem": {
+    "id": "23e5407a-b696-4433-9297-087645f2726c",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/credential_access_dollar_account_relay_ntlm.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1187",
+    "T1557",
+    "T1557.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Potential NTLM Relay Attack",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/potential-ntlm-relay-attack.md",
+    "motivo": "Termos do título: relay, ntlm, attack. ATT&CK coincidente: T1557.001."
+  }
+}

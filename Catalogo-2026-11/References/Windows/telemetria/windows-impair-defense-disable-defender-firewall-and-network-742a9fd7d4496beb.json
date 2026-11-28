@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "742a9fd7d4496beb",
+  "titulo": "Windows Impair Defense Disable Defender Firewall And Network",
+  "origem": {
+    "id": "8467d8cd-b0f9-46fa-ac84-a30ad138983e",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_impair_defense_disable_defender_firewall_and_network.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious disablement of the Windows Firewall",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/suspicious-disablement-of-the-windows-firewall.md",
+    "motivo": "O Analytics descreve o firewall desativado. Conferir tentativa versus alteração efetivada, perfil de rede e origem do evento."
+  }
+}

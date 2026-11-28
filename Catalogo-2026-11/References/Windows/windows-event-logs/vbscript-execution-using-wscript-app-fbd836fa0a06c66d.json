@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "fbd836fa0a06c66d",
+  "titulo": "Vbscript Execution Using Wscript App",
+  "origem": {
+    "id": "35159940-228f-11ec-8a49-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/vbscript_execution_using_wscript_app.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo CIM sem equivalência verificada: Processes.process_current_directory",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "AI-determined combination of risky alerts under the same actor process: wscript cscript executed from a temporary directory and wscript exe connects to an external network and unsigned process running from a temporary directory",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/ai-determined-combination-of-risky-alerts-under-the-same-actor-process.md",
+    "motivo": "Termos do título: wscript, execute. Predicado-fonte e ficha nativa contêm wscript.exe. Variante de AI-determined combination of risky alerts under the same actor process."
+  }
+}

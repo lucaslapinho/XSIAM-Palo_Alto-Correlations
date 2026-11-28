@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5cad32cd3fdc5f34",
+  "titulo": "Okta MFA Reset or Deactivated",
+  "origem": {
+    "id": "50e068d7-1e6b-4054-87e5-0a592c40c7e0",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/identity/okta/okta_mfa_reset_or_deactivated.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Songer @austinsonger"
+  },
+  "plataforma": "Okta",
+  "servico": "okta",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"okta\",\"service\":\"okta\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1556.006"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "A user modified an Okta MFA factor",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-user-modified-an-okta-mfa-factor.md",
+    "motivo": "A fonte avalia eventos específicos de reset/desativação, em alguns casos com sequência. O Analytics documenta modificação por evento sem garantia da mesma sequência ou conjunto de ações."
+  }
+}

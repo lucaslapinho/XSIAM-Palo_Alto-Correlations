@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a6cb6ed290dda41f",
+  "titulo": "Possible DCSync Attack",
+  "origem": {
+    "id": "56fda488-113e-4ce9-8076-afc2457922c3",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/rpc_firewall/rpc_firewall_dcsync_attack.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Sagie Dulce, Dekel Paz"
+  },
+  "plataforma": "Rpc_Firewall",
+  "servico": "application",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"rpc_firewall\",\"category\":\"application\",\"definition\":\"Requirements: install and apply the RPC Firewall to all processes, enable DRSR UUID (e3514235-4b06-11d1-ab04-00c04fc2dcd2) for \\\"dangerous\\\" opcodes (not 0,1 or 12) only from trusted IPs (DCs)\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1033"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Possible DCSync attack",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/possible-dcsync-attack.md",
+    "motivo": "A origem observa a interface de replicação por RPC com exclusões de operações. O Cortex exige GetNCChanges com USN inicial zero e ausência de vetor de atualização, uma seleção mais restrita."
+  }
+}

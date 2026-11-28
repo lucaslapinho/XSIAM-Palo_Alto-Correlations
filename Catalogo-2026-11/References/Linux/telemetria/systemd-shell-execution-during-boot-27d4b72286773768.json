@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "27d4b72286773768",
+  "titulo": "Systemd Shell Execution During Boot",
+  "origem": {
+    "id": "0b76ad27-c3f3-4769-9e7e-3237137fdf06",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_systemd_shell_execution.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Operador de origem sem tradutor.",
+  "mitre": [
+    "T1543",
+    "T1543.002",
+    "T1059",
+    "T1059.004"
+  ]
+}

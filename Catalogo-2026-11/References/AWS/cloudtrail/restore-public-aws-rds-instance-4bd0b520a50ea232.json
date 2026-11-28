@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4bd0b520a50ea232",
+  "titulo": "Restore Public AWS RDS Instance",
+  "origem": {
+    "id": "c3f265c7-ff03-4056-8ab2-d486227b4599",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/aws/cloudtrail/aws_rds_public_db_restore.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "faloker"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw conforme perfil histórico do projeto. Validar tipos, campos e coleta da ação no tenant atual.",
+  "mitre": [
+    "T1020"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "An AWS RDS instance was created from a snapshot",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-aws-rds-instance-was-created-from-a-snapshot.md",
+    "motivo": "Termos do título: rds, instance, aws. Plataforma: aws."
+  }
+}

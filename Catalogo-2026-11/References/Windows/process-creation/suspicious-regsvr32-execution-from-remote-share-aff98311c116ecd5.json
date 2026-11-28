@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "aff98311c116ecd5",
+  "titulo": "Suspicious Regsvr32 Execution From Remote Share",
+  "origem": {
+    "id": "88a87a10-384b-4ad7-8871-2f9bf9259ce5",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_regsvr32_remote_share.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.",
+  "mitre": [
+    "T1218.010"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Possible code downloading from a remote host by Regsvr32",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/possible-code-downloading-from-a-remote-host-by-regsvr32.md",
+    "motivo": "Termos do título: regsvr32, remote. ATT&CK coincidente: T1218.010."
+  }
+}

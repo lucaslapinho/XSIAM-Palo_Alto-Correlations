@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b4a7aec7c6d302f4",
+  "titulo": "LLM-Based Wget Activity Triage via Auditd",
+  "origem": {
+    "id": "504e398f-5ad6-42c7-acd2-b2f4ddcdb0cf",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/command_and_control_wget_activity_auditd_llm_triage.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1105",
+    "T1048",
+    "T1005"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "17c2e983f70d8003",
+  "titulo": "Detect AWS Console Login by User from New Region",
+  "origem": {
+    "id": "9f31aa8e-e37c-46bc-bce1-8b3be646d026",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/detect_aws_console_login_by_user_from_new_region.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Bhavin Patel, Eric McGinnis Splunk"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "AWS console login without MFA",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-console-login-without-mfa.md",
+    "motivo": "Termos do título: console, login, aws. Plataforma: aws."
+  }
+}

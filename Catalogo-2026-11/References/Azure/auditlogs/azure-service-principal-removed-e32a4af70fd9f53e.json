@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e32a4af70fd9f53e",
+  "titulo": "Azure Service Principal Removed",
+  "origem": {
+    "id": "448fd1ea-2116-4c62-9cde-a92d120e0f08",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/audit_logs/azure_service_principal_removed.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Songer @austinsonger"
+  },
+  "plataforma": "Azure",
+  "servico": "auditlogs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"auditlogs\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "A Service Principal was removed from Azure",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-service-principal-was-removed-from-azure.md",
+    "motivo": "Termos do título: principal, azure, delete, service. Plataforma: azure."
+  }
+}

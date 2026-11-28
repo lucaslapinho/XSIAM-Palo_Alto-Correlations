@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e020361dfffb1019",
+  "titulo": "Access to Vulnerable Ivanti Connect Secure Bookmark Endpoint",
+  "origem": {
+    "id": "15838756-f425-43fa-9d88-a7f88063e81a",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/web/access_to_vulnerable_ivanti_connect_secure_bookmark_endpoint.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Web",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

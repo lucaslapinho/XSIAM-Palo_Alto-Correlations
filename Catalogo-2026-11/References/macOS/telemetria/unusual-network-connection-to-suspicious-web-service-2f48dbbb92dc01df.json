@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2f48dbbb92dc01df",
+  "titulo": "Unusual Network Connection to Suspicious Web Service",
+  "origem": {
+    "id": "b07f0fba-0a78-11f0-8311-b66272739ecb",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/command_and_control_unusual_network_connection_to_suspicious_web_service.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1071",
+    "T1071.001",
+    "T1102",
+    "T1567",
+    "T1567.002",
+    "T1567.003",
+    "T1567.004"
+  ]
+}

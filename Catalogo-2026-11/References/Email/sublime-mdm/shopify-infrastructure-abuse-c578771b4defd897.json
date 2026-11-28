@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c578771b4defd897",
+  "titulo": "Shopify infrastructure abuse",
+  "origem": {
+    "id": "844ff164-d2cb-5e7f-9f51-b2d71078e819",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/shopify_infra_abuse.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Arquivar predicado inativo",
+  "motivo": "Origem desativada por predicado constante false.",
+  "mitre": [
+    "T1566"
+  ]
+}

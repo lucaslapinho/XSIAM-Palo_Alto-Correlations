@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 502565,
+    "name": "CAT_EMAIL_Service abuse: Domains By Proxy sender [c0c08027]",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// REQUER INGESTÃO PERSONALIZADA de uma mensagem Sublime MDM completa por linha no dataset proposto sublime_mdm_raw; _raw_log deve conter o JSON do MDM. A ingestão e o esquema não foram verificados no tenant.\nconfig case_sensitive = true\n| dataset = sublime_mdm_raw\n| alter mdm_sender_email_domain_root_domain = json_extract_scalar(_raw_log, \"$.sender.email.domain.root_domain\")\n| alter mdm_type_inbound = json_extract_scalar(_raw_log, \"$.type.inbound\")\n| filter mdm_type_inbound = \"true\" and (mdm_sender_email_domain_root_domain = \"domainsbyproxy.com\")",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sublime Rules (MIT). Origem https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/abuse_domains_by_proxy.yml",
+    "alert_name": "CAT_EMAIL_Service abuse: Domains By Proxy sender [c0c08027]",
+    "alert_category": "INFILTRATION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Service abuse: Domains By Proxy sender.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0001 - Initial Access": [
+        "T1566 - Phishing"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "85bcdd8be9a615ce",
+  "titulo": "Space After Filename - macOS",
+  "origem": {
+    "id": "b6e2a2e3-2d30-43b1-a4ea-071e36595690",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/macos/process_creation/proc_creation_macos_space_after_filename.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "remotephone"
+  },
+  "plataforma": "macOS",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (macos).",
+  "mitre": [
+    "T1036.006"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Space after filename",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/space-after-filename.md",
+    "motivo": "Termos do título: space, filename. ATT&CK coincidente: T1036.006."
+  }
+}

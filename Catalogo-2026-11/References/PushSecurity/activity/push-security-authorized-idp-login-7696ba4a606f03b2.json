@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7696ba4a606f03b2",
+  "titulo": "Push Security Authorized IdP Login",
+  "origem": {
+    "id": "Push.Security.Authorized.IdP.Login",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/push_security_rules/push_security_authorized_idp_login.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "PushSecurity",
+  "servico": "Activity",
+  "status": "Avaliar dependências",
+  "motivo": "Requer PushSecurity.Activity e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

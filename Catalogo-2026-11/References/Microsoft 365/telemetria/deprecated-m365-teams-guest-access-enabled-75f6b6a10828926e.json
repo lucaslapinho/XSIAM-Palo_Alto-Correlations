@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "75f6b6a10828926e",
+  "titulo": "Deprecated - M365 Teams Guest Access Enabled",
+  "origem": {
+    "id": "5e552599-ddec-4e14-bad1-28aa42404388",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/o365/persistence_teams_guest_access_enabled.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Workload Office 365 fora dos perfis Exchange e SharePoint.",
+  "mitre": [
+    "T1098",
+    "T1484"
+  ]
+}

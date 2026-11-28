@@ -1,0 +1,29 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "44a09017e13c4899",
+  "titulo": "AWS S3 Bucket Configuration Deletion",
+  "origem": {
+    "id": "227dc608-e558-43d9-b521-150772250bae",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/defense_evasion_s3_bucket_configuration_deletion.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw; confirmar projeção de campos e tipos do JSON. Semântica de event.outcome segundo o pipeline aws.cloudtrail da Elastic; aplicar intervalo original no Query Center.",
+  "mitre": [
+    "T1070",
+    "T1562",
+    "T1562.001",
+    "T1562.008",
+    "T1490"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "An AWS S3 bucket configuration was modified",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-aws-s3-bucket-configuration-was-modified.md",
+    "motivo": "Termos do título: s3, bucket, configuration, aws. Plataforma: aws."
+  }
+}

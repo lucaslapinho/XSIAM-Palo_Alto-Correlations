@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "03aa693300a37b0c",
+  "titulo": "Okta MFA Globally Disabled",
+  "origem": {
+    "id": "Okta.Global.MFA.Disabled",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/okta_rules/okta_admin_disabled_mfa.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Okta",
+  "servico": "SystemLog",
+  "status": "Avaliar dependências",
+  "motivo": "A função Panther usa lógica além das comparações estáticas de campos do audit log.",
+  "mitre": [
+    "T1556"
+  ]
+}

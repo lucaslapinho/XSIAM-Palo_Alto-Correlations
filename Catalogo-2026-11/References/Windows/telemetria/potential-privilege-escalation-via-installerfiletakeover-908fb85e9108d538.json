@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "908fb85e9108d538",
+  "titulo": "Potential Privilege Escalation via InstallerFileTakeOver",
+  "origem": {
+    "id": "58c6d58b-a0d3-412d-b3b8-0981a9400607",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/privilege_escalation_installertakeover.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Tipo de literal sem correspondência.",
+  "mitre": [
+    "T1068",
+    "T1574",
+    "T1036",
+    "T1036.005"
+  ]
+}

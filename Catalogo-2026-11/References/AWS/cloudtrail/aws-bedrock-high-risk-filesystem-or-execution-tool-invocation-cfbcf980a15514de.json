@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cfbcf980a15514de",
+  "titulo": "AWS Bedrock High Risk Filesystem or Execution Tool Invocation",
+  "origem": {
+    "id": "51d50385-aa3d-448c-bc48-7d6bc39108a3",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws_bedrock/execution_bedrock_high_risk_tool_invocation.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1059"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "AWS Bedrock model invocation logging deletion",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-bedrock-model-invocation-logging-deletion.md",
+    "motivo": "Termos do título: invocation, bedrock, aws. Contexto: model. Plataforma: aws."
+  }
+}

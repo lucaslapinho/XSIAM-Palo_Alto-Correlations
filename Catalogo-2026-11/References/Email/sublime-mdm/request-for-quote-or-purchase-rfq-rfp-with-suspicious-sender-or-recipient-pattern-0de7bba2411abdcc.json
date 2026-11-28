@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0de7bba2411abdcc",
+  "titulo": "Request for Quote or Purchase (RFQ|RFP) with suspicious sender or recipient pattern",
+  "origem": {
+    "id": "2ac0d329-c1fb-5c87-98dd-ea3e5b85377a",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/suspicious_request_for_quote_or_purchase.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.html, body.links, file.explode, headers.auth_summary, headers.reply_to, ml.nlu_classifier, network.whois, profile.by_sender, regex.icontains, regex.imatch, regex.match.",
+  "mitre": [
+    "T1566"
+  ]
+}

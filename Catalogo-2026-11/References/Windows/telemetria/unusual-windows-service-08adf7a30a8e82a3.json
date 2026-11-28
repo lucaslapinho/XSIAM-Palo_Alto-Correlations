@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "08adf7a30a8e82a3",
+  "titulo": "Unusual Windows Service",
+  "origem": {
+    "id": "1781d055-5c66-4adf-9c71-fc0fa58338c7",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/ml/persistence_ml_windows_anomalous_service.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "machine_learning: mapear a fonte ECS e preservar a semântica machine_learning no XSIAM.",
+  "mitre": [
+    "T1543",
+    "T1543.003",
+    "T1569",
+    "T1569.002"
+  ]
+}

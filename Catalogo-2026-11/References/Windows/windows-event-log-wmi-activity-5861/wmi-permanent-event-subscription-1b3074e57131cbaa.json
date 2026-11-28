@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1b3074e57131cbaa",
+  "titulo": "WMI Permanent Event Subscription",
+  "origem": {
+    "id": "71bfdb13-f200-4c6c-b2c9-a2e07adf437d",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/wmi_permanent_event_subscription.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Rico Valdez, Nasreddine Bencherchali, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Log WMI Activity 5861",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

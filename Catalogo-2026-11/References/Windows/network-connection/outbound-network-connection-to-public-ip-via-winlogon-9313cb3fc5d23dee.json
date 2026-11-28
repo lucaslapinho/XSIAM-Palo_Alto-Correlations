@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9313cb3fc5d23dee",
+  "titulo": "Outbound Network Connection To Public IP Via Winlogon",
+  "origem": {
+    "id": "7610a4ea-c06d-495f-a2ac-0a696abcfd3b",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/network_connection/net_connection_win_winlogon_net_connections.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Christopher Peacock @securepeacock, SCYTHE @scythe_io"
+  },
+  "plataforma": "Windows",
+  "servico": "network_connection",
+  "status": "Avaliar dependências",
+  "motivo": "Modificador Sigma exige revisão: DestinationIp|cidr",
+  "mitre": [
+    "T1218.011"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f96366a280d8459f",
+  "titulo": "MSSQL Destructive Query",
+  "origem": {
+    "id": "00321fee-ca72-4cce-b011-5415af3b9960",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/application/mssqlserver/win_mssql_destructive_query.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Daniel Degasperi '@d4ns4n_'"
+  },
+  "plataforma": "Windows",
+  "servico": "application",
+  "status": "Avaliar dependências",
+  "motivo": "Canal, provedor ou categoria Windows sem mapeamento de esquema validado.",
+  "mitre": [
+    "T1485"
+  ]
+}

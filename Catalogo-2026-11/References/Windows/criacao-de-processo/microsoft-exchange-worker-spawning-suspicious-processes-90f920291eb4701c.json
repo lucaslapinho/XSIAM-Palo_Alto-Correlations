@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "90f920291eb4701c",
+  "titulo": "Microsoft Exchange Worker Spawning Suspicious Processes",
+  "origem": {
+    "id": "f81ee52c-297e-46d9-9205-07e66931df26",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/initial_access_suspicious_ms_exchange_worker_child_process.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: process.parent.args",
+  "mitre": [
+    "T1190",
+    "T1059",
+    "T1059.001",
+    "T1059.003",
+    "T1505",
+    "T1505.003"
+  ]
+}

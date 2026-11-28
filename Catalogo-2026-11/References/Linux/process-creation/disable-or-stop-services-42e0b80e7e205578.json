@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "42e0b80e7e205578",
+  "titulo": "Disable Or Stop Services",
+  "origem": {
+    "id": "de25eeb8-3655-4643-ac3a-b662d3f26b6b",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/process_creation/proc_creation_lnx_services_stop_and_disable.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Linux",
+  "servico": "process_creation",
+  "status": "Avaliar dependências",
+  "motivo": "Campos sem equivalência nativa verificada: ParentCommandLine",
+  "mitre": [
+    "T1685",
+    "T1489"
+  ]
+}

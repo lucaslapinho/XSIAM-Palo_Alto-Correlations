@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5b35fc7f3d6820c4",
+  "titulo": "Users Added to Global or Device Admin Roles",
+  "origem": {
+    "id": "11c767ae-500b-423b-bae3-b234450736ed",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/audit_logs/azure_ad_users_added_to_device_admin_roles.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Michael Epping, '@mepples21'"
+  },
+  "plataforma": "Azure",
+  "servico": "auditlogs",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"auditlogs\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1078.004"
+  ]
+}

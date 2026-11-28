@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "55816cf7d9d69f8c",
+  "titulo": "PsExec Service Installation",
+  "origem": {
+    "id": "42c575ea-e41e-41f1-b248-8093c3e82a28",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/system/service_control_manager/win_system_service_install_sysinternals_psexec.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Thomas Patzke"
+  },
+  "plataforma": "Windows",
+  "servico": "System",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer o dataset microsoft_windows_raw e ingestão do canal System com event_id e provider_name. Conferir chaves do payload em event_data/user_data: ImagePath, ServiceName.",
+  "mitre": [
+    "T1569.002"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "PsExec was executed with a suspicious command line",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/psexec-was-executed-with-a-suspicious-command-line.md",
+    "motivo": "Termos do título: psexec. ATT&CK coincidente: T1569.002."
+  }
+}

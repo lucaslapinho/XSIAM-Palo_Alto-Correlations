@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "79bc06e293127b4d",
+  "titulo": "Service abuse: AWS S3 image map",
+  "origem": {
+    "id": "5cbaa876-7424-5602-ad27-49e1065601c1",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/service_abuse_aws_s3_image_map.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.html, strings.parse_url.",
+  "mitre": [
+    "T1566"
+  ]
+}

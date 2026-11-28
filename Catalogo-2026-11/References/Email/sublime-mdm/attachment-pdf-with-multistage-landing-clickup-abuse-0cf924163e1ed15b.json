@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0cf924163e1ed15b",
+  "titulo": "Attachment: PDF with multistage landing - ClickUp abuse",
+  "origem": {
+    "id": "0dc40316-03b6-55a2-a5fe-81592ccf5ffb",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_pdf_clickup_multistage.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: file.explode, ml.link_analysis, network.whois, regex.icontains, strings.istarts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

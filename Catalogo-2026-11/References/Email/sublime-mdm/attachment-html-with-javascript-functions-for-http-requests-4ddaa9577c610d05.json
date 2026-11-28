@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4ddaa9577c610d05",
+  "titulo": "Attachment: HTML with JavaScript functions for HTTP requests",
+  "origem": {
+    "id": "01e679fd-6c5a-542f-b98b-1b8de7132311",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_html_javascript_HTTP.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: file.parse_html, headers.auth_summary, profile.by_sender, sender.email, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

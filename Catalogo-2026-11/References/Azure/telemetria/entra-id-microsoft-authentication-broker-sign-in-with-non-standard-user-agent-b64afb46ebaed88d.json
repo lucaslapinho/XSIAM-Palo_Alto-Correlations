@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b64afb46ebaed88d",
+  "titulo": "Entra ID Microsoft Authentication Broker Sign-In with Non-Standard User Agent",
+  "origem": {
+    "id": "c22f89d9-b674-4650-8454-02242c8b35eb",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/initial_access_entra_id_microsoft_auth_broker_nonstandard_user_agent.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1566",
+    "T1566.002",
+    "T1078",
+    "T1078.004",
+    "T1539"
+  ]
+}

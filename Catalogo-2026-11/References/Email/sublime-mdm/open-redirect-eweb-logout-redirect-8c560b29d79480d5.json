@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8c560b29d79480d5",
+  "titulo": "Open redirect: EWeb logout redirect",
+  "origem": {
+    "id": "46f08e9f-6d85-52ef-8f33-857feaa493da",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/open_redirect_eweb_logout.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, headers.auth_summary, regex.iextract, sender.email, strings.icontains, strings.iends_with, strings.parse_url.",
+  "mitre": [
+    "T1566"
+  ]
+}

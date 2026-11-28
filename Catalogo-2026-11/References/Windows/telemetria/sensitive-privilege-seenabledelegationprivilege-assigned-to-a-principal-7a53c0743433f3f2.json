@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7a53c0743433f3f2",
+  "titulo": "Sensitive Privilege SeEnableDelegationPrivilege assigned to a Principal",
+  "origem": {
+    "id": "f494c678-3c33-43aa-b169-bb3d5198c41d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/credential_access_seenabledelegationprivilege_assigned_to_user.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1558",
+    "T1098"
+  ]
+}

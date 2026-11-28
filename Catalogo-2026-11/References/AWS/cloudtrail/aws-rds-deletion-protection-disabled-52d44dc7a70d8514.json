@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "52d44dc7a70d8514",
+  "titulo": "AWS RDS Deletion Protection Disabled",
+  "origem": {
+    "id": "AWS.RDS.DeletionProtectionDisabled",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_cloudtrail_rules/aws_rds_deletion_protection_disabled.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Panther usa enriquecimento, função auxiliar, transformação ou campo dinâmico.",
+  "mitre": [
+    "T1562",
+    "T1490"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Cloud storage delete protection disabled",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/cloud-storage-delete-protection-disabled.md",
+    "motivo": "Termos do título: protection, disable, delete. ATT&CK coincidente: T1490. Plataforma: aws."
+  }
+}

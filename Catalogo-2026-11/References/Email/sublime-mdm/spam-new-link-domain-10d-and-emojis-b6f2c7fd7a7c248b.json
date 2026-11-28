@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b6f2c7fd7a7c248b",
+  "titulo": "Spam: New link domain (<=10d) and emojis",
+  "origem": {
+    "id": "33677993-9c21-54e6-8633-e03b2063e332",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/spam_new_domain_emojis.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, body.plain, network.whois, profile.by_sender, regex.contains, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

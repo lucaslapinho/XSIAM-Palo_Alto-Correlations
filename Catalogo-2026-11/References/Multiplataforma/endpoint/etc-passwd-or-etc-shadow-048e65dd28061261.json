@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "048e65dd28061261",
+  "titulo": "_etc_passwd OR _etc_shadow",
+  "origem": {
+    "id": "8291.14686",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/endpoint/etc_passwd_or__etc_shadow/etc_passwd_or__etc_shadow-snowflake-crowdstrikefdr_process.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Operador, escape de literal SQL ou construção fora do perfil.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon access to /etc/passwd with both /etc/passwd and /etc/shadow in the command line",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-access-to-etc-passwd.md",
+    "motivo": "Termos do título: shadow, passwd, etc. Variante de Uncommon access to /etc/passwd."
+  }
+}

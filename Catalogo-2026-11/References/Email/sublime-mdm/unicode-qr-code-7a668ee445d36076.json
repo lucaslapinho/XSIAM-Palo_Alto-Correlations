@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7a668ee445d36076",
+  "titulo": "Unicode QR code",
+  "origem": {
+    "id": "1a0bdd25-404a-5c42-a85c-dfc09b66cd10",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/unicode_qr_code.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.html, profile.by_sender_email, regex.count.",
+  "mitre": [
+    "T1566"
+  ]
+}

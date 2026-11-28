@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e075266ac64873cb",
+  "titulo": "Web Server Potential SQL Injection Request",
+  "origem": {
+    "id": "7f7a0ee1-7b6f-466a-85b4-110fb105f5e2",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/persistence_web_server_potential_sql_injection.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Cross-Platform",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1505",
+    "T1059",
+    "T1059.004",
+    "T1071",
+    "T1595",
+    "T1595.002",
+    "T1595.003",
+    "T1190"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4d264af462f9b0fd",
+  "titulo": "Server Side Template Injection Strings",
+  "origem": {
+    "id": "ada3bc4f-f0fd-42b9-ba91-e105e8af7342",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/web/webserver_generic/web_ssti_in_access_logs.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Webserver",
+  "servico": "webserver",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"category\":\"webserver\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1221"
+  ]
+}

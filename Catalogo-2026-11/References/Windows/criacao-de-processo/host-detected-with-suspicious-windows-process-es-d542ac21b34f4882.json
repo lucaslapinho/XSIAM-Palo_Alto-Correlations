@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d542ac21b34f4882",
+  "titulo": "Host Detected with Suspicious Windows Process(es)",
+  "origem": {
+    "id": "bdfebe11-e169-42e3-b344-c5d2015533d3",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/problemchild/defense_evasion_ml_suspicious_windows_process_cluster_from_host.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "machine_learning: mapear a fonte ECS e preservar a semântica machine_learning no XSIAM.",
+  "mitre": [
+    "T1036",
+    "T1218"
+  ]
+}

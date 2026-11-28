@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e83301d0baa20e81",
+  "titulo": "Logging Configuration Changes on Linux Host",
+  "origem": {
+    "id": "c830f15d-6f6e-430f-8074-6f73d6807841",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/auditd/path/lnx_auditd_logging_config_change.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Mikhail Larin, oscd.community"
+  },
+  "plataforma": "Linux",
+  "servico": "auditd",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"linux\",\"service\":\"auditd\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1685"
+  ]
+}

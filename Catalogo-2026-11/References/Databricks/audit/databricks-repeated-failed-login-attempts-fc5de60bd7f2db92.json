@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "fc5de60bd7f2db92",
+  "titulo": "Databricks Repeated Failed Login Attempts",
+  "origem": {
+    "id": "Databricks.Audit.RepeatedFailedLoginAttempts",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/databricks_rules/databricks_repeated_failed_login_attempts.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Databricks",
+  "servico": "Audit",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Databricks.Audit e tradução de função rule(event), limiar 5 e dependências utilizadas.",
+  "mitre": [
+    "T1110",
+    "T1078"
+  ]
+}

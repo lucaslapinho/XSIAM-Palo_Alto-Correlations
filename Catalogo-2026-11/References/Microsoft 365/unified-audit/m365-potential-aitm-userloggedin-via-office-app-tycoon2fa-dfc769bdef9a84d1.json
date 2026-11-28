@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "dfc769bdef9a84d1",
+  "titulo": "M365 Potential AiTM UserLoggedIn via Office App (Tycoon2FA)",
+  "origem": {
+    "id": "275b972d-2fed-44fc-9214-08603b3318e3",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/o365/initial_access_tycoon_o365.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Unified Audit",
+  "status": "Avaliar dependências",
+  "motivo": "Expressão booleana KQL requer revisão.",
+  "mitre": [
+    "T1566",
+    "T1539"
+  ]
+}

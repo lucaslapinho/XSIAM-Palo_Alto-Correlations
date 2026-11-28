@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4bd9b4a50ec85459",
+  "titulo": "Unusual Base64 Encoding/Decoding Activity",
+  "origem": {
+    "id": "c5637438-e32d-4bb3-bc13-bd7932b3289f",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/defense_evasion_base64_decoding_activity.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1027",
+    "T1140",
+    "T1059",
+    "T1059.004",
+    "T1059.006",
+    "T1204",
+    "T1204.002"
+  ]
+}

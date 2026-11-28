@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9cedaf42fa05dfa0",
+  "titulo": "Process Deletion of Its Own Executable",
+  "origem": {
+    "id": "f01d1f70-cd41-42ec-9c0b-26dd9c22bf29",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/file/file_delete/file_delete_win_delete_own_image.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Max Altgelt (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "file_delete",
+  "status": "Avaliar dependências",
+  "motivo": "Modificador Sigma exige revisão: TargetFilename|fieldref"
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f815bdd1d0c6d9f5",
+  "titulo": "Windows SqlWriter SQLDumper DLL Sideload",
+  "origem": {
+    "id": "2ed89ba9-c6c7-46aa-9f08-a2a1c2955aa3",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_sqlwriter_sqldumper_dll_sideload.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Teoderick Contreras, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

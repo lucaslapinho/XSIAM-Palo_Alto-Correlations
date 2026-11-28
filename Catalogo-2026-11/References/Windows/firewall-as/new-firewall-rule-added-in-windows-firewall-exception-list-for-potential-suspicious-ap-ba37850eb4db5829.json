@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ba37850eb4db5829",
+  "titulo": "New Firewall Rule Added In Windows Firewall Exception List For Potential Suspicious Application",
+  "origem": {
+    "id": "9e2575e7-2cb9-4da1-adc8-ed94221dca5e",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/firewall_as/win_firewall_as_add_rule_susp_folder.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "frack113"
+  },
+  "plataforma": "Windows",
+  "servico": "firewall-as",
+  "status": "Reter • revisar Analytics",
+  "motivo": "EventID de firewall-as ausente no manifesto verificado: 2071, 2097",
+  "mitre": [
+    "T1686.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "A user added a Windows firewall rule",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-user-added-a-windows-firewall-rule.md",
+    "motivo": "Termos do título: firewall, rule, add, windows. Plataforma: windows."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b57510d5e79a0ce1",
+  "titulo": "Okta Unauthorized Access to App",
+  "origem": {
+    "id": "6cc2b61b-d97e-42ef-a9dd-8aa8dc951657",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/identity/okta/okta_unauthorized_access_to_app.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Songer @austinsonger"
+  },
+  "plataforma": "Okta",
+  "servico": "okta",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"okta\",\"service\":\"okta\"} e os campos dos seletores no dataset XSIAM correspondente."
+}

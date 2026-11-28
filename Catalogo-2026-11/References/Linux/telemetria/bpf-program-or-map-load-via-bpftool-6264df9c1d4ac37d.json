@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6264df9c1d4ac37d",
+  "titulo": "BPF Program or Map Load via bpftool",
+  "origem": {
+    "id": "2d05fefd-40ba-43ae-af0c-3c25e86b54f1",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_bpf_program_or_map_load.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1547",
+    "T1547.006",
+    "T1014"
+  ]
+}

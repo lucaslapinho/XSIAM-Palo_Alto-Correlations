@@ -1,0 +1,38 @@
+[
+  {
+    "rule_id": 500238,
+    "name": "CAT_WINDOWS_Potential Homoglyph Attack Using Lookalike Characters in Filename [1a2b36fa]",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 11. Campos EventData nomeados: TargetFilename.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 11\n| alter ev_targetfilename = json_extract_scalar(action_evtlog_data_fields, \"$.TargetFilename\")\n| filter ((ev_targetfilename != null and (ev_targetfilename contains \"А\" or ev_targetfilename contains \"В\" or ev_targetfilename contains \"Е\" or ev_targetfilename contains \"К\" or ev_targetfilename contains \"М\" or ev_targetfilename contains \"Н\" or ev_targetfilename contains \"О\" or ev_targetfilename contains \"Р\" or ev_targetfilename contains \"С\" or ev_targetfilename contains \"Т\" or ev_targetfilename contains \"Х\" or ev_targetfilename contains \"Ѕ\" or ev_targetfilename contains \"І\" or ev_targetfilename contains \"Ј\" or ev_targetfilename contains \"Ү\" or ev_targetfilename contains \"Ӏ\" or ev_targetfilename contains \"Ԍ\" or ev_targetfilename contains \"Ԛ\" or ev_targetfilename contains \"Ԝ\" or ev_targetfilename contains \"Α\" or ev_targetfilename contains \"Β\" or ev_targetfilename contains \"Ε\" or ev_targetfilename contains \"Ζ\" or ev_targetfilename contains \"Η\" or ev_targetfilename contains \"Ι\" or ev_targetfilename contains \"Κ\" or ev_targetfilename contains \"Μ\" or ev_targetfilename contains \"Ν\" or ev_targetfilename contains \"Ο\" or ev_targetfilename contains \"Ρ\" or ev_targetfilename contains \"Τ\" or ev_targetfilename contains \"Υ\" or ev_targetfilename contains \"Χ\")) or (ev_targetfilename != null and (ev_targetfilename contains \"а\" or ev_targetfilename contains \"е\" or ev_targetfilename contains \"о\" or ev_targetfilename contains \"р\" or ev_targetfilename contains \"с\" or ev_targetfilename contains \"х\" or ev_targetfilename contains \"ѕ\" or ev_targetfilename contains \"і\" or ev_targetfilename contains \"ӏ\" or ev_targetfilename contains \"ј\" or ev_targetfilename contains \"һ\" or ev_targetfilename contains \"ԁ\" or ev_targetfilename contains \"ԛ\" or ev_targetfilename contains \"ԝ\" or ev_targetfilename contains \"ο\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/file/file_event/file_event_win_susp_homoglyph_filename.yml | Autoria Micah Babinski, @micahbabinski",
+    "alert_name": "CAT_WINDOWS_Potential Homoglyph Attack Using Lookalike Characters in Filename [1a2b36fa]",
+    "alert_category": "EVASION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Potential Homoglyph Attack Using Lookalike Characters in Filename. Endpoint $agent_hostname . Autoria da regra Sigma Micah Babinski, @micahbabinski.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0005 - Stealth": [
+        "T1036 - Masquerading",
+        "T1036.003 - Masquerading: Rename Legitimate Utilities"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "94d20fa84b851413",
+  "titulo": "PowerShell Suspicious Script with Audio Capture Capabilities",
+  "origem": {
+    "id": "2f2f4939-0b34-40c2-a0a3-844eb7889f43",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/collection_posh_audio_capture.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1123",
+    "T1059",
+    "T1059.001",
+    "T1106",
+    "T1120"
+  ]
+}

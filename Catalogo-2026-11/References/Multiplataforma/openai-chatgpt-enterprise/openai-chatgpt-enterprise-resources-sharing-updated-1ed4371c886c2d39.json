@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1ed4371c886c2d39",
+  "titulo": "OpenAI ChatGPT Enterprise Resources Sharing Updated",
+  "origem": {
+    "id": "5dc8f0cd-afd3-473c-ba47-82f1f57a174d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/openai_chatgpt_enterprise/exfiltration_openai_chatgpt_enterprise_gpt_or_skill_shared.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Openai_Chatgpt_Enterprise",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1567"
+  ]
+}

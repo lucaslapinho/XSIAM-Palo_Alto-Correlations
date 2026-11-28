@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4277573dd83f94a0",
+  "titulo": "Entra ID OAuth User Impersonation to Microsoft Graph",
+  "origem": {
+    "id": "0d3d2254-2b4a-11f0-a019-f661ea17fbcc",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/initial_access_entra_id_graph_single_session_from_multiple_addresses.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1078",
+    "T1078.004",
+    "T1550",
+    "T1550.001",
+    "T1550.004"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c91db03e801c1a17",
+  "titulo": "Link: Self-sent PDF lure with subject correlation",
+  "origem": {
+    "id": "a902702f-0e69-57dd-af81-08225218cffb",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/body_self_sender_bold_pdf_link.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.html, regex.extract, sender.email, strings.contains, strings.icontains, strings.iends_with, strings.parse_url.",
+  "mitre": [
+    "T1566"
+  ]
+}

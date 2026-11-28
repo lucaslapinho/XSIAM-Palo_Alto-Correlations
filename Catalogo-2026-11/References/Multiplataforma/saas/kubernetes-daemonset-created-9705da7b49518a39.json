@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9705da7b49518a39",
+  "titulo": "Kubernetes DaemonSet Created",
+  "origem": {
+    "id": "Kubernetes.DaemonSet.Created",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/kubernetes_rules/k8s_daemonset_created.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "SaaS",
+  "status": "Ignorar • Analytics",
+  "motivo": "Requer Amazon.EKS.Audit, Azure.MonitorActivity, GCP.AuditLog e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1610",
+    "T1543"
+  ],
+  "analytics": {
+    "status": "Cobertura nativa documentada",
+    "detector": "A Kubernetes DaemonSet was created",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-kubernetes-daemonset-was-created.md",
+    "motivo": "A função exige create/daemonsets bem-sucedido e exclui controladores em namespaces de sistema. O detector Cloud documenta a criação de DaemonSet por evento e aceita auditoria Kubernetes, AWS, Azure ou GCP. Deduplicação nativa de cinco dias."
+  }
+}

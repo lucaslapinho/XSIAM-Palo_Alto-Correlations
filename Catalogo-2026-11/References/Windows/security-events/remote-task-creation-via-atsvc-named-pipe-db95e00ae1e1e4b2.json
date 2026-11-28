@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "db95e00ae1e1e4b2",
+  "titulo": "Remote Task Creation via ATSVC Named Pipe",
+  "origem": {
+    "id": "f6de6525-4509-495a-8a82-1f8b0ed73a00",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/win_security_atsvc_task.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Samir Bousseaden"
+  },
+  "plataforma": "Windows",
+  "servico": "Security Events",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Security-Auditing no preset xdr_event_log, Event ID 5145. Campos EventData nomeados: AccessList, RelativeTargetName, ShareName.",
+  "mitre": [
+    "T1053.002"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Rare remote task creation via Scheduled Task RPC interface",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/rare-scheduled-task-rpc-activity.md",
+    "motivo": "Termos do título: task, remote, create. Variante de Rare Scheduled Task RPC activity."
+  }
+}

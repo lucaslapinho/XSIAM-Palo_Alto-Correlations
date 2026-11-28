@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5db22e83108d7c27",
+  "titulo": "Multi Factor Authentication Disabled For User Account",
+  "origem": {
+    "id": "b18454c8-0be3-41f7-86bc-9c614611b839",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/audit_logs/azure_user_account_mfa_disable.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Harjot Singh (@cyb3rjy0t)"
+  },
+  "plataforma": "Azure",
+  "servico": "auditlogs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"auditlogs\",\"definition\":\"Requirements: The TargetResources array needs to be mapped accurately in order for this rule to work\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious MFA was disabled for an Azure identity",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/mfa-was-disabled-for-an-azure-identity.md",
+    "motivo": "Termos do título: mfa, disable. Variante de MFA was disabled for an Azure identity. Plataforma: azure."
+  }
+}

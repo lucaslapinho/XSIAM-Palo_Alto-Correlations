@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7c3f1e17fc3b0d70",
+  "titulo": "Windows AD Privileged Account SID History Addition",
+  "origem": {
+    "id": "6b521149-b91c-43aa-ba97-c2cac59ec830",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_ad_privileged_account_sid_history_addition.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Dean Luxton"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Estágio SPL adicional afeta a seleção ou a agregação: rex",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "User added SID History to an account",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/user-added-sid-history-to-an-account.md",
+    "motivo": "O SPL exige um SID identificado como privilegiado por lookup local. O nativo documenta a adição ao histórico sem detalhar esse enriquecimento."
+  }
+}

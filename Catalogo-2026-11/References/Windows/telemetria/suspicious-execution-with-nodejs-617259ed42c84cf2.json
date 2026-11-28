@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "617259ed42c84cf2",
+  "titulo": "Suspicious Execution with NodeJS",
+  "origem": {
+    "id": "55f711c1-6b4d-4787-930d-c9317a885adf",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/execution_nodejs_susp_patterns.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: ?process.pe.original_file_name",
+  "mitre": [
+    "T1059",
+    "T1059.007",
+    "T1027",
+    "T1027.010"
+  ]
+}

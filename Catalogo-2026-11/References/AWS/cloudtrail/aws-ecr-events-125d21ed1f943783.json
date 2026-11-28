@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "125d21ed1f943783",
+  "titulo": "AWS ECR Events",
+  "origem": {
+    "id": "AWS.ECR.EVENTS",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_cloudtrail_rules/aws_ecr_events.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Avaliar dependências",
+  "motivo": "Fluxo Python exige tradução de controle, listas, estado ou função auxiliar.",
+  "mitre": [
+    "T1535"
+  ]
+}

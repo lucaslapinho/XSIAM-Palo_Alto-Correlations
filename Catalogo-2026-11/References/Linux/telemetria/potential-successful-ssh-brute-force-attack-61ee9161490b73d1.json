@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "61ee9161490b73d1",
+  "titulo": "Potential Successful SSH Brute Force Attack",
+  "origem": {
+    "id": "8cb84371-d053-4f4f-bce0-c74990e28f28",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/credential_access_potential_successful_linux_ssh_bruteforce.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1110",
+    "T1110.001",
+    "T1110.003",
+    "T1078"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Successful SSH Brute Force",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/ssh-authentication-brute-force-attempts.md",
+    "motivo": "Termos do título: bruteforce, success, ssh. Contexto: attack. Variante de SSH authentication brute force attempts. ATT&CK coincidente: T1110."
+  }
+}

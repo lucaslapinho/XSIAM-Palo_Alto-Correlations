@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0890d0e01876fc54",
+  "titulo": "Potential CommandLine Obfuscation Using Unicode Characters From Suspicious Image",
+  "origem": {
+    "id": "584bca0f-3608-4402-80fd-4075ff6072e3",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_susp_cli_obfuscation_unicode_img.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "frack113, Florian Roth (Nextron Systems), Josh Nickels"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.",
+  "mitre": [
+    "T1027"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Words obfuscation using Unicode characters detected in email",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/suspicious-unicode-character-detected-in-email.md",
+    "motivo": "Termos do título: unicode, character, obfuscation. Variante de Suspicious Unicode character detected in email."
+  }
+}

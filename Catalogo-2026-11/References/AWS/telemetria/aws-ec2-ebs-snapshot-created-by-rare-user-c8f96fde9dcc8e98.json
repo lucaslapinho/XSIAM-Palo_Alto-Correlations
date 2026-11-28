@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c8f96fde9dcc8e98",
+  "titulo": "AWS EC2 EBS Snapshot Created by Rare User",
+  "origem": {
+    "id": "80d7c681-e7e1-43f3-acd9-750796806cf1",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/defense_evasion_ec2_ebs_snapshot_created_by_rare_user.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1578",
+    "T1578.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "EBS snapshots were created from an EC2 instance",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/ebs-snapshots-were-created-from-an-ec2-instance.md",
+    "motivo": "Termos do título: ebs, snapshot, ec2, create. Plataforma: aws."
+  }
+}

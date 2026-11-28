@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bb5a0e75c45dd952",
+  "titulo": "AWS EKS Access Entry Modified",
+  "origem": {
+    "id": "90c0ce77-3fb4-484f-a8ad-4648e12b35b1",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/persistence_eks_access_entry_modified.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS requer mapeamento adicional: aws.cloudtrail.user_identity.arn",
+  "mitre": [
+    "T1098",
+    "T1098.006"
+  ]
+}

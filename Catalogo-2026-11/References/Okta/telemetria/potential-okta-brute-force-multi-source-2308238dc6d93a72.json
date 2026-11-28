@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2308238dc6d93a72",
+  "titulo": "Potential Okta Brute Force (Multi-Source)",
+  "origem": {
+    "id": "5889760c-9858-4b4b-879c-e299df493295",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/okta/credential_access_okta_brute_force_multi_source.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Okta",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1110",
+    "T1110.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Possible Brute-Force attempt",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/possible-brute-force-attempt.md",
+    "motivo": "Termos do título: bruteforce. ATT&CK coincidente: T1110."
+  }
+}

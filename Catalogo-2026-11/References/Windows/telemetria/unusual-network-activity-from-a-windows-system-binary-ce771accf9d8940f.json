@@ -1,0 +1,30 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ce771accf9d8940f",
+  "titulo": "Unusual Network Activity from a Windows System Binary",
+  "origem": {
+    "id": "1fe3b299-fbb5-4657-a937-1d746f2c711a",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_network_connection_from_windows_binary.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1036",
+    "T1036.005",
+    "T1127",
+    "T1127.001",
+    "T1218",
+    "T1218.002",
+    "T1218.003",
+    "T1218.004",
+    "T1218.005",
+    "T1218.007",
+    "T1218.008",
+    "T1218.010"
+  ]
+}

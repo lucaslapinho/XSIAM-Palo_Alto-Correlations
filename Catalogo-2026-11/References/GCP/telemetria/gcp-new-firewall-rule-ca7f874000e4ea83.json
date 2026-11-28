@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ca7f874000e4ea83",
+  "titulo": "GCP: New Firewall Rule",
+  "origem": {
+    "id": "5396.5727",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/cloud/gcp_new_firewall_rule/gcp_new_firewall_rule-splunk-gcpaudit.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "GCP",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "GCP Firewall Rule creation",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/gcp-firewall-rule-creation.md",
+    "motivo": "Termos do título: firewall, rule, gcp. Plataforma: gcp."
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0f7dafa87b86195a",
+  "titulo": "Enable Host Network Discovery via Netsh",
+  "origem": {
+    "id": "8b4f0816-6a65-4630-86a6-c21c179c0d09",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_enable_network_discovery_with_netsh.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: process.args",
+  "mitre": [
+    "T1562",
+    "T1562.004"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "AI-determined combination of risky alerts under the same causality: interface enumeration using netsh, possible arp reconnaissance, new service created via command line",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/ai-determined-combination-of-risky-alerts-under-the-same-causality.md",
+    "motivo": "Termos do título: netsh, enum. Variante de AI-determined combination of risky alerts under the same causality."
+  }
+}

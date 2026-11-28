@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8e80f0b511e6019d",
+  "titulo": "Body: AI-generated invoice template artifacts",
+  "origem": {
+    "id": "52b593a9-e051-5c80-85ac-ca9da0e215c9",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/body_ai_gen_invoice_template.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.html, headers.auth_summary, ml.nlu_classifier, regex.icontains, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

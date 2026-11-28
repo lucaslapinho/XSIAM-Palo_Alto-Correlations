@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5792ed3841610697",
+  "titulo": "Cisco NVM - Osascript Network Connection for a Long Duration",
+  "origem": {
+    "id": "6bc88a9d-f7de-4257-b526-acf15bc5a517",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/cisco_nvm___osascript_network_connection_for_a_long_duration.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Radka Viskova, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Avaliar dependências",
+  "motivo": "SPL comentado ou com múltiplos estágios requer revisão."
+}

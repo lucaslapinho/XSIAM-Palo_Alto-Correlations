@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cdf3cc6c4ac297e4",
+  "titulo": "Enumerating Domain Trusts via DSQUERY.EXE",
+  "origem": {
+    "id": "06a7a03c-c735-47a6-a313-51c354aef6c3",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/discovery_enumerating_domain_trusts_via_dsquery.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: ?process.pe.original_file_name",
+  "mitre": [
+    "T1018",
+    "T1482"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a4ab10dd33c9645b",
+  "titulo": "AWS Lambda Function Policy Updated to Allow Cross-Account Invocation",
+  "origem": {
+    "id": "8f985da6-66e8-4838-a63e-21636eb9adc5",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/persistence_lambda_cross_account_invocation_backdoor.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1546",
+    "T1578",
+    "T1578.005"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "AWS Lambda Cross-Account sensitive permissions configured",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-lambda-cross-account-sensitive-permissions-configured.md",
+    "motivo": "Termos do título: cross, lambda, aws. Contexto: function. Plataforma: aws."
+  }
+}

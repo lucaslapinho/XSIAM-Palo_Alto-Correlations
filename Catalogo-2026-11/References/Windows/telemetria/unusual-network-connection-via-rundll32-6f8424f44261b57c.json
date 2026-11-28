@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6f8424f44261b57c",
+  "titulo": "Unusual Network Connection via RunDLL32",
+  "origem": {
+    "id": "52aaab7b-b51c-441a-89ce-4387b3aea886",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_unusual_network_connection_via_rundll32.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1218",
+    "T1218.011",
+    "T1071",
+    "T1071.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Rundll32.exe executes a rare unsigned module",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/rundll32-exe-executes-a-rare-unsigned-module.md",
+    "motivo": "Termos do título: rundll32. Predicado-fonte e ficha nativa contêm rundll32.exe. ATT&CK coincidente: T1218.011."
+  }
+}

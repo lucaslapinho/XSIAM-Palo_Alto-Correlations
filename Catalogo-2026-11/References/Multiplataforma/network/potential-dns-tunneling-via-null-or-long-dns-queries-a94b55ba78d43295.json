@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a94b55ba78d43295",
+  "titulo": "Potential DNS Tunneling via NULL or Long DNS Queries",
+  "origem": {
+    "id": "89ed957d-609b-4b00-b8c6-a5cbd187632c",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/network/command_and_control_dns_tunneling_long_labels.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1071",
+    "T1071.004",
+    "T1572",
+    "T1048",
+    "T1048.003"
+  ]
+}

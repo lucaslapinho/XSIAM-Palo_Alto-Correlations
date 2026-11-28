@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5d2a6d40a3d494d8",
+  "titulo": "Azure Event Hub Namespace Deleted",
+  "origem": {
+    "id": "8b62b3c1-77d6-4f66-9b5a-bf1ebbac8922",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/defense_evasion_azure_event_hub_namespace_deleted.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1562",
+    "T1562.008"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Azure Event Hub Deletion",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/azure-event-hub-deletion.md",
+    "motivo": "Termos do título: hub, azure, delete. Plataforma: azure."
+  }
+}

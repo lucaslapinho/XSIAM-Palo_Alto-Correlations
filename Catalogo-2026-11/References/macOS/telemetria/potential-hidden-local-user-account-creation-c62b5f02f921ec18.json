@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c62b5f02f921ec18",
+  "titulo": "Potential Hidden Local User Account Creation",
+  "origem": {
+    "id": "41b638a1-8ab6-4f8e-86d9-466317ef2db5",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/persistence_account_creation_hide_at_logon.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1078",
+    "T1078.003",
+    "T1136",
+    "T1136.001",
+    "T1564",
+    "T1564.002"
+  ]
+}

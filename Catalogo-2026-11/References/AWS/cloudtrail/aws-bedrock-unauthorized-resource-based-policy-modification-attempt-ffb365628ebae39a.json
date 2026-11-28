@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ffb365628ebae39a",
+  "titulo": "AWS Bedrock Unauthorized Resource-Based Policy Modification Attempt",
+  "origem": {
+    "id": "2e99477f-6099-48a9-ae0e-68801d97079c",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/persistence_bedrock_resource_based_policy_denied_attempt.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw; confirmar projeção de campos e tipos do JSON. Semântica de event.outcome segundo o pipeline aws.cloudtrail da Elastic; aplicar intervalo original no Query Center.",
+  "mitre": [
+    "T1098"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Foreign account was granted permissions to S3 bucket via resource-based policy with suspicious indicators",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/foreign-account-was-granted-permissions-to-s3-bucket-via-resource-based-policy.md",
+    "motivo": "Termos do título: based, resource, policy. Contexto: indicator. Variante de Foreign account was granted permissions to S3 bucket via resource-based policy. Plataforma: aws."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ed4aa3bb078cd91f",
+  "titulo": "Windows Privileged Group Modification",
+  "origem": {
+    "id": "b8cbef2c-2cc3-4550-b0fc-9715b7852df9",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_privileged_group_modification.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Brandon Sternfield, Optiv + ClearShark"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Estágio SPL adicional afeta a seleção ou a agregação: eval",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "User removed from a Windows privileged group",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-user-was-added-to-a-windows-security-group.md",
+    "motivo": "Termos do título: privileged, group, windows. Variante de A user was added to a Windows security group. Plataforma: windows."
+  }
+}

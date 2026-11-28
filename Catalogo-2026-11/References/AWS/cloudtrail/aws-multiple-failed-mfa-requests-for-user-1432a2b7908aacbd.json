@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1432a2b7908aacbd",
+  "titulo": "AWS Multiple Failed MFA Requests For User",
+  "origem": {
+    "id": "1fece617-e614-4329-9e61-3ba228c0f353",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/aws_multiple_failed_mfa_requests_for_user.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Bhavin Patel"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

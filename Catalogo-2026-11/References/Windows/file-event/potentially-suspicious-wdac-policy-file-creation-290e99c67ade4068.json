@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "290e99c67ade4068",
+  "titulo": "Potentially Suspicious WDAC Policy File Creation",
+  "origem": {
+    "id": "1d2de8a6-4803-4fde-b85b-f58f3aa7a705",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/file/file_event/file_event_win_susp_wdac_policy_creation.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "X__Junior"
+  },
+  "plataforma": "Windows",
+  "servico": "file_event",
+  "status": "Avaliar dependências",
+  "motivo": "Campos sem equivalência no manifesto de sysmon / 11: CommandLine"
+}

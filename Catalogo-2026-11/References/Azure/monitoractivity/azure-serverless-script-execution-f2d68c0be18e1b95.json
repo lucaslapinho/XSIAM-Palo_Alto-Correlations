@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f2d68c0be18e1b95",
+  "titulo": "Azure Serverless Script Execution",
+  "origem": {
+    "id": "Azure.MonitorActivity.Automation.ServerlessExecution",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/azure_activity_rules/azure_serverless_execution.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Azure",
+  "servico": "MonitorActivity",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Azure.MonitorActivity e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1059",
+    "T1651"
+  ]
+}

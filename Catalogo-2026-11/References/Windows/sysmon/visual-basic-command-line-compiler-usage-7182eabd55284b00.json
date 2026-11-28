@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7182eabd55284b00",
+  "titulo": "Visual Basic Command Line Compiler Usage",
+  "origem": {
+    "id": "7b10f171-7f04-47c7-9fa2-5be43c76e535",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_lolbin_visual_basic_compiler.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Ensar Şamil, @sblmsrsn, @oscd_initiative"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: Image, ParentImage.",
+  "mitre": [
+    "T1027.004"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon Managed Object Format (MOF) compiler usage",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-managed-object-format-mof-compiler-usage.md",
+    "motivo": "Termos do título: compiler, usage. Contexto: object."
+  }
+}

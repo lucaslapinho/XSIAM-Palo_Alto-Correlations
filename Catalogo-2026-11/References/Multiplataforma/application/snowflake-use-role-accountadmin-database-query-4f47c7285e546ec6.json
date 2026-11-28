@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4f47c7285e546ec6",
+  "titulo": "Snowflake USE ROLE ACCOUNTADMIN Database Query",
+  "origem": {
+    "id": "16388.25237",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/application/snowflake_use_role_accountadmin_database_query/snowflake_use_role_accountadmin_database_query-snowflake-database_query_history.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Application",
+  "status": "Avaliar dependências",
+  "motivo": "Dataset, janela temporal ou SQL fora dos perfis CloudTrail e criação de processo."
+}

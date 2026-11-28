@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "937877cb6056b491",
+  "titulo": "Potential DHCP Starvation via High Client MAC Cardinality",
+  "origem": {
+    "id": "b5f94e78-fb4d-4f4b-879e-e51ea667d09c",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/network/impact_dhcp_starvation_high_client_mac_cardinality.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1498",
+    "T1498.001"
+  ]
+}

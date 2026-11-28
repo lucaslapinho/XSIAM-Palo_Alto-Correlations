@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8287f46036d1fd38",
+  "titulo": "AWS EC2 EBS Snapshot Shared or Made Public",
+  "origem": {
+    "id": "4182e486-fc61-11ee-a05d-f661ea17fbce",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/exfiltration_ec2_ebs_snapshot_shared_with_another_account.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1537"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "A cloud snapshot of AWS database or storage was modified or shared",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-cloud-snapshot-of-aws-database-or-storage-was-modified-or-shared.md",
+    "motivo": "Há modificações ou compartilhamentos de snapshot. A origem possui condições de conta, ACL, API, resultado ou sequência diferentes da descrição publicada."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "aba8c60b624ccf5a",
+  "titulo": "Attachment: QR code with recipient targeting and special characters",
+  "origem": {
+    "id": "fc9e1c09-4691-5cde-94d1-ccd953f1b63a",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_qr_with_recipient_targeting_and_special_characters.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.scan_qr, file.explode, regex.icontains, strings.contains, strings.count, strings.icontains, strings.scan_base64.",
+  "mitre": [
+    "T1566"
+  ]
+}

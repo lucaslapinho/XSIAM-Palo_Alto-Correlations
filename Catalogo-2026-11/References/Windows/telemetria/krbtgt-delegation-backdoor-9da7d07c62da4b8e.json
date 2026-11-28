@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9da7d07c62da4b8e",
+  "titulo": "KRBTGT Delegation Backdoor",
+  "origem": {
+    "id": "e052c845-48d0-4f46-8a13-7d0aba05df82",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/persistence_msds_alloweddelegateto_krbtgt.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1098",
+    "T1558"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "User account delegation to KRBTGT",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/user-account-delegation-change.md",
+    "motivo": "Termos do título: krbtgt, delegation. Variante de User account delegation change. ATT&CK coincidente: T1098, T1558. Plataforma: windows."
+  }
+}

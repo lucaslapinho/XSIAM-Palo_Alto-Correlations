@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 500348,
+    "name": "CAT_WINDOWS_Registry Tampering Of Internal Tools Settings [254a4803]",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter agent_os_type = ENUM.AGENT_OS_WINDOWS\n| filter event_type = ENUM.PROCESS and event_sub_type = ENUM.PROCESS_START\n| alter pe_original_name = action_process_file_info -> original_name\n| filter (((action_process_image_path != null and action_process_image_path ~= \"\"\"(?is)^.*\\\\x5creg\\\\x2eexe$\"\"\") or (pe_original_name != null and pe_original_name = \"reg.exe\")) and (action_process_image_command_line != null and action_process_image_command_line contains \" add \") and (action_process_image_command_line != null and (action_process_image_command_line ~= \"\"\"(?is)^.*SOFTWARE\\\\x5cMicrosoft\\\\x5cWindows\\\\x5cCurrentVersion\\\\x5cPolicies\\\\x5cExplorer.*$\"\"\" or action_process_image_command_line ~= \"\"\"(?is)^.*SOFTWARE\\\\x5cMicrosoft\\\\x5cWindows\\\\x5cCurrentVersion\\\\x5cPolicies\\\\x5cSystem.*$\"\"\" or action_process_image_command_line ~= \"\"\"(?is)^.*SOFTWARE\\\\x5cPolicies\\\\x5cMicrosoft\\\\x5cWindows\\\\x5cExplorer.*$\"\"\" or action_process_image_command_line ~= \"\"\"(?is)^.*SOFTWARE\\\\x5cPolicies\\\\x5cMicrosoft\\\\x5cWindows\\\\x5cSystem.*$\"\"\")) and (action_process_image_command_line != null and (action_process_image_command_line contains \"ConsentPromptBehaviorAdmin\" or action_process_image_command_line contains \"DisableChangePassword\" or action_process_image_command_line contains \"DisableCMD\" or action_process_image_command_line contains \"DisableLockWorkstation\" or action_process_image_command_line contains \"DisableNotificationCenter\" or action_process_image_command_line contains \"DisableRegistryTools\" or action_process_image_command_line contains \"DisableTaskmgr\" or action_process_image_command_line contains \"HideSCAHealth\" or action_process_image_command_line contains \"HideSCANetwork\" or action_process_image_command_line contains \"HideSCAVolume\" or action_process_image_command_line contains \"InactivityTimeoutSecs\" or action_process_image_command_line contains \"NoClose\" or action_process_image_command_line contains \"NoControlPanel\" or action_process_image_command_line contains \"NoDesktop\" or action_process_image_command_line contains \"NoDispBackgroundPage\" or action_process_image_command_line contains \"NoDispCPL\" or action_process_image_command_line contains \"NoDrives\" or action_process_image_command_line contains \"NoFileMenu\" or action_process_image_command_line contains \"NoFind\" or action_process_image_command_line contains \"NoLogOff\" or action_process_image_command_line contains \"NoPropertiesMyDocuments\" or action_process_image_command_line contains \"NoRun\" or action_process_image_command_line contains \"NoSetTaskbar\" or action_process_image_command_line contains \"NoTrayContextMenu\" or action_process_image_command_line contains \"StartMenuLogOff\" or action_process_image_command_line contains \"shutdownwithoutlogon\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_reg_internal_tools_setting_tampering.yml | Autoria Swachchhanda Shrawan Poudel (Nextron Systems)",
+    "alert_name": "CAT_WINDOWS_Registry Tampering Of Internal Tools Settings [254a4803]",
+    "alert_category": "PERSISTENCE",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Registry Tampering Of Internal Tools Settings. Endpoint $agent_hostname . Autoria da regra Sigma Swachchhanda Shrawan Poudel (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0003 - Persistence": [
+        "T1112 - Modify Registry"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

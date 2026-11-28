@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "eccc1ae11f84ffde",
+  "titulo": "Cisco ASA - Core Syslog Message Volume Drop",
+  "origem": {
+    "id": "4b4f8fdd-1f9e-45d8-9b0f-1f64c0b297a4",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/cisco_asa___core_syslog_message_volume_drop.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Bhavin Patel, Micheal Haag, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Application",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

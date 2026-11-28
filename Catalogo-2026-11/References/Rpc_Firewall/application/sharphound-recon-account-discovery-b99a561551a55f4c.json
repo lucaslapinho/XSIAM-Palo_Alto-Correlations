@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b99a561551a55f4c",
+  "titulo": "SharpHound Recon Account Discovery",
+  "origem": {
+    "id": "65f77b1e-8e79-45bf-bb67-5988a8ce45a5",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/rpc_firewall/rpc_firewall_sharphound_recon_account.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Sagie Dulce, Dekel Paz"
+  },
+  "plataforma": "Rpc_Firewall",
+  "servico": "application",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"rpc_firewall\",\"category\":\"application\",\"definition\":\"Requirements: install and apply the RPC Firewall to all processes with \\\"audit:true action:block uuid:6bffd098-a112-3610-9833-46c3f87e345a opnum:2\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1087"
+  ]
+}

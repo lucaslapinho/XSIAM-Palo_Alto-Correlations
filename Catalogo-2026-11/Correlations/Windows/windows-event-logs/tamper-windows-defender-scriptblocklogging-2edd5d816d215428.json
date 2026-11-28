@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 500441,
+    "name": "CAT_WINDOWS_Tamper Windows Defender - ScriptBlockLogging [2edd5d81]",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer coleta de Microsoft-Windows-PowerShell/PowerShellCore no preset xdr_event_log, Event ID 4104. Campos EventData nomeados: ScriptBlockText.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name in (\"Microsoft-Windows-PowerShell\", \"PowerShellCore\") and action_evtlog_event_id = 4104\n| alter ev_scriptblocktext = json_extract_scalar(action_evtlog_data_fields, \"$.ScriptBlockText\")\n| filter (((ev_scriptblocktext != null and ev_scriptblocktext contains \"Set-MpPreference\") and (ev_scriptblocktext != null and (ev_scriptblocktext contains \"-dbaf $true\" or ev_scriptblocktext contains \"-dbaf 1\" or ev_scriptblocktext contains \"-dbm $true\" or ev_scriptblocktext contains \"-dbm 1\" or ev_scriptblocktext contains \"-dips $true\" or ev_scriptblocktext contains \"-dips 1\" or ev_scriptblocktext contains \"-DisableArchiveScanning $true\" or ev_scriptblocktext contains \"-DisableArchiveScanning 1\" or ev_scriptblocktext contains \"-DisableBehaviorMonitoring $true\" or ev_scriptblocktext contains \"-DisableBehaviorMonitoring 1\" or ev_scriptblocktext contains \"-DisableBlockAtFirstSeen $true\" or ev_scriptblocktext contains \"-DisableBlockAtFirstSeen 1\" or ev_scriptblocktext contains \"-DisableCatchupFullScan $true\" or ev_scriptblocktext contains \"-DisableCatchupFullScan 1\" or ev_scriptblocktext contains \"-DisableCatchupQuickScan $true\" or ev_scriptblocktext contains \"-DisableCatchupQuickScan 1\" or ev_scriptblocktext contains \"-DisableIntrusionPreventionSystem $true\" or ev_scriptblocktext contains \"-DisableIntrusionPreventionSystem 1\" or ev_scriptblocktext contains \"-DisableIOAVProtection $true\" or ev_scriptblocktext contains \"-DisableIOAVProtection 1\" or ev_scriptblocktext contains \"-DisableRealtimeMonitoring $true\" or ev_scriptblocktext contains \"-DisableRealtimeMonitoring 1\" or ev_scriptblocktext contains \"-DisableRemovableDriveScanning $true\" or ev_scriptblocktext contains \"-DisableRemovableDriveScanning 1\" or ev_scriptblocktext contains \"-DisableScanningMappedNetworkDrivesForFullScan $true\" or ev_scriptblocktext contains \"-DisableScanningMappedNetworkDrivesForFullScan 1\" or ev_scriptblocktext contains \"-DisableScanningNetworkFiles $true\" or ev_scriptblocktext contains \"-DisableScanningNetworkFiles 1\" or ev_scriptblocktext contains \"-DisableScriptScanning $true\" or ev_scriptblocktext contains \"-DisableScriptScanning 1\" or ev_scriptblocktext contains \"-MAPSReporting $false\" or ev_scriptblocktext contains \"-MAPSReporting 0\" or ev_scriptblocktext contains \"-drdsc $true\" or ev_scriptblocktext contains \"-drdsc 1\" or ev_scriptblocktext contains \"-drtm $true\" or ev_scriptblocktext contains \"-drtm 1\" or ev_scriptblocktext contains \"-dscrptsc $true\" or ev_scriptblocktext contains \"-dscrptsc 1\" or ev_scriptblocktext contains \"-dsmndf $true\" or ev_scriptblocktext contains \"-dsmndf 1\" or ev_scriptblocktext contains \"-dsnf $true\" or ev_scriptblocktext contains \"-dsnf 1\" or ev_scriptblocktext contains \"-dss $true\" or ev_scriptblocktext contains \"-dss 1\"))) or ((ev_scriptblocktext != null and ev_scriptblocktext contains \"Set-MpPreference\") and (ev_scriptblocktext != null and (ev_scriptblocktext contains \"HighThreatDefaultAction Allow\" or ev_scriptblocktext contains \"htdefac Allow\" or ev_scriptblocktext contains \"LowThreatDefaultAction Allow\" or ev_scriptblocktext contains \"ltdefac Allow\" or ev_scriptblocktext contains \"ModerateThreatDefaultAction Allow\" or ev_scriptblocktext contains \"mtdefac Allow\" or ev_scriptblocktext contains \"SevereThreatDefaultAction Allow\" or ev_scriptblocktext contains \"stdefac Allow\"))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/powershell/powershell_script/posh_ps_tamper_windows_defender_set_mp.yml | Autoria frack113, elhoim, Tim Shelton (fps, alias support), Swachchhanda Shrawan Poudel, Nasreddine Bencherchali (Nextron Systems)",
+    "alert_name": "CAT_WINDOWS_Tamper Windows Defender - ScriptBlockLogging [2edd5d81]",
+    "alert_category": "TAMPERING",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Tamper Windows Defender - ScriptBlockLogging. Endpoint $agent_hostname . Autoria da regra Sigma frack113, elhoim, Tim Shelton (fps, alias support), Swachchhanda Shrawan Poudel, Nasreddine Bencherchali (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0112 - Defense Impairment": [
+        "T1685 - Disable or Modify Tools"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

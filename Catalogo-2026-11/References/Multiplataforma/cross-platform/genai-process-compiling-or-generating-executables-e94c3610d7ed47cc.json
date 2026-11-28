@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e94c3610d7ed47cc",
+  "titulo": "GenAI Process Compiling or Generating Executables",
+  "origem": {
+    "id": "b2c3d4e5-f6a7-8901-bcde-f123456789ab",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/defense_evasion_genai_process_compiling_executables.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Cross-Platform",
+  "status": "Avaliar dependências",
+  "motivo": "Operador de origem sem tradutor.",
+  "mitre": [
+    "T1027",
+    "T1027.004",
+    "T1587",
+    "T1587.001"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "97b864447e59ba66",
+  "titulo": "Splunk RCE Through Arbitrary File Write to Windows System Root",
+  "origem": {
+    "id": "c97e0704-d9c6-454d-89ba-1510a987bf72",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/splunk_rce_through_arbitrary_file_write_to_windows_system_root.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Rod Soto"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "SPL comentado ou com múltiplos estágios requer revisão."
+}

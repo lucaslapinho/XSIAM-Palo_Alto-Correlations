@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6b246d304c5d30fe",
+  "titulo": "User Added to the Admin Group",
+  "origem": {
+    "id": "04e65517-16e9-4fc4-b7f1-94dc21ecea0d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/privilege_escalation_user_added_to_admin_group.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Thijs Xhaflaire"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1078",
+    "T1078.003",
+    "T1098",
+    "T1098.007"
+  ]
+}

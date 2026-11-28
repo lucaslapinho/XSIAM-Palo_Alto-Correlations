@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b3f06d0d5b1dbe2d",
+  "titulo": "Use Of Hidden Paths Or Files",
+  "origem": {
+    "id": "9e1bef8d-0fff-46f6-8465-9aa54e128c1e",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/auditd/path/lnx_auditd_hidden_binary_execution.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "David Burkett, @signalblur"
+  },
+  "plataforma": "Linux",
+  "servico": "auditd",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"linux\",\"service\":\"auditd\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1574.001"
+  ]
+}

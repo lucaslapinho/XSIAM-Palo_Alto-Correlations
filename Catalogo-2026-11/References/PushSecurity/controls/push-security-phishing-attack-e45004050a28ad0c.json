@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e45004050a28ad0c",
+  "titulo": "Push Security Phishing Attack",
+  "origem": {
+    "id": "Push.Security.Phishing.Attack",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/push_security_rules/push_security_phishing_attack.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "PushSecurity",
+  "servico": "Controls",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer PushSecurity.Controls e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Possible phishing attack via Microsoft Teams",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/possible-phishing-attack-via-microsoft-teams.md",
+    "motivo": "Termos do título: attack, phish."
+  }
+}

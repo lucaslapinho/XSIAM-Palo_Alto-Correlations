@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b06a2d1a0b59925e",
+  "titulo": "Deprecated - M365 Security Compliance Potential Ransomware Activity",
+  "origem": {
+    "id": "721999d0-7ab2-44bf-b328-6e63367b9b29",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/o365/impact_security_compliance_potential_ransomware_activity.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic, Austin Songer"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Workload Office 365 fora dos perfis Exchange e SharePoint.",
+  "mitre": [
+    "T1486",
+    "T1565",
+    "T1565.001"
+  ]
+}

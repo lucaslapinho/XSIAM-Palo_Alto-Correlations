@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3f36fedc9bb0a651",
+  "titulo": "Okta AiTM Phishing Attempt Blocked by FastPass",
+  "origem": {
+    "id": "Okta.Phishing.Attempt.Blocked.FastPass",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/okta_rules/okta_phishing_attempt_blocked_by_fastpass.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Okta",
+  "servico": "System Log",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Okta.SystemLog em okta_sso_raw. Predicado de evento conferido com 2 fixtures Panther. Deduplicação e destino do alerta dependem da implantação.",
+  "mitre": [
+    "T1566",
+    "T1556",
+    "T1078.004"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Okta FastPass reported phishing attack suspected",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/okta-fastpass-reported-phishing-attack-suspected.md",
+    "motivo": "Termos do título: fastpass, phish, okta. ATT&CK coincidente: T1566. Plataforma: okta."
+  }
+}

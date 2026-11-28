@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "da31d400f9350c40",
+  "titulo": "Attachment: Personalized fake order/invoice file naming pattern",
+  "origem": {
+    "id": "e8765086-b112-545c-a100-32d92d065445",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_filename_rcpt_localpart_pattern.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: regex.match, strings.concat, strings.count, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

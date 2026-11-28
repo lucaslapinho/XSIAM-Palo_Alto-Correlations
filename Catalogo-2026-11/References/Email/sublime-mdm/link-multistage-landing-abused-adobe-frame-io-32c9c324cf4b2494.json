@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "32c9c324cf4b2494",
+  "titulo": "Link: Multistage landing - Abused Adobe frame.io",
+  "origem": {
+    "id": "a6c457c5-b171-52c7-9a44-fee65fb89aef",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_multistage_frame_io.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, file.explode, ml.link_analysis, ml.nlu_classifier, network.whois, regex.icontains, sender.email, strings.icontains, strings.istarts_with, strings.starts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4edbdda29cdb0316",
+  "titulo": "Auth0 Delete Tenant Member",
+  "origem": {
+    "id": "Auth0.Delete.TenantMember",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/auth0_rules/auth0_delete_tenant_member.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Auth0",
+  "servico": "Events",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Auth0.Events e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1041"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8306d08ac5f691b6",
+  "titulo": "UAC Bypass Attempt via Windows Directory Masquerading",
+  "origem": {
+    "id": "290aca65-e94d-403b-ba0f-62f320e63f51",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/privilege_escalation_uac_bypass_mock_windir.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: process.args",
+  "mitre": [
+    "T1548",
+    "T1548.002",
+    "T1036",
+    "T1036.005"
+  ]
+}

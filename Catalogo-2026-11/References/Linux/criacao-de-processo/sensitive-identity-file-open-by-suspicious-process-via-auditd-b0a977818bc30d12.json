@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b0a977818bc30d12",
+  "titulo": "Sensitive Identity File Open by Suspicious Process via Auditd",
+  "origem": {
+    "id": "e4c5d6e7-f8a9-4012-b3c4-d5e6f7a80912",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/credential_access_auditd_sensitive_cloud_and_host_identity_file_open.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1552",
+    "T1552.001",
+    "T1552.007"
+  ]
+}

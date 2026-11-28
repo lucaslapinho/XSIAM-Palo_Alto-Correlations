@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e282644e53c3e399",
+  "titulo": "Remote Server Service Abuse for Lateral Movement",
+  "origem": {
+    "id": "10018e73-06ec-46ec-8107-9172f1e04ff2",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/rpc_firewall/rpc_firewall_remote_service_lateral_movement.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Sagie Dulce, Dekel Paz"
+  },
+  "plataforma": "Rpc_Firewall",
+  "servico": "application",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"rpc_firewall\",\"category\":\"application\",\"definition\":\"Requirements: install and apply the RPC Firewall to all processes with \\\"audit:true action:block uuid:367abb81-9844-35f1-ad32-98f038001003\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1569.002"
+  ]
+}

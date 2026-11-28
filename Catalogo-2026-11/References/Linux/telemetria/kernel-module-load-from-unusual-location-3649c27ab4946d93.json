@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3649c27ab4946d93",
+  "titulo": "Kernel Module Load from Unusual Location",
+  "origem": {
+    "id": "d54b649d-46d0-4b4c-a9a7-1bc9fc458d3c",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_kernel_module_load_from_unusual_location.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1547",
+    "T1547.006",
+    "T1014"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon kernel module load",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-kernel-module-load.md",
+    "motivo": "Termos do título: kernel, module, load. ATT&CK coincidente: T1014."
+  }
+}

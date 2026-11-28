@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "85046fcd9c429fcf",
+  "titulo": "JXA In-memory Execution Via OSAScript",
+  "origem": {
+    "id": "f1408a58-0e94-4165-b80a-da9f96cf6fc3",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/macos/process_creation/proc_creation_macos_jxa_in_memory_execution.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Sohan G (D4rkCiph3r)"
+  },
+  "plataforma": "macOS",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (macos).",
+  "mitre": [
+    "T1059.002",
+    "T1059.007"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon Launch Agent persistency was registered or modified while using osascript",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-launch-agent-persistency-was-registered-or-modified.md",
+    "motivo": "Termos do título: osascript, execute. Variante de Uncommon Launch Agent persistency was registered or modified."
+  }
+}

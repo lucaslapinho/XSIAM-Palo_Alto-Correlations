@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ac64a409b98decd0",
+  "titulo": "Azure Key Vault Key Permanently Purged",
+  "origem": {
+    "id": "Azure.MonitorActivity.KeyVault.KeyPurged",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/azure_activity_rules/azure_keyvault_key_purged.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Azure",
+  "servico": "MonitorActivity",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Azure.MonitorActivity e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1485",
+    "T1490"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "An Azure Key Vault key was modified",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-azure-key-vault-key-was-modified.md",
+    "motivo": "Termos do título: vault, key, azure. Plataforma: azure."
+  }
+}

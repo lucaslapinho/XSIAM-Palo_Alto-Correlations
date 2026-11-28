@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bed4c6d78591e3af",
+  "titulo": "Chmod Targeting Sensitive Directories",
+  "origem": {
+    "id": "6419afd1-3742-47a5-a7e6-b50386cd15f8",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/process_creation/proc_creation_lnx_chmod_targeting_sensitive_directories.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Christopher Peacock @SecurePeacock, SCYTHE @scythe_io"
+  },
+  "plataforma": "Linux",
+  "servico": "process_creation",
+  "status": "Avaliar dependências",
+  "motivo": "Campos sem equivalência nativa verificada: ParentCommandLine",
+  "mitre": [
+    "T1222.002"
+  ]
+}

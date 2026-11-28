@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "039a6037197b8a2e",
+  "titulo": "Unusual Time or Day for an RDP Session",
+  "origem": {
+    "id": "3f4e2dba-828a-452a-af35-fe29c5e78969",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/lmd/lateral_movement_ml_unusual_time_for_an_rdp_session.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Lmd",
+  "status": "Avaliar dependências",
+  "motivo": "machine_learning: mapear a fonte ECS e preservar a semântica machine_learning no XSIAM.",
+  "mitre": [
+    "T1021",
+    "T1021.001",
+    "T1210"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b444f020e739ec2b",
+  "titulo": "Setcap setuid/setgid Capability Set",
+  "origem": {
+    "id": "f5c005d3-4e17-48b0-9cd7-444d48857f97",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_setuid_setgid_capability_set.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1548",
+    "T1548.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Setuid and Setgid file bit manipulation",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/setuid-and-setgid-file-bit-manipulation.md",
+    "motivo": "Termos do título: setgid, setuid. Contexto: set. ATT&CK coincidente: T1548.001."
+  }
+}

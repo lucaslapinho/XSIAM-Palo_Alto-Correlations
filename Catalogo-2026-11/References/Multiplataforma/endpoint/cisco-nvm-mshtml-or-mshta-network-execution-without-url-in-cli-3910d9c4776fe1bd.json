@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3910d9c4776fe1bd",
+  "titulo": "Cisco NVM - MSHTML or MSHTA Network Execution Without URL in CLI",
+  "origem": {
+    "id": "f2a9df84-9b01-4a21-9e3a-7aa1a217f69e",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/cisco_nvm___mshtml_or_mshta_network_execution_without_url_in_cli.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Nasreddine Bencherchali, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Mshta.exe spawns from a browser process that executes a script from a URL",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/mshta-exe-spawns-from-a-browser-process.md",
+    "motivo": "Termos do título: mshta, url, execute. Predicado-fonte e ficha nativa contêm mshta.exe. Variante de Mshta.exe spawns from a browser process."
+  }
+}

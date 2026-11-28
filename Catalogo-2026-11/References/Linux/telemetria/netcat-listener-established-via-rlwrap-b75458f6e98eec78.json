@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b75458f6e98eec78",
+  "titulo": "Netcat Listener Established via rlwrap",
+  "origem": {
+    "id": "0f56369f-eb3d-459c-a00b-87c2bf7bdfc5",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/execution_nc_listener_via_rlwrap.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Operador de origem sem tradutor.",
+  "mitre": [
+    "T1059",
+    "T1059.004",
+    "T1095"
+  ]
+}

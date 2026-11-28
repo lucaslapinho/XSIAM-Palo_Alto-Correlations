@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2a6c2d3ad49777a8",
+  "titulo": "Windows MSIExec Spawn Discovery Command",
+  "origem": {
+    "id": "e9d05aa2-32f0-411b-930c-5b8ca5c4fcee",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_msiexec_spawn_discovery_command.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Nasreddine Bencherchali, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Avaliar dependências",
+  "motivo": "Lista contém função ou expressão não mapeada."
+}

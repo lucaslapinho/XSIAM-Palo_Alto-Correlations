@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1171faf468fcde6b",
+  "titulo": "Detect Remote Access Software Usage URL",
+  "origem": {
+    "id": "9296f515-073c-43a5-88ec-eda5a4626654",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/web/detect_remote_access_software_usage_url.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Steven Dick, Onur Mustafa Erdogan, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Web",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

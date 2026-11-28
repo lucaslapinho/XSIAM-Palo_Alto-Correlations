@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "743932c0b508e630",
+  "titulo": "Logon from a Risky IP Address",
+  "origem": {
+    "id": "c191e2fa-f9d6-4ccf-82af-4f2aba08359f",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/m365/threat_management/microsoft365_logon_from_risky_ip_address.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Songer @austinsonger"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "threat_management",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"service\":\"threat_management\",\"product\":\"m365\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1078"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious Entra ID Device Code Authentication Flow from a risky IP address",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/suspicious-entra-id-device-code-authentication-flow.md",
+    "motivo": "Termos do título: risky, address, ip. Variante de Suspicious Entra ID Device Code Authentication Flow."
+  }
+}

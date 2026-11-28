@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4325eddc886bba89",
+  "titulo": "Changes to Device Registration Policy",
+  "origem": {
+    "id": "9494bff8-959f-4440-bbce-fb87a208d517",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/audit_logs/azure_ad_device_registration_policy_changes.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Michael Epping, '@mepples21'"
+  },
+  "plataforma": "Azure",
+  "servico": "auditlogs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"auditlogs\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1484"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "A user modified the Device Registration Policy for the first time",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/device-registration-policy-modification.md",
+    "motivo": "Termos do título: registration, policy, change. Variante de Device Registration Policy modification. Plataforma: azure."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "248aea733f9da2c0",
+  "titulo": "Unusual Group Name Accessed by a User",
+  "origem": {
+    "id": "fb5d91d0-3b94-4f91-bf20-b6fbc4b2480a",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/pad/privileged_access_ml_windows_rare_group_name_by_user.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "machine_learning: mapear a fonte ECS e preservar a semântica machine_learning no XSIAM.",
+  "mitre": [
+    "T1068",
+    "T1078",
+    "T1098",
+    "T1098.007",
+    "T1069"
+  ]
+}

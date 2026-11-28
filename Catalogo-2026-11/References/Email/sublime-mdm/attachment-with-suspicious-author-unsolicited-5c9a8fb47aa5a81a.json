@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5c9a8fb47aa5a81a",
+  "titulo": "Attachment with suspicious author (unsolicited)",
+  "origem": {
+    "id": "40f518b9-88a2-59c5-8f6a-54bfd0fdf209",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_with_suspicious_author_unsolicited.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: file.explode, profile.by_sender, strings.ilike.",
+  "mitre": [
+    "T1566"
+  ]
+}

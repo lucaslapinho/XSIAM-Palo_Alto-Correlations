@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5df65f2ef743369a",
+  "titulo": "Scheduled Task Creation with Curl and PowerShell Execution Combo",
+  "origem": {
+    "id": "1d174d38-8fda-4081-a9b6-56d9763c0cd8",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_schtasks_curl_and_powershell_combo.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Swachchhanda Shrawan Poudel (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows).",
+  "mitre": [
+    "T1053.005",
+    "T1218",
+    "T1105"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Rare scheduled task created",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/rare-scheduled-task-created.md",
+    "motivo": "Termos do título: scheduledtask, create."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2a596f924ad21b0f",
+  "titulo": "Potential Upgrade of Non-interactive Shell",
+  "origem": {
+    "id": "84d1f8db-207f-45ab-a578-921d91c23eb2",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/execution_interpreter_tty_upgrade.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Operador de origem sem tradutor.",
+  "mitre": [
+    "T1059",
+    "T1059.004"
+  ]
+}

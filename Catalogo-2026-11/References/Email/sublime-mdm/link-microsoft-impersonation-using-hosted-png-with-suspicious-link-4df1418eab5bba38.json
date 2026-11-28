@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4df1418eab5bba38",
+  "titulo": "Link: Microsoft impersonation using hosted png with suspicious link",
+  "origem": {
+    "id": "07c696d4-c58e-5252-96e2-70211f9de338",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_microsoft_impersonation_using_hosted_png.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.html, body.links, ml.nlu_classifier, profile.by_sender, regex.icontains, regex.match, sender.display_name, sender.email, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

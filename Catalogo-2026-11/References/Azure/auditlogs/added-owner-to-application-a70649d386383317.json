@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a70649d386383317",
+  "titulo": "Added Owner To Application",
+  "origem": {
+    "id": "74298991-9fc4-460e-a92e-511aa60baec1",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/audit_logs/azure_app_owner_added.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Mark Morowczynski '@markmorow', Bailey Bercik '@baileybercik'"
+  },
+  "plataforma": "Azure",
+  "servico": "auditlogs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"auditlogs\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1552"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Owner added to Azure application",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/owner-added-to-azure-application.md",
+    "motivo": "Termos do título: owner, application, add. Plataforma: azure."
+  }
+}

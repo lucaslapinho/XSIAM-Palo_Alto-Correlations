@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e3f46f6008684fa5",
+  "titulo": "Brand impersonation: Microsoft with low reputation links",
+  "origem": {
+    "id": "b59201b6-f253-55a6-9c0a-e1500a32a751",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_microsoft_low_reputation.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.ocr, body.current_thread, body.html, body.links, body.plain, file.explode, file.message_screenshot, headers.auth_summary, headers.domains, headers.in_reply_to, headers.message_id, headers.references.",
+  "mitre": [
+    "T1566"
+  ]
+}

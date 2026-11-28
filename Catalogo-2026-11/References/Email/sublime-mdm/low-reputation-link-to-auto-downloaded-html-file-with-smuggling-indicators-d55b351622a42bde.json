@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d55b351622a42bde",
+  "titulo": "Low reputation link to auto-downloaded HTML file with smuggling indicators",
+  "origem": {
+    "id": "339676c6-cdac-5929-aa02-c44a346e5ef1",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_autodownloaded_html_smuggling.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, file.explode, ml.link_analysis, profile.by_sender, regex.icontains, strings.icount, strings.ilike, strings.like, strings.starts_with, strings.strings.",
+  "mitre": [
+    "T1566"
+  ]
+}

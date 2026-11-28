@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bcd24646de28aa48",
+  "titulo": "M365 Identity Login from Impossible Travel Location",
+  "origem": {
+    "id": "3896d4c0-6ad1-11ef-8c7b-f661ea17fbcc",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/o365/initial_access_entra_id_portal_login_impossible_travel.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Unified Audit",
+  "status": "Reter • revisar Analytics",
+  "motivo": "KQL exige tipo query simples sem filtros externos.",
+  "mitre": [
+    "T1078",
+    "T1078.004"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Impossible travel by a cloud identity",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/impossible-travel-by-a-cloud-identity.md",
+    "motivo": "Termos do título: travel, impossible, identity. ATT&CK coincidente: T1078.004."
+  }
+}

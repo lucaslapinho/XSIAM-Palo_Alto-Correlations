@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3f36e4c12a2d4baf",
+  "titulo": "Execution via Windows Command Debugging Utility",
+  "origem": {
+    "id": "bdfaddc4-4438-48b4-bc43-9f5cf8151c46",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_lolbas_win_cdb_utility.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: ?process.pe.original_file_name",
+  "mitre": [
+    "T1036",
+    "T1036.005",
+    "T1218"
+  ]
+}

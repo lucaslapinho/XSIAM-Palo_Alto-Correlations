@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a297fcf83957d10b",
+  "titulo": "Link: Multistage Landing - Abused Buildin.ai",
+  "origem": {
+    "id": "e0a79ef5-291e-5492-9449-c17d79f1cb23",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_multistage_buildin_ai.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, ml.link_analysis, ml.nlu_classifier, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

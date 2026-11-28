@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6c4c018fb4648384",
+  "titulo": "DNS Enumeration Detected via Defend for Containers",
+  "origem": {
+    "id": "74ee9a2d-5ed3-40c8-9e6c-523d2e6a17ef",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/cloud_defend/discovery_dns_enumeration.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1016",
+    "T1018",
+    "T1046",
+    "T1049",
+    "T1613"
+  ]
+}

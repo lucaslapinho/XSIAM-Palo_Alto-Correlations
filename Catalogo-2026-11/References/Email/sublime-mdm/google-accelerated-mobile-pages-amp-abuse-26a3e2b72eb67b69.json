@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "26a3e2b72eb67b69",
+  "titulo": "Google Accelerated Mobile Pages (AMP) abuse",
+  "origem": {
+    "id": "46907029-ef83-50a8-9198-75af39dd5f3b",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_google_amp_suspicious_indicators.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, file.explode, file.message_screenshot, ml.link_analysis, ml.logo_detect, ml.nlu_classifier, strings.icontains, strings.starts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

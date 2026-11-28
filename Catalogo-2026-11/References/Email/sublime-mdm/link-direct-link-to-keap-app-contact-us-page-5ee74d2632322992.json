@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5ee74d2632322992",
+  "titulo": "Link: Direct link to keap.app contact-us page",
+  "origem": {
+    "id": "a7a69267-5761-5f35-a8ff-6d19b7fd0d99",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_keap_contact_us.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, strings.icontains, strings.istarts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

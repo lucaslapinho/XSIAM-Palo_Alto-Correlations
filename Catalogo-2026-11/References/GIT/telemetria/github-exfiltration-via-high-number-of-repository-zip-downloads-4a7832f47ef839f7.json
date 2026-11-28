@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4a7832f47ef839f7",
+  "titulo": "GitHub Exfiltration via High Number of Repository ZIP Downloads",
+  "origem": {
+    "id": "0fe75796-0258-4e19-a762-26228edcc468",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/github/exfiltration_github_high_number_of_zip_downloads.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "GIT",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1020",
+    "T1567",
+    "T1567.001",
+    "T1213",
+    "T1213.003"
+  ]
+}

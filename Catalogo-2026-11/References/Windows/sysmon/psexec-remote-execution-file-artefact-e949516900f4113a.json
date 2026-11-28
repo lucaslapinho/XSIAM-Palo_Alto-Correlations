@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e949516900f4113a",
+  "titulo": "PSEXEC Remote Execution File Artefact",
+  "origem": {
+    "id": "304afd73-55a5-4bb9-8c21-0b1fc84ea9e4",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/file/file_event/file_event_win_sysinternals_psexec_service_key.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 11. Campos EventData nomeados: TargetFilename.",
+  "mitre": [
+    "T1136.002",
+    "T1543.003",
+    "T1570"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Remote PsExec command execution",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/remote-psexec-like-command-execution.md",
+    "motivo": "Termos do título: psexec, remote, execute. Variante de Remote PsExec-like command execution. ATT&CK coincidente: T1570."
+  }
+}

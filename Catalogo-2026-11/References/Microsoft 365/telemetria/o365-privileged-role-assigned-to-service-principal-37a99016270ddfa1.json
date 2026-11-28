@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "37a99016270ddfa1",
+  "titulo": "O365 Privileged Role Assigned To Service Principal",
+  "origem": {
+    "id": "80f3fc1b-705f-4080-bf08-f61bf013b900",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/o365_privileged_role_assigned_to_service_principal.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Steven Dick"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "External GCP principal was assigned a privileged role",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/external-gcp-principal-was-assigned-a-privileged-role.md",
+    "motivo": "Termos do título: assigned, principal, privileged, role."
+  }
+}

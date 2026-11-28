@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "dd57e5cd56b14658",
+  "titulo": "Attachment: ICS file with excessive custom properties",
+  "origem": {
+    "id": "3ac947bc-9db3-5505-9d7b-4cd22c9931fe",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_ics_exessive_custom_properties.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.file, file.parse_text, regex.icontains, regex.icount, strings.istarts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

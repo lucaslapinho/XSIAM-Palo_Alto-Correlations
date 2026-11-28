@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "deddb4a01bcb8cc9",
+  "titulo": "Quick Assist Full Control Sharing Mode Enabled",
+  "origem": {
+    "id": "1b1b4236-175f-4863-89f7-7f0d2da0f0e8",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/command_and_control_quick_assist_fullcontrol_sharing.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1219",
+    "T1021"
+  ]
+}

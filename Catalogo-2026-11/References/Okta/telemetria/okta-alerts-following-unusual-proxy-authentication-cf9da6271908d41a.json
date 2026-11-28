@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cf9da6271908d41a",
+  "titulo": "Okta Alerts Following Unusual Proxy Authentication",
+  "origem": {
+    "id": "af2d8e4c-3b7c-4e91-8f5a-6c9d0e1f2a3b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/okta/initial_access_okta_suspicious_activity_after_proxy_authentication.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Okta",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1078",
+    "T1078.004"
+  ]
+}

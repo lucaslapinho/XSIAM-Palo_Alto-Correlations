@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8edd711e9fdc4bb6",
+  "titulo": "Deprecated - Unusual Process Spawned from Web Server Parent",
+  "origem": {
+    "id": "976b2391-413f-4a94-acb4-7911f3803346",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/_deprecated/persistence_web_server_sus_child_spawned.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1505",
+    "T1505.003",
+    "T1059",
+    "T1059.004",
+    "T1059.006",
+    "T1059.007",
+    "T1059.011",
+    "T1071",
+    "T1190"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1dfa358e5f03c4ce",
+  "titulo": "AWS STS GetCallerIdentity Bulk Account Enumeration",
+  "origem": {
+    "id": "dad4a0c7-f529-4d3d-b4f0-a2c97b8f7dfa",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/discovery_sts_getcalleridentity_bulk_account_enumeration.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1087",
+    "T1087.004",
+    "T1033"
+  ]
+}

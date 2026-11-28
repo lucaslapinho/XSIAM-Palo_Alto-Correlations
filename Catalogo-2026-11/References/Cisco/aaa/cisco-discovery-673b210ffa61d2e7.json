@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "673b210ffa61d2e7",
+  "titulo": "Cisco Discovery",
+  "origem": {
+    "id": "9705a6a1-6db6-4a16-a987-15b7151e299b",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/network/cisco/aaa/cisco_cli_discovery.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Clark"
+  },
+  "plataforma": "Cisco",
+  "servico": "aaa",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"cisco\",\"service\":\"aaa\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1083",
+    "T1201",
+    "T1057",
+    "T1018",
+    "T1082",
+    "T1016",
+    "T1049",
+    "T1033",
+    "T1124"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "615bbe7b9c9d28c2",
+  "titulo": "Multiple Logon Failure Followed by Logon Success",
+  "origem": {
+    "id": "4e85dc8a-3e41-40d8-bc28-91af7ac6cf60",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/credential_access_bruteforce_multiple_logon_failure_followed_by_success.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1110",
+    "T1110.001",
+    "T1110.003"
+  ]
+}

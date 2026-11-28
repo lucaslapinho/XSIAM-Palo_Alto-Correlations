@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 502537,
+    "name": "CAT_EMAIL_Punycode sender domain [34a958a1]",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// REQUER INGESTÃO PERSONALIZADA de uma mensagem Sublime MDM completa por linha no dataset proposto sublime_mdm_raw; _raw_log deve conter o JSON do MDM. A ingestão e o esquema não foram verificados no tenant.\nconfig case_sensitive = true\n| dataset = sublime_mdm_raw\n| alter mdm_sender_email_domain_domain = json_extract_scalar(_raw_log, \"$.sender.email.domain.domain\")\n| alter mdm_type_inbound = json_extract_scalar(_raw_log, \"$.type.inbound\")\n| filter mdm_type_inbound = \"true\" and (mdm_sender_email_domain_domain ~= \"\"\"(?i)^.*xn\\\\x2d\\\\x2d.*$\"\"\")",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sublime Rules (MIT). Origem https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/punycode_sender_domain.yml",
+    "alert_name": "CAT_EMAIL_Punycode sender domain [34a958a1]",
+    "alert_category": "INFILTRATION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Punycode sender domain.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0001 - Initial Access": [
+        "T1566 - Phishing"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

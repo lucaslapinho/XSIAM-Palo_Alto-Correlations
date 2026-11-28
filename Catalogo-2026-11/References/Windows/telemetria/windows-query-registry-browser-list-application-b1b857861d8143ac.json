@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b1b857861d8143ac",
+  "titulo": "Windows Query Registry Browser List Application",
+  "origem": {
+    "id": "45ebd21c-f4bf-4ced-bd49-d25b6526cebb",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_query_registry_browser_list_application.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Lista contém função ou expressão não mapeada."
+}

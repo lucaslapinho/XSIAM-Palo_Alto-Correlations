@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9410e4963e32ec16",
+  "titulo": "Entra ID Concurrent Sign-in with Suspicious Properties",
+  "origem": {
+    "id": "e3bd85e9-7aff-46eb-b60e-20dfc9020d98",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/credential_access_entra_id_suspicious_signin.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1528",
+    "T1566",
+    "T1566.002",
+    "T1078",
+    "T1078.004",
+    "T1550",
+    "T1550.001"
+  ]
+}

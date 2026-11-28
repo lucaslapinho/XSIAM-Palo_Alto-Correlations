@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e38a032d4b6468eb",
+  "titulo": "GCP Multi-Factor Authentication Disabled",
+  "origem": {
+    "id": "b9bc5513-6fc1-4821-85a3-e1d81e451c83",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/gcp_multi_factor_authentication_disabled.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Bhavin Patel, Mauricio Velazco, Splunk"
+  },
+  "plataforma": "GCP",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "MFA Disabled for Google Workspace",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/mfa-disabled-for-google-workspace.md",
+    "motivo": "Termos do título: mfa, disable. Contexto: gworkspace."
+  }
+}

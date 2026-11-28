@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "66c22322920a380d",
+  "titulo": "Attachment: PDF with ReportLab library and default metadata",
+  "origem": {
+    "id": "7094bfdd-6a6c-50fa-9d00-ac00609d4312",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_pdf_reportlab_default_metadata.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.parse_exif.",
+  "mitre": [
+    "T1566"
+  ]
+}

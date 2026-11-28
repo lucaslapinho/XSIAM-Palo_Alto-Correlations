@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7375aad6b9ad5d40",
+  "titulo": "AWS EC2 VM Export Failure",
+  "origem": {
+    "id": "54b9a76a-3c71-4673-b4b3-2edb4566ea7b",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/aws/cloudtrail/aws_ec2_vm_export_failure.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Diogo Braz"
+  },
+  "plataforma": "AWS",
+  "servico": "cloudtrail",
+  "status": "Avaliar dependências",
+  "motivo": "Campo CloudTrail sem equivalência escalar validada: responseElements",
+  "mitre": [
+    "T1005",
+    "T1537"
+  ]
+}

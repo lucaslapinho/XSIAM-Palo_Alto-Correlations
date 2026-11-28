@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6ad57a9a4c130e5b",
+  "titulo": "O365 BEC Email Hiding Rule Created",
+  "origem": {
+    "id": "603ebac2-f157-4df7-a6ac-34e8d0350f86",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/o365_bec_email_hiding_rule_created.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "0xC0FFEEEE, Github Community"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Possible BEC Exchange email-hiding inbox rule",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/exchange-email-hiding-inbox-rule.md",
+    "motivo": "Termos do título: hiding, bec, rule, email. Variante de Exchange email-hiding inbox rule. Plataforma: o365."
+  }
+}

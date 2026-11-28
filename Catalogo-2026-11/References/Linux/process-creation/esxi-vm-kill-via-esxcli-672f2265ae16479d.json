@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "672f2265ae16479d",
+  "titulo": "ESXi VM Kill Via ESXCLI",
+  "origem": {
+    "id": "2992ac4d-31e9-4325-99f2-b18a73221bb2",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/process_creation/proc_creation_lnx_esxcli_vm_kill.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems), Cedric Maurugeon"
+  },
+  "plataforma": "Linux",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (linux).",
+  "mitre": [
+    "T1059.012",
+    "T1529"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Possible VM disruption via uncommon esxcli VM process kill",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-esxcli-virtual-machine-or-host-disruption-command.md",
+    "motivo": "Termos do título: kill, esxcli, vm. Variante de Uncommon esxcli virtual machine or host disruption command. ATT&CK coincidente: T1059.012, T1529."
+  }
+}

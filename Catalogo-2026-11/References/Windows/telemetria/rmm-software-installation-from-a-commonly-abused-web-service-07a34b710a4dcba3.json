@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "07a34b710a4dcba3",
+  "titulo": "RMM Software Installation from a Commonly Abused Web Service",
+  "origem": {
+    "id": "ed626330-f3ac-4568-b4e4-cbc296748320",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/command_and_control_rmm_software_installation_from_commonly_abused_web_service.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1105",
+    "T1219",
+    "T1219.002",
+    "T1218",
+    "T1218.007"
+  ]
+}

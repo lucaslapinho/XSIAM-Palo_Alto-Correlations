@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "380a53f4daa61c57",
+  "titulo": "Observed IOC: Mail transiting OFAC-sanctioned bulletproof host Media Land / ML Cloud",
+  "origem": {
+    "id": "2fda81d2-315b-5d8d-84da-9d01311ca52e",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/observed_malicious_headers_ips_media_land.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: headers.ips.",
+  "mitre": [
+    "T1566"
+  ]
+}

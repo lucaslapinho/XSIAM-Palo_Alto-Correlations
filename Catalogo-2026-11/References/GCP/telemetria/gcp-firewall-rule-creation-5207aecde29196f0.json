@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5207aecde29196f0",
+  "titulo": "GCP Firewall Rule Creation",
+  "origem": {
+    "id": "30562697-9859-4ae0-a8c5-dab45d664170",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/gcp/defense_evasion_gcp_firewall_rule_created.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "GCP",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1562",
+    "T1562.007"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "GCP Firewall Rule creation",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/gcp-firewall-rule-creation.md",
+    "motivo": "Termos do título: firewall, rule, gcp, create. Plataforma: gcp."
+  }
+}

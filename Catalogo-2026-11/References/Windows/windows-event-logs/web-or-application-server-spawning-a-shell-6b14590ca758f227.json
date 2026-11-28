@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6b14590ca758f227",
+  "titulo": "Web or Application Server Spawning a Shell",
+  "origem": {
+    "id": "8fdb41ad-091c-4d7a-af1d-9123fe94b539",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/web_or_application_server_spawning_a_shell.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Nasreddine Bencherchali, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Avaliar dependências",
+  "motivo": "Estágio SPL adicional afeta a seleção ou a agregação: where"
+}

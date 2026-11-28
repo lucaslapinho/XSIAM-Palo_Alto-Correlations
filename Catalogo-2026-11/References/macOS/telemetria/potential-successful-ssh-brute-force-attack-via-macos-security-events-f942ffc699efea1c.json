@@ -1,0 +1,29 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f942ffc699efea1c",
+  "titulo": "Potential Successful SSH Brute Force Attack via macOS Security Events",
+  "origem": {
+    "id": "f5898b1e-3071-4597-b066-43d298c7b415",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/macos/credential_access_potential_successful_macos_ssh_bruteforce_via_security_events.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1110",
+    "T1110.001",
+    "T1110.003",
+    "T1078",
+    "T1078.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Successful SSH Brute Force",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/ssh-authentication-brute-force-attempts.md",
+    "motivo": "Termos do título: bruteforce, success, ssh. Contexto: attack. Variante de SSH authentication brute force attempts. ATT&CK coincidente: T1110."
+  }
+}

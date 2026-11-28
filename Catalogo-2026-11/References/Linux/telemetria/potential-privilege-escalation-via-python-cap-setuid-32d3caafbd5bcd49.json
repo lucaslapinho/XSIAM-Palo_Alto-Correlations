@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "32d3caafbd5bcd49",
+  "titulo": "Potential Privilege Escalation via Python cap_setuid",
+  "origem": {
+    "id": "a0ddb77b-0318-41f0-91e4-8c1b5528834f",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/privilege_escalation_suspicious_cap_setuid_python_execution.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1068",
+    "T1548",
+    "T1548.001",
+    "T1059",
+    "T1059.006"
+  ]
+}

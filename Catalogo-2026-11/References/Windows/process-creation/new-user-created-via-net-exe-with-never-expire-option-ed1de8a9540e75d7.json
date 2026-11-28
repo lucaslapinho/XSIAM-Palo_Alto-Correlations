@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ed1de8a9540e75d7",
+  "titulo": "New User Created Via Net.EXE With Never Expire Option",
+  "origem": {
+    "id": "b9f0e6f5-09b4-4358-bae4-08408705bd5c",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_net_user_add_never_expire.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.",
+  "mitre": [
+    "T1136.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "A user account was modified to password never expires",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-user-account-was-modified-to-password-never-expires.md",
+    "motivo": "Termos do título: expire, never. Plataforma: windows."
+  }
+}

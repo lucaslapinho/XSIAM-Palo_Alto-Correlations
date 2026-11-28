@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0030b7ec31b67b4a",
+  "titulo": "Microsoft 365 - User Restricted from Sending Email",
+  "origem": {
+    "id": "ff246f56-7f24-402a-baca-b86540e3925c",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/m365/threat_management/microsoft365_user_restricted_from_sending_email.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "austinsonger"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "threat_management",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"service\":\"threat_management\",\"product\":\"m365\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1199"
+  ]
+}

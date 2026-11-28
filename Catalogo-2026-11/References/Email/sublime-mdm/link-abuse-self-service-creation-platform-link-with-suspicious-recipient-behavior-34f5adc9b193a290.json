@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "34f5adc9b193a290",
+  "titulo": "Link abuse: Self-service creation platform link with suspicious recipient behavior",
+  "origem": {
+    "id": "384ad135-a3c1-5d96-b864-2a6cd852406a",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_self_service_sus_rcpt_caps.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, profile.by_sender_email, regex.match, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a1f11a13e85f61f3",
+  "titulo": "Link: Display text with excessive right-to-left mark characters",
+  "origem": {
+    "id": "a45cfd4c-3690-51a8-96b8-fb4daab18eca",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_display_text_excessive_right_to_left_marks.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.html, regex.icontains.",
+  "mitre": [
+    "T1566"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Email attachment with Right-to-Left Override Unicode character",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/email-attachment-with-right-to-left-override-unicode-character.md",
+    "motivo": "Termos do título: left, right, character. Contexto: unicode."
+  }
+}

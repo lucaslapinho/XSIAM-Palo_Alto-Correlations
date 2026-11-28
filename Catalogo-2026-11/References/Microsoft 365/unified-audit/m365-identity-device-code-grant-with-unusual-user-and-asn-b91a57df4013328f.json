@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b91a57df4013328f",
+  "titulo": "M365 Identity Device Code Grant with Unusual User and ASN",
+  "origem": {
+    "id": "ed2461e1-d6bf-4550-87b9-c008d6ac15f4",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/o365/initial_access_identity_oauth_device_code_grant_unusual_source_asn.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Unified Audit",
+  "status": "Avaliar dependências",
+  "motivo": "KQL exige tipo query simples sem filtros externos.",
+  "mitre": [
+    "T1078",
+    "T1078.004",
+    "T1566",
+    "T1566.002",
+    "T1550",
+    "T1550.001"
+  ]
+}

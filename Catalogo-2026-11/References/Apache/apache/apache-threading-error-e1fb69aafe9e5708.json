@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e1fb69aafe9e5708",
+  "titulo": "Apache Threading Error",
+  "origem": {
+    "id": "e9a2b582-3f6a-48ac-b4a1-6849cdc50b3c",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/web/product/apache/web_apache_threading_error.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Apache",
+  "servico": "apache",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"service\":\"apache\",\"definition\":\"Requirements: Must be able to collect the error.log file\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1190",
+    "T1210"
+  ]
+}

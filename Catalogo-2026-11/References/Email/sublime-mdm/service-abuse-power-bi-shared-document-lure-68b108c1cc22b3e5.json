@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "68b108c1cc22b3e5",
+  "titulo": "Service abuse: Power BI shared document lure",
+  "origem": {
+    "id": "ccb16eb3-dfa6-59ac-8590-93848e303375",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/service_abuse_powerbi_share.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, ml.nlu_classifier, regex.icontains, strings.istarts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

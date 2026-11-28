@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1b7f584f6de3940f",
+  "titulo": "AWS S3 Unauthenticated Access",
+  "origem": {
+    "id": "AWS.S3.ServerAccess.Unauthenticated",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_s3_rules/aws_s3_unauthenticated_access.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "S3ServerAccess",
+  "status": "Avaliar dependências",
+  "motivo": "Requer AWS.S3ServerAccess e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1530"
+  ]
+}

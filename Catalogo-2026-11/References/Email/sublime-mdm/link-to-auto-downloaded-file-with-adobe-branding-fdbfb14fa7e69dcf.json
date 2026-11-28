@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "fdbfb14fa7e69dcf",
+  "titulo": "Link to auto-downloaded file with Adobe branding",
+  "origem": {
+    "id": "e826c2cf-740c-5588-b0a1-8f45bb5baf47",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_html_smuggling_with_adobe_branding.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, file.explode, ml.link_analysis, profile.by_sender, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Email with file-sharing link containing auto-download parameter",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/email-with-file-sharing-link-containing-auto-download-parameter.md",
+    "motivo": "Termos do título: auto, download, link, file."
+  }
+}

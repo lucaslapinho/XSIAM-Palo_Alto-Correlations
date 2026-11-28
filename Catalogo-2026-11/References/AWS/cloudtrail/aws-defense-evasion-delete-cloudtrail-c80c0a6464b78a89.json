@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c80c0a6464b78a89",
+  "titulo": "AWS Defense Evasion Delete Cloudtrail",
+  "origem": {
+    "id": "82092925-9ca1-4e06-98b8-85a2d3889552",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/aws_defense_evasion_delete_cloudtrail.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Bhavin Patel, Splunk"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "CloudTrail logging deletion",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/cloudtrail-logging-deletion.md",
+    "motivo": "A fonte considera DeleteTrail. As variantes publicadas condicionam o alerta a identidade não administrativa ou incomum. A equivalência para os demais autores não está estabelecida."
+  }
+}

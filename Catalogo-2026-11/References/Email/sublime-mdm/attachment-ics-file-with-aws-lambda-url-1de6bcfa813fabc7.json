@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1de6bcfa813fabc7",
+  "titulo": "Attachment: ICS file with AWS Lambda URL",
+  "origem": {
+    "id": "ecc8c457-f171-5f22-a3c1-dac281d7b3e0",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_ics_aws_lambda_url.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.file, file.parse_text, regex.icontains, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

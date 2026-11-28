@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "fb2cffae9179cf01",
+  "titulo": "Potential Discovery Activity Via Dnscmd.EXE",
+  "origem": {
+    "id": "b6457d63-d2a2-4e29-859d-4e7affc153d1",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_dnscmd_discovery.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "@gott_cyber"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows).",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "DNS zone enumeration via dnscmd",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/abusable-command-line-activity-by-untrusted-causality-actor.md",
+    "motivo": "Termos do título: dnscmd, enum. Contexto: zone. Variante de Abusable command-line activity by untrusted causality actor."
+  }
+}

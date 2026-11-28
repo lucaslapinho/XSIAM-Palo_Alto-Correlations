@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "543712f1908530c5",
+  "titulo": "Unusual Child Processes of RunDLL32",
+  "origem": {
+    "id": "f036953a-4615-4707-a1ca-dc53bf69dcd5",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_rundll32_no_arguments.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1218",
+    "T1218.011"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Rundll32.exe executes a rare unsigned module",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/rundll32-exe-executes-a-rare-unsigned-module.md",
+    "motivo": "Termos do título: rundll32. Predicado-fonte e ficha nativa contêm rundll32.exe. ATT&CK coincidente: T1218.011."
+  }
+}

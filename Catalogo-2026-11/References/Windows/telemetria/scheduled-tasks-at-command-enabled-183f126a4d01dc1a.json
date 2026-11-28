@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "183f126a4d01dc1a",
+  "titulo": "Scheduled Tasks AT Command Enabled",
+  "origem": {
+    "id": "9aa0e1f6-52ce-42e1-abb3-09657cee2698",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_scheduledjobs_at_protocol_enabled.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1562",
+    "T1562.001",
+    "T1053",
+    "T1053.002"
+  ]
+}

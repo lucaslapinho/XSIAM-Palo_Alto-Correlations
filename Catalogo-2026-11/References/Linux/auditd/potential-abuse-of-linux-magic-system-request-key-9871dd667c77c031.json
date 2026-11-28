@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9871dd667c77c031",
+  "titulo": "Potential Abuse of Linux Magic System Request Key",
+  "origem": {
+    "id": "ea61bb82-a5e0-42e6-8537-91d29500f1b9",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/auditd/path/lnx_auditd_magic_system_request_key.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Milad Cheraghi"
+  },
+  "plataforma": "Linux",
+  "servico": "auditd",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"linux\",\"service\":\"auditd\",\"definition\":\"Required auditd configuration:\\n-w /proc/sysrq-trigger -p wa -k sysrq\\n-w /proc/sys/kernel/sysrq -p wa -k sysrq\\n\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1059.004",
+    "T1529",
+    "T1489",
+    "T1499"
+  ]
+}

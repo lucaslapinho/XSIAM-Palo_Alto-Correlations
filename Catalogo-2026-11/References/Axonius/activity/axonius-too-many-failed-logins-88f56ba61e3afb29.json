@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "88f56ba61e3afb29",
+  "titulo": "Axonius Too Many Failed Logins",
+  "origem": {
+    "id": "Axonius.TooManyFailedLogins",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/axonius_rules/axonius_too_many_failed_logins.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Axonius",
+  "servico": "Activity",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Axonius.Activity e tradução de função rule(event), limiar 5 e dependências utilizadas."
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "713c127af3e7a59d",
+  "titulo": "Open redirect: typedrawers.com",
+  "origem": {
+    "id": "158d9e95-4ce4-58c7-83ce-56e5942db1e6",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/open_redirect_typedrawers.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, file.explode, headers.auth_summary, sender.email, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

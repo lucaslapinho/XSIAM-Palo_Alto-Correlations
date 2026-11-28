@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bac66703c26bf037",
+  "titulo": "GitHub Repository Archived",
+  "origem": {
+    "id": "Github.Repo.Archived",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/github_rules/github_repo_archived.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "GIT",
+  "servico": "Audit",
+  "status": "Avaliar dependências",
+  "motivo": "illegal target for annotation (<unknown>, line 1)"
+}

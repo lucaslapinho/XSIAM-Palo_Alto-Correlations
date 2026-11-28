@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "fe5ee5153cde7f81",
+  "titulo": "AWS CloudTrail Management Events Disabled via PutEventSelectors",
+  "origem": {
+    "id": "20b79388-3225-4a98-b19f-17de8feaa39c",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/defense_evasion_cloudtrail_management_events_disabled_via_eventselectors.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo ECS requer mapeamento adicional: aws.cloudtrail.request_parameters",
+  "mitre": [
+    "T1562",
+    "T1562.008"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Disable AWS audit logs through Event Selectors",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/disable-aws-audit-logs-through-event-selectors.md",
+    "motivo": "Há modificação de seletores CloudTrail. Resultado da chamada, seleção de eventos de gerenciamento e valores além da simples alteração precisam ser distinguidos na origem."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8df4288a747a6a30",
+  "titulo": "Open redirect: Newslit.co",
+  "origem": {
+    "id": "a2b417c2-3c4e-5daa-a827-b5e21ba30d64",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/open_redirect_newslit.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, headers.auth_summary, sender.email, strings.istarts_with, strings.parse_url.",
+  "mitre": [
+    "T1566"
+  ]
+}

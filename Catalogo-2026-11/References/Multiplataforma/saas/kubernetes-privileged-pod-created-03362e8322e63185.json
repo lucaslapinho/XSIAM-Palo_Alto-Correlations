@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "03362e8322e63185",
+  "titulo": "Kubernetes Privileged Pod Created",
+  "origem": {
+    "id": "Kubernetes.Pod.Privileged.Created",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/kubernetes_rules/k8s_privileged_pod_created.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "SaaS",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Amazon.EKS.Audit, Azure.MonitorActivity, GCP.AuditLog e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1548.003"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Kubernetes Privileged Pod Creation",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/kubernetes-privileged-pod-creation.md",
+    "motivo": "Ambos examinam a criação de pods privilegiados. As variantes nativas publicadas consideram primeira ocorrência na identidade, no namespace ou no cluster; verificar cobertura de repetições."
+  }
+}

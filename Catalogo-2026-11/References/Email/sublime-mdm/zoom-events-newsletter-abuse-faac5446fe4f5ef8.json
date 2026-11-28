@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "faac5446fe4f5ef8",
+  "titulo": "Zoom Events newsletter abuse",
+  "origem": {
+    "id": "c8fce846-4745-597d-a90c-4c788dcb402a",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/zoom_events_abuse.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.html, headers.auth_summary, ml.nlu_classifier, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

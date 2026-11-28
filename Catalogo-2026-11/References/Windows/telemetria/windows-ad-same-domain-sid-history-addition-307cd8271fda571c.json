@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "307cd8271fda571c",
+  "titulo": "Windows AD Same Domain SID History Addition",
+  "origem": {
+    "id": "5fde0b7c-df7a-40b1-9b3a-294c00f0289d",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_ad_same_domain_sid_history_addition.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Dean Luxton"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Estágio SPL adicional afeta a seleção ou a agregação: rex",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "User added SID History to an account",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/user-added-sid-history-to-an-account.md",
+    "motivo": "O SPL distingue a origem do SID pelo prefixo de domínio. O detector documenta a adição do histórico ao usuário sem essa classificação."
+  }
+}

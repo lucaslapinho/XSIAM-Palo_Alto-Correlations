@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "242dd3a1b4f00a6a",
+  "titulo": "Authentication via Unusual PAM Grantor",
+  "origem": {
+    "id": "a8aaa49d-9834-462d-bf8f-b1255cebc004",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_unusual_pam_grantor.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1543",
+    "T1556",
+    "T1556.003"
+  ]
+}

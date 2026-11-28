@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "07c5a1a875130d3d",
+  "titulo": "Uncommon Svchost Command Line Parameter",
+  "origem": {
+    "id": "f17211f1-1f24-4d0c-829f-31e28dc93cdd",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_svchost_uncommon_command_line_flags.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Liran Ravich"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Regex exige validação de dialeto PCRE/RE2 para sm_commandline",
+  "mitre": [
+    "T1036.005",
+    "T1055",
+    "T1055.012"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Unsigned and unpopular process performed injection into svchost.exe",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/unsigned-and-unpopular-process-performed-an-injection.md",
+    "motivo": "Termos do título: svchost. Predicado-fonte e ficha nativa contêm svchost.exe. Variante de Unsigned and unpopular process performed an injection. ATT&CK coincidente: T1055."
+  }
+}

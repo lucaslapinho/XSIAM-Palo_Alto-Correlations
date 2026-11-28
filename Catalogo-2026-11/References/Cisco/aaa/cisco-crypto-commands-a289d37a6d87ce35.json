@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a289d37a6d87ce35",
+  "titulo": "Cisco Crypto Commands",
+  "origem": {
+    "id": "1f978c6a-4415-47fb-aca5-736a44d7ca3d",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/network/cisco/aaa/cisco_cli_crypto_actions.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Clark"
+  },
+  "plataforma": "Cisco",
+  "servico": "aaa",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"cisco\",\"service\":\"aaa\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1553.004",
+    "T1552.004"
+  ]
+}

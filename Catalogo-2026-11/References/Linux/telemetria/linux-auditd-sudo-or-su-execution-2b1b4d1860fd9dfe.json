@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2b1b4d1860fd9dfe",
+  "titulo": "Linux Auditd Sudo Or Su Execution",
+  "origem": {
+    "id": "817a5c89-5b92-4818-a22d-aa35e1361afe",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/linux_auditd_sudo_or_su_execution.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Splunk"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon Linux shell command execution with su/sudo elevation",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-linux-shell-command-execution.md",
+    "motivo": "Termos do título: su, sudo, linux, execute. Variante de Uncommon Linux shell command execution. Plataforma: linux."
+  }
+}

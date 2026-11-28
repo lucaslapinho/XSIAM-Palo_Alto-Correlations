@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "43622a531e3d46e6",
+  "titulo": "WFP Filter Added via Registry",
+  "origem": {
+    "id": "1f1d8209-636e-4c6c-a137-781cca8b82f9",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/registry/registry_set/registry_set_susp_wfp_filter_added.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Frack113"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 13. Campos EventData nomeados: Image, TargetObject.",
+  "mitre": [
+    "T1685",
+    "T1569.002"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Rare service DLL was added to the registry",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/rare-service-dll-was-added-to-the-registry.md",
+    "motivo": "Termos do título: add, registry. Predicado-fonte e ficha nativa contêm svchost.exe."
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ec7aee43a9a842da",
+  "titulo": "Kubernetes Pod Created in System Namespace",
+  "origem": {
+    "id": "Kubernetes.Pod.SystemNamespace",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/kubernetes_rules/k8s_pod_created_in_system_namespace.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "SaaS",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Amazon.EKS.Audit, Azure.MonitorActivity, GCP.AuditLog e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1611",
+    "T1525",
+    "T1578.002"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Kubernetes Privileged Pod Creation for the first time in the namespace",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/kubernetes-privileged-pod-creation.md",
+    "motivo": "Termos do título: namespace, pod, kubernete, create. Variante de Kubernetes Privileged Pod Creation. ATT&CK coincidente: T1611. Plataforma: azure, gcp, k8s."
+  }
+}

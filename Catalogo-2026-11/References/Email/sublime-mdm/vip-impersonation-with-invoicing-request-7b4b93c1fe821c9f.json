@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7b4b93c1fe821c9f",
+  "titulo": "VIP impersonation with invoicing request",
+  "origem": {
+    "id": "a60f89a0-6cd0-5c2d-96de-8800380df407",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/impersonation_vip_invoicing_request.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, headers.auth_summary, headers.reply_to, headers.x_authenticated_domain, headers.x_authenticated_sender, ml.nlu_classifier, sender.display_name, sender.email, strings.contains.",
+  "mitre": [
+    "T1566"
+  ]
+}

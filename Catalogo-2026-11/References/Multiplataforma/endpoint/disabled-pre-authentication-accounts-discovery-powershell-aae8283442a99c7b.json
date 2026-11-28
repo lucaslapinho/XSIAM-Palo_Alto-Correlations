@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "aae8283442a99c7b",
+  "titulo": "Disabled Pre-Authentication Accounts Discovery - PowerShell",
+  "origem": {
+    "id": "32841.62132",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/endpoint/disabled_pre-authentication_accounts_discovery-powershell/disabled_pre-authentication_accounts_discovery-powershell-splunk-edr.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Discovery of accounts with pre-authentication disabled via LDAP",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/discovery-of-accounts-with-pre-authentication-disabled-via-ldap.md",
+    "motivo": "Termos do título: pre, auth, disable, enum."
+  }
+}

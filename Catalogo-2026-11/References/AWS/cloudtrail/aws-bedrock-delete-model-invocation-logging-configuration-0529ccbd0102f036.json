@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0529ccbd0102f036",
+  "titulo": "AWS Bedrock Delete Model Invocation Logging Configuration",
+  "origem": {
+    "id": "9c5e3d62-f743-11ee-9f6e-acde48001124",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/aws_bedrock_delete_model_invocation_logging_configuration.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Bhavin Patel, Splunk"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "AWS Bedrock model invocation logging deletion",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-bedrock-model-invocation-logging-deletion.md",
+    "motivo": "A busca inclui DeleteModelInvocationLoggingConfiguration sem fixar sucesso. As variantes publicadas descrevem a configuração excluída."
+  }
+}

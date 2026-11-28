@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5ea71f14f689abc3",
+  "titulo": "Microsoft Foundry High Request and Token Volume",
+  "origem": {
+    "id": "bb2bc0e2-bc6f-4f6b-a6cc-7deb99fe2588",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure_ai_foundry/impact_azure_ai_foundry_high_request_and_token_volume.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Azure_Ai_Foundry",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1496"
+  ]
+}

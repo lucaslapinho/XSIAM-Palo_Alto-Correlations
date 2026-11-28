@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "05aea2f4cdc96b64",
+  "titulo": "Bitbucket Unauthorized Full Data Export Triggered",
+  "origem": {
+    "id": "34d81081-03c9-4a7f-91c9-5e46af625cde",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/bitbucket/audit/bitbucket_audit_unauthorized_full_data_export_triggered.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Muhammad Faisal (@faisalusuf)"
+  },
+  "plataforma": "Bitbucket",
+  "servico": "audit",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"bitbucket\",\"service\":\"audit\",\"definition\":\"Requirements: \\\"Advance\\\" log level is required to receive these audit events.\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1213.003",
+    "T1586"
+  ]
+}

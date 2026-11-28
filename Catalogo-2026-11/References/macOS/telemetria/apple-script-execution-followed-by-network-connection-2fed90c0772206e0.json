@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2fed90c0772206e0",
+  "titulo": "Apple Script Execution followed by Network Connection",
+  "origem": {
+    "id": "47f76567-d58a-4fed-b32b-21f571e28910",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/execution_scripting_osascript_exec_followed_by_netcon.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1059",
+    "T1059.002",
+    "T1071",
+    "T1105"
+  ]
+}

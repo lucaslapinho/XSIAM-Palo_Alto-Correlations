@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "54808b3899737be6",
+  "titulo": "AWS Exfiltration via EC2 Snapshot",
+  "origem": {
+    "id": "ac90b339-13fc-4f29-a18c-4abbba1f2171",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/aws_exfiltration_via_ec2_snapshot.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Bhavin Patel, Splunk"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "A cloud snapshot of AWS database or storage was modified or shared",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-cloud-snapshot-of-aws-database-or-storage-was-modified-or-shared.md",
+    "motivo": "Há modificações ou compartilhamentos de snapshot. A origem possui condições de conta, ACL, API, resultado ou sequência diferentes da descrição publicada."
+  }
+}

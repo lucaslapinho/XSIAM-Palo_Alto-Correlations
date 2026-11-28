@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "136804a482cc6ef6",
+  "titulo": "Brand impersonation: USPS",
+  "origem": {
+    "id": "28b9130a-d8e0-50af-97c9-c1b8f4c46d68",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/impersonation_usps.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.html, body.links, body.previous_threads, file.message_screenshot, headers.auth_summary, headers.in_reply_to, headers.references, ml.logo_detect, ml.nlu_classifier, network.whois, regex.contains.",
+  "mitre": [
+    "T1566"
+  ]
+}

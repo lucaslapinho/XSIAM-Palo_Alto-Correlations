@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "16bab782479d593d",
+  "titulo": "Callback phishing via Apple ID display name abuse",
+  "origem": {
+    "id": "a8607ce1-8614-505a-99c2-c8c716e80bc6",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/service_abuse_apple_callback.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.ml_translate, body.current_thread, body.html, ml.nlu_classifier, network.whois, regex.contains, regex.extract, regex.icontains, regex.iextract, sender.email, strings.icontains, strings.istarts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

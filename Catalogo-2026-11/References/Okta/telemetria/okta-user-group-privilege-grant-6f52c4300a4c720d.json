@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6f52c4300a4c720d",
+  "titulo": "Okta: User_Group Privilege Grant",
+  "origem": {
+    "id": "9049.12173",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/application/okta_user_group_privilege_grant/okta_user_group_privilege_grant-splunk-okta.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Okta",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Okta admin privilege assignment",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/okta-admin-privilege-assignment.md",
+    "motivo": "A regra consulta concessão a usuário/grupo. O Analytics especifica concessão de privilégio administrativo a novo usuário/grupo. Validar recorte por papel, destinatário e sucesso."
+  }
+}

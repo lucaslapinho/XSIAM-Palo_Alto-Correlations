@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "06a6140ec14d4dff",
+  "titulo": "Suspicious File Drop by Exchange",
+  "origem": {
+    "id": "6b269392-9eba-40b5-acb6-55c882b20ba6",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/file/file_event/file_event_win_exchange_webshell_drop_suspicious.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "file_event",
+  "status": "Avaliar dependências",
+  "motivo": "Campos sem equivalência no manifesto de sysmon / 11: CommandLine",
+  "mitre": [
+    "T1190",
+    "T1505.003"
+  ]
+}

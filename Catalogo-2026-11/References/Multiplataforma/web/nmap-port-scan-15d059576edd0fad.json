@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "15d059576edd0fad",
+  "titulo": "NMAP Port Scan",
+  "origem": {
+    "id": "1063.22044",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/web/nmap_port_scan/nmap_port_scan-snowflake-cloudflare_waf.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Web",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Dataset, janela temporal ou SQL fora dos perfis CloudTrail e criação de processo.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Port Scan",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/port-scan.md",
+    "motivo": "Termos do título: scan, port."
+  }
+}

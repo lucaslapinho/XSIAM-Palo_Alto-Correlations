@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a49a3fc3d525317c",
+  "titulo": "Tailscale Magic DNS Disabled",
+  "origem": {
+    "id": "Tailscale.Magic.DNS.Disabled",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/tailscale_rules/tailscale_magicdns_disabled.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Tailscale",
+  "servico": "Audit",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Tailscale.Audit e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

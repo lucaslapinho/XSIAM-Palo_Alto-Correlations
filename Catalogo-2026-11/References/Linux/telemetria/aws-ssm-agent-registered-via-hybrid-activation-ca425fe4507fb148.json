@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ca425fe4507fb148",
+  "titulo": "AWS SSM Agent Registered via Hybrid Activation",
+  "origem": {
+    "id": "5f366163-8de9-46ad-91d2-541deaf56864",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/command_and_control_aws_ssm_agent_registered_via_hybrid_activation.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1219",
+    "T1133"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious access to Amazon SSM Hybrid Activation credential files",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/suspicious-access-to-cloud-credential-files.md",
+    "motivo": "Termos do título: activation, hybrid, ssm. Contexto: amazon. Variante de Suspicious access to cloud credential files."
+  }
+}

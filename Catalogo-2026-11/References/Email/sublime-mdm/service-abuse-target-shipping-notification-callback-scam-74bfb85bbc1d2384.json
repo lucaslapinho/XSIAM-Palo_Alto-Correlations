@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "74bfb85bbc1d2384",
+  "titulo": "Service abuse: Target shipping notification callback scam",
+  "origem": {
+    "id": "ac2279f8-caec-5f93-8c9c-b9a84b3e2450",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/service_abuse_target_callback.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.html, regex.icontains, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

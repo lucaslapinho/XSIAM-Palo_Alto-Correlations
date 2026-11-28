@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6a64e3b13512e47c",
+  "titulo": "Microsoft Entra ID Impossible Travel Sign-in",
+  "origem": {
+    "id": "bc9f5144-0ead-476e-ba6e-cef295601195",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/initial_access_entra_id_signin_impossible_travel.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1078",
+    "T1078.004",
+    "T1528",
+    "T1557"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Impossible travel by a cloud identity",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/impossible-travel-by-a-cloud-identity.md",
+    "motivo": "Termos do título: travel, impossible. ATT&CK coincidente: T1078.004. Plataforma: azure."
+  }
+}

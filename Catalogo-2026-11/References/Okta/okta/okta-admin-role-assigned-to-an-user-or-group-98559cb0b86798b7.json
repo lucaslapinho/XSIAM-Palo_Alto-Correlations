@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "98559cb0b86798b7",
+  "titulo": "Okta Admin Role Assigned to an User or Group",
+  "origem": {
+    "id": "413d4a81-6c98-4479-9863-014785fd579c",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/identity/okta/okta_admin_role_assigned_to_user_or_group.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Songer @austinsonger"
+  },
+  "plataforma": "Okta",
+  "servico": "okta",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"okta\",\"service\":\"okta\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1098.003"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Okta admin privilege assignment",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/okta-admin-privilege-assignment.md",
+    "motivo": "A regra consulta concessão a usuário/grupo. O Analytics especifica concessão de privilégio administrativo a novo usuário/grupo. Validar recorte por papel, destinatário e sucesso."
+  }
+}

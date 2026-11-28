@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ad24f5d9dd94a626",
+  "titulo": "File Creation, Execution and Self-Deletion in Suspicious Directory",
+  "origem": {
+    "id": "09bc6c90-7501-494d-b015-5d988dc3f233",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/execution_file_execution_followed_by_deletion.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1059",
+    "T1059.004",
+    "T1105",
+    "T1070",
+    "T1070.004"
+  ]
+}

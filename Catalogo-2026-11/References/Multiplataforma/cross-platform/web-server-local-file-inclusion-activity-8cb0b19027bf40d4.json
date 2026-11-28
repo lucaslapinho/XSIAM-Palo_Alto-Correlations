@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8cb0b19027bf40d4",
+  "titulo": "Web Server Local File Inclusion Activity",
+  "origem": {
+    "id": "90e4ceab-79a5-4f8e-879b-513cac7fcad9",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/discovery_web_server_local_file_inclusion_activity.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Cross-Platform",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1083",
+    "T1005",
+    "T1552",
+    "T1552.001",
+    "T1190"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4e5f6104635fb3c2",
+  "titulo": "Open redirect: BMW USA",
+  "origem": {
+    "id": "1bf4e69a-1762-5168-8dc9-c5d3d0d4a181",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/open_redirect_bmwusa.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

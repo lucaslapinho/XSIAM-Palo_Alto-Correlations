@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9c4710413fcd46fa",
+  "titulo": "Print Spooler Adding A Printer Driver",
+  "origem": {
+    "id": "313681a2-da8e-11eb-adad-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/print_spooler_adding_a_printer_driver.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mauricio Velazco, Michael Haag, Teoderick Contreras, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Log Printservice 316",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

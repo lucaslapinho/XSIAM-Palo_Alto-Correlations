@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4985a5a398cf32c6",
+  "titulo": "Potential Process Injection via PowerShell",
+  "origem": {
+    "id": "2e29e96a-b67c-455a-afe4-de6183431d0d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_posh_process_injection.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Filtros ou exceções adicionais externos à query.",
+  "mitre": [
+    "T1055",
+    "T1055.001",
+    "T1055.002",
+    "T1055.003",
+    "T1055.004",
+    "T1059",
+    "T1059.001",
+    "T1106"
+  ]
+}

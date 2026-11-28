@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "955f6c8c0a0ef6e9",
+  "titulo": "Thinkst Canarytoken Incident",
+  "origem": {
+    "id": "Thinkst.CanaryTokenIncident",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/thinkstcanary_rules/thinkst_canarytoken_incident.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "ThinkstCanary",
+  "servico": "Alert",
+  "status": "Avaliar dependências",
+  "motivo": "Requer ThinkstCanary.Alert e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

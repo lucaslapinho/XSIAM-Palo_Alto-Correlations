@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0d84699fc194ea08",
+  "titulo": "Certificate Exported Via Certutil.EXE",
+  "origem": {
+    "id": "3ffd6f51-e6c1-47b7-94b4-c1e61d4117c5",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_certutil_export_pfx.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems), Jonhnathan Ribeiro, oscd.community, Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.",
+  "mitre": [
+    "T1027"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Certutil pfx parsing",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/certutil-pfx-parsing.md",
+    "motivo": "Termos do título: certutil. Contexto: certificate."
+  }
+}

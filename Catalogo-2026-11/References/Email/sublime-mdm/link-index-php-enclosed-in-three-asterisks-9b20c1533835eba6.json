@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9b20c1533835eba6",
+  "titulo": "Link: /index.php enclosed in three asterisks",
+  "origem": {
+    "id": "aa4bbafc-85ac-5e40-a467-e8fc745332be",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_form_abuse_triple_asterisk.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, regex.icontains, strings.contains, strings.count.",
+  "mitre": [
+    "T1566"
+  ]
+}

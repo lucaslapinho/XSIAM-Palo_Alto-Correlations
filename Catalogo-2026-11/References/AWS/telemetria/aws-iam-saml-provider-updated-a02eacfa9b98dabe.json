@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a02eacfa9b98dabe",
+  "titulo": "AWS IAM SAML Provider Updated",
+  "origem": {
+    "id": "979729e7-0c52-4c4c-b71e-88103304a79f",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/privilege_escalation_iam_saml_provider_updated.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic, Austin Songer"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Ignorar • Analytics",
+  "motivo": "Operador KQL fora do perfil CloudTrail.",
+  "mitre": [
+    "T1484",
+    "T1484.002"
+  ],
+  "analytics": {
+    "status": "Cobertura nativa documentada",
+    "detector": "An AWS SAML provider was modified",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-aws-saml-provider-was-modified.md",
+    "motivo": "UpdateSAMLProvider bem-sucedido modifica o provedor SAML no IAM. A regra Elastic exclui a automação do SSO."
+  }
+}

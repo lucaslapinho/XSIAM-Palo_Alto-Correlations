@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "17f505210880b5cc",
+  "titulo": "Lsass Full Dump Request Via DumpType Registry Settings",
+  "origem": {
+    "id": "33efc23c-6ea2-4503-8cfe-bdf82ce8f719",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/registry/registry_set/registry_set_lsass_usermode_dumping.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "@pbssubhash"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 13. Campos EventData nomeados: Details, TargetObject.",
+  "mitre": [
+    "T1003.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "LSASS dump file written to disk",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/lsass-dump-file-written-to-disk.md",
+    "motivo": "Termos do título: lsass, dump. Predicado-fonte e ficha nativa contêm lsass.exe. Plataforma: windows."
+  }
+}

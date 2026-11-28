@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c4271f907f080fbf",
+  "titulo": "Impersonation: Fictitious invoice using LinkedIn's address",
+  "origem": {
+    "id": "aeee3d9f-4b34-5b56-9ac7-81dc3d344489",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/fictitious_invoice_using_linkedin_address.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.parse_exif, body.current_thread, file.explode, headers.auth_summary, ml.nlu_classifier, regex.icontains, sender.email, strings.starts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

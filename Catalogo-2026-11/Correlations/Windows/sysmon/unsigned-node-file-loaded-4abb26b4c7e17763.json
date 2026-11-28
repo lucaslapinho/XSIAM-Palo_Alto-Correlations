@@ -1,0 +1,38 @@
+[
+  {
+    "rule_id": 500721,
+    "name": "CAT_WINDOWS_Unsigned .node File Loaded [4abb26b4]",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 7. Campos EventData nomeados: Image, ImageLoaded, SignatureStatus, Signed.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 7\n| alter ev_image = json_extract_scalar(action_evtlog_data_fields, \"$.Image\")\n| alter ev_imageloaded = json_extract_scalar(action_evtlog_data_fields, \"$.ImageLoaded\")\n| alter ev_signaturestatus = json_extract_scalar(action_evtlog_data_fields, \"$.SignatureStatus\")\n| alter ev_signed = json_extract_scalar(action_evtlog_data_fields, \"$.Signed\")\n| filter (((ev_imageloaded != null and ev_imageloaded ~= \"\"\"(?is)^.*\\\\x2enode$\"\"\") and ((ev_signed != null and ev_signed = \"false\") or (ev_signaturestatus != null and ev_signaturestatus = \"Unavailable\"))) and (not ((((ev_image != null and ev_image ~= \"\"\"(?is)^.*\\\\x5cCode\\\\x2eexe$\"\"\") and (ev_imageloaded != null and ev_imageloaded ~= \"\"\"(?is)^.*\\\\x2evscode\\\\x5cextensions\\\\x5cms-toolsai\\\\x2ejupyter-.*$\"\"\") and (ev_imageloaded != null and (ev_imageloaded ~= \"\"\"(?is)^.*\\\\x5celectron\\\\x2enapi\\\\x2enode$\"\"\" or ev_imageloaded ~= \"\"\"(?is)^.*\\\\x5cnode\\\\x2enapi\\\\x2eglibc\\\\x2enode$\"\"\"))) or ((ev_image != null and ev_image ~= \"\"\"(?is)^.*\\\\x5cMicrosoft VS Code\\\\x5cCode\\\\x2eexe.*$\"\"\") and (ev_imageloaded != null and ev_imageloaded ~= \"\"\"(?is)^.*\\\\x5cMicrosoft VS Code\\\\x5cresources\\\\x5capp\\\\x5cnode_modules.*$\"\"\")) or ((ev_image != null and (ev_image ~= \"\"\"(?is)^.*C:\\\\x5cProgram Files \\\\x28x86\\\\x29\\\\x5c.*$\"\"\" or ev_image ~= \"\"\"(?is)^.*C:\\\\x5cProgram Files\\\\x5c.*$\"\"\" or ev_image ~= \"\"\"(?is)^.*\\\\x5cAppData\\\\x5cLocal\\\\x5cPrograms\\\\x5c.*$\"\"\")) and (ev_image != null and ev_image ~= \"\"\"(?is)^.*\\\\x5cEvernote\\\\x5cEvernote\\\\x2eexe$\"\"\") and (ev_imageloaded != null and ev_imageloaded ~= \"\"\"(?is)^.*\\\\x5cEvernote\\\\x5cresources\\\\x5capp.*$\"\"\"))))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/image_load/image_load_dll_unsigned_node_load.yml | Autoria Jonathan Beierle (@hullabrian)",
+    "alert_name": "CAT_WINDOWS_Unsigned .node File Loaded [4abb26b4]",
+    "alert_category": "EXECUTION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Unsigned .node File Loaded. Endpoint $agent_hostname . Autoria da regra Sigma Jonathan Beierle (@hullabrian).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0002 - Execution": [
+        "T1129 - Shared Modules",
+        "T1574.001 - Hijack Execution Flow: DLL"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

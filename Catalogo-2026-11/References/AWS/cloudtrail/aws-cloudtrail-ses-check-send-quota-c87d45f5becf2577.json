@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c87d45f5becf2577",
+  "titulo": "AWS CloudTrail SES Check Send Quota",
+  "origem": {
+    "id": "AWS.CloudTrail.SES.CheckSendQuota",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_cloudtrail_rules/aws_cloudtrail_ses_check_send_quota.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Fluxo Python exige tradução de controle, listas, estado ou função auxiliar.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "AWS CloudTrail modification",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-cloudtrail-modification.md",
+    "motivo": "Termos do título: cloudtrail, aws. Plataforma: aws."
+  }
+}

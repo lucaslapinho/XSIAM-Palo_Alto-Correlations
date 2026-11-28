@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 501187,
+    "name": "CAT_WINDOWS_Important Windows Event Auditing Disabled [7a49fe7a]",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer o dataset microsoft_windows_raw e ingestão do canal Security com event_id e provider_name. Conferir chaves do payload em event_data/user_data: AuditPolicyChanges, SubcategoryGuid.\nconfig case_sensitive = false\n| dataset = microsoft_windows_raw\n| filter channel = \"Security\"\n| alter ev_id = to_integer(event_id)\n| alter ev_auditpolicychanges = to_string(coalesce(event_data -> AuditPolicyChanges, user_data -> AuditPolicyChanges))\n| alter ev_subcategoryguid = to_string(coalesce(event_data -> SubcategoryGuid, user_data -> SubcategoryGuid))\n| filter (((ev_id != null and ev_id = 4719) and (ev_subcategoryguid != null and (ev_subcategoryguid = \"{0CCE9210-69AE-11D9-BED3-505054503030}\" or ev_subcategoryguid = \"{0CCE9211-69AE-11D9-BED3-505054503030}\" or ev_subcategoryguid = \"{0CCE9212-69AE-11D9-BED3-505054503030}\" or ev_subcategoryguid = \"{0CCE9215-69AE-11D9-BED3-505054503030}\" or ev_subcategoryguid = \"{0CCE921B-69AE-11D9-BED3-505054503030}\" or ev_subcategoryguid = \"{0CCE922B-69AE-11D9-BED3-505054503030}\" or ev_subcategoryguid = \"{0CCE922F-69AE-11D9-BED3-505054503030}\" or ev_subcategoryguid = \"{0CCE9230-69AE-11D9-BED3-505054503030}\" or ev_subcategoryguid = \"{0CCE9235-69AE-11D9-BED3-505054503030}\" or ev_subcategoryguid = \"{0CCE9236-69AE-11D9-BED3-505054503030}\" or ev_subcategoryguid = \"{0CCE9237-69AE-11D9-BED3-505054503030}\" or ev_subcategoryguid = \"{0CCE923F-69AE-11D9-BED3-505054503030}\" or ev_subcategoryguid = \"{0CCE9240-69AE-11D9-BED3-505054503030}\" or ev_subcategoryguid = \"{0CCE9242-69AE-11D9-BED3-505054503030}\")) and (ev_auditpolicychanges != null and (ev_auditpolicychanges contains \"%%8448\" or ev_auditpolicychanges contains \"%%8450\"))) or ((ev_id != null and ev_id = 4719) and (ev_subcategoryguid != null and ev_subcategoryguid = \"{0CCE9217-69AE-11D9-BED3-505054503030}\") and (ev_auditpolicychanges != null and ev_auditpolicychanges contains \"%%8448\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/win_security_disable_event_auditing_critical.yml | Autoria Nasreddine Bencherchali (Nextron Systems)",
+    "alert_name": "CAT_WINDOWS_Important Windows Event Auditing Disabled [7a49fe7a]",
+    "alert_category": "TAMPERING",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Important Windows Event Auditing Disabled. Autoria da regra Sigma Nasreddine Bencherchali (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0112 - Defense Impairment": [
+        "T1685.001 - Disable or Modify Tools: Disable or Modify Windows Event Log"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

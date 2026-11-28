@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "565fe935ae44276b",
+  "titulo": "GKE User Exec into Pod",
+  "origem": {
+    "id": "c040c962-1c60-4259-8ea3-601a40d4ab9f",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/gcp/execution_gcp_gke_user_exec_into_pod.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1609"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Unusual exec into a Kubernetes Pod",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/unusual-exec-into-a-kubernetes-pod.md",
+    "motivo": "Termos do título: exec, pod. ATT&CK coincidente: T1609. Plataforma: k8s."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "687b2b8f015791fa",
+  "titulo": "Suspicious Filename with Embedded Base64 Commands",
+  "origem": {
+    "id": "179b3686-6271-4d87-807d-17d843a8af73",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/file_event/file_event_lnx_susp_filename_with_embedded_base64_command.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "@kostastsale"
+  },
+  "plataforma": "Linux",
+  "servico": "file_event",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"linux\",\"category\":\"file_event\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1059.004",
+    "T1027"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1f55d63beae84fc4",
+  "titulo": "Windows DLL Side-Loading In Calc",
+  "origem": {
+    "id": "af01f6db-26ac-440e-8d89-2793e303f137",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_dll_side_loading_in_calc.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Unsigned DLL Side-Loading of a Windows system DLL name",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/unsigned-dll-side-loading.md",
+    "motivo": "Termos do título: side, load, dll, windows. Variante de Unsigned DLL Side-Loading. Plataforma: windows."
+  }
+}

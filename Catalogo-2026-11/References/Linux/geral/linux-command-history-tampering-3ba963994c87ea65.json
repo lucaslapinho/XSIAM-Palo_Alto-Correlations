@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3ba963994c87ea65",
+  "titulo": "Linux Command History Tampering",
+  "origem": {
+    "id": "fdc88d25-96fb-4b7c-9633-c0e417fdbd4e",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/builtin/lnx_shell_clear_cmd_history.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Patrick Bareiss"
+  },
+  "plataforma": "Linux",
+  "servico": "Geral",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"linux\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1070.003"
+  ]
+}

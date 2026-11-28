@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "58d32536984d082b",
+  "titulo": "Uncommon DNS Request via Bun or Node.js",
+  "origem": {
+    "id": "55be0398-e72d-4c02-a916-b11d62af0e29",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/command_and_control_uncommon_dns_request_via_bun_or_nodejs.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Cross-Platform",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1102",
+    "T1071",
+    "T1071.004"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon Node.js package initiated communication to an external host",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-node-js-package-initiated-communication-to-an-external-host.md",
+    "motivo": "Termos do título: js, node. Predicado-fonte e ficha nativa contêm bun.exe, node.exe. Contexto: bun, package."
+  }
+}

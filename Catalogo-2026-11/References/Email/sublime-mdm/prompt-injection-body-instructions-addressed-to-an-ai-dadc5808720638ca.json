@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "dadc5808720638ca",
+  "titulo": "Prompt injection: Body instructions addressed to an AI",
+  "origem": {
+    "id": "257a963a-8fc5-525c-9729-7b28974b8e8a",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/prompt_injection_body_addressed_to_ai.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.plain, headers.auth_summary, ml.attack_score_flash, ml.nlu_classifier, ml.prompt_injection_detection, regex.icontains, regex.iextract.",
+  "mitre": [
+    "T1566"
+  ]
+}

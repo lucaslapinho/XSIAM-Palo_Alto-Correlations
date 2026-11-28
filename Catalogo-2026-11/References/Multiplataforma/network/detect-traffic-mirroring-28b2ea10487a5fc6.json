@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "28b2ea10487a5fc6",
+  "titulo": "Detect Traffic Mirroring",
+  "origem": {
+    "id": "42b3b753-5925-49c5-9742-36fa40a73990",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/network/detect_traffic_mirroring.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mikael Bjerkeland, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

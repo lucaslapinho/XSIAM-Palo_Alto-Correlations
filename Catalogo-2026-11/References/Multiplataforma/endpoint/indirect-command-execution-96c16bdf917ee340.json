@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "96c16bdf917ee340",
+  "titulo": "Indirect Command Execution",
+  "origem": {
+    "id": "5971.15090",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/endpoint/indirect_command_execution/indirect_command_execution-snowflake-crowdstrikefdr_process.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Operador, escape de literal SQL ou construção fora do perfil.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Indirect command execution using the Program Compatibility Assistant",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/indirect-command-execution-using-the-program-compatibility-assistant.md",
+    "motivo": "Termos do título: indirect, command, execute. Predicado-fonte e ficha nativa contêm pcalua.exe."
+  }
+}

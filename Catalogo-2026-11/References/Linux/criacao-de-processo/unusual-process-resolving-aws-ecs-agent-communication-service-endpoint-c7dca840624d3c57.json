@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c7dca840624d3c57",
+  "titulo": "Unusual Process Resolving AWS ECS Agent Communication Service Endpoint",
+  "origem": {
+    "id": "eec07086-37c7-4285-bfa2-a4ce03c7648c",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/discovery_ecs_agent_protocol_impersonation.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1526",
+    "T1580"
+  ]
+}

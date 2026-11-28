@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "63db0f8e3f8785c7",
+  "titulo": "Auth0 Integration Installed",
+  "origem": {
+    "id": "Auth0.Integration.Installed",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/auth0_rules/auth0_integration_installed.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Auth0",
+  "servico": "Events",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Auth0.Events e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0d0a70516d4eec71",
+  "titulo": "Suspicious Login Activity Classified By Google",
+  "origem": {
+    "id": "38360161-76c4-4283-842e-efcf997dafc8",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/gcp/gworkspace/login/gcp_gworkspace_suspicious_login.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Tom Kluter"
+  },
+  "plataforma": "GCP",
+  "servico": "google_workspace.login",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"gcp\",\"service\":\"google_workspace.login\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1078.004"
+  ]
+}

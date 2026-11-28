@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "818e45102ac5efd0",
+  "titulo": "AWS EC2 Instance Launched With User Data by Rare User",
+  "origem": {
+    "id": "0b27bce3-363a-47cb-9684-1e35512cdb20",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/defense_evasion_ec2_instance_launched_with_user_data_by_rare_user.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1578",
+    "T1578.002"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "An AWS EC2 instance containing sensitive data was exported",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-aws-ec2-instance-containing-sensitive-data-was-exported.md",
+    "motivo": "Termos do título: ec2, instance, aws. Plataforma: aws."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ecec8a5db917b927",
+  "titulo": "Google Workspace Out Of Domain Email Forwarding",
+  "origem": {
+    "id": "2a0bb2dd-eb5f-4517-8cb9-404f8ba764a5",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/gcp/gworkspace/login/gcp_gworkspace_out_of_domain_email_forwarding.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Tom kluter"
+  },
+  "plataforma": "GCP",
+  "servico": "google_workspace.login",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"gcp\",\"service\":\"google_workspace.login\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1114.003"
+  ]
+}

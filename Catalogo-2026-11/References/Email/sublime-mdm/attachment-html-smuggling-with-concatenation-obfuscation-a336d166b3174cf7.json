@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a336d166b3174cf7",
+  "titulo": "Attachment: HTML smuggling with concatenation obfuscation",
+  "origem": {
+    "id": "108ab346-bc11-5f96-916c-678891332ae8",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_html_smuggling_concatenation_obfuscation.yml",
+    "licenca": "MIT",
+    "autoria": "{'twitter': 'vector_sec'}"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: file.explode, strings.ilike, strings.strings.",
+  "mitre": [
+    "T1566"
+  ]
+}

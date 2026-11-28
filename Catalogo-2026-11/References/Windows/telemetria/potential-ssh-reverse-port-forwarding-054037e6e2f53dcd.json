@@ -1,0 +1,29 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "054037e6e2f53dcd",
+  "titulo": "Potential SSH Reverse Port Forwarding",
+  "origem": {
+    "id": "86817045-ea22-4038-9959-c3437bc4c064",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/command_and_control_openssh_reverse_port_forwarding.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Operador de origem sem tradutor.",
+  "mitre": [
+    "T1090",
+    "T1090.002",
+    "T1572",
+    "T1021",
+    "T1021.004"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon reverse SSH tunnel to external domain/ip using a sensitive port",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-reverse-ssh-tunnel-to-external-domain-ip.md",
+    "motivo": "Termos do título: reverse, port, ssh. Contexto: tunnel. Variante de Uncommon reverse SSH tunnel to external domain/ip. ATT&CK coincidente: T1572."
+  }
+}

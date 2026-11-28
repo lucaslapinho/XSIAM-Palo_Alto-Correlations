@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "71ac11e0ebebc830",
+  "titulo": "Cisco Secure Firewall - Intrusion Events by Threat Activity",
+  "origem": {
+    "id": "b71e57e8-c571-4ff1-ae13-bc4384a9e891",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/network/cisco_secure_firewall___intrusion_events_by_threat_activity.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Bhavin Patel, Nasreddine Bencherchali, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0f43a045cabad545",
+  "titulo": "GitHub UEBA - Multiple Alerts from a GitHub Account",
+  "origem": {
+    "id": "929223b4-fba3-4a1c-a943-ec4716ad23ec",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/github/execution_github_ueba_multiple_behavior_alerts_from_account.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "GIT",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica threshold no XSIAM."
+}

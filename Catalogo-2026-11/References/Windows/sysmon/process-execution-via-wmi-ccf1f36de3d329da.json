@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ccf1f36de3d329da",
+  "titulo": "Process Execution via WMI",
+  "origem": {
+    "id": "24869767-8579-485d-9a4f-d9ddfd8f0cac",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/process_execution_via_wmi.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Rico Valdez, Michael Haag, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Predicado por evento no preset; Sysmon Operational EID 1. Requer os campos EventData indicados. Adaptação para uma linha por evento correspondente. O SPL agrupa por chaves e pode suprimir grupos com chave nula; a consulta XQL mantém ocorrências individuais, inclusive com chave de agrupamento ausente. Considera a macro final de tuning padrão sem exclusões locais.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Remote WMI process execution",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/remote-wmi-process-execution.md",
+    "motivo": "Termos do título: wmi, execute."
+  }
+}

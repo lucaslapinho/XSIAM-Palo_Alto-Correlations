@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7c3299a4f7aa2c30",
+  "titulo": "Attachment: Excel Web Query File (IQY)",
+  "origem": {
+    "id": "510412b5-1926-538f-a510-d796ecd2dc2d",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_excel_web_query_file_iqy.yml",
+    "licenca": "MIT",
+    "autoria": "{'twitter': 'jkcoote'}"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: file.explode.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1f701e2dcd03c10c",
+  "titulo": "DNS Events Related To Mining Pools",
+  "origem": {
+    "id": "bf74135c-18e8-4a72-a926-0e4f47888c19",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/network/zeek/zeek_dns_mining_pools.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Saw Winn Naung, Azure-Sentinel, @neu5ron"
+  },
+  "plataforma": "Zeek",
+  "servico": "dns",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"service\":\"dns\",\"product\":\"zeek\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1569.002",
+    "T1496"
+  ]
+}

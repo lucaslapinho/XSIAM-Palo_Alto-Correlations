@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "72bed11e2a28996a",
+  "titulo": "Modification or Deletion of an AWS RDS Cluster",
+  "origem": {
+    "id": "457cc9ac-d8e6-4d1d-8c0e-251d0f11a74c",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/aws/cloudtrail/aws_rds_dbcluster_actions.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Ivan Saakov"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw conforme perfil histórico do projeto. Validar tipos, campos e coleta da ação no tenant atual.",
+  "mitre": [
+    "T1020"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "AWS RDS cluster deletion",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-rds-cluster-deletion.md",
+    "motivo": "O Analytics cobre a exclusão de cluster RDS. A origem inclui outras ações como modificar cluster ou excluir instância."
+  }
+}

@@ -1,0 +1,33 @@
+[
+  {
+    "rule_id": 501898,
+    "name": "CAT_WINDOWS_WinRAR Spawning Shell Application [c62841c6]",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Predicado por evento no preset; Sysmon Operational EID 1. Requer os campos EventData indicados. Adaptação para uma linha por evento correspondente. O SPL agrupa por chaves e pode suprimir grupos com chave nula; a consulta XQL mantém ocorrências individuais, inclusive com chave de agrupamento ausente. Considera a macro final de tuning padrão sem exclusões locais.\nconfig case_sensitive = true\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 1\n| alter src_parentimage = json_extract_scalar(action_evtlog_data_fields, \"$.ParentImage\"),\n        src_image = json_extract_scalar(action_evtlog_data_fields, \"$.Image\"),\n        src_originalfilename = json_extract_scalar(action_evtlog_data_fields, \"$.OriginalFileName\")\n| filter ((src_parentimage != null and (src_parentimage ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?winrar\\\\.exe\\\\z\"\"\")) and (((src_image != null and (src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?bash\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?cmd\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?powershell\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?powershell_ise\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?pwsh\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?sh\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?WindowsTerminal\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?wt\\\\.exe\\\\z\"\"\")) or (src_originalfilename != null and (src_originalfilename ~= \"\"\"(?is)\\\\ACmd\\\\.Exe\\\\z\"\"\" or src_originalfilename ~= \"\"\"(?is)\\\\APowerShell\\\\.EXE\\\\z\"\"\" or src_originalfilename ~= \"\"\"(?is)\\\\Apwsh\\\\.dll\\\\z\"\"\" or src_originalfilename ~= \"\"\"(?is)\\\\APowerShell_ISE\\\\.EXE\\\\z\"\"\"))) or (src_image != null and (src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?certutil\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?mshta\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?bitsadmin\\\\.exe\\\\z\"\"\"))))\n| fields _time, agent_hostname, action_evtlog_provider_name, action_evtlog_event_id, action_evtlog_data_fields",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Splunk Security Content (Apache-2.0). Origem https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/winrar_spawning_shell_application.yml | Autoria Michael Haag, Splunk",
+    "alert_name": "CAT_WINDOWS_WinRAR Spawning Shell Application [c62841c6]",
+    "alert_category": "OTHER",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra WinRAR Spawning Shell Application.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {},
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b3d02c702f9ea04f",
+  "titulo": "GCP Detect gcploit framework",
+  "origem": {
+    "id": "a1c5a85e-a162-410c-a5d9-99ff639e5a52",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/gcp_detect_gcploit_framework.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Rod Soto, Splunk"
+  },
+  "plataforma": "GCP",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

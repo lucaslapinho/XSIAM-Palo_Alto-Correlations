@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3b6527a9a92c5b38",
+  "titulo": "New DLL Added to AppInit_DLLs Registry Key",
+  "origem": {
+    "id": "4f84b697-c9ed-4420-8ab5-e09af5b2345d",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/registry/registry_event/registry_event_new_dll_added_to_appinit_dlls_registry_key.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Ilyas Ochkov, oscd.community, Tim Shelton"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 12, 13, 14. Campos EventData nomeados: Details, NewName, TargetObject.",
+  "mitre": [
+    "T1546.010"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "A rare file path was added to the AppInit\\_DLLs registry value",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-rare-file-path-was-added-to-the-appinit-dlls-registry-value.md",
+    "motivo": "Termos do título: appinit, dlls, add, registry. Contexto: value."
+  }
+}

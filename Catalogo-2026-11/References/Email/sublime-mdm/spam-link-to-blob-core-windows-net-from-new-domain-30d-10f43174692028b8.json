@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "10f43174692028b8",
+  "titulo": "Spam: Link to blob.core.windows.net from new domain (<30d)",
+  "origem": {
+    "id": "a09b3800-50b6-5ea9-b96e-367b6c8b5125",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/spam_blob_core_from_new_dom.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, network.whois, profile.by_sender, sender.email, strings.ends_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

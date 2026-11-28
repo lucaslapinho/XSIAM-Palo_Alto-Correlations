@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5ae422c447a5ded3",
+  "titulo": "Protected Storage Service Access via SMB",
+  "origem": {
+    "id": "9bed06f5-0c32-488a-9353-d565fc9d1573",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/credential_access_protected_storage_service_access.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1555",
+    "T1552",
+    "T1552.004",
+    "T1021",
+    "T1021.002"
+  ]
+}

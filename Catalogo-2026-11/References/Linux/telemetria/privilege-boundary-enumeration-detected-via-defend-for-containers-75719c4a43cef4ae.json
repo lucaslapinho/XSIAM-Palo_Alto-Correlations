@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "75719c4a43cef4ae",
+  "titulo": "Privilege Boundary Enumeration Detected via Defend for Containers",
+  "origem": {
+    "id": "737626a2-4dca-4195-8ecd-68ef96fd1bad",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/cloud_defend/discovery_privilege_boundary_enumeration_from_interactive_process.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Tipo de literal sem correspondência.",
+  "mitre": [
+    "T1033",
+    "T1082",
+    "T1613"
+  ]
+}

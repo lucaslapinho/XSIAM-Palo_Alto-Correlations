@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7d2c76870770637a",
+  "titulo": "Sysmon Channel Reference Deletion",
+  "origem": {
+    "id": "18beca67-ab3e-4ee3-ba7a-a46ca8d7d0cc",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/win_security_sysmon_channel_reference_deletion.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Roberto Rodriguez (Cyb3rWard0g), OTR (Open Threat Research)"
+  },
+  "plataforma": "Windows",
+  "servico": "security",
+  "status": "Avaliar dependências",
+  "motivo": "Valor não textual para ev_newvalue.",
+  "mitre": [
+    "T1112"
+  ]
+}

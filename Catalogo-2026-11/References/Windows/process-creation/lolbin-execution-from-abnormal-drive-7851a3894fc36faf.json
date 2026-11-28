@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7851a3894fc36faf",
+  "titulo": "LOLBIN Execution From Abnormal Drive",
+  "origem": {
+    "id": "d4ca7c59-e9e4-42d8-bf57-91a776efcb87",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_susp_lolbin_exec_from_non_c_drive.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Christopher Peacock '@securepeacock', SCYTHE '@scythe_io', Angelo Violetti - SEC Consult '@angelo_violetti', Aaron Herman"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Rare LOLBIN Process Execution by User",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/rare-lolbin-process-execution-by-user.md",
+    "motivo": "Termos do título: lolbin, execute."
+  }
+}

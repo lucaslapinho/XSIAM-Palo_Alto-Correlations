@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bc031db4518d7d7b",
+  "titulo": "SUID/SGID Bit Set",
+  "origem": {
+    "id": "8a1b0278-0f9a-487d-96bd-d4833298e87a",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/privilege_escalation_setuid_setgid_bit_set_via_chmod.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Cross-Platform",
+  "status": "Avaliar dependências",
+  "motivo": "Operador de origem sem tradutor.",
+  "mitre": [
+    "T1548",
+    "T1548.001"
+  ]
+}

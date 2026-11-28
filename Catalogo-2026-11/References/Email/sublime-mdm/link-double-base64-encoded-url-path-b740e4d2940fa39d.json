@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b740e4d2940fa39d",
+  "titulo": "Link: Double base64-encoded URL path",
+  "origem": {
+    "id": "0265e6cb-26ff-5e6b-8135-9613e2c1e3e0",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_double_encoded_url_path.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, headers.auth_summary, regex.extract, regex.imatch, sender.email, strings.decode_base64.",
+  "mitre": [
+    "T1566"
+  ]
+}

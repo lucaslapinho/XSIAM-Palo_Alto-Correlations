@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c2dcde188c36e242",
+  "titulo": "M365 Identity OAuth Flow by User Sign-in to Device Registration",
+  "origem": {
+    "id": "fcd2e4be-6ec4-482f-9222-6245367cd738",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/o365/credential_access_entra_id_device_reg_via_oauth_redirection.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Unified Audit",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1528",
+    "T1098",
+    "T1098.005",
+    "T1566",
+    "T1566.002"
+  ]
+}

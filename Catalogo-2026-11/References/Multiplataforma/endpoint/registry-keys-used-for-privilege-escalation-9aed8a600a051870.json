@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9aed8a600a051870",
+  "titulo": "Registry Keys Used For Privilege Escalation",
+  "origem": {
+    "id": "c9f4b923-f8af-4155-b697-1354f5bcbc5e",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/registry_keys_used_for_privilege_escalation.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "David Dorsey, Teoderick Contreras, Splunk, Steven Dick"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

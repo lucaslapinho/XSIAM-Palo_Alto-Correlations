@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b63a0f391a5b4626",
+  "titulo": "Scheduled Cron Task/Job - MacOs",
+  "origem": {
+    "id": "7c3b43d8-d794-47d2-800a-d277715aa460",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/macos/process_creation/proc_creation_macos_schedule_task_job_cron.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Alejandro Ortuno, oscd.community"
+  },
+  "plataforma": "macOS",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (macos).",
+  "mitre": [
+    "T1053.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious cron job task execution of a binary from the tmp folder",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/suspicious-process-execution-from-tmp-folder.md",
+    "motivo": "Termos do título: cron, job, task. Contexto: folder. Variante de Suspicious process execution from tmp folder."
+  }
+}

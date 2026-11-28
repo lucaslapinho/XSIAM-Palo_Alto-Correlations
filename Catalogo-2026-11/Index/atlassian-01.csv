@@ -1,0 +1,2 @@
+id_catalogo,titulo,fonte,status,arquivo,licenca,autoria,url_origem
+2f03d70336ae374a,Atlassian admin impersonated another user,Panther Rules,Avaliar dependências,References/Atlassian/audit/atlassian-admin-impersonated-another-user-2f03d70336ae374a.json,Apache-2.0,,https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/atlassian_rules/user_logged_in_as_user.yml

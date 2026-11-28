@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "62c32989a8f3811a",
+  "titulo": "Impersonation: Employee using fabricated identity in initial contact",
+  "origem": {
+    "id": "562d02fd-c96e-5954-ae4a-a5e185f1d498",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/impersonation_employee_initial_contact.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, headers.references, regex.extract, regex.iextract, sender.display_name, sender.email, strings.concat, strings.ends_with, strings.starts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

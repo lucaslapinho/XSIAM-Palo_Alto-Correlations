@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "29c15b4c269ba27d",
+  "titulo": "BITS Transfer Job Download To Potential Suspicious Folder",
+  "origem": {
+    "id": "f8a56cb7-a363-44ed-a82f-5926bb44cd05",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/bits_client/win_bits_client_new_trasnfer_susp_local_folder.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "bits-client",
+  "status": "Avaliar dependências",
+  "motivo": "EventID de bits-client ausente no manifesto verificado: 16403",
+  "mitre": [
+    "T1197"
+  ]
+}

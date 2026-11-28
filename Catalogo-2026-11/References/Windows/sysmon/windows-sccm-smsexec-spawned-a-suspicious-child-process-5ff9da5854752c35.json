@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5ff9da5854752c35",
+  "titulo": "Windows SCCM Smsexec Spawned a Suspicious Child Process",
+  "origem": {
+    "id": "72091a05-3008-4330-b43e-f5e070134ec1",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_sccm_smsexec_spawned_a_suspicious_child_process.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Raven Tait, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Predicado por evento no preset; Sysmon Operational EID 1. Requer os campos EventData indicados. Adaptação para uma linha por evento correspondente. O SPL agrupa por chaves e pode suprimir grupos com chave nula; a consulta XQL mantém ocorrências individuais, inclusive com chave de agrupamento ausente. Considera a macro final de tuning padrão sem exclusões locais.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Conhost.exe spawned a suspicious child process",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/conhost-exe-spawned-a-suspicious-cmd-process.md",
+    "motivo": "Termos do título: spawn, child. Predicado-fonte e ficha nativa contêm conhost.exe. Variante de Conhost.exe spawned a suspicious cmd process."
+  }
+}

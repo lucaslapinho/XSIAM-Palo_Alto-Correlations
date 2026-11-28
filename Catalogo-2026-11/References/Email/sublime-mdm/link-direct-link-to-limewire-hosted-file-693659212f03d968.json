@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "693659212f03d968",
+  "titulo": "Link: Direct link to limewire hosted file",
+  "origem": {
+    "id": "70840d00-c6e3-59ec-8dc5-8156e61abec6",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_limewire_direct.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, body.previous_threads, headers.auth_summary, profile.by_sender_email, sender.email, strings.istarts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

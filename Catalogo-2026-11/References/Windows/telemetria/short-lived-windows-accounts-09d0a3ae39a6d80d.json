@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "09d0a3ae39a6d80d",
+  "titulo": "Short Lived Windows Accounts",
+  "origem": {
+    "id": "b25f6f62-0782-43c1-b403-083231ffd97d",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/short_lived_windows_accounts.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "David Dorsey, Bhavin Patel, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Short-lived user account",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/short-lived-user-account.md",
+    "motivo": "Termos do título: lived, short. Plataforma: windows."
+  }
+}

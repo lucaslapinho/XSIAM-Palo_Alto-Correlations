@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2b53f03fa85c518d",
+  "titulo": "Callback phishing: SumUp infrastructure abuse",
+  "origem": {
+    "id": "1c41649e-d701-513e-a676-20f48e834a7b",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/callback_phishing_sumup.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.html, ml.nlu_classifier, regex.icontains, sender.email, strings.ilike, strings.replace_confusables.",
+  "mitre": [
+    "T1566"
+  ]
+}

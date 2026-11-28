@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9c69c12763423f04",
+  "titulo": "S3 Bucket Versioning Suspended",
+  "origem": {
+    "id": "AWS.S3.SuspendVersioning",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_cloudtrail_rules/aws_s3_suspend_versioning.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw. 6 testes Panther reproduzidos em avaliador local do predicado. Validar coleta da ação no tenant. Configurações de alerta/deduplicação pertencem ao agendamento.",
+  "mitre": [
+    "T1562",
+    "T1485"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Object versioning was disabled",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/object-versioning-was-disabled.md",
+    "motivo": "As variantes publicadas exigem estado anterior em conformidade ou identidade incomum. O Panther também aceita reaplicação de Suspended por identidade habitual. Fonte requerida: AWS Audit Log."
+  }
+}

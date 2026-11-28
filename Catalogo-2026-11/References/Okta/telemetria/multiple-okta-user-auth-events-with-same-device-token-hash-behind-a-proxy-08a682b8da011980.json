@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "08a682b8da011980",
+  "titulo": "Multiple Okta User Auth Events with Same Device Token Hash Behind a Proxy",
+  "origem": {
+    "id": "50887ba8-7ff7-11ee-a038-f661ea17fbcd",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/okta/credential_access_multiple_auth_events_from_single_device_behind_proxy.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Okta",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "KQL exige tipo query simples sem filtros externos.",
+  "mitre": [
+    "T1110",
+    "T1110.003",
+    "T1110.004",
+    "T1078",
+    "T1078.004"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9ca58f8bd3f4121d",
+  "titulo": "M365 Identity OAuth ROPC Grant via Legacy Authentication Client",
+  "origem": {
+    "id": "3d753eb2-68c4-404a-9279-91a3ad490765",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/o365/initial_access_identity_ropc_grant_via_legacy_authenticated_client.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Unified Audit",
+  "status": "Avaliar dependências",
+  "motivo": "KQL exige tipo query simples sem filtros externos.",
+  "mitre": [
+    "T1078",
+    "T1078.004"
+  ]
+}

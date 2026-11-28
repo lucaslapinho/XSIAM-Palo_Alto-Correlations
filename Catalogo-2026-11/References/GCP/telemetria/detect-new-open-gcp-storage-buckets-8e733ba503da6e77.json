@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8e733ba503da6e77",
+  "titulo": "Detect New Open GCP Storage Buckets",
+  "origem": {
+    "id": "f6ea3466-d6bb-11ea-87d0-0242ac130003",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/detect_new_open_gcp_storage_buckets.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Shannon Davis, Splunk"
+  },
+  "plataforma": "GCP",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

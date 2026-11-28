@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ab658df2f7ce8cb6",
+  "titulo": "Entra ID Excessive Account Lockouts Detected",
+  "origem": {
+    "id": "2d6f5332-42ea-11f0-b09a-f661ea17fbcd",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/credential_access_entra_id_excessive_account_lockouts.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica threshold no XSIAM.",
+  "mitre": [
+    "T1110",
+    "T1110.001",
+    "T1110.003",
+    "T1110.004"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Excessive user account lockouts",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/excessive-user-account-lockouts.md",
+    "motivo": "Termos do título: lockout, excessive. ATT&CK coincidente: T1110, T1110.003."
+  }
+}

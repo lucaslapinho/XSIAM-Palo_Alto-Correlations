@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a0c8305f26ececc1",
+  "titulo": "Job scam with specific salary pattern",
+  "origem": {
+    "id": "af7f9e21-54a1-5bba-a70d-e4d52a13eae3",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/job_scam_specific_salary.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.previous_threads, file.explode, headers.auth_summary, ml.nlu_classifier, regex.icontains, sender.email, strings.raw.",
+  "mitre": [
+    "T1566"
+  ]
+}

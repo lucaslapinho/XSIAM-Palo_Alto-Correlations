@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1f3f2e274d8895e0",
+  "titulo": "Open redirect: weblinkconnect.com",
+  "origem": {
+    "id": "967f7a11-d2f0-51ff-a2c4-02ffcc40ebb2",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/open_redirect_weblinkconnect.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, headers.auth_summary, headers.domains, sender.email, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

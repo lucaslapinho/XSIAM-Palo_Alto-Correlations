@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "75a2eb45fd47db61",
+  "titulo": "Security Privileges Enumeration Via Whoami.EXE",
+  "origem": {
+    "id": "97a80ec7-0e2f-4d05-9ef4-65760e634f6b",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_whoami_priv_discovery.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.",
+  "mitre": [
+    "T1033"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Current user identity discovery via whoami",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/abusable-command-line-activity-by-untrusted-causality-actor.md",
+    "motivo": "Termos do título: whoami, enum. Contexto: current. Variante de Abusable command-line activity by untrusted causality actor. ATT&CK coincidente: T1033."
+  }
+}

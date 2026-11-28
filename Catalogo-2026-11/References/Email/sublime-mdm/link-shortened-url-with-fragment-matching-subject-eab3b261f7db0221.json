@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "eab3b261f7db0221",
+  "titulo": "Link: Shortened URL with fragment matching subject",
+  "origem": {
+    "id": "120e92cc-db08-5b5e-bf26-fcf4c565e6e3",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_url_shortener_fragment_in_subject.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, strings.contains.",
+  "mitre": [
+    "T1566"
+  ]
+}

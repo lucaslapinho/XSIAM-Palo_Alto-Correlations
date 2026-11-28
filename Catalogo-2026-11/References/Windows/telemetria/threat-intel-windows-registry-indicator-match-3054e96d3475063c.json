@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3054e96d3475063c",
+  "titulo": "Threat Intel Windows Registry Indicator Match",
+  "origem": {
+    "id": "a61809f3-fb5b-465c-8bff-23a8a068ac60",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/threat_intel/threat_intel_indicator_match_registry.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica threat_match no XSIAM."
+}

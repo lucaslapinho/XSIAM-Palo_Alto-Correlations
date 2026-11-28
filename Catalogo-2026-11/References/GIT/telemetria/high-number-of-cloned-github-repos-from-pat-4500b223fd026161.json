@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4500b223fd026161",
+  "titulo": "High Number of Cloned GitHub Repos From PAT",
+  "origem": {
+    "id": "fb0afac5-bbd6-49b0-b4f8-44e5381e1587",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/github/execution_github_high_number_of_cloned_repos_from_pat.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "GIT",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica threshold no XSIAM.",
+  "mitre": [
+    "T1648",
+    "T1213",
+    "T1213.003"
+  ]
+}

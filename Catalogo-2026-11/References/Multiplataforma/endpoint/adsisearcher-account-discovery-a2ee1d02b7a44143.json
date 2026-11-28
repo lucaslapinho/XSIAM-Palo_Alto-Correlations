@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a2ee1d02b7a44143",
+  "titulo": "AdsiSearcher Account Discovery",
+  "origem": {
+    "id": "de7fcadc-04f3-11ec-a241-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/adsisearcher_account_discovery.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Mauricio Velazco, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

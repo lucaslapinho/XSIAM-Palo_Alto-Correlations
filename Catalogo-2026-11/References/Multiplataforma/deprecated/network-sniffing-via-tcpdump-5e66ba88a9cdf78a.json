@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5e66ba88a9cdf78a",
+  "titulo": "Network Sniffing via Tcpdump",
+  "origem": {
+    "id": "7a137d76-ce3d-48e2-947d-2747796a78c0",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/_deprecated/credential_access_tcpdump_activity.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "_Deprecated",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1040"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Possible network sniffing attempt via tcpdump or tshark",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/possible-network-sniffing-attempt-via-tcpdump-or-tshark.md",
+    "motivo": "Termos do título: tcpdump, sniffing, network. ATT&CK coincidente: T1040."
+  }
+}

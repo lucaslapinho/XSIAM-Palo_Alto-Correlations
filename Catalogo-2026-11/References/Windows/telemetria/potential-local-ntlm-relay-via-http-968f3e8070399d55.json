@@ -1,0 +1,29 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "968f3e8070399d55",
+  "titulo": "Potential Local NTLM Relay via HTTP",
+  "origem": {
+    "id": "4682fd2c-cfae-47ed-a543-9bed37657aa6",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/credential_access_relay_ntlm_auth_via_http_spoolss.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: process.args",
+  "mitre": [
+    "T1187",
+    "T1212",
+    "T1557",
+    "T1218",
+    "T1218.011"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Machine Account NTLM Relay",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/machine-account-ntlm-relay.md",
+    "motivo": "Termos do título: relay, ntlm."
+  }
+}

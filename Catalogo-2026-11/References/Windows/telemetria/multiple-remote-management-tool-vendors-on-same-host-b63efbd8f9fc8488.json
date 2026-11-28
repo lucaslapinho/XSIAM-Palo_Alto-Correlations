@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b63efbd8f9fc8488",
+  "titulo": "Multiple Remote Management Tool Vendors on Same Host",
+  "origem": {
+    "id": "c3f8a1d2-4b5e-4c6f-9a8b-1e2d3f4a5b6c",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/command_and_control_multiple_rmm_vendors_same_host.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1219",
+    "T1219.002"
+  ]
+}

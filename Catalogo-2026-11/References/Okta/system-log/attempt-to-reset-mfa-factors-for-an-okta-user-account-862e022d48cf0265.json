@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "862e022d48cf0265",
+  "titulo": "Attempt to Reset MFA Factors for an Okta User Account",
+  "origem": {
+    "id": "729aa18d-06a6-41c7-b175-b65b739b1181",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/okta/persistence_attempt_to_reset_mfa_factors_for_okta_user_account.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Okta",
+  "servico": "System Log",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Predicados keyword KQL sobre eventos okta. Confirmar dataset, capitalização e tipos de campos do payload original no tenant. Janela configurada no Query Center.",
+  "mitre": [
+    "T1098",
+    "T1556",
+    "T1556.006"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "A user modified an Okta MFA factor",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-user-modified-an-okta-mfa-factor.md",
+    "motivo": "A fonte avalia eventos específicos de reset/desativação, em alguns casos com sequência. O Analytics documenta modificação por evento sem garantia da mesma sequência ou conjunto de ações."
+  }
+}

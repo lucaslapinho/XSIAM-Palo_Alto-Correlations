@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "268e9773ab8b1bea",
+  "titulo": "Query Registry via reg.exe",
+  "origem": {
+    "id": "68113fdc-3105-4cdd-85bb-e643c416ef0b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/_deprecated/discovery_query_registry_via_reg.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "_Deprecated",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1012"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Registry credential search via reg query",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/abusable-command-line-activity-by-untrusted-causality-actor.md",
+    "motivo": "Termos do título: reg, query, registry. Variante de Abusable command-line activity by untrusted causality actor."
+  }
+}

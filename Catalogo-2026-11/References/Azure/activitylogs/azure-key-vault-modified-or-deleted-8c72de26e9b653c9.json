@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8c72de26e9b653c9",
+  "titulo": "Azure Key Vault Modified or Deleted",
+  "origem": {
+    "id": "459a2970-bb84-4e6a-a32e-ff0fbd99448d",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/activity_logs/azure_keyvault_modified_or_deleted.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Songer @austinsonger"
+  },
+  "plataforma": "Azure",
+  "servico": "activitylogs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"activitylogs\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1552",
+    "T1552.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "An Azure Key Vault was modified",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-azure-key-vault-was-modified.md",
+    "motivo": "Termos do título: vault, key, azure, change. ATT&CK coincidente: T1552.001. Plataforma: azure."
+  }
+}

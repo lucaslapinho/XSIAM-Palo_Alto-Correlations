@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "39ac675b10ae71ec",
+  "titulo": "Link: Copy-paste browser instruction with suspicious domain",
+  "origem": {
+    "id": "bfe2afff-3db1-5195-80bb-dac3d7d3b089",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_copy_paste_instructions_with_sus_domain.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.links, regex.iextract, sender.email, strings.concat, strings.parse_url.",
+  "mitre": [
+    "T1566"
+  ]
+}

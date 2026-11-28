@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d63258238be7d78c",
+  "titulo": "PSExec and WMI Process Creations Block",
+  "origem": {
+    "id": "97b9ce1e-c5ab-11ea-87d0-0242ac130003",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/windefend/win_defender_asr_psexec_wmi.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Bhabesh Raj"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Windows Defender no preset xdr_event_log, Event ID 1121. Campos EventData nomeados: ProcessName.",
+  "mitre": [
+    "T1047",
+    "T1569.002"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "PsExec was executed with a suspicious command line",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/psexec-was-executed-with-a-suspicious-command-line.md",
+    "motivo": "Termos do título: psexec. ATT&CK coincidente: T1569.002."
+  }
+}

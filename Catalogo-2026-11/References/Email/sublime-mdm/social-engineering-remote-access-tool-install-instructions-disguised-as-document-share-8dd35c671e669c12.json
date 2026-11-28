@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8dd35c671e669c12",
+  "titulo": "Social engineering: Remote access tool install instructions disguised as document share",
+  "origem": {
+    "id": "55912c58-3e02-5b38-8fee-fcbf8621bdc1",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/body_rat_install_directions.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, regex.icontains, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

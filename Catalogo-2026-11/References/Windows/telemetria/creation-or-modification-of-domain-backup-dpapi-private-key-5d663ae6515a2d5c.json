@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5d663ae6515a2d5c",
+  "titulo": "Creation or Modification of Domain Backup DPAPI private key",
+  "origem": {
+    "id": "b83a7e96-2eb3-4edf-8346-427b6858d3bd",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/credential_access_domain_backup_dpapi_private_keys.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1003",
+    "T1003.003",
+    "T1552",
+    "T1552.004",
+    "T1555"
+  ]
+}

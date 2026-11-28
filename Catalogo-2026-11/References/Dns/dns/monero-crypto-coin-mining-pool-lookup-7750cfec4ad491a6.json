@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7750cfec4ad491a6",
+  "titulo": "Monero Crypto Coin Mining Pool Lookup",
+  "origem": {
+    "id": "b593fd50-7335-4682-a36c-4edcb68e4641",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/network/dns/net_dns_pua_cryptocoin_mining_xmr.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Dns",
+  "servico": "dns",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"category\":\"dns\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1496",
+    "T1567"
+  ]
+}

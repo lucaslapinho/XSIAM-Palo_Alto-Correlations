@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "477702c06d019971",
+  "titulo": "GSuite Workspace Gmail Default Routing Rule Modified",
+  "origem": {
+    "id": "GSuite.Workspace.GmailDefaultRoutingRuleModified",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/gsuite_activityevent_rules/gsuite_workspace_gmail_default_routing_rule.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Google Workspace",
+  "servico": "ActivityEvent",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer GSuite.ActivityEvent e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1098"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Gmail routing settings changed",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/gmail-routing-settings-changed.md",
+    "motivo": "Termos do título: routing, gmail, change. Plataforma: gws."
+  }
+}

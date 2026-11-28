@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c1a5a0336621edd6",
+  "titulo": "Dracut Module Creation",
+  "origem": {
+    "id": "dc765fb2-0c99-4e57-8c11-dafdf1992b66",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_dracut_module_creation.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1542",
+    "T1543",
+    "T1574",
+    "T1059",
+    "T1059.004"
+  ]
+}

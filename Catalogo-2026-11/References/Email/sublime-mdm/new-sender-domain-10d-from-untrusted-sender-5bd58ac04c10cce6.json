@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5bd58ac04c10cce6",
+  "titulo": "New sender domain (<=10d) from untrusted sender",
+  "origem": {
+    "id": "d87fa543-aabb-55f5-9660-23c9e7a85b2a",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/sender_new_from_domain_first_time_sender.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: network.whois, profile.by_sender, sender.email."
+}

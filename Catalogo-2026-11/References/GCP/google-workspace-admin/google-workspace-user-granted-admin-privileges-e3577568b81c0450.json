@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e3577568b81c0450",
+  "titulo": "Google Workspace User Granted Admin Privileges",
+  "origem": {
+    "id": "2d1b83e4-17c6-4896-a37b-29140b40a788",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/gcp/gworkspace/admin/gcp_gworkspace_user_granted_admin_privileges.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Songer"
+  },
+  "plataforma": "GCP",
+  "servico": "google_workspace.admin",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"gcp\",\"service\":\"google_workspace.admin\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1098"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Admin privileges were granted to a Google Workspace user",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/admin-privileges-were-granted-to-a-google-workspace-user.md",
+    "motivo": "Termos do título: grant, gworkspace, privilege, admin. Plataforma: gws."
+  }
+}

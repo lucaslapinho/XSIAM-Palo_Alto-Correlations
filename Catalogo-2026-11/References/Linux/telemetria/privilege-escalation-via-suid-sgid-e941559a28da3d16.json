@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e941559a28da3d16",
+  "titulo": "Privilege Escalation via SUID/SGID",
+  "origem": {
+    "id": "28eb3afe-131d-48b0-a8fc-9784f3d54f3c",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/privilege_escalation_potential_suid_sgid_exploitation.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Tipo de literal sem correspondência.",
+  "mitre": [
+    "T1068",
+    "T1548",
+    "T1548.001"
+  ]
+}

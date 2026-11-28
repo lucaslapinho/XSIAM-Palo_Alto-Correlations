@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2a038a630134c910",
+  "titulo": "Tines Enqueued/Retrying Job Deletion",
+  "origem": {
+    "id": "Tines.Enqueued.Retrying.Job.Destruction",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/tines_rules/tines_enqueued_retrying_job_deletion.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Tines",
+  "servico": "Audit",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Tines.Audit e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c2ebcb934202afc3",
+  "titulo": "Notion Many Pages Exported",
+  "origem": {
+    "id": "Notion.Many.Pages.Exported",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/notion_rules/notion_many_pages_exported.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Notion",
+  "servico": "AuditLogs",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Notion.AuditLogs e tradução de função rule(event), limiar 10 e dependências utilizadas."
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9e0e6d01f0107f29",
+  "titulo": "Azure Kubernetes Services (AKS) Kubernetes Rolebindings Created",
+  "origem": {
+    "id": "1c966416-60c1-436b-bfd0-e002fddbfd89",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/privilege_escalation_kubernetes_aks_rolebinding_created.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Austin Songer"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1078",
+    "T1078.004",
+    "T1098",
+    "T1098.006"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c299656ac09b81e1",
+  "titulo": "Fake message thread - Untrusted sender with a mismatched freemail reply-to address",
+  "origem": {
+    "id": "ca64e819-576b-574a-abcc-63f1916e8a41",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/impersonation_fake_msg_thread_mismatched_from_freemail_replyto.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.html, body.plain, headers.hops, headers.in_reply_to, headers.references, headers.reply_to, profile.by_sender, profile.by_sender_email, regex.icontains, sender.email, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1d100f45b54ca874",
+  "titulo": "New GitHub Personal Access Token (PAT) Added",
+  "origem": {
+    "id": "214d4e03-90b0-4813-9ab6-672b47158590",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/github/persistence_new_pat_created.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "GIT",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1098",
+    "T1098.001",
+    "T1136",
+    "T1136.003",
+    "T1528"
+  ]
+}

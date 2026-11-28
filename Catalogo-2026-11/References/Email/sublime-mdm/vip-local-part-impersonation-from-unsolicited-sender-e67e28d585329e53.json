@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e67e28d585329e53",
+  "titulo": "VIP local_part impersonation from unsolicited sender",
+  "origem": {
+    "id": "74035fdc-78c4-5a29-83d8-c1060ead4e28",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/vip_impersonation_local_part.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: headers.auth_summary, profile.by_sender_email, sender.display_name, sender.email, strings.contains, strings.like, strings.starts_with."
+}

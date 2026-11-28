@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0dd5ed58c2bee3dc",
+  "titulo": "Extortion / sextortion (untrusted sender)",
+  "origem": {
+    "id": "265913eb-2ccd-5f77-9a09-f6d8539fd2f6",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/body_extortion.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.ocr, body.current_thread, body.html, body.links, body.previous_threads, file.message_screenshot, headers.auth_summary, headers.hops, headers.in_reply_to, headers.references, ml.nlu_classifier, profile.by_sender."
+}

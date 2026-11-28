@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "785c985566f57c3d",
+  "titulo": "Execution via MSSQL xp_cmdshell Stored Procedure",
+  "origem": {
+    "id": "4ed493fc-d637-4a36-80ff-ac84937e5461",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/persistence_via_xp_cmdshell_mssql_stored_procedure.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1505",
+    "T1505.001",
+    "T1059",
+    "T1059.003"
+  ]
+}

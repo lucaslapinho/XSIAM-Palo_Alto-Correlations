@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9a5f63b7ca2a7072",
+  "titulo": "Body: CSS Hidden text via table-column",
+  "origem": {
+    "id": "a2b8ef87-89d9-5ebb-9be4-9d4db8571e57",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/body_css_zero_dimension_table_column.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.html, regex.icontains, regex.icount.",
+  "mitre": [
+    "T1566"
+  ]
+}

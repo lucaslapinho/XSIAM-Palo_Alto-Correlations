@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0b918b0b3575a608",
+  "titulo": "Windows DnsAdmins New Member Added",
+  "origem": {
+    "id": "27e600aa-77f8-4614-bc80-2662a67e2f48",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_dnsadmins_new_member_added.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mauricio Velazco, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Estágio SPL adicional afeta a seleção ou a agregação: stats",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Member added to a Windows local security group",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/member-added-to-a-windows-local-security-group.md",
+    "motivo": "Termos do título: member, add, windows. Plataforma: windows."
+  }
+}

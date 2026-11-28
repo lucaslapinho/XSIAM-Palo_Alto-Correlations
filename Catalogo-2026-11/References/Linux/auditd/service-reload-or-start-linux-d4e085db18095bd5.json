@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d4e085db18095bd5",
+  "titulo": "Service Reload or Start - Linux",
+  "origem": {
+    "id": "2625cc59-0634-40d0-821e-cb67382a3dd7",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/auditd/execve/lnx_auditd_susp_service_reload_or_restart.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Jakob Weinzettl, oscd.community, CheraghiMilad"
+  },
+  "plataforma": "Linux",
+  "servico": "auditd",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"linux\",\"service\":\"auditd\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1543.002"
+  ]
+}

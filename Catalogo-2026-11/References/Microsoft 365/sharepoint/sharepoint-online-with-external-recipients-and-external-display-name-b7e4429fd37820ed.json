@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b7e4429fd37820ed",
+  "titulo": "Sharepoint online with external recipients and external display name",
+  "origem": {
+    "id": "5579bb4b-a225-57c1-99e1-65c704bad6ad",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_sharepoint_online_multiple_recipients_from_outside_org.yml",
+    "licenca": "MIT",
+    "autoria": "{'twitter': 'vector_sec'}"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "SharePoint",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: sender.display_name, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

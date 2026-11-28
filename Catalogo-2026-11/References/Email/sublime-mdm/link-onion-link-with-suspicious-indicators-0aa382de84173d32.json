@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0aa382de84173d32",
+  "titulo": "Link: .onion link with suspicious indicators",
+  "origem": {
+    "id": "9ac0fc83-4c18-5a62-83e0-8fd0af9cffe0",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_onion.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.links, headers.auth_summary, ml.nlu_classifier, profile.by_sender_email, regex.icontains, sender.email, strings.replace_confusables."
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "57b5fd36961c71f7",
+  "titulo": "GCP Vertex AI Caller Activity From High Number of Countries",
+  "origem": {
+    "id": "b29f8041-5da1-40e4-aeee-607422074b29",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/gcp_vertexai/credential_access_gcp_vertexai_caller_activity_high_number_of_countries.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "GCP",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1528",
+    "T1078",
+    "T1078.004"
+  ]
+}

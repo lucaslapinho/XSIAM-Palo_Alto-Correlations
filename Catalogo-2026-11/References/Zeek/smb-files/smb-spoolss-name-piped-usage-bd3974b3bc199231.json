@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bd3974b3bc199231",
+  "titulo": "SMB Spoolss Name Piped Usage",
+  "origem": {
+    "id": "bae2865c-5565-470d-b505-9496c87d0c30",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/network/zeek/zeek_dce_rpc_smb_spoolss_named_pipe.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "OTR (Open Threat Research), @neu5ron"
+  },
+  "plataforma": "Zeek",
+  "servico": "smb_files",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"zeek\",\"service\":\"smb_files\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1021.002"
+  ]
+}

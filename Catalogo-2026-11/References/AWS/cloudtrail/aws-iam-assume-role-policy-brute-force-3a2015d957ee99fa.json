@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3a2015d957ee99fa",
+  "titulo": "AWS IAM Assume Role Policy Brute Force",
+  "origem": {
+    "id": "f19e09b0-9308-11eb-b7ec-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/aws_iam_assume_role_policy_brute_force.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Splunk"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Multiple failed AWS assume role attempts",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/multiple-failed-aws-assume-role-attempts.md",
+    "motivo": "Termos do título: assume, role, aws. Plataforma: aws."
+  }
+}

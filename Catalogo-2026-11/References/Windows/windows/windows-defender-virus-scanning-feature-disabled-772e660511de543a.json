@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "772e660511de543a",
+  "titulo": "Windows Defender Virus Scanning Feature Disabled",
+  "origem": {
+    "id": "686c0b4b-9dd3-4847-9077-d6c1bbe36fcb",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/windefend/win_defender_virus_scan_disabled.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Ján Trenčanský, frack113"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Windows Defender no preset xdr_event_log, Event ID 5012.",
+  "mitre": [
+    "T1685"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Disable Microsoft Defender Antivirus via registry",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/disable-microsoft-defender-antivirus-via-registry.md",
+    "motivo": "O Analytics usa o registro para detectar desativação do antivírus. Comparar o componente afetado e o método efetivo da regra externa."
+  }
+}

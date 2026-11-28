@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "51cba6be5d6a6ca4",
+  "titulo": "Link: Apple App Store malicious ad manager themed apps from free email provider",
+  "origem": {
+    "id": "9ce402c6-fa1a-5b6c-b45c-37dc7d52f65d",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_appstore_malicious_app_freemail.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, regex.icount, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

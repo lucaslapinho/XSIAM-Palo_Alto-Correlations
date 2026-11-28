@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "fc0a27ca85f9f7a1",
+  "titulo": "Suspicious message with unscannable Vercel link",
+  "origem": {
+    "id": "b5acffe7-e037-5d7d-9a07-c08f03e021e4",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_suspicious_message_unscannable_vercel.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, headers.auth_summary, ml.link_analysis, profile.by_sender, profile.by_sender_email, regex.icontains, sender.display_name, sender.email, strings.ends_with, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

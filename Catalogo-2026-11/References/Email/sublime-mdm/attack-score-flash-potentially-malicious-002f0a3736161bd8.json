@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "002f0a3736161bd8",
+  "titulo": "Attack Score Flash: Potentially Malicious",
+  "origem": {
+    "id": "9dcd6952-aeec-409a-b9f1-9d1d5a781595",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attack_score_flash_malicious_rule.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: ml.attack_score_flash."
+}

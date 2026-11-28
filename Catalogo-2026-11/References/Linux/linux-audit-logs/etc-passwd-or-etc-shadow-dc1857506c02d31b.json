@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "dc1857506c02d31b",
+  "titulo": "_etc_passwd OR _etc_shadow",
+  "origem": {
+    "id": "8291.10277",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/endpoint/etc_passwd_or__etc_shadow/etc_passwd_or__etc_shadow-splunk-unix.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Linux",
+  "servico": "Linux audit logs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon access to /etc/passwd with both /etc/passwd and /etc/shadow in the command line",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-access-to-etc-passwd.md",
+    "motivo": "Termos do título: shadow, passwd, etc. Variante de Uncommon access to /etc/passwd."
+  }
+}

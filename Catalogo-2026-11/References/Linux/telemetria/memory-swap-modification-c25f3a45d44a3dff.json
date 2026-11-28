@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c25f3a45d44a3dff",
+  "titulo": "Memory Swap Modification",
+  "origem": {
+    "id": "5e4023e7-6357-4061-ae1c-9df33e78c674",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/impact_memory_swap_modification.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1496",
+    "T1496.001",
+    "T1059",
+    "T1059.004"
+  ]
+}

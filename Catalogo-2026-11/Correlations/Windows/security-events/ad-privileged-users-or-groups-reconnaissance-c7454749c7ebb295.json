@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 501907,
+    "name": "CAT_WINDOWS_AD Privileged Users or Groups Reconnaissance [c7454749]",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Security-Auditing no preset xdr_event_log, Event ID 4661. Campos EventData nomeados: ObjectName, ObjectType, SubjectUserName.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Security-Auditing\"\n| alter ev_objectname = json_extract_scalar(action_evtlog_data_fields, \"$.ObjectName\")\n| alter ev_objecttype = json_extract_scalar(action_evtlog_data_fields, \"$.ObjectType\")\n| alter ev_subjectusername = json_extract_scalar(action_evtlog_data_fields, \"$.SubjectUserName\")\n| filter (((action_evtlog_event_id != null and action_evtlog_event_id = 4661) and (ev_objecttype != null and (ev_objecttype = \"SAM_USER\" or ev_objecttype = \"SAM_GROUP\"))) and ((ev_objectname != null and (ev_objectname ~= \"\"\"(?is)^.*-512$\"\"\" or ev_objectname ~= \"\"\"(?is)^.*-502$\"\"\" or ev_objectname ~= \"\"\"(?is)^.*-500$\"\"\" or ev_objectname ~= \"\"\"(?is)^.*-505$\"\"\" or ev_objectname ~= \"\"\"(?is)^.*-519$\"\"\" or ev_objectname ~= \"\"\"(?is)^.*-520$\"\"\" or ev_objectname ~= \"\"\"(?is)^.*-544$\"\"\" or ev_objectname ~= \"\"\"(?is)^.*-551$\"\"\" or ev_objectname ~= \"\"\"(?is)^.*-555$\"\"\")) or (ev_objectname != null and ev_objectname contains \"admin\")) and (not ((ev_subjectusername != null and ev_subjectusername ~= \"\"\"(?is)^.*\\\\x24$\"\"\"))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/win_security_account_discovery.yml | Autoria Samir Bousseaden",
+    "alert_name": "CAT_WINDOWS_AD Privileged Users or Groups Reconnaissance [c7454749]",
+    "alert_category": "DISCOVERY",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra AD Privileged Users or Groups Reconnaissance. Endpoint $agent_hostname . Autoria da regra Sigma Samir Bousseaden.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0007 - Discovery": [
+        "T1087.002 - Account Discovery: Domain Account"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

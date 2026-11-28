@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "79c52cbef8435064",
+  "titulo": "AWS S3 Bucket MFA Delete Disabled",
+  "origem": {
+    "id": "b8654454-2757-41b4-ae1a-69b3be704c28",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/impact_s3_mfa_delete_disabled.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo ECS requer mapeamento adicional: aws.cloudtrail.flattened.request_parameters.VersioningConfiguration.MfaDelete",
+  "mitre": [
+    "T1490"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Unusual AWS S3 objects deletion",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/unusual-aws-s3-objects-deletion.md",
+    "motivo": "Termos do título: s3, delete, aws. Contexto: object. ATT&CK coincidente: T1490. Plataforma: aws."
+  }
+}

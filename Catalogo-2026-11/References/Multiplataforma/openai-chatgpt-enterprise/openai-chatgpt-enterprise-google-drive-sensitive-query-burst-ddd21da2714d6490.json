@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ddd21da2714d6490",
+  "titulo": "OpenAI ChatGPT Enterprise Google Drive Sensitive Query Burst",
+  "origem": {
+    "id": "8de28a44-6ec1-4d04-8ee0-2562f15d06c5",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/openai_chatgpt_enterprise/collection_openai_chatgpt_enterprise_google_drive_sensitive_query_burst.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Openai_Chatgpt_Enterprise",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1213",
+    "T1083"
+  ]
+}

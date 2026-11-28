@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "dbdd031a204a3632",
+  "titulo": "Windows Firewall Disabled via PowerShell",
+  "origem": {
+    "id": "f63c8e3c-d396-404f-b2ea-0379d3942d73",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_powershell_windows_firewall_disabled.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Austin Songer"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: ?process.pe.original_file_name",
+  "mitre": [
+    "T1562",
+    "T1562.004",
+    "T1059",
+    "T1059.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious disablement of the Windows Firewall",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/suspicious-disablement-of-the-windows-firewall.md",
+    "motivo": "O Analytics descreve o firewall desativado. Conferir tentativa versus alteração efetivada, perfil de rede e origem do evento."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "52de3764e0be5bf7",
+  "titulo": "M365 Exchange Inbox Rule with Obfuscated Name",
+  "origem": {
+    "id": "1c3d9346-4591-4894-935c-dad2824850f2",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/o365/defense_evasion_exchange_inbox_rule_obfuscated_name.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Exchange",
+  "status": "Reter • revisar Analytics",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1564",
+    "T1564.008",
+    "T1137",
+    "T1137.005"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Azure mailbox rule creation",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/azure-mailbox-rule-creation.md",
+    "motivo": "A fonte abrange criação e modificação/ativação ou condições específicas dos parâmetros; o Analytics descreve somente criação de regra."
+  }
+}

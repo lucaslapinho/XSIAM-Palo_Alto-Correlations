@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c8bb27d56f7b3914",
+  "titulo": "Uncommon System Information Discovery Via Wmic.EXE",
+  "origem": {
+    "id": "9d5a1274-922a-49d0-87f3-8c653483b909",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_wmic_recon_system_info_uncommon.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "TropChaud"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para Description, OriginalFileName.",
+  "mitre": [
+    "T1082"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Discovery of host users via WMIC",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/discovery-of-host-users-via-wmic.md",
+    "motivo": "Termos do título: wmic, enum. Predicado-fonte e ficha nativa contêm wmic.exe."
+  }
+}

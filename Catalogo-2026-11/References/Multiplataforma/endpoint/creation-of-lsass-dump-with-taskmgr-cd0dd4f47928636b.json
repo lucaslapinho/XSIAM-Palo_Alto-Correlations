@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cd0dd4f47928636b",
+  "titulo": "Creation of lsass Dump with Taskmgr",
+  "origem": {
+    "id": "b2fbe95a-9c62-4c12-8a29-24b97e84c0cd",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/creation_of_lsass_dump_with_taskmgr.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "LSASS dump file written to disk",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/lsass-dump-file-written-to-disk.md",
+    "motivo": "Termos do título: lsass, dump. Plataforma: windows."
+  }
+}

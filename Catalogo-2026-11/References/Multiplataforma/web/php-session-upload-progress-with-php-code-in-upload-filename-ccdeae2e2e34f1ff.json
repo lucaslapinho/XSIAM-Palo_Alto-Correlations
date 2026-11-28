@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ccdeae2e2e34f1ff",
+  "titulo": "PHP Session Upload Progress with PHP Code in Upload Filename",
+  "origem": {
+    "id": "e50cc2d0-7c71-4a2f-83dc-5ee6d4bb76a7",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/web/php_session_upload_progress_with_php_code_in_upload_filename.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Raven Tait, Onur Mustafa Erdogan, Nasreddine Bencherchali, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Web",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

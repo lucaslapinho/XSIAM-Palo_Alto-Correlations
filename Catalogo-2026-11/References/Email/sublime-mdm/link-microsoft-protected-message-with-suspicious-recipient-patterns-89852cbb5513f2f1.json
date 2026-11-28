@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "89852cbb5513f2f1",
+  "titulo": "Link: Microsoft protected message with suspicious recipient patterns",
+  "origem": {
+    "id": "a5a2f75d-88a2-5c19-9b83-fa55c2bd3ccf",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_rpmsg_self_addressed.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, sender.email, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

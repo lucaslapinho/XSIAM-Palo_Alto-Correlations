@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b00cd9690a91a272",
+  "titulo": "Creation of Hidden Files and Directories via CommandLine",
+  "origem": {
+    "id": "b9666521-4742-49ce-9ddc-b8e84c35acae",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/defense_evasion_hidden_file_dir_tmp.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Operador de origem sem tradutor.",
+  "mitre": [
+    "T1564",
+    "T1564.001"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8b77687c421f9333",
+  "titulo": "Microsoft Graph Email Access by Unusual User and Client",
+  "origem": {
+    "id": "e882e934-2aaa-11f0-8272-f661ea17fbcc",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/collection_graph_email_access_by_unusual_public_client_via_graph.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1114",
+    "T1114.002",
+    "T1550",
+    "T1550.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Azure sensitive resources enumeration activity using Microsoft Graph API",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/azure-enumeration-activity-using-microsoft-graph-api.md",
+    "motivo": "Termos do título: graph, microsoft. Contexto: resource. Variante de Azure enumeration activity using Microsoft Graph API."
+  }
+}

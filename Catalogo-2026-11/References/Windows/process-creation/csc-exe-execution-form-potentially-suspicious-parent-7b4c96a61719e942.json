@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7b4c96a61719e942",
+  "titulo": "Csc.EXE Execution Form Potentially Suspicious Parent",
+  "origem": {
+    "id": "b730a276-6b63-41b8-bcf8-55930c8fc6ee",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_csc_susp_parent.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems), Nasreddine Bencherchali (Nextron Systems), X__Junior (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Avaliar dependências",
+  "motivo": "Regex exige validação de dialeto PCRE/RE2 para sm_parentcommandline",
+  "mitre": [
+    "T1059.005",
+    "T1059.007",
+    "T1218.005",
+    "T1027.004"
+  ]
+}

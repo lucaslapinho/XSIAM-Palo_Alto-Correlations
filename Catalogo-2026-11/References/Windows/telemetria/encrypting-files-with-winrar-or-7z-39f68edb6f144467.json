@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "39f68edb6f144467",
+  "titulo": "Encrypting Files with WinRar or 7z",
+  "origem": {
+    "id": "45d273fb-1dca-457d-9855-bcb302180c21",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/collection_winrar_encryption.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: ?process.code_signature.subject_name",
+  "mitre": [
+    "T1005",
+    "T1560",
+    "T1560.001"
+  ]
+}

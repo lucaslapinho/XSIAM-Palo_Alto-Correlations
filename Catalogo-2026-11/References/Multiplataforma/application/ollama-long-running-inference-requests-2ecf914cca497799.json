@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2ecf914cca497799",
+  "titulo": "Ollama Long-Running Inference Requests",
+  "origem": {
+    "id": "7619c98c-f53b-445f-87ca-b148e8560340",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/ollama_long_running_inference_requests.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Rod Soto, Nasreddine Bencherchali, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Application",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

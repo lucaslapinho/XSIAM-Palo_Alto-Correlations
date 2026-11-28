@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9f2f7ae63e06eebb",
+  "titulo": "Okta Suspicious Use of a Session Cookie",
+  "origem": {
+    "id": "71ad47d1-d6bd-4e0a-b35c-020ad9a6959e",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/okta_suspicious_use_of_a_session_cookie.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Scott Dermott, Felicity Robson, Okta, Michael Haag, Bhavin Patel, Splunk"
+  },
+  "plataforma": "Okta",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

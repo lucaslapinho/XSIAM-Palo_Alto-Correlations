@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "aff9642507a2fa7a",
+  "titulo": "GCP Break-glass Container Workload Deployed",
+  "origem": {
+    "id": "76737c19-66ee-4c07-b65a-a03301d1573d",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/gcp/audit/gcp_breakglass_container_workload_deployed.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Bryan Lim"
+  },
+  "plataforma": "GCP",
+  "servico": "gcp.audit",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"gcp\",\"service\":\"gcp.audit\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1548"
+  ]
+}

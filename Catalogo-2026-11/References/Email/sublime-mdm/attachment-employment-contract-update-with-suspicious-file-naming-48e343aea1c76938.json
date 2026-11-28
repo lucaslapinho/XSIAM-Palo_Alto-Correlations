@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "48e343aea1c76938",
+  "titulo": "Attachment: Employment contract update with suspicious file naming",
+  "origem": {
+    "id": "8bdcd2da-c970-5b55-81f8-1b95d3d9dce0",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_employment_contract_update.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, strings.contains, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

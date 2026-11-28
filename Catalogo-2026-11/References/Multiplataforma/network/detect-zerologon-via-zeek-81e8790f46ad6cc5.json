@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "81e8790f46ad6cc5",
+  "titulo": "Detect Zerologon via Zeek",
+  "origem": {
+    "id": "bf7a06ec-f703-11ea-adc1-0242ac120002",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/network/detect_zerologon_via_zeek.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Shannon Davis, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

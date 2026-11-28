@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7c20d8b93d92a2b9",
+  "titulo": "Detect Rogue DHCP Server",
+  "origem": {
+    "id": "6e1ada88-7a0d-4ac1-92c6-03d354686079",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/network/detect_rogue_dhcp_server.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mikael Bjerkeland, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2bfd6d3c960eb17f",
+  "titulo": "Service abuse: Google Firebase sender address with suspicious content",
+  "origem": {
+    "id": "9f8899a9-264c-5d8d-b340-7114695bafb2",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/abuse_firebase_sender.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.html, body.links, body.plain, headers.reply_to, network.whois, regex.contains, sender.email, strings.icontains, strings.ilike, strings.istarts_with, strings.parse_email.",
+  "mitre": [
+    "T1566"
+  ]
+}

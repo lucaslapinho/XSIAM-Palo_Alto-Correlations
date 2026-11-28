@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0a8d11705c2a2661",
+  "titulo": "Screen Capture Activity Via Psr.EXE",
+  "origem": {
+    "id": "2158f96f-43c2-43cb-952a-ab4580f32382",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_psr_capture_screenshots.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Beyu Denis, oscd.community"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows).",
+  "mitre": [
+    "T1113"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Possible collection of screen captures with Windows Problem Steps Recorder",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/possible-collection-of-screen-captures-with-windows-problem-steps-recorder.md",
+    "motivo": "Termos do título: screen, capture. Predicado-fonte e ficha nativa contêm psr.exe. Contexto: problem, psr, step. ATT&CK coincidente: T1113. Plataforma: windows."
+  }
+}

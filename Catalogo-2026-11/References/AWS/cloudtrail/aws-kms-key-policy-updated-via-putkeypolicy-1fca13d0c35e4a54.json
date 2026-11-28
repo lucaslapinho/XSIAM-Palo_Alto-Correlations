@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1fca13d0c35e4a54",
+  "titulo": "AWS KMS Key Policy Updated via PutKeyPolicy",
+  "origem": {
+    "id": "f6a0b2c3-4d5e-4f7a-8b9c-0d1e2f3a4b5c",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/privilege_escalation_kms_key_policy_put.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw; confirmar projeção de campos e tipos do JSON. Semântica de event.outcome segundo o pipeline aws.cloudtrail da Elastic; aplicar intervalo original no Query Center.",
+  "mitre": [
+    "T1548",
+    "T1548.005",
+    "T1562"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "KMS key policy was modified to include a foreign principal",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/kms-key-policy-was-changed.md",
+    "motivo": "Termos do título: kms, key, policy. Predicado-fonte e ficha nativa contêm putkeypolicy. Contexto: putkeypolicy, put, principal. Variante de KMS key policy was changed. Plataforma: aws."
+  }
+}

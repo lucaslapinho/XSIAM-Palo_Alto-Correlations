@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a0e685c50be871d0",
+  "titulo": "AWS Discovery API Calls via CLI from a Single Resource",
+  "origem": {
+    "id": "74f45152-9aee-11ef-b0a5-f661ea17fbcd",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/discovery_multiple_discovery_api_calls_via_cli.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1087",
+    "T1087.004",
+    "T1526",
+    "T1580"
+  ]
+}

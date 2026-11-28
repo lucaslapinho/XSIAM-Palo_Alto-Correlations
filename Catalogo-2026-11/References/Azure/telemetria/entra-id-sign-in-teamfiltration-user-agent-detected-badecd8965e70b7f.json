@@ -1,0 +1,29 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "badecd8965e70b7f",
+  "titulo": "Entra ID Sign-in TeamFiltration User-Agent Detected",
+  "origem": {
+    "id": "f541ca3a-5752-11f0-b44b-f661ea17fbcd",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/discovery_entra_id_teamfiltration_user_agents_detected.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Expressão booleana KQL requer revisão.",
+  "mitre": [
+    "T1069",
+    "T1069.003",
+    "T1082",
+    "T1087",
+    "T1087.004",
+    "T1201",
+    "T1526",
+    "T1580",
+    "T1673",
+    "T1110",
+    "T1110.003"
+  ]
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 500603,
+    "name": "CAT_WINDOWS_LSASS Access From Potentially White-Listed Processes [3e7747aa]",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 10. Campos EventData nomeados: GrantedAccess, SourceImage, TargetImage.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 10\n| alter ev_grantedaccess = json_extract_scalar(action_evtlog_data_fields, \"$.GrantedAccess\")\n| alter ev_sourceimage = json_extract_scalar(action_evtlog_data_fields, \"$.SourceImage\")\n| alter ev_targetimage = json_extract_scalar(action_evtlog_data_fields, \"$.TargetImage\")\n| filter ((ev_targetimage != null and ev_targetimage ~= \"\"\"(?is)^.*\\\\x5clsass\\\\x2eexe$\"\"\") and (ev_sourceimage != null and (ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cTrolleyExpress\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cProcessDump\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cdump64\\\\x2eexe$\"\"\")) and (ev_grantedaccess != null and (ev_grantedaccess ~= \"\"\"(?is)^.*10$\"\"\" or ev_grantedaccess ~= \"\"\"(?is)^.*30$\"\"\" or ev_grantedaccess ~= \"\"\"(?is)^.*50$\"\"\" or ev_grantedaccess ~= \"\"\"(?is)^.*70$\"\"\" or ev_grantedaccess ~= \"\"\"(?is)^.*90$\"\"\" or ev_grantedaccess ~= \"\"\"(?is)^.*B0$\"\"\" or ev_grantedaccess ~= \"\"\"(?is)^.*D0$\"\"\" or ev_grantedaccess ~= \"\"\"(?is)^.*F0$\"\"\" or ev_grantedaccess ~= \"\"\"(?is)^.*18$\"\"\" or ev_grantedaccess ~= \"\"\"(?is)^.*38$\"\"\" or ev_grantedaccess ~= \"\"\"(?is)^.*58$\"\"\" or ev_grantedaccess ~= \"\"\"(?is)^.*78$\"\"\" or ev_grantedaccess ~= \"\"\"(?is)^.*98$\"\"\" or ev_grantedaccess ~= \"\"\"(?is)^.*B8$\"\"\" or ev_grantedaccess ~= \"\"\"(?is)^.*D8$\"\"\" or ev_grantedaccess ~= \"\"\"(?is)^.*F8$\"\"\" or ev_grantedaccess ~= \"\"\"(?is)^.*1A$\"\"\" or ev_grantedaccess ~= \"\"\"(?is)^.*3A$\"\"\" or ev_grantedaccess ~= \"\"\"(?is)^.*5A$\"\"\" or ev_grantedaccess ~= \"\"\"(?is)^.*7A$\"\"\" or ev_grantedaccess ~= \"\"\"(?is)^.*9A$\"\"\" or ev_grantedaccess ~= \"\"\"(?is)^.*BA$\"\"\" or ev_grantedaccess ~= \"\"\"(?is)^.*DA$\"\"\" or ev_grantedaccess ~= \"\"\"(?is)^.*FA$\"\"\" or ev_grantedaccess ~= \"\"\"(?is)^.*0x14C2$\"\"\" or ev_grantedaccess ~= \"\"\"(?is)^.*FF$\"\"\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_access/proc_access_win_lsass_whitelisted_process_names.yml | Autoria Florian Roth (Nextron Systems)",
+    "alert_name": "CAT_WINDOWS_LSASS Access From Potentially White-Listed Processes [3e7747aa]",
+    "alert_category": "CREDENTIAL_ACCESS",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra LSASS Access From Potentially White-Listed Processes. Endpoint $agent_hostname . Autoria da regra Sigma Florian Roth (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0006 - Credential Access": [
+        "T1003.001 - OS Credential Dumping: LSASS Memory"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

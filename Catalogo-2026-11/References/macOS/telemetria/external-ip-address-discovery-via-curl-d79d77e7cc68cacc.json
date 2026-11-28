@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d79d77e7cc68cacc",
+  "titulo": "External IP Address Discovery via Curl",
+  "origem": {
+    "id": "3ad362a9-40cb-4536-8f8b-6a8b5cc24d3c",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/discovery_external_ip_address_discovery_via_curl.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic, Massimo Bertocchi"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Tipo de literal sem correspondência.",
+  "mitre": [
+    "T1016",
+    "T1016.001"
+  ]
+}

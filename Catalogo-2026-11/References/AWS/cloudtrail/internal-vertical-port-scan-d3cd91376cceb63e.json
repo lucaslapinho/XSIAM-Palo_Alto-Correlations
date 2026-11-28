@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d3cd91376cceb63e",
+  "titulo": "Internal Vertical Port Scan",
+  "origem": {
+    "id": "40d2dc41-9bbf-421a-a34b-8611271a6770",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/network/internal_vertical_port_scan.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Dean Luxton, Splunk"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Port Scan",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/port-scan.md",
+    "motivo": "Termos do título: scan, port."
+  }
+}

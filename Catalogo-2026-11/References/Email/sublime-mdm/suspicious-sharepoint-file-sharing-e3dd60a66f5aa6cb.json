@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e3dd60a66f5aa6cb",
+  "titulo": "Suspicious SharePoint file sharing",
+  "origem": {
+    "id": "971c3d9c-1605-5307-85e3-c017c6b72abb",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/suspicious_sharepoint_file_shared.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.profile, body.current_thread, body.links, headers.message_id, headers.reply_to, network.whois, profile.by_sender, sender.email, strings.ends_with, strings.icontains, strings.like, strings.starts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

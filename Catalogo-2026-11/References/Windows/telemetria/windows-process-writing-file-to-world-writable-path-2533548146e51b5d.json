@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2533548146e51b5d",
+  "titulo": "Windows Process Writing File to World Writable Path",
+  "origem": {
+    "id": "c051b68c-60f7-4022-b3ad-773bec7a225b",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_process_writing_file_to_world_writable_path.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon attempt at discovering a sensitive file from temporary or world writable directories",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-attempt-at-discovering-a-sensitive-file.md",
+    "motivo": "Termos do título: world, writable, file. Contexto: directorie. Variante de Uncommon attempt at discovering a sensitive file."
+  }
+}

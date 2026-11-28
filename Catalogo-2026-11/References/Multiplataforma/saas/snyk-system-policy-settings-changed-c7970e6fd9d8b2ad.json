@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c7970e6fd9d8b2ad",
+  "titulo": "Snyk System Policy Settings Changed",
+  "origem": {
+    "id": "Snyk.System.PolicySetting",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/snyk_rules/snyk_system_policysetting.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "SaaS",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Snyk.GroupAudit, Snyk.OrgAudit e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

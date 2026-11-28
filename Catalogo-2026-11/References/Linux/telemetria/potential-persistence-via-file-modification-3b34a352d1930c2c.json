@@ -1,0 +1,41 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3b34a352d1930c2c",
+  "titulo": "Potential Persistence via File Modification",
+  "origem": {
+    "id": "192657ba-ab0e-4901-89a2-911d611eee98",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/fim/persistence_suspicious_file_modifications.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1037",
+    "T1037.004",
+    "T1053",
+    "T1053.002",
+    "T1098",
+    "T1098.004",
+    "T1136",
+    "T1136.001",
+    "T1543",
+    "T1543.002",
+    "T1546",
+    "T1546.004",
+    "T1546.017",
+    "T1547",
+    "T1547.006",
+    "T1547.013",
+    "T1556",
+    "T1574",
+    "T1574.006",
+    "T1053.003",
+    "T1548",
+    "T1548.003",
+    "T1014"
+  ]
+}

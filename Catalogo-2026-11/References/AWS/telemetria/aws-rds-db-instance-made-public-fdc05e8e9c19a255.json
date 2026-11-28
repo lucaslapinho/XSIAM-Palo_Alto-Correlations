@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "fdc05e8e9c19a255",
+  "titulo": "AWS RDS DB Instance Made Public",
+  "origem": {
+    "id": "9efb3f79-b77b-466a-9fa0-3645d22d1e7f",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/persistence_rds_instance_made_public.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1133",
+    "T1556",
+    "T1556.009"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "fa3f4efd51a35475",
+  "titulo": "AWS SSM Session Manager Child Process Execution",
+  "origem": {
+    "id": "cf2b8cf5-3364-4396-b551-42aae9b6d37e",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/execution_aws_ssm_session_manager_child_process.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Criacao de Processo",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1059",
+    "T1059.004",
+    "T1059.001",
+    "T1651"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "An identity started an AWS SSM session",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-identity-started-an-aws-ssm-session.md",
+    "motivo": "Termos do título: ssm, session, aws. Plataforma: aws."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f98ea084e2cb6e15",
+  "titulo": "Abuse: Cloudflare Workers Hosted EvilTokens Domain Structure",
+  "origem": {
+    "id": "c7e2906c-1e51-5afd-93de-b79ba3dff278",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/abuse_cloudflare_workers_hosted_eviltokens_domain_structure.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, regex.icontains, strings.iends_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

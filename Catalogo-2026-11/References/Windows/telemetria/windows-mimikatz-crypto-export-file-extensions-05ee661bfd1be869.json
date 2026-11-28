@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "05ee661bfd1be869",
+  "titulo": "Windows Mimikatz Crypto Export File Extensions",
+  "origem": {
+    "id": "3a9a6806-16a8-4cda-8d73-b49d10a05b16",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_mimikatz_crypto_export_file_extensions.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Mimikatz command-line arguments",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/mimikatz-command-line-arguments.md",
+    "motivo": "O nativo identifica argumentos relacionados à coleta de credenciais. Conferir se a regra externa observa o binário, arquivo, argumento, acesso à memória ou outro artefato."
+  }
+}

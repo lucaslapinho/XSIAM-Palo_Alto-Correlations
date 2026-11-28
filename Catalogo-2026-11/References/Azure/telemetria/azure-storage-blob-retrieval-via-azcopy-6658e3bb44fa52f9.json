@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6658e3bb44fa52f9",
+  "titulo": "Azure Storage Blob Retrieval via AzCopy",
+  "origem": {
+    "id": "a8b3c4d5-e6f7-8901-a2b3-c4d5e6f78901",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/exfiltration_azure_storage_blob_download_azcopy_sas_token.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1567",
+    "T1567.002",
+    "T1530"
+  ]
+}

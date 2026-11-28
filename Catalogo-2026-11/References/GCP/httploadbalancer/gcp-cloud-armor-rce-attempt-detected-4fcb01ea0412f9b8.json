@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4fcb01ea0412f9b8",
+  "titulo": "GCP Cloud Armor RCE Attempt Detected",
+  "origem": {
+    "id": "GCP.CloudArmor.React2Shell.RCE.Attempt",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/gcp_http_lb_rules/gcp_cloud_armor_r2s_rce_attempt.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "GCP",
+  "servico": "HTTPLoadBalancer",
+  "status": "Avaliar dependências",
+  "motivo": "Requer GCP.HTTPLoadBalancer e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

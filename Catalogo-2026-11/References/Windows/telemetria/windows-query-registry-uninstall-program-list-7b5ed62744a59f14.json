@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7b5ed62744a59f14",
+  "titulo": "Windows Query Registry UnInstall Program List",
+  "origem": {
+    "id": "535fd4fc-7151-4062-9d7e-e896bea77bf6",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_query_registry_uninstall_program_list.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo extraído do Splunk requer mapeamento: object_file_path"
+}

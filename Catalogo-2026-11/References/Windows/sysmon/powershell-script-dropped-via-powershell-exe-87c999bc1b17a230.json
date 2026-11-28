@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "87c999bc1b17a230",
+  "titulo": "PowerShell Script Dropped Via PowerShell.EXE",
+  "origem": {
+    "id": "576426ad-0131-4001-ae01-be175da0c108",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/file/file_event/file_event_win_powershell_drop_powershell.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "frack113"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 11. Campos EventData nomeados: Image, TargetFilename.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "LOLBIN created a PSScriptPolicyTest PowerShell script file",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/lolbin-created-a-psscriptpolicytest-powershell-script-file.md",
+    "motivo": "Termos do título: script, powershell. Predicado-fonte e ficha nativa contêm powershell.exe."
+  }
+}

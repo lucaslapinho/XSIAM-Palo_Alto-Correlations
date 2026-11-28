@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c30ac78cd41897dc",
+  "titulo": "SQL Injection Strings In URI",
+  "origem": {
+    "id": "5513deaf-f49a-46c2-a6c8-3f111b5cb453",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/web/webserver_generic/web_sql_injection_in_access_logs.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Saw Win Naung, Nasreddine Bencherchali (Nextron Systems), Thurein Oo (Yoma Bank)"
+  },
+  "plataforma": "Webserver",
+  "servico": "webserver",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"category\":\"webserver\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1190"
+  ]
+}

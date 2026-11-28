@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e678c2def7dfa1ad",
+  "titulo": "AWS Decrypt SSM Parameters",
+  "origem": {
+    "id": "AWS.SSM.DecryptSSMParams",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_cloudtrail_rules/aws_ssm_decrypt_ssm_params.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Regra Panther depende de limiar, pré-filtro ou detecção declarativa.",
+  "mitre": [
+    "T1555"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "AWS SSM parameters retrieval",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-ssm-parameters-retrieval.md",
+    "motivo": "Há recuperação de parâmetros SSM. As equivalências de decriptação, tipos, listas de APIs e resultado não constam integralmente na descrição."
+  }
+}

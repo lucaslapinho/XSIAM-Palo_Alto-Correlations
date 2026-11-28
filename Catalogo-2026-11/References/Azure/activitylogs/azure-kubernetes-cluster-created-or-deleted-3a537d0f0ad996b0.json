@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3a537d0f0ad996b0",
+  "titulo": "Azure Kubernetes Cluster Created or Deleted",
+  "origem": {
+    "id": "9541f321-7cba-4b43-80fc-fbd1fb922808",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/activity_logs/azure_kubernetes_cluster_created_or_deleted.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Songer @austinsonger"
+  },
+  "plataforma": "Azure",
+  "servico": "activitylogs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"activitylogs\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1485",
+    "T1496",
+    "T1489"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "An Azure Kubernetes Cluster was created or deleted",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-azure-kubernetes-cluster-was-created-or-deleted.md",
+    "motivo": "Termos do título: cluster, kubernete, azure, delete, create. ATT&CK coincidente: T1485. Plataforma: azure, k8s."
+  }
+}

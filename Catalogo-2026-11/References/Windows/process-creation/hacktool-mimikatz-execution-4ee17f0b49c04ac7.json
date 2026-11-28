@@ -1,0 +1,29 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4ee17f0b49c04ac7",
+  "titulo": "HackTool - Mimikatz Execution",
+  "origem": {
+    "id": "a642964e-bead-4bed-8910-1bb4d63e3b4d",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_hktl_mimikatz_command_line.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Teymur Kheirkhabarov, oscd.community, David ANDRE (additional keywords), Tim Shelton"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows).",
+  "mitre": [
+    "T1003.001",
+    "T1003.002",
+    "T1003.004",
+    "T1003.005",
+    "T1003.006"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Mimikatz command-line arguments",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/mimikatz-command-line-arguments.md",
+    "motivo": "Termos do título: mimikatz. Contexto: argument."
+  }
+}

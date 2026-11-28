@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "07db20a526296b50",
+  "titulo": "Windows SubInAcl Execution",
+  "origem": {
+    "id": "12491419-1a6f-4af4-afc3-4e2052f0610e",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_subinacl_execution.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Nasreddine Bencherchali, Michael Haag, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Avaliar dependências",
+  "motivo": "Agregação, datamodel ou medidas do tstats requerem tradução específica."
+}

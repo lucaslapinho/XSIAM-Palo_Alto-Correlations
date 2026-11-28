@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d8999f03d90cda05",
+  "titulo": "Link to auto-downloaded disk image in encrypted zip",
+  "origem": {
+    "id": "b50f0cb1-67b8-570c-9b34-0de08ff52508",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_download_disk_image_in_encrypted_zip.yml",
+    "licenca": "MIT",
+    "autoria": "{'twitter': 'ajpc500'}"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, file.explode, ml.link_analysis, profile.by_sender, strings.ends_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

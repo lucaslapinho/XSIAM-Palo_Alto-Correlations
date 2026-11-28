@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cf3b9640705488f0",
+  "titulo": "Callback phishing via e-signature service",
+  "origem": {
+    "id": "ed37b4fd-22bb-5f55-92fa-215e42f5fe5a",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/callback_phishing_generic_esignature.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.ml_topic, beta.ocr, body.current_thread, file.message_screenshot, headers.auth_summary, headers.reply_to, ml.logo_detect, regex.icontains, regex.icount, strings.icontains, strings.replace_confusables.",
+  "mitre": [
+    "T1566"
+  ]
+}

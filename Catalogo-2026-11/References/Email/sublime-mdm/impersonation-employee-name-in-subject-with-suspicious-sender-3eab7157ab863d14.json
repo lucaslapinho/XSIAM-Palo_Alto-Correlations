@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3eab7157ab863d14",
+  "titulo": "Impersonation: Employee name in subject with suspicious sender",
+  "origem": {
+    "id": "bb0e78cc-e529-5bcc-b4af-524446e2c2ea",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/impersonation_employee_suspicious_sender.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: sender.display_name, sender.email, strings.contains.",
+  "mitre": [
+    "T1566"
+  ]
+}

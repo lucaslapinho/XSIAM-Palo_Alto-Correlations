@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ed90eb95c923eaa6",
+  "titulo": "Detect New Open S3 buckets",
+  "origem": {
+    "id": "2a9b80d3-6340-4345-b5ad-290bf3d0dac4",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/detect_new_open_s3_buckets.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Bhavin Patel, Patrick Bareiss, Splunk"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "AWS S3 bucket or object was exposed to public access",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-s3-bucket-or-object-was-exposed-to-public-access.md",
+    "motivo": "Termos do título: s3, bucket, open."
+  }
+}

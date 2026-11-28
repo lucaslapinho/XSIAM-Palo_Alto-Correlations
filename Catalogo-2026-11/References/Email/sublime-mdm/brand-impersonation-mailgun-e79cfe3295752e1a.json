@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e79cfe3295752e1a",
+  "titulo": "Brand impersonation: Mailgun",
+  "origem": {
+    "id": "59cc84e6-e16c-58e7-94ad-78dad315e5ab",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/impersonation_mailgun.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.html, file.message_screenshot, headers.auth_summary, headers.domains, headers.hops, ml.logo_detect, regex.icontains, sender.display_name, sender.email, strings.concat, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

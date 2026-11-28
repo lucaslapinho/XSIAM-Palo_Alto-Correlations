@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "db58c885de18c151",
+  "titulo": "AWS Create IAM Role OR Policy",
+  "origem": {
+    "id": "6388.13671",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/cloud/aws_create_iam_role_or_policy/aws_create_iam_role_or_policy-snowflake-awscloudtrail.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail AWS em amazon_aws_raw, com _time = eventTime e campos originais em camelCase. Janela móvel original de duas horas.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "IAM role was created",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/iam-role-was-created.md",
+    "motivo": "A documentação apresenta uma variante com indicadores anômalos e não assegura cobertura de toda criação de role. Quando aplicável, a origem inclui também criação de política."
+  }
+}

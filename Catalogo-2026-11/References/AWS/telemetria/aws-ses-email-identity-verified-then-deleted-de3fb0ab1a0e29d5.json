@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "de3fb0ab1a0e29d5",
+  "titulo": "AWS SES Email Identity Verified Then Deleted",
+  "origem": {
+    "id": "8e4bde35-125d-4eb3-9a2e-d7e77a053a08",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/resource_development_ses_identity_verified_then_deleted.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1583",
+    "T1583.001",
+    "T1070"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "An AWS SES identity was deleted",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-aws-ses-identity-was-deleted.md",
+    "motivo": "Sobrepõe a exclusão de identidade SES. A fonte usa sequência de verificação ou inclui chamadas sem exigir resultado de sucesso."
+  }
+}

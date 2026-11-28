@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8661cc445ce4ca56",
+  "titulo": "Deprecated - Sudo Heap-Based Buffer Overflow Attempt",
+  "origem": {
+    "id": "f37f3054-d40b-49ac-aa9b-a786c74c58b8",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/_deprecated/privilege_escalation_sudo_buffer_overflow.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "_Deprecated",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica threshold no XSIAM.",
+  "mitre": [
+    "T1068",
+    "T1548",
+    "T1548.003"
+  ]
+}

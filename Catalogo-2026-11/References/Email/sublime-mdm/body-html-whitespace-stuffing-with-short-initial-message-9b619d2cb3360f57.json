@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9b619d2cb3360f57",
+  "titulo": "Body: HTML whitespace stuffing with short initial message",
+  "origem": {
+    "id": "f8a3c1d2-7e4b-4a9f-b6c8-2d1e5f3a7b9c",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/body_whitespace_stuffing_short_lure.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.html, headers.auth_summary, headers.in_reply_to, headers.references, headers.reply_to, ml.nlu_classifier, regex.count, regex.icontains, sender.email, strings.ends_with, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

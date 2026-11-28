@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9f5c34bef582f981",
+  "titulo": "HTTP Base64 Activity With JVM Errors",
+  "origem": {
+    "id": "26f87d5e-671f-402c-9cb7-7e57816ef22e",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/http_base64_activity_with_jvm_errors.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Nasreddine Bencherchali, Onur Mustafa Erdogan, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Application",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

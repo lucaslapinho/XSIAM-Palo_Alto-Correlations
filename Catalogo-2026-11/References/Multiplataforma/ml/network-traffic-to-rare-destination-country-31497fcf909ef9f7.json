@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "31497fcf909ef9f7",
+  "titulo": "Network Traffic to Rare Destination Country",
+  "origem": {
+    "id": "35f86980-1fb1-4dff-b311-3be941549c8d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/ml/ml_rare_destination_country.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Ml",
+  "status": "Avaliar dependências",
+  "motivo": "machine_learning: mapear a fonte ECS e preservar a semântica machine_learning no XSIAM.",
+  "mitre": [
+    "T1566",
+    "T1566.001",
+    "T1566.002",
+    "T1071",
+    "T1105",
+    "T1041",
+    "T1048",
+    "T1204",
+    "T1204.001",
+    "T1204.002"
+  ]
+}

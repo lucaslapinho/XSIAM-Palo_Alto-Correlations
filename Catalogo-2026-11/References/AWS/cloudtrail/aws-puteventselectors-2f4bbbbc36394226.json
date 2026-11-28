@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2f4bbbbc36394226",
+  "titulo": "AWS PutEventSelectors",
+  "origem": {
+    "id": "28427.51738",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/cloud/aws_puteventselectors/aws_puteventselectors-splunk-awscloudtrail.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Disable AWS audit logs through Event Selectors",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/disable-aws-audit-logs-through-event-selectors.md",
+    "motivo": "Há modificação de seletores CloudTrail. Resultado da chamada, seleção de eventos de gerenciamento e valores além da simples alteração precisam ser distinguidos na origem."
+  }
+}

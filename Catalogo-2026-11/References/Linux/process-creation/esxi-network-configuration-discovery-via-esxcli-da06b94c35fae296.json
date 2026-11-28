@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "da06b94c35fae296",
+  "titulo": "ESXi Network Configuration Discovery Via ESXCLI",
+  "origem": {
+    "id": "33e814e0-1f00-4e43-9c34-31fb7ae2b174",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/process_creation/proc_creation_lnx_esxcli_network_discovery.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Cedric Maurugeon"
+  },
+  "plataforma": "Linux",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (linux).",
+  "mitre": [
+    "T1033",
+    "T1007",
+    "T1059.012"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon esxcli logging or time configuration command",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-esxcli-logging-or-time-configuration-command.md",
+    "motivo": "Termos do título: esxcli, configuration. ATT&CK coincidente: T1059.012."
+  }
+}

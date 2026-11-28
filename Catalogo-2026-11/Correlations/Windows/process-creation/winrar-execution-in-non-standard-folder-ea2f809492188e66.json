@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 502278,
+    "name": "CAT_WINDOWS_WinRAR Execution in Non-Standard Folder [ea2f8094]",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para Description.\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter agent_os_type = ENUM.AGENT_OS_WINDOWS\n| filter event_type = ENUM.PROCESS and event_sub_type = ENUM.PROCESS_START\n| alter pe_description = action_process_file_info -> description\n| filter (((action_process_image_path != null and (action_process_image_path ~= \"\"\"(?is)^.*\\\\x5crar\\\\x2eexe$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*\\\\x5cwinrar\\\\x2eexe$\"\"\")) or (pe_description != null and (pe_description = \"Command line RAR\" or pe_description = \"WinRAR\"))) and (not (((action_process_image_path != null and action_process_image_path ~= \"\"\"(?is)^.*\\\\x5cUnRAR\\\\x2eexe$\"\"\") or (action_process_image_path != null and (action_process_image_path ~= \"\"\"(?is)^.*:\\\\x5cProgram Files \\\\x28x86\\\\x29\\\\x5cWinRAR\\\\x5c.*$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*:\\\\x5cProgram Files\\\\x5cWinRAR\\\\x5c.*$\"\"\"))))) and (not ((action_process_image_path != null and action_process_image_path ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cTemp\\\\x5c.*$\"\"\"))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_winrar_uncommon_folder_execution.yml | Autoria Florian Roth (Nextron Systems), Tigzy",
+    "alert_name": "CAT_WINDOWS_WinRAR Execution in Non-Standard Folder [ea2f8094]",
+    "alert_category": "COLLECTION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra WinRAR Execution in Non-Standard Folder. Endpoint $agent_hostname . Autoria da regra Sigma Florian Roth (Nextron Systems), Tigzy.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0009 - Collection": [
+        "T1560.001 - Archive Collected Data: Archive via Utility"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

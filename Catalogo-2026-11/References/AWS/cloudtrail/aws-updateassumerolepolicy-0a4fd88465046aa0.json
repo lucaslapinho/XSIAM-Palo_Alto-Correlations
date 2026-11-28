@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0a4fd88465046aa0",
+  "titulo": "AWS UpdateAssumeRolePolicy",
+  "origem": {
+    "id": "28420.51735",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/cloud/aws_updateassumerolepolicy/aws_updateassumerolepolicy-splunk-awscloudtrail.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "IAM role trust policy modification",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/iam-role-trust-policy-modification.md",
+    "motivo": "O Analytics descreve a atualização da relação de confiança. O autor da chamada, a exposição solicitada, o resultado ou o histórico têm condições próprias na origem."
+  }
+}

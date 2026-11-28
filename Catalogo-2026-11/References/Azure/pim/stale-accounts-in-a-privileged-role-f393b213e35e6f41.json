@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f393b213e35e6f41",
+  "titulo": "Stale Accounts In A Privileged Role",
+  "origem": {
+    "id": "e402c26a-267a-45bd-9615-bd9ceda6da85",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/privileged_identity_management/azure_pim_account_stale.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Mark Morowczynski '@markmorow', Gloria Lee, '@gleeiamglo'"
+  },
+  "plataforma": "Azure",
+  "servico": "pim",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"pim\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1078"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Privileged role used by Azure application",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/privileged-role-used-by-azure-application.md",
+    "motivo": "Termos do título: privileged, role. Plataforma: azure."
+  }
+}

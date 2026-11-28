@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "03f59d6226ff4d40",
+  "titulo": "Decoded Payload Piped to Interpreter Detected via Defend for Containers",
+  "origem": {
+    "id": "0fb83aa0-3d17-41e9-b09c-56397bf7a7d9",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/cloud_defend/defense_evasion_decoded_payload_piped_to_interpreter.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1027",
+    "T1027.010",
+    "T1140",
+    "T1059",
+    "T1059.004",
+    "T1059.006",
+    "T1059.011",
+    "T1204",
+    "T1204.002"
+  ]
+}

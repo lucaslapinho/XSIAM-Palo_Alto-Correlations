@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "41061e78f2613b4a",
+  "titulo": "Huawei BGP Authentication Failures",
+  "origem": {
+    "id": "a557ffe6-ac54-43d2-ae69-158027082350",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/network/huawei/bgp/huawei_bgp_auth_failed.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Tim Brown"
+  },
+  "plataforma": "Huawei",
+  "servico": "bgp",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"huawei\",\"service\":\"bgp\",\"definition\":\"Requirements: huawei bgp logs need to be enabled and ingested\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1078",
+    "T1110",
+    "T1557"
+  ]
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 502198,
+    "name": "CAT_MACOS_Macos Remote System Discovery [e371994d]",
+    "severity": "SEV_020_LOW",
+    "xql_query": "// Telemetria de início de processo Cortex EDR (macos).\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter agent_os_type = ENUM.AGENT_OS_MAC\n| filter event_type = ENUM.PROCESS and event_sub_type = ENUM.PROCESS_START\n| filter (((action_process_image_path != null and action_process_image_path ~= \"\"\"(?is)^.*/arp$\"\"\") and (action_process_image_command_line != null and action_process_image_command_line contains \"-a\")) or ((action_process_image_path != null and action_process_image_path ~= \"\"\"(?is)^.*/ping$\"\"\") and (action_process_image_command_line != null and (action_process_image_command_line contains \" 10.\" or action_process_image_command_line contains \" 192.168.\" or action_process_image_command_line contains \" 172.16.\" or action_process_image_command_line contains \" 172.17.\" or action_process_image_command_line contains \" 172.18.\" or action_process_image_command_line contains \" 172.19.\" or action_process_image_command_line contains \" 172.20.\" or action_process_image_command_line contains \" 172.21.\" or action_process_image_command_line contains \" 172.22.\" or action_process_image_command_line contains \" 172.23.\" or action_process_image_command_line contains \" 172.24.\" or action_process_image_command_line contains \" 172.25.\" or action_process_image_command_line contains \" 172.26.\" or action_process_image_command_line contains \" 172.27.\" or action_process_image_command_line contains \" 172.28.\" or action_process_image_command_line contains \" 172.29.\" or action_process_image_command_line contains \" 172.30.\" or action_process_image_command_line contains \" 172.31.\" or action_process_image_command_line contains \" 127.\" or action_process_image_command_line contains \" 169.254.\"))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/macos/process_creation/proc_creation_macos_remote_system_discovery.yml | Autoria Alejandro Ortuno, oscd.community",
+    "alert_name": "CAT_MACOS_Macos Remote System Discovery [e371994d]",
+    "alert_category": "DISCOVERY",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Macos Remote System Discovery. Endpoint $agent_hostname . Autoria da regra Sigma Alejandro Ortuno, oscd.community.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0007 - Discovery": [
+        "T1018 - Remote System Discovery"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

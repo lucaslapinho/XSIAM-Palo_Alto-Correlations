@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "afeffa7dcc0ccecd",
+  "titulo": "AWS Attach IAM user Role OR Policy",
+  "origem": {
+    "id": "6389.13672",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/cloud/aws_attach_iam_user_role_or_policy/aws_attach_iam_user_role_or_policy-snowflake-awscloudtrail.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail AWS em amazon_aws_raw, com _time = eventTime e campos originais em camelCase. Janela móvel original de duas horas.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "IAM policy was attached to role",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/iam-policy-was-attached-to-role.md",
+    "motivo": "A origem inclui diferentes ações como PutRolePolicy e AttachRolePolicy. A página cobre a vinculação da política a uma role."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "dc6eaf3a3a2e4864",
+  "titulo": "Cloudflare React2Shell RCE Attempt Detected",
+  "origem": {
+    "id": "Cloudflare.Firewall.React2Shell.RCE",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/cloudflare_rules/cloudflare_react2shell_rce_attempt.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Cloudflare",
+  "servico": "Firewall",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Cloudflare.Firewall e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

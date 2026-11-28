@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "268fda3ef9d9fdf3",
+  "titulo": "AWS EKS Creation or Modification of Sensitive Role",
+  "origem": {
+    "id": "138a471a-73c9-5eda-a7da-d4c82967961d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/persistence_sensitive_role_creation_or_modification_aws_eks.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1098",
+    "T1098.006"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "An AWS EKS cluster was created or deleted",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-aws-eks-cluster-was-created-or-deleted.md",
+    "motivo": "Termos do título: eks, aws, create. Contexto: cluster. Plataforma: aws."
+  }
+}

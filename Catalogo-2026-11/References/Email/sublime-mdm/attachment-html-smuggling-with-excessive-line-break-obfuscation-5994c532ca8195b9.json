@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5994c532ca8195b9",
+  "titulo": "Attachment: HTML smuggling with excessive line break obfuscation",
+  "origem": {
+    "id": "7e901440-5751-5d94-8b2d-47eb3c0e2b9d",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_html_smuggling_line_break_obfuscation.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: file.explode, regex.contains, strings.contains, strings.strings.",
+  "mitre": [
+    "T1566"
+  ]
+}

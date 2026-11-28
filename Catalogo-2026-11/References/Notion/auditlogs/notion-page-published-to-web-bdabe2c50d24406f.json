@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bdabe2c50d24406f",
+  "titulo": "Notion Page Published to Web",
+  "origem": {
+    "id": "Notion.PageSharedToWeb",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/notion_rules/notion_page_shared_to_web.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Notion",
+  "servico": "AuditLogs",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Notion.AuditLogs e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

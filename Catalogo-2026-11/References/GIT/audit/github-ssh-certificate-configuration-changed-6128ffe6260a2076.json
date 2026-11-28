@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6128ffe6260a2076",
+  "titulo": "Github SSH Certificate Configuration Changed",
+  "origem": {
+    "id": "2f575940-d85e-4ddc-af13-17dad6f1a0ef",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/github/audit/github_ssh_certificate_config_changed.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Romain Gaillard (@romain-gaillard)"
+  },
+  "plataforma": "GIT",
+  "servico": "audit",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"github\",\"service\":\"audit\",\"definition\":\"Requirements: The audit log streaming feature must be enabled to be able to receive such logs. You can enable following the documentation here: https://docs.github.com/en/enterprise-cloud@latest/admin/monitoring-activity-in-your-enterprise/reviewing-audit-logs-for-your-enterprise/streaming-the-audit-log-for-your-enterprise#setting-up-audit-log-streaming\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1078.004"
+  ]
+}

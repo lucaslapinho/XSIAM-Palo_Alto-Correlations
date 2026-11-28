@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e3e26c95b1a7cf6e",
+  "titulo": "Impersonation: Suspected supplier impersonation with suspicious content",
+  "origem": {
+    "id": "63d8b1ce-7409-58d9-aa78-fffba12bba29",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/impersonation_suspected_supplier_payment_request.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.links, body.plain, headers.in_reply_to, headers.references, headers.reply_to, ml.nlu_classifier, network.whois, profile.by_sender_domain, sender.email, strings.contains, strings.ends_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "200e272ea11e9975",
+  "titulo": "Link: URL using underscore-dot substitution in display text",
+  "origem": {
+    "id": "802edfc6-5031-59bb-831b-16d0772b2b96",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_obfuscation_underscore_dot_substitution.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, strings.contains, strings.parse_url, strings.starts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

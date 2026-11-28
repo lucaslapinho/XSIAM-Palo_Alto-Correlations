@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "14ff68284e502f92",
+  "titulo": "Suspicious Cross-User Process Spawn",
+  "origem": {
+    "id": "d2b7a134-9c3e-4f8a-b56d-e0c1f8a29b47",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_susp_cross_user_process_spawn.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Swachchhanda Shrawan Poudel (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Avaliar dependências",
+  "motivo": "Modificador Sigma exige revisão: User|fieldref",
+  "mitre": [
+    "T1055",
+    "T1134"
+  ]
+}

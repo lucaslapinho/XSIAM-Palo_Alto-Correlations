@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bd49e4518ca2e648",
+  "titulo": "End User Consent",
+  "origem": {
+    "id": "9b2cc4c4-2ad4-416d-8e8e-ee6aa6f5035a",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/audit_logs/azure_app_end_user_consent.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Bailey Bercik '@baileybercik', Mark Morowczynski '@markmorow'"
+  },
+  "plataforma": "Azure",
+  "servico": "auditlogs",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"auditlogs\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1528"
+  ]
+}

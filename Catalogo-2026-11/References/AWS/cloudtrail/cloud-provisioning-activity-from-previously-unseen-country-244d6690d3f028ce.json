@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "244d6690d3f028ce",
+  "titulo": "Cloud Provisioning Activity From Previously Unseen Country",
+  "origem": {
+    "id": "94994255-3acf-4213-9b3f-0494df03bb31",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/cloud_provisioning_activity_from_previously_unseen_country.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Rico Valdez, Bhavin Patel, Splunk"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

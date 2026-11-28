@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "268c9c58f2bc0d66",
+  "titulo": "Decoy IAM Assumed",
+  "origem": {
+    "id": "Decoy.IAM.Assumed",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_securityfinding_rules/decoy_iam_assumed.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "SecurityFindingFormat",
+  "status": "Avaliar dependências",
+  "motivo": "Requer AWS.SecurityFindingFormat e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

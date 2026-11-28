@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "07039b72dcc0936b",
+  "titulo": "Cisco IOS XE WebUI Login From IOSd Local Port",
+  "origem": {
+    "id": "77a1751f-552f-456c-b9ae-cdb66eec3e42",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/cisco_ios_xe_webui_login_from_iosd_local_port.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Nasreddine Bencherchali"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Application",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

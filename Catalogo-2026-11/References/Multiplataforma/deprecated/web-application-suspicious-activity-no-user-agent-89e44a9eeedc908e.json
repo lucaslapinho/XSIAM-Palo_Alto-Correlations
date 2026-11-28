@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "89e44a9eeedc908e",
+  "titulo": "Web Application Suspicious Activity: No User Agent",
+  "origem": {
+    "id": "43303fd4-4839-4e48-b2b2-803ab060758d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/_deprecated/apm_null_user_agent.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "_Deprecated",
+  "status": "Avaliar dependências",
+  "motivo": "Filtros ou exceções adicionais externos à query."
+}

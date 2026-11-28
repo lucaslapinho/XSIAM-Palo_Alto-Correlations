@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ec3d0cbc23fb8d74",
+  "titulo": "Targeting: Specific AOL address",
+  "origem": {
+    "id": "c10dfad4-a040-5969-8659-e9c62ade0dc7",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/header_me_aol.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: campos de mensagem, funções ou listas da regra.",
+  "mitre": [
+    "T1566"
+  ]
+}

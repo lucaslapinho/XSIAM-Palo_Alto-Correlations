@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b9f401139abe7d56",
+  "titulo": "Link: Secure SharePoint file share from new or unusual sender",
+  "origem": {
+    "id": "74ed3020-50f8-5237-8a4d-bd7665a815aa",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_secure_sharepoint_file.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.profile, body.current_thread, body.links, body.plain, profile.by_sender_email, sender.email, strings.icontains, strings.like, strings.parse_domain.",
+  "mitre": [
+    "T1566"
+  ]
+}

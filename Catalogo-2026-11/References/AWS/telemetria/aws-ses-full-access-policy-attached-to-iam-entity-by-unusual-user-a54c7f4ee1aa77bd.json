@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a54c7f4ee1aa77bd",
+  "titulo": "AWS SES Full Access Policy Attached to IAM Entity by Unusual User",
+  "origem": {
+    "id": "d2e3f4a5-b6c7-8901-bcde-f23456789012",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/persistence_iam_ses_fullaccess_policy_attached_by_unusual_user.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1098",
+    "T1098.003",
+    "T1608"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "IAM policy was attached to group",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/iam-policy-was-attached-to-group.md",
+    "motivo": "A busca especifica política privilegiada ou histórico da identidade. O Analytics documenta a associação ao grupo, sem comprovar estes critérios."
+  }
+}

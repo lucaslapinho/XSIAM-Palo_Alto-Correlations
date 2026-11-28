@@ -1,0 +1,29 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2a2a320532a79666",
+  "titulo": "AWS S3 Unauthenticated Bucket Access by Rare Source",
+  "origem": {
+    "id": "59bf26c2-bcbe-11ef-a215-f661ea17fbce",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/collection_s3_unauthenticated_bucket_access_by_rare_source.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1530",
+    "T1619",
+    "T1485",
+    "T1565",
+    "T1565.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "AWS S3 bucket or object was exposed to public access",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-s3-bucket-or-object-was-exposed-to-public-access.md",
+    "motivo": "Termos do título: s3, bucket, access, aws. Contexto: object. Plataforma: aws."
+  }
+}

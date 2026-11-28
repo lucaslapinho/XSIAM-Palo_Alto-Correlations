@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7136e8075db63afd",
+  "titulo": "Notion SAML SSO Configuration Changed",
+  "origem": {
+    "id": "Notion.SAML.SSO.Configuration.Changed",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/notion_rules/notion_workspace_settings_enforce_saml_sso_config_updated.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Notion",
+  "servico": "AuditLogs",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Notion.AuditLogs e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

@@ -1,0 +1,29 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "17e9bf516548ddc2",
+  "titulo": "AWS EC2 Network Access Control List Creation",
+  "origem": {
+    "id": "39144f38-5284-4f8e-a2ae-e3fd628d90b0",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/persistence_ec2_network_acl_creation.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw; confirmar projeção de campos e tipos do JSON. Semântica de event.outcome segundo o pipeline aws.cloudtrail da Elastic; aplicar intervalo original no Query Center.",
+  "mitre": [
+    "T1133",
+    "T1562",
+    "T1562.007",
+    "T1578",
+    "T1578.005"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "AWS network ACL rule creation",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-network-acl-rule-creation.md",
+    "motivo": "Há sobreposição na criação de regra de ACL. A fonte inclui criação da ACL, substituição de regra, controles de abertura ou contexto da identidade."
+  }
+}

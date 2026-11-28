@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3a1c0b9f7d95059a",
+  "titulo": "Google Cloud SQL Database Modified or Deleted",
+  "origem": {
+    "id": "f346bbd5-2c4e-4789-a221-72de7685090d",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/gcp/audit/gcp_sql_database_modified_or_deleted.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Songer @austinsonger"
+  },
+  "plataforma": "GCP",
+  "servico": "gcp.audit",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"gcp\",\"service\":\"gcp.audit\"} e os campos dos seletores no dataset XSIAM correspondente."
+}

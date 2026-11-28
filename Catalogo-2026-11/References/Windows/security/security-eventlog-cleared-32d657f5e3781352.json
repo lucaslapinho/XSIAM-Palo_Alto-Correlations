@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "32d657f5e3781352",
+  "titulo": "Security Eventlog Cleared",
+  "origem": {
+    "id": "d99b79d2-0a6f-4f46-ad8b-260b6e17f982",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/win_security_audit_log_cleared.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "Security",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer o dataset microsoft_windows_raw e ingestão do canal Security com event_id e provider_name.",
+  "mitre": [
+    "T1685.005"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Windows Event Log was cleared using wevtutil.exe",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/windows-event-log-was-cleared-using-wevtutil-exe.md",
+    "motivo": "A origem observa o evento de log já limpo, independente da ferramenta. O detector oficial observa limpeza por wevtutil.exe através do agente; outros mecanismos podem produzir os mesmos eventos de auditoria."
+  }
+}

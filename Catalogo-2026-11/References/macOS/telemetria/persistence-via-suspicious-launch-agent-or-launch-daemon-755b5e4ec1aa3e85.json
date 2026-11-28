@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "755b5e4ec1aa3e85",
+  "titulo": "Persistence via Suspicious Launch Agent or Launch Daemon",
+  "origem": {
+    "id": "62ba8542-1246-4647-9b84-98aa1bc0760a",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/persistence_suspicious_launch_agent_or_launch_daemon.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1547",
+    "T1543",
+    "T1543.001",
+    "T1543.004",
+    "T1647"
+  ]
+}

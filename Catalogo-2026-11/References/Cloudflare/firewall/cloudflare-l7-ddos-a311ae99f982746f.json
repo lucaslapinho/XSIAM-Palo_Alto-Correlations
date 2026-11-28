@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a311ae99f982746f",
+  "titulo": "Cloudflare L7 DDoS",
+  "origem": {
+    "id": "Cloudflare.Firewall.L7DDoS",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/cloudflare_rules/cloudflare_firewall_ddos.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Cloudflare",
+  "servico": "Firewall",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Cloudflare.Firewall e tradução de função rule(event), limiar 100 e dependências utilizadas."
+}

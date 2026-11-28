@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8d390886bd7c2555",
+  "titulo": "Amazon Machine Image (AMI) Modified to Allow Public Access",
+  "origem": {
+    "id": "AWS.CloudTrail.AMIModifiedForPublicAccess",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_cloudtrail_rules/aws_ami_modified_for_public_access.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Avaliar dependências",
+  "motivo": "O predicado Panther usa uma constante dinâmica.",
+  "mitre": [
+    "T1537"
+  ]
+}

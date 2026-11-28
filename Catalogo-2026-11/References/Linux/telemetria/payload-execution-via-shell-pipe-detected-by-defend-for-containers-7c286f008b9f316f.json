@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7c286f008b9f316f",
+  "titulo": "Payload Execution via Shell Pipe Detected by Defend for Containers",
+  "origem": {
+    "id": "a750bbcc-863f-41ef-9924-fd8224e23694",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/cloud_defend/execution_payload_downloaded_and_piped_to_shell.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1059",
+    "T1059.004",
+    "T1059.006",
+    "T1071",
+    "T1105"
+  ]
+}

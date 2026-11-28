@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "918c5df625f8e696",
+  "titulo": "Windows Browser Process Launched with Unusual Flags",
+  "origem": {
+    "id": "841e2abc-0442-4e7f-b445-b22680632a08",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_browser_process_launched_with_unusual_flags.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Avaliar dependências",
+  "motivo": "Tipo de literal sem correspondência."
+}

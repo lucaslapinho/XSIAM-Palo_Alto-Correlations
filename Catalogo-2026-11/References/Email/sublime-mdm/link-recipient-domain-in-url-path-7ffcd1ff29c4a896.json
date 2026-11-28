@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7ffcd1ff29c4a896",
+  "titulo": "Link: Recipient domain in URL path",
+  "origem": {
+    "id": "de08731f-5fce-56bc-91b3-53b40d99278e",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_recipient_domain_in_path.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, headers.auth_summary, profile.by_sender, sender.email, strings.concat, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

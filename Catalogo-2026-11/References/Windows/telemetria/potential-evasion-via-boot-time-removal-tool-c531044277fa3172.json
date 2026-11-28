@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c531044277fa3172",
+  "titulo": "Potential Evasion via Boot Time Removal Tool",
+  "origem": {
+    "id": "942c8f59-f01c-4dc0-a05f-2f5bba836ad8",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_boot_time_removal_tool.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1564",
+    "T1564.004",
+    "T1112",
+    "T1562",
+    "T1562.001",
+    "T1543",
+    "T1543.003"
+  ]
+}

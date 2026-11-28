@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3a471005b535bcb4",
+  "titulo": "Windows Defender Disabled via Registry Modification",
+  "origem": {
+    "id": "2ffa1f1e-b6db-47fa-994b-1512743847eb",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_defender_disabled_via_registry.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1112",
+    "T1562",
+    "T1562.001",
+    "T1562.006"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Disable Microsoft Defender Antivirus via registry",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/disable-microsoft-defender-antivirus-via-registry.md",
+    "motivo": "Ambos tratam desativação pelo registro. A regra lista nomes de valores, tipos e/ou dados exigidos. A ficha oficial não discrimina as chaves e os valores cobertos, por isso a equivalência integral permanece pendente."
+  }
+}

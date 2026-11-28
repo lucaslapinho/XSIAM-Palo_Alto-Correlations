@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4b8bc3985c0e16c6",
+  "titulo": "First Time Seen DNS Query to RMM Domain",
+  "origem": {
+    "id": "e5f6a7b8-c9d0-8e1f-2a3b-4c5d6e7f8a9b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/command_and_control_dns_rmm_domains_non_browser.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1219",
+    "T1219.002"
+  ]
+}

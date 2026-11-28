@@ -1,0 +1,44 @@
+[
+  {
+    "rule_id": 500707,
+    "name": "CAT_WINDOWS_Microsoft Build Engine Started by an Office Application [482bb89b]",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Criação de processo em xdr_data. O pai corresponde ao processo pai registrado pelo SO. Validar cobertura do agente, campos nulos, escopo dos índices Elastic e intervalo original no Query Center.\nconfig case_sensitive = true\n| dataset = xdr_data\n| filter event_type = ENUM.PROCESS and event_sub_type = ENUM.PROCESS_START\n| filter (((agent_os_type = ENUM.AGENT_OS_WINDOWS) and (action_process_image_name ~= \"\"\"(?is)\\\\AMSBuild\\\\.exe\\\\z\"\"\")) and (os_actor_process_image_name ~= \"\"\"(?is)\\\\Aeqnedt32\\\\.exe\\\\z\"\"\" or os_actor_process_image_name ~= \"\"\"(?is)\\\\Aexcel\\\\.exe\\\\z\"\"\" or os_actor_process_image_name ~= \"\"\"(?is)\\\\Afltldr\\\\.exe\\\\z\"\"\" or os_actor_process_image_name ~= \"\"\"(?is)\\\\Amsaccess\\\\.exe\\\\z\"\"\" or os_actor_process_image_name ~= \"\"\"(?is)\\\\Amspub\\\\.exe\\\\z\"\"\" or os_actor_process_image_name ~= \"\"\"(?is)\\\\Aoutlook\\\\.exe\\\\z\"\"\" or os_actor_process_image_name ~= \"\"\"(?is)\\\\Apowerpnt\\\\.exe\\\\z\"\"\" or os_actor_process_image_name ~= \"\"\"(?is)\\\\Awinword\\\\.exe\\\\z\"\"\"))\n| fields _time, agent_hostname, agent_os_type, action_process_image_name, action_process_image_path, action_process_image_command_line, os_actor_process_image_name, os_actor_process_image_path, os_actor_process_command_line",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Elastic Detection Rules (Elastic-2.0). Origem https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_execution_msbuild_started_by_office_app.toml | Autoria Elastic",
+    "alert_name": "CAT_WINDOWS_Microsoft Build Engine Started by an Office Application [482bb89b]",
+    "alert_category": "EVASION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Microsoft Build Engine Started by an Office Application.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0005 - Stealth": [
+        "T1127 - Trusted Developer Utilities Proxy Execution",
+        "T1127.001 - Trusted Developer Utilities Proxy Execution: MSBuild"
+      ],
+      "TA0002 - Execution": [
+        "T1127 - Trusted Developer Utilities Proxy Execution",
+        "T1127.001 - Trusted Developer Utilities Proxy Execution: MSBuild",
+        "T1204 - User Execution",
+        "T1204.002 - User Execution: Malicious File"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

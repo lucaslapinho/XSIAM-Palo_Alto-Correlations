@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4cf3570a9e17e58c",
+  "titulo": "Okta New Device Enrolled on Account",
+  "origem": {
+    "id": "bb27cbce-d4de-432c-932f-2e206e9130fb",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/okta_new_device_enrolled_on_account.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Mauricio Velazco, Splunk"
+  },
+  "plataforma": "Okta",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

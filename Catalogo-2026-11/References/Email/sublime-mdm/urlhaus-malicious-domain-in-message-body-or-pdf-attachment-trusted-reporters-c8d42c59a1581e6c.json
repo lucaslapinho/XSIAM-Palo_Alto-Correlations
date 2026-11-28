@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c8d42c59a1581e6c",
+  "titulo": "URLhaus: Malicious domain in message body or pdf attachment (trusted reporters)",
+  "origem": {
+    "id": "cfca2986-0daa-582c-a379-fb0a31329847",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/urlhaus_malicious_dom_in_body_or_pdf.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, file.explode.",
+  "mitre": [
+    "T1566"
+  ]
+}

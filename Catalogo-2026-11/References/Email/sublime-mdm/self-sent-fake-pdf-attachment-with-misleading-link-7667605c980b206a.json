@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7667605c980b206a",
+  "titulo": "Self-sent fake PDF attachment with misleading link",
+  "origem": {
+    "id": "8a285d2e-3e40-5dfa-b269-947011663a5a",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/deceptive_pdf_attachment_mention.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.html, regex.icontains, sender.email, strings.concat, strings.icontains, strings.iends_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

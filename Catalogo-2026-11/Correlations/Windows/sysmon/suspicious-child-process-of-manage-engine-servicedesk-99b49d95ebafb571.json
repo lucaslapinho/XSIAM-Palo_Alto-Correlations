@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 501492,
+    "name": "CAT_WINDOWS_Suspicious Child Process Of Manage Engine ServiceDesk [99b49d95]",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: CommandLine, Image, ParentImage.\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter event_type = ENUM.EVENT_LOG\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 1\n| alter sm_commandline = json_extract_scalar(action_evtlog_data_fields, \"$.CommandLine\")\n| alter sm_image = json_extract_scalar(action_evtlog_data_fields, \"$.Image\")\n| alter sm_parentimage = json_extract_scalar(action_evtlog_data_fields, \"$.ParentImage\")\n| filter (((sm_parentimage != null and (sm_parentimage ~= \"\"\"(?is)^.*\\\\x5cManageEngine\\\\x5cServiceDesk\\\\x5c.*$\"\"\" and sm_parentimage ~= \"\"\"(?is)^.*\\\\x5cjava\\\\x2eexe.*$\"\"\")) and (sm_image != null and (sm_image ~= \"\"\"(?is)^.*\\\\x5cAppVLP\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cbash\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cbitsadmin\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5ccalc\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5ccertutil\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5ccscript\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5ccurl\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cforfiles\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cmftrace\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cmshta\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cnet\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cnet1\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cnotepad\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cpowershell\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cpwsh\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cquery\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5creg\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cschtasks\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cscrcons\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5csh\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5csysteminfo\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cwhoami\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cwmic\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cwscript\\\\x2eexe$\"\"\"))) and (not (((sm_image != null and (sm_image ~= \"\"\"(?is)^.*\\\\x5cnet\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cnet1\\\\x2eexe$\"\"\")) and (sm_commandline != null and sm_commandline contains \" stop\")))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_java_manageengine_susp_child_process.yml | Autoria Florian Roth (Nextron Systems)",
+    "alert_name": "CAT_WINDOWS_Suspicious Child Process Of Manage Engine ServiceDesk [99b49d95]",
+    "alert_category": "OTHER",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Suspicious Child Process Of Manage Engine ServiceDesk. Endpoint $agent_hostname . Autoria da regra Sigma Florian Roth (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0011 - Command and Control": [
+        "T1102 - Web Service"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

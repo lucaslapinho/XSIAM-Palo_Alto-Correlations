@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2e5e5364c8e316b6",
+  "titulo": "Suspicious mailer received from Gmail servers",
+  "origem": {
+    "id": "f05f04ee-1234-5a28-98d9-54510c62e1f6",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/asr_suspicious_mailer_gmail.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: headers.hops, headers.mailer, headers.return_path, profile.by_sender, strings.ilike.",
+  "mitre": [
+    "T1566"
+  ]
+}

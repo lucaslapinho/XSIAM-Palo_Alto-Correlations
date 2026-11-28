@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "32832ef8ceada784",
+  "titulo": "Link: Compromised WordPress site redirecting to suspicious root domain",
+  "origem": {
+    "id": "000b77ad-5a28-55b9-b436-4e02524f7eb5",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_wordpress_redirect_root.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, ml.link_analysis, regex.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

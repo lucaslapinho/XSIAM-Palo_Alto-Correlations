@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a00166e73f151180",
+  "titulo": "Open Redirect: Google domain with /url path and suspicious indicators",
+  "origem": {
+    "id": "fc5adf74-6a39-5285-9737-3539a0542313",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_google_open_redirect_with_suspicious_indicators.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.html, body.links, file.explode, file.message_screenshot, headers.auth_summary, headers.in_reply_to, headers.references, ml.logo_detect, ml.nlu_classifier, regex.contains, regex.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

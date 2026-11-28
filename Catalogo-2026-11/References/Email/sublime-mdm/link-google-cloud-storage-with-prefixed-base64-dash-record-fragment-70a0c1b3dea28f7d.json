@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "70a0c1b3dea28f7d",
+  "titulo": "Link: Google Cloud Storage with prefixed base64 dash-record fragment",
+  "origem": {
+    "id": "083bd39c-2486-5cda-9037-9bf01e652a6d",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_storage_google_dashpack.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, regex.imatch, regex.match, strings.decode_base64.",
+  "mitre": [
+    "T1566"
+  ]
+}

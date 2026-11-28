@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "32c45ab00dcaa1fe",
+  "titulo": "Entra ID Conditional Access MFA Bypass with Unusual User, Client and Source ASN",
+  "origem": {
+    "id": "921544bd-e2aa-44a6-9fb9-98629c342adf",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/defense_evasion_entra_id_ca_mfa_bypass_first_party_graph.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1556",
+    "T1556.009",
+    "T1078",
+    "T1078.004"
+  ]
+}

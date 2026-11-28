@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e59fd8530d353615",
+  "titulo": "Twitter infrastructure abuse via link shortener",
+  "origem": {
+    "id": "99ca165e-086a-5dc0-aa75-82446f27955b",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/infrastructure_abuse_tco.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, headers.auth_summary, profile.by_sender, profile.by_sender_email, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

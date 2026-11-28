@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a523a62a932699ba",
+  "titulo": "Github High Risk Configuration Disabled",
+  "origem": {
+    "id": "8622c92d-c00e-463c-b09d-fd06166f6794",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/github/audit/github_disable_high_risk_configuration.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Muhammad Faisal (@faisalusuf)"
+  },
+  "plataforma": "GIT",
+  "servico": "audit",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"github\",\"service\":\"audit\",\"definition\":\"Requirements: The audit log streaming feature must be enabled to be able to receive such logs. You can enable following the documentation here: https://docs.github.com/en/enterprise-cloud@latest/admin/monitoring-activity-in-your-enterprise/reviewing-audit-logs-for-your-enterprise/streaming-the-audit-log-for-your-enterprise#setting-up-audit-log-streaming\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1556"
+  ]
+}

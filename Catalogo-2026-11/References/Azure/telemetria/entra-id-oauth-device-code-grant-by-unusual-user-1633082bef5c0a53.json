@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1633082bef5c0a53",
+  "titulo": "Entra ID OAuth Device Code Grant by Unusual User",
+  "origem": {
+    "id": "af22d970-7106-45b4-b5e3-460d15333727",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/initial_access_entra_id_first_time_seen_device_code_auth.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic, Matteo Potito Giorgio"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1078",
+    "T1078.004",
+    "T1566",
+    "T1566.002",
+    "T1550",
+    "T1550.001"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "db100c8c37d2f483",
+  "titulo": "Deployment AppX Package Was Blocked By AppLocker",
+  "origem": {
+    "id": "6ae53108-c3a0-4bee-8f45-c7591a2c337f",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/appxdeployment_server/win_appxdeployment_server_applocker_block.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "frack113"
+  },
+  "plataforma": "Windows",
+  "servico": "appxdeployment-server",
+  "status": "Avaliar dependências",
+  "motivo": "Canal, provedor ou categoria Windows sem mapeamento de esquema validado."
+}

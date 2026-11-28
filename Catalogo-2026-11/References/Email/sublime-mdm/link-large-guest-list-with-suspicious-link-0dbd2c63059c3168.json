@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0dbd2c63059c3168",
+  "titulo": "Link: Large guest list with suspicious link",
+  "origem": {
+    "id": "f2e73678-90c5-530e-a70c-8e043e18400d",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_large_guest_list_sus_link.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, ml.link_analysis, regex.icontains, regex.imatch, strings.concat, strings.contains, strings.icontains, strings.starts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

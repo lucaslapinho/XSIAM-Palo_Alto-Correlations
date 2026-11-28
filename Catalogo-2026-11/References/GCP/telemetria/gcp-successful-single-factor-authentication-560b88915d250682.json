@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "560b88915d250682",
+  "titulo": "GCP Successful Single-Factor Authentication",
+  "origem": {
+    "id": "40e17d88-87da-414e-b253-8dc1e4f9555b",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/gcp_successful_single_factor_authentication.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Bhavin Patel, Mauricio Velazco, Splunk"
+  },
+  "plataforma": "GCP",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "edfad5912ad3a9c2",
+  "titulo": "Account Lockout",
+  "origem": {
+    "id": "2b7d6fc0-71ac-4cf7-8ed1-b5788ee5257a",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/signin_logs/azure_account_lockout.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "AlertIQ"
+  },
+  "plataforma": "Azure",
+  "servico": "signinlogs",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"signinlogs\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1110"
+  ]
+}

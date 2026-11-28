@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cfec6569bf683b12",
+  "titulo": "Microsoft365 External Document Sharing",
+  "origem": {
+    "id": "Microsoft365.External.Document.Sharing",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/microsoft_rules/microsoft365_external_sharing.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Audit.SharePoint",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Microsoft365.Audit.SharePoint e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1039"
+  ]
+}

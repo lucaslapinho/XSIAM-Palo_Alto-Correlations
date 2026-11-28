@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "72c86f7b7dab3b7f",
+  "titulo": "Link: Direct download of executable file",
+  "origem": {
+    "id": "dbbfd077-ec96-5f5a-a234-c45a6bae92c8",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_direct_exe_low_rep_domain.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, sender.email, strings.iends_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

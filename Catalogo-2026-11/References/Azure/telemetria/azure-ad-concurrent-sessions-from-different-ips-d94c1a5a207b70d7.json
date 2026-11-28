@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d94c1a5a207b70d7",
+  "titulo": "Azure AD Concurrent Sessions From Different Ips",
+  "origem": {
+    "id": "a9126f73-9a9b-493d-96ec-0dd06695490d",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/azure_ad_concurrent_sessions_from_different_ips.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mauricio Velazco, Bhavin Patel, Splunk"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

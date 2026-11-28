@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "93b54478c5dcfb64",
+  "titulo": "Newly Observed RC4 Kerberos Service Ticket Request",
+  "origem": {
+    "id": "57bc9e8d-9054-472c-9752-4aa91dc4cd49",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/credential_access_kerberos_service_ticket_rc4.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1558",
+    "T1558.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Service ticket request with a spoofed sAMAccountName",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/service-ticket-request-with-a-spoofed-samaccountname.md",
+    "motivo": "Termos do título: ticket, request, service. Contexto: kerberos. Plataforma: windows."
+  }
+}

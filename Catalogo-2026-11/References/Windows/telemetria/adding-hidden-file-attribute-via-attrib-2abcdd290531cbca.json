@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2abcdd290531cbca",
+  "titulo": "Adding Hidden File Attribute via Attrib",
+  "origem": {
+    "id": "4630d948-40d4-4cef-ac69-4002e29bc3db",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_adding_the_hidden_file_attribute_with_via_attribexe.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: ?process.pe.original_file_name",
+  "mitre": [
+    "T1222",
+    "T1222.001",
+    "T1564",
+    "T1564.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Hidden Attribute was added to a file using attrib.exe",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/hidden-attribute-was-added-to-a-file-using-attrib-exe.md",
+    "motivo": "Termos do título: attrib, attribute, hidden, add, file. Predicado-fonte e ficha nativa contêm attrib.exe. ATT&CK coincidente: T1564.001."
+  }
+}

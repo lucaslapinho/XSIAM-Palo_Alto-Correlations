@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6ba28365a6bda384",
+  "titulo": "UAC Bypass via ICMLuaUtil Elevated COM Interface",
+  "origem": {
+    "id": "68d56fdc-7ffa-4419-8e95-81641bd6f845",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/privilege_escalation_uac_bypass_com_interface_icmluautil.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: process.parent.args",
+  "mitre": [
+    "T1548",
+    "T1548.002",
+    "T1559",
+    "T1559.001"
+  ]
+}

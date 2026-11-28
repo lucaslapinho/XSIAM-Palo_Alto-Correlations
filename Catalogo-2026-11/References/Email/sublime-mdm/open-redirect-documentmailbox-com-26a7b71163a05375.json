@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "26a7b71163a05375",
+  "titulo": "Open redirect: documentmailbox.com",
+  "origem": {
+    "id": "9b2e9179-ba77-5dc2-bc48-246f8e7e76da",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/open_redirect_documentmailbox.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, headers.auth_summary, sender.email, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

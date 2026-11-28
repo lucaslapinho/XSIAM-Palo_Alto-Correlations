@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b5cc96a5559db340",
+  "titulo": "OpenAI ChatGPT Enterprise Suspicious Gmail Discovery",
+  "origem": {
+    "id": "b05745b3-4bab-42f3-8040-d26d42b8eec1",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/openai_chatgpt_enterprise/collection_openai_chatgpt_enterprise_suspicious_gmail_discovery.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Openai_Chatgpt_Enterprise",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1213",
+    "T1083"
+  ]
+}

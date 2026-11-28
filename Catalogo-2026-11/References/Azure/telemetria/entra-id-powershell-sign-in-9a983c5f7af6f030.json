@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9a983c5f7af6f030",
+  "titulo": "Entra ID PowerShell Sign-in",
+  "origem": {
+    "id": "a605c51a-73ad-406d-bf3a-f24cc41d5c97",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/initial_access_entra_id_powershell_signin.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1078",
+    "T1078.004",
+    "T1059",
+    "T1059.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "First Azure AD PowerShell operation for a user",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/first-azure-ad-powershell-operation-for-a-user.md",
+    "motivo": "Termos do título: entra, azure, powershell. ATT&CK coincidente: T1078. Plataforma: azure."
+  }
+}

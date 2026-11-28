@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "535bc8c6021a135a",
+  "titulo": "Google Workspace Admin Role Deletion",
+  "origem": {
+    "id": "93e63c3e-4154-4fc6-9f86-b411e0987bbf",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/google_workspace/impact_google_workspace_admin_role_deletion.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Google_Workspace",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1531",
+    "T1484"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "A Google Workspace Role privilege was deleted",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-google-workspace-role-privilege-was-deleted.md",
+    "motivo": "Termos do título: gworkspace, role, delete. ATT&CK coincidente: T1531. Plataforma: gws."
+  }
+}

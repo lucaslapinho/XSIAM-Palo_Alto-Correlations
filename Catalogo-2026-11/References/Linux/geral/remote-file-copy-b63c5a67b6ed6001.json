@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b63c5a67b6ed6001",
+  "titulo": "Remote File Copy",
+  "origem": {
+    "id": "7a14080d-a048-4de8-ae58-604ce58a795b",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/builtin/lnx_file_copy.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Ömer Günal"
+  },
+  "plataforma": "Linux",
+  "servico": "Geral",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"linux\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1105"
+  ]
+}

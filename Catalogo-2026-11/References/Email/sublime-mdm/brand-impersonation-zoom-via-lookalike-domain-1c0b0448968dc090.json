@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1c0b0448968dc090",
+  "titulo": "Brand impersonation: Zoom via lookalike domain",
+  "origem": {
+    "id": "b9d5e4b5-7137-5ac5-b5cc-0ec5323fd31c",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/brand_impersonation_zoom_lookalike.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, sender.email, strings.contains.",
+  "mitre": [
+    "T1566"
+  ]
+}

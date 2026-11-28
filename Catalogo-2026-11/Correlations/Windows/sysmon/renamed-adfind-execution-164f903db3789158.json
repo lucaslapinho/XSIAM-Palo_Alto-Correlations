@@ -1,0 +1,40 @@
+[
+  {
+    "rule_id": 500198,
+    "name": "CAT_WINDOWS_Renamed AdFind Execution [164f903d]",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: CommandLine, Hashes, Image, OriginalFileName.\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter event_type = ENUM.EVENT_LOG\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 1\n| alter sm_commandline = json_extract_scalar(action_evtlog_data_fields, \"$.CommandLine\")\n| alter sm_hashes = json_extract_scalar(action_evtlog_data_fields, \"$.Hashes\")\n| alter sm_image = json_extract_scalar(action_evtlog_data_fields, \"$.Image\")\n| alter sm_originalfilename = json_extract_scalar(action_evtlog_data_fields, \"$.OriginalFileName\")\n| filter (((sm_commandline != null and (sm_commandline contains \"domainlist\" or sm_commandline contains \"trustdmp\" or sm_commandline contains \"dcmodes\" or sm_commandline contains \"adinfo\" or sm_commandline contains \" dclist \" or sm_commandline contains \"computer_pwdnotreqd\" or sm_commandline contains \"objectcategory=\" or sm_commandline contains \"-subnets -f\" or sm_commandline ~= \"\"\"(?is)^.*name=\\\\x22Domain Admins\\\\x22.*$\"\"\" or sm_commandline contains \"-sc u:\" or sm_commandline contains \"domainncs\" or sm_commandline contains \"dompol\" or sm_commandline contains \" oudmp \" or sm_commandline contains \"subnetdmp\" or sm_commandline contains \"gpodmp\" or sm_commandline contains \"fspdmp\" or sm_commandline contains \"users_noexpire\" or sm_commandline contains \"computers_active\" or sm_commandline contains \"computers_pwdnotreqd\")) or (sm_hashes != null and (sm_hashes contains \"IMPHASH=BCA5675746D13A1F246E2DA3C2217492\" or sm_hashes contains \"IMPHASH=53E117A96057EAF19C41380D0E87F1C2\" or sm_hashes contains \"IMPHASH=d144de8117df2beceaba2201ad304764\" or sm_hashes contains \"IMPHASH=12ce1c0f3f5837ecc18a3782408fa975\" or sm_hashes contains \"IMPHASH=4fbf3f084fbbb2470b80b2013134df35\" or sm_hashes contains \"IMPHASH=49b639b4acbecc49d72a01f357aa4930\" or sm_hashes contains \"IMPHASH=680dad9e300346e05a85023965867201\" or sm_hashes contains \"IMPHASH=21aa085d54992511b9f115355e468782\")) or (sm_originalfilename != null and sm_originalfilename = \"AdFind.exe\")) and (not ((sm_image != null and sm_image ~= \"\"\"(?is)^.*\\\\x5cAdFind\\\\x2eexe$\"\"\"))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_renamed_adfind.yml | Autoria Florian Roth (Nextron Systems)",
+    "alert_name": "CAT_WINDOWS_Renamed AdFind Execution [164f903d]",
+    "alert_category": "DISCOVERY",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Renamed AdFind Execution. Endpoint $agent_hostname . Autoria da regra Sigma Florian Roth (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0007 - Discovery": [
+        "T1018 - Remote System Discovery",
+        "T1087.002 - Account Discovery: Domain Account",
+        "T1482 - Domain Trust Discovery",
+        "T1069.002 - Permission Groups Discovery: Domain Groups"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

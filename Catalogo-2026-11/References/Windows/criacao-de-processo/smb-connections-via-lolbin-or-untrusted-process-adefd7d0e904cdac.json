@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "adefd7d0e904cdac",
+  "titulo": "SMB Connections via LOLBin or Untrusted Process",
+  "origem": {
+    "id": "c82c7d8f-fb9e-4874-a4bd-fd9e3f9becf1",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/lateral_movement_direct_outbound_smb_connection.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1021",
+    "T1021.002"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon network connection from a LOLBIN under an untrusted causality actor",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-network-connection-under-an-untrusted-causality-actor.md",
+    "motivo": "Termos do título: lolbin, untrusted, connect. Variante de Uncommon network connection under an untrusted causality actor."
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0bfa82f2bbc87f36",
+  "titulo": "Potential Malicious Usage of CloudTrail System Manager",
+  "origem": {
+    "id": "38e7f511-3f74-41d4-836e-f57dfa18eead",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/aws/cloudtrail/aws_cloudtrail_ssm_malicious_usage.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "jamesc-grafana"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw conforme perfil histórico do projeto. Validar tipos, campos e coleta da ação no tenant atual.",
+  "mitre": [
+    "T1566",
+    "T1566.002"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "AWS SSM send command attempt",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-ssm-send-command-attempt.md",
+    "motivo": "As regras observam SendCommand. As variações públicas usam múltiplas instâncias ou atividade incomum. O escopo e os critérios da regra-fonte não foram comprovados como equivalentes."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f1333bef1402ddbc",
+  "titulo": "Okta Admin Functions Access Through Proxy",
+  "origem": {
+    "id": "9058ca8b-f397-4fd1-a9fa-2b7aad4d6309",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/identity/okta/okta_admin_activity_from_proxy_query.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Muhammad Faisal @faisalusuf"
+  },
+  "plataforma": "Okta",
+  "servico": "okta",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"service\":\"okta\",\"product\":\"okta\"} e os campos dos seletores no dataset XSIAM correspondente."
+}

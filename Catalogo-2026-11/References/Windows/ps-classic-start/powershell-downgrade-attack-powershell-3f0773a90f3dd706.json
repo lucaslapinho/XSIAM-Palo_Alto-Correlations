@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3f0773a90f3dd706",
+  "titulo": "PowerShell Downgrade Attack - PowerShell",
+  "origem": {
+    "id": "6331d09b-4785-4c13-980f-f96661356249",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/powershell/powershell_classic/posh_pc_downgrade_attack.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems), Lee Holmes (idea), Harish Segar (improvements)"
+  },
+  "plataforma": "Windows",
+  "servico": "ps_classic_start",
+  "status": "Avaliar dependências",
+  "motivo": "Canal, provedor ou categoria Windows sem mapeamento de esquema validado.",
+  "mitre": [
+    "T1059.001"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "edc802d991b41c98",
+  "titulo": "Windows Non Browser Process Access Browser Cache Dir",
+  "origem": {
+    "id": "44037eba-9673-41ef-9fc6-3bec3de43d1f",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_non_browser_process_access_browser_cache_dir.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Raven Tait, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Estágio SPL adicional afeta a seleção ou a agregação: eval",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "A non-browser process accessed a website UI",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-non-browser-process-accessed-a-website-ui.md",
+    "motivo": "Termos do título: browser, non, access."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "84c1372b4a2916e7",
+  "titulo": "Deprecated - M365 Security Compliance Unusual Volume of File Deletion",
+  "origem": {
+    "id": "b2951150-658f-4a60-832f-a00d1e6c6745",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/o365/impact_security_compliance_unusual_volume_of_file_deletion.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Austin Songer"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Workload Office 365 fora dos perfis Exchange e SharePoint.",
+  "mitre": [
+    "T1485"
+  ]
+}

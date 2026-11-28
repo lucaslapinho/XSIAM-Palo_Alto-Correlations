@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5e5ac88b47683d32",
+  "titulo": "AWS S3 Bucket Policy Added to Allow Public Access",
+  "origem": {
+    "id": "618bb351-00f0-467b-8956-8cace8b81f07",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/exfiltration_s3_bucket_policy_added_for_public_access.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1537",
+    "T1530"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "AWS S3 bucket or object was exposed to public access",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-s3-bucket-or-object-was-exposed-to-public-access.md",
+    "motivo": "A documentação descreve exposição efetiva e variantes com administrador/dado sensível. As condições de política ou de outros recursos na fonte são mais amplas."
+  }
+}

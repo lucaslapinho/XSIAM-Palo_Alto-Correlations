@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7ca9d4bf6809fd17",
+  "titulo": "Crowdstrike Ephemeral User Account",
+  "origem": {
+    "id": "Crowdstrike.EphemeralUserAccount",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/crowdstrike_rules/event_stream_rules/crowdstrike_ephemeral_user_account.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Crowdstrike_Rules",
+  "status": "Avaliar dependências",
+  "motivo": "Reproduzir consulta agendada ou sequência, parâmetros de tempo e chaves conservados em configuracao_origem_json.",
+  "mitre": [
+    "T1136.003",
+    "T1070"
+  ]
+}

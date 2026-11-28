@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d326ffbee62029e7",
+  "titulo": "First Time Seen NFS AUTH_SYS Root UID Access",
+  "origem": {
+    "id": "35ef761a-7136-4cb9-a32d-4e7abddb3bac",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/network/collection_nfs_auth_sys_root_uid_access.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1039",
+    "T1213"
+  ]
+}

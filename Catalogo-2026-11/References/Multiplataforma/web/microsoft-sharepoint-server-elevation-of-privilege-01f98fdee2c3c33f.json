@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "01f98fdee2c3c33f",
+  "titulo": "Microsoft SharePoint Server Elevation of Privilege",
+  "origem": {
+    "id": "fcf4bd3f-a79f-4b7a-83bf-2692d60b859d",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/web/microsoft_sharepoint_server_elevation_of_privilege.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Gowthamaraj Rajendran, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Web",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

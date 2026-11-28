@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a5dc7884bb36ceb8",
+  "titulo": "CloudTrail Event Selectors Disabled",
+  "origem": {
+    "id": "AWS.CloudTrail.EventSelectorsDisabled",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_cloudtrail_rules/aws_cloudtrail_event_selectors_disabled.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Panther usa acesso ao evento com parâmetros variáveis.",
+  "mitre": [
+    "T1562"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Disable AWS audit logs through Event Selectors",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/disable-aws-audit-logs-through-event-selectors.md",
+    "motivo": "Há modificação de seletores CloudTrail. Resultado da chamada, seleção de eventos de gerenciamento e valores além da simples alteração precisam ser distinguidos na origem."
+  }
+}

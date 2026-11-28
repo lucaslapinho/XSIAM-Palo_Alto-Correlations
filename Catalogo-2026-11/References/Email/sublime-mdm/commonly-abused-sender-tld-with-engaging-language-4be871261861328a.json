@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4be871261861328a",
+  "titulo": "Commonly abused sender TLD with engaging language",
+  "origem": {
+    "id": "447386dc-e748-5aca-8da4-a3d15345550c",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_credential_phishing_suspicious_sender_tld_and_signals.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.links, file.explode, headers.auth_summary, ml.nlu_classifier, profile.by_sender, regex.match, sender.display_name, sender.email, strings.icontains, strings.ilike.",
+  "mitre": [
+    "T1566"
+  ]
+}

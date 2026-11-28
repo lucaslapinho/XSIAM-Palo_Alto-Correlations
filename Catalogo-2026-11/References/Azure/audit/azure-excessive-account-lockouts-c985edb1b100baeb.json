@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c985edb1b100baeb",
+  "titulo": "Azure Excessive Account Lockouts",
+  "origem": {
+    "id": "Azure.Audit.ExcessiveAccountLockouts",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/azure_signin_rules/azure_excessive_account_lockouts.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Azure",
+  "servico": "Audit",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Azure.Audit e tradução de função rule(event), limiar 20 e dependências utilizadas.",
+  "mitre": [
+    "T1110",
+    "T1110.001",
+    "T1110.003",
+    "T1110.004"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Excessive user account lockouts",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/excessive-user-account-lockouts.md",
+    "motivo": "Termos do título: lockout, excessive. ATT&CK coincidente: T1110, T1110.003."
+  }
+}

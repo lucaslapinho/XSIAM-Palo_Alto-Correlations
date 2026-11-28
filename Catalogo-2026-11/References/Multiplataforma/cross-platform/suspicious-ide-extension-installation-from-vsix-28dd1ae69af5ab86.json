@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "28dd1ae69af5ab86",
+  "titulo": "Suspicious IDE Extension Installation from VSIX",
+  "origem": {
+    "id": "7babe894-46e5-4cc8-a7ae-3b0e71e31d97",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/persistence_suspicious_ide_extension_vsix_install.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Cross-Platform",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1176",
+    "T1176.002"
+  ]
+}

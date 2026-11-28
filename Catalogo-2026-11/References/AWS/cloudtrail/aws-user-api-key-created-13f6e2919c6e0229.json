@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "13f6e2919c6e0229",
+  "titulo": "AWS User API Key Created",
+  "origem": {
+    "id": "AWS.IAM.Backdoor.User.Keys",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_cloudtrail_rules/aws_iam_user_key_created.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Avaliar dependências",
+  "motivo": "Panther usa enriquecimento, função auxiliar, transformação ou campo dinâmico.",
+  "mitre": [
+    "T1098",
+    "T1108",
+    "T1550"
+  ]
+}

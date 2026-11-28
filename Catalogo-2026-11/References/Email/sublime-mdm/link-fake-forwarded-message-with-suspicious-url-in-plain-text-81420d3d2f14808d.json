@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "81420d3d2f14808d",
+  "titulo": "Link: Fake forwarded message with suspicious URL in plain text",
+  "origem": {
+    "id": "f325deee-62a4-5595-9d47-9729330b3245",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_fake_forward_suspicious_url.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.html, body.previous_threads, regex.contains, regex.imatch, sender.display_name, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

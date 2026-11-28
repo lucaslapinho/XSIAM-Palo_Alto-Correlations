@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1b8269586c17ac55",
+  "titulo": "Okta: MFA bypass attempt",
+  "origem": {
+    "id": "9871.16121",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/authentication/okta_mfa_bypass_attempt/okta_mfa_bypass_attempt-snowflake-okta.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Okta",
+  "servico": "Telemetria",
+  "status": "Ignorar • Analytics",
+  "motivo": "Dataset, janela temporal ou SQL fora dos perfis CloudTrail e criação de processo.",
+  "analytics": {
+    "status": "Cobertura nativa documentada",
+    "detector": "A user attempted to bypass Okta MFA",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-user-attempted-to-bypass-okta-mfa.md",
+    "motivo": "O único evento de segurança selecionado é a tentativa de contornar o MFA do Okta. O Analytics documenta a tentativa por evento no mesmo log de auditoria."
+  }
+}

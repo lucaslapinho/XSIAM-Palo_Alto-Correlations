@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2d91c41ea140c2e0",
+  "titulo": "Cisco Isovalent - Access To Cloud Metadata Service",
+  "origem": {
+    "id": "7f2e1a9a-1e8e-4d2e-8b7c-5f2c3d6a9b21",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/cisco_isovalent___access_to_cloud_metadata_service.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Bhavin Patel, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Unusual cloud Instance Metadata Service (IMDS) access",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/unusual-cloud-instance-metadata-service-imds-access.md",
+    "motivo": "Termos do título: metadata, cloud, access, service. Contexto: instance."
+  }
+}

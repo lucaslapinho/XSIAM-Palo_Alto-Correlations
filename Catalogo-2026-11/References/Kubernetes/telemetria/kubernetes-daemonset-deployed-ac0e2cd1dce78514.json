@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ac0e2cd1dce78514",
+  "titulo": "Kubernetes DaemonSet Deployed",
+  "origem": {
+    "id": "bf39c3a3-b191-4d42-8738-9d9797bd0c3a",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/kubernetes_daemonset_deployed.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Patrick Bareiss, Splunk"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "A Kubernetes DaemonSet was created",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-kubernetes-daemonset-was-created.md",
+    "motivo": "O SPL aceita verb=create sem exigir sucesso. O Analytics documenta DaemonSet criado. Tentativas podem permanecer fora da cobertura."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6a5f5e0d1328da80",
+  "titulo": "AWS Defense Evasion Stop Logging Cloudtrail",
+  "origem": {
+    "id": "8a2f3ca2-4eb5-4389-a549-14063882e537",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/aws_defense_evasion_stop_logging_cloudtrail.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Bhavin Patel, Splunk"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Ignorar • Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Cobertura nativa documentada",
+    "detector": "AWS CloudTrail has been stopped",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-cloudtrail-has-been-stopped.md",
+    "motivo": "StopLogging bem-sucedido é o comportamento documentado, de evento único. A versão Splunk exclui o agente do console."
+  }
+}

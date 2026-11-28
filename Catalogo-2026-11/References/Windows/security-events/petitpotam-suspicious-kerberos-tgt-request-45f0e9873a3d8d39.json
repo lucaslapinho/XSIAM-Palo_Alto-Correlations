@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "45f0e9873a3d8d39",
+  "titulo": "PetitPotam Suspicious Kerberos TGT Request",
+  "origem": {
+    "id": "6a53d871-682d-40b6-83e0-b7c1a6c4e3a5",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/win_security_petitpotam_susp_tgt_request.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Mauricio Velazco, Michael Haag"
+  },
+  "plataforma": "Windows",
+  "servico": "Security Events",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Security-Auditing no preset xdr_event_log, Event ID 4768. Campos EventData nomeados: CertThumbprint, IpAddress, TargetUserName.",
+  "mitre": [
+    "T1187"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Multiple TGT requests for users without Kerberos pre-authentication",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/multiple-tgt-requests-for-users-without-kerberos-pre-authentication.md",
+    "motivo": "Termos do título: tgt, kerberos, request. Plataforma: windows."
+  }
+}

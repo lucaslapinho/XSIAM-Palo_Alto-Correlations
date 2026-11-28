@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e2e59d3f55dbba1c",
+  "titulo": "TCC Bypass via Mounted APFS Snapshot Access",
+  "origem": {
+    "id": "b00bcd89-000c-4425-b94c-716ef67762f6",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/defense_evasion_tcc_bypass_mounted_apfs_access.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1006",
+    "T1005"
+  ]
+}

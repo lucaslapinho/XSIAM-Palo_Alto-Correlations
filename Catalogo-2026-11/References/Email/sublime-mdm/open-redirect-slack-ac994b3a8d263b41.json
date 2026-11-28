@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ac994b3a8d263b41",
+  "titulo": "Open redirect: Slack",
+  "origem": {
+    "id": "1b15f4a3-e7ab-56c1-9ba3-f63788389ebe",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/open_redirect_slack.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, sender.email, strings.ilike.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a61e0af506e3fe4f",
+  "titulo": "AWS EKS API Server Proxying Request to Kubelet",
+  "origem": {
+    "id": "b9ef6a04-6f0d-5b61-a308-405cf668f014",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/privilege_escalation_api_proxy_to_node_aws_eks.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1611",
+    "T1550",
+    "T1550.001",
+    "T1613"
+  ]
+}

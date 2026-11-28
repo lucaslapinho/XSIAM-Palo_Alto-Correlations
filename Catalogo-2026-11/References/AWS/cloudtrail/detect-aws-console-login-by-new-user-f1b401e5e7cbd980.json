@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f1b401e5e7cbd980",
+  "titulo": "Detect AWS Console Login by New User",
+  "origem": {
+    "id": "bc91a8cd-35e7-4bb2-6140-e756cc46fd71",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/detect_aws_console_login_by_new_user.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Rico Valdez, Splunk"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "A user logged in to the AWS console for the first time",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-user-logged-in-to-the-aws-console-for-the-first-time.md",
+    "motivo": "A regra usa levantamento próprio de usuários já vistos e janela de 24 horas. A equivalência de histórico local com o Analytics de primeiro login não foi comprovada."
+  }
+}

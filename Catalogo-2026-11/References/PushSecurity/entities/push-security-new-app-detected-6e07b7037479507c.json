@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6e07b7037479507c",
+  "titulo": "Push Security New App Detected",
+  "origem": {
+    "id": "Push.Security.New.App.Detected",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/push_security_rules/push_security_new_app_detected.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "PushSecurity",
+  "servico": "Entities",
+  "status": "Avaliar dependências",
+  "motivo": "Requer PushSecurity.Entities e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

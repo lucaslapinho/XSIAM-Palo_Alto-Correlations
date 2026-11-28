@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ff5346eca4f13070",
+  "titulo": "BEC/Fraud: Meeting excuse paired with reply-via-email request",
+  "origem": {
+    "id": "a8e4ffd7-6bfd-55c6-836b-a4187f4d66c2",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/bec_freemail_meeting_excuse_email_request.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.links, body.previous_threads, ml.nlu_classifier, regex.contains, regex.iextract, sender.display_name, sender.email, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

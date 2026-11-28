@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "012595f2c9c9ff76",
+  "titulo": "Evasion: Hidden text using CSS-obscured HTML option labels",
+  "origem": {
+    "id": "9fa3b006-4ee3-5d7c-af60-af872f603bcd",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_hidden_html_content_personalized_links.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.html, ml.nlu_classifier.",
+  "mitre": [
+    "T1566"
+  ]
+}

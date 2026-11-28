@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3de0a0ec3fc2d017",
+  "titulo": "Body: No-reply footer template with copyright notice",
+  "origem": {
+    "id": "9891ab38-5f62-5bfe-b740-d0ab6844eceb",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/body_spoofed_footer_template.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.html, strings.ends_with, strings.icontains, strings.starts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

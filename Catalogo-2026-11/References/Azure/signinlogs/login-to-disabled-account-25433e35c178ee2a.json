@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "25433e35c178ee2a",
+  "titulo": "Login to Disabled Account",
+  "origem": {
+    "id": "908655e0-25cf-4ae1-b775-1c8ce9cf43d8",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/signin_logs/azure_login_to_disabled_account.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "AlertIQ"
+  },
+  "plataforma": "Azure",
+  "servico": "signinlogs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"signinlogs\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1078.004"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "A disabled user attempted to log in",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-disabled-user-attempted-to-log-in.md",
+    "motivo": "Termos do título: login, disable."
+  }
+}

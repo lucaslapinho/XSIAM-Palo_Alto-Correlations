@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bf084dcba8687986",
+  "titulo": "Remote System Discovery with Wmic",
+  "origem": {
+    "id": "d82eced3-b1dc-42ab-859e-a2fc98827359",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/remote_system_discovery_with_wmic.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mauricio Velazco, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Operador de origem sem tradutor.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Discovery of host users via WMIC",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/discovery-of-host-users-via-wmic.md",
+    "motivo": "Termos do título: wmic, enum. Predicado-fonte e ficha nativa contêm wmic.exe."
+  }
+}

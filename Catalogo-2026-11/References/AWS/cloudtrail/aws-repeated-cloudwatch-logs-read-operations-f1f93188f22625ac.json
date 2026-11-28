@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f1f93188f22625ac",
+  "titulo": "AWS Repeated CloudWatch Logs Read Operations",
+  "origem": {
+    "id": "3f0ba9e1-c6cf-4317-a6bc-c4bcab2b5a06",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/aws_repeated_cloudwatch_logs_read_operations.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Maria Jose Erquiaga, Splunk"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

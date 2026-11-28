@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d03a3d7b1d664929",
+  "titulo": "Privilege Escalation via CAP_CHOWN/CAP_FOWNER Capabilities",
+  "origem": {
+    "id": "d55abdfb-5384-402b-add4-6c401501b0c3",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/privilege_escalation_suspicious_chown_fowner_elevation.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1068",
+    "T1548",
+    "T1222",
+    "T1222.002"
+  ]
+}

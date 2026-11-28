@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5a10e3bb705f39c8",
+  "titulo": "AWS EFS Fileshare Modified or Deleted",
+  "origem": {
+    "id": "25cb1ba1-8a19-4a23-a198-d252664c8cef",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/aws/cloudtrail/aws_efs_fileshare_modified_or_deleted.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Songer @austinsonger"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw conforme perfil histórico do projeto. Validar tipos, campos e coleta da ação no tenant atual.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "An AWS EFS file-share was deleted",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-aws-efs-file-share-was-deleted.md",
+    "motivo": "A regra aceita DeleteFileSystem mesmo sem declarar sucesso. A documentação descreve o sistema EFS excluído."
+  }
+}

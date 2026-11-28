@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5bb62bc9d0f38343",
+  "titulo": "Executable from Webdav",
+  "origem": {
+    "id": "aac2fd97-bcba-491b-ad66-a6edf89c71bf",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/network/zeek/zeek_http_executable_download_from_webdav.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "SOC Prime, Adam Swan"
+  },
+  "plataforma": "Zeek",
+  "servico": "http",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"zeek\",\"service\":\"http\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1105"
+  ]
+}

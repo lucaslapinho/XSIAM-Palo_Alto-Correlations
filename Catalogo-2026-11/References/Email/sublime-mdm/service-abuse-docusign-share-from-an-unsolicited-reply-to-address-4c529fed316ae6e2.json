@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4c529fed316ae6e2",
+  "titulo": "Service abuse: DocuSign share from an unsolicited reply-to address",
+  "origem": {
+    "id": "2f12d616-f47a-5259-8946-ac2e01940f6f",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/abuse_docusign_unsolicited_reply-to.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.profile, headers.auth_summary, headers.reply_to, sender.email, strings.istarts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

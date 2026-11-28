@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8467342f9136adc6",
+  "titulo": "OpenCanary - Host Port Scan (SYN Scan)",
+  "origem": {
+    "id": "974be8d2-283e-4033-ab08-7505b84204d0",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/opencanary/opencanary_portscan_syn_scan.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Marco Pedrinazzi (@pedrinazziM)"
+  },
+  "plataforma": "Opencanary",
+  "servico": "application",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"category\":\"application\",\"product\":\"opencanary\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1046"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Port Scan",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/port-scan.md",
+    "motivo": "Termos do título: scan, port. ATT&CK coincidente: T1046."
+  }
+}

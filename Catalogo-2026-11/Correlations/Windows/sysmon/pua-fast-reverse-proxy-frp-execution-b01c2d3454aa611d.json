@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 501698,
+    "name": "CAT_WINDOWS_PUA - Fast Reverse Proxy (FRP) Execution [b01c2d34]",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: CommandLine, Hashes, Image.\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter event_type = ENUM.EVENT_LOG\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 1\n| alter sm_commandline = json_extract_scalar(action_evtlog_data_fields, \"$.CommandLine\")\n| alter sm_hashes = json_extract_scalar(action_evtlog_data_fields, \"$.Hashes\")\n| alter sm_image = json_extract_scalar(action_evtlog_data_fields, \"$.Image\")\n| filter ((sm_image != null and (sm_image ~= \"\"\"(?is)^.*\\\\x5cfrpc\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cfrps\\\\x2eexe$\"\"\")) or (sm_commandline != null and sm_commandline ~= \"\"\"(?is)^.*\\\\x5cfrpc\\\\x2eini.*$\"\"\") or (sm_hashes != null and (sm_hashes contains \"MD5=7D9C233B8C9E3F0EA290D2B84593C842\" or sm_hashes contains \"SHA1=06DDC9280E1F1810677935A2477012960905942F\" or sm_hashes contains \"SHA256=57B0936B8D336D8E981C169466A15A5FD21A7D5A2C7DAF62D5E142EE860E387C\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_pua_frp.yml | Autoria frack113, Florian Roth",
+    "alert_name": "CAT_WINDOWS_PUA - Fast Reverse Proxy (FRP) Execution [b01c2d34]",
+    "alert_category": "OTHER",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra PUA - Fast Reverse Proxy (FRP) Execution. Endpoint $agent_hostname . Autoria da regra Sigma frack113, Florian Roth.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0011 - Command and Control": [
+        "T1090 - Proxy"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

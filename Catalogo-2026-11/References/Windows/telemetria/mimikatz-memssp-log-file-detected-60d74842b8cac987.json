@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "60d74842b8cac987",
+  "titulo": "Mimikatz Memssp Log File Detected",
+  "origem": {
+    "id": "ebb200e8-adf0-43f8-a0bb-4ee5b5d852c6",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/credential_access_mimikatz_memssp_default_logs.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1003",
+    "T1556",
+    "T1547",
+    "T1547.005"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Mimikatz command-line arguments",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/mimikatz-command-line-arguments.md",
+    "motivo": "Termos do título: mimikatz. ATT&CK coincidente: T1003."
+  }
+}

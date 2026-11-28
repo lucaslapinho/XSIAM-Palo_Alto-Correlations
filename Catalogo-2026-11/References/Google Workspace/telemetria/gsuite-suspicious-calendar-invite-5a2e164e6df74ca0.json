@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5a2e164e6df74ca0",
+  "titulo": "Gsuite suspicious calendar invite",
+  "origem": {
+    "id": "03cdd68a-34fb-11ec-9bd3-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/gsuite_suspicious_calendar_invite.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Rod Soto, Teoderick Contreras"
+  },
+  "plataforma": "Google Workspace",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

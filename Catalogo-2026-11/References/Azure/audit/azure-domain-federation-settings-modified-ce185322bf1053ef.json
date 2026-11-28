@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ce185322bf1053ef",
+  "titulo": "Azure Domain Federation Settings Modified",
+  "origem": {
+    "id": "Azure.Audit.DomainSettingsModified",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/azure_signin_rules/azure_domain_trust_settings_modified.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Azure",
+  "servico": "Audit",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Azure.Audit e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1556",
+    "T1556.006"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Azure domain federation settings modification attempt",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/azure-domain-federation-settings-modification-attempt.md",
+    "motivo": "Termos do título: federation, setting, domain, azure, change. Plataforma: azure."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b620e556b8c20ef0",
+  "titulo": "Security Software Discovery via Grep",
+  "origem": {
+    "id": "870aecc0-cea4-4110-af3f-e02e9b373655",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/discovery_security_software_grep.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Cross-Platform",
+  "status": "Avaliar dependências",
+  "motivo": "Token incompatível na expressão.",
+  "mitre": [
+    "T1518",
+    "T1518.001"
+  ]
+}

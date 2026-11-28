@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "26b4f3c3e464bf1f",
+  "titulo": "AWS EKS Access Entry Granted Cluster Admin Policy",
+  "origem": {
+    "id": "9550ec87-e73c-4baa-ad44-e448a33fbc3d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/privilege_escalation_eks_access_entry_granted_cluster_admin_policy.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS requer mapeamento adicional: aws.cloudtrail.request_parameters",
+  "mitre": [
+    "T1098",
+    "T1098.006"
+  ]
+}

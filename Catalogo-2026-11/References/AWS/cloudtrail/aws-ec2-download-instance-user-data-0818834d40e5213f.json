@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0818834d40e5213f",
+  "titulo": "AWS EC2 Download Instance User Data",
+  "origem": {
+    "id": "AWS.EC2.DownloadInstanceUserData",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_cloudtrail_rules/aws_ec2_download_instance_user_data.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Regra Panther depende de limiar, pré-filtro ou detecção declarativa.",
+  "mitre": [
+    "T1580"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "An AWS EC2 instance containing sensitive data was exported",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-aws-ec2-instance-containing-sensitive-data-was-exported.md",
+    "motivo": "Termos do título: ec2, instance, aws. Plataforma: aws."
+  }
+}

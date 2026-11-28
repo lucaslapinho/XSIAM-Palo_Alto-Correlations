@@ -1,0 +1,30 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "666704618837f4bb",
+  "titulo": "Suspicious Command Execution from Visual Studio Code",
+  "origem": {
+    "id": "cb602a92-6613-4425-b983-61fcb02b647c",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/persistence_suspicious_command_execution_from_vscode.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Cross-Platform",
+  "status": "Reter • revisar Analytics",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1176",
+    "T1176.002",
+    "T1059",
+    "T1059.001",
+    "T1059.003",
+    "T1059.004"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Command running with COMSPEC in the command line argument",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/command-running-with-comspec-in-the-command-line-argument.md",
+    "motivo": "Termos do título: command, execute. Predicado-fonte e ficha nativa contêm cmd.exe. ATT&CK coincidente: T1059.003."
+  }
+}

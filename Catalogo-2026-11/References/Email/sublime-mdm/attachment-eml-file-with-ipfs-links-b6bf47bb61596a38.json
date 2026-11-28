@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b6bf47bb61596a38",
+  "titulo": "Attachment: EML file with IPFS links",
+  "origem": {
+    "id": "1fe9d7e7-892b-5b7f-a334-53b3fbddb9fe",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_eml_file_with_ipfs_links.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: file.explode, ml.link_analysis, regex.icontains, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

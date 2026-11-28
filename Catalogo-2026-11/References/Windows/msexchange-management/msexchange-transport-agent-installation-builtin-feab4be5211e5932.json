@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "feab4be5211e5932",
+  "titulo": "MSExchange Transport Agent Installation - Builtin",
+  "origem": {
+    "id": "4fe151c2-ecf9-4fae-95ae-b88ec9c2fca6",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/msexchange/win_exchange_transportagent.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Tobias Michalski (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "msexchange-management",
+  "status": "Avaliar dependências",
+  "motivo": "Busca por palavra sem campo exige o evento original completo.",
+  "mitre": [
+    "T1505.002"
+  ]
+}

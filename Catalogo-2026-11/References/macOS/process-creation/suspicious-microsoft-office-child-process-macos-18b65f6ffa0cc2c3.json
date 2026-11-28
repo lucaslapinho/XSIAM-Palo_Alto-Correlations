@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "18b65f6ffa0cc2c3",
+  "titulo": "Suspicious Microsoft Office Child Process - MacOS",
+  "origem": {
+    "id": "69483748-1525-4a6c-95ca-90dc8d431b68",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/macos/process_creation/proc_creation_macos_office_susp_child_processes.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Sohan G (D4rkCiph3r)"
+  },
+  "plataforma": "macOS",
+  "servico": "process_creation",
+  "status": "Avaliar dependências",
+  "motivo": "Campos sem equivalência nativa verificada: ParentImage",
+  "mitre": [
+    "T1059.002",
+    "T1137.002",
+    "T1204.002"
+  ]
+}

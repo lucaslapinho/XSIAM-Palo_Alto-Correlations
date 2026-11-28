@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "611244eefc81fa9b",
+  "titulo": "Link: Flagged bit.ly link",
+  "origem": {
+    "id": "1528eb6c-22fa-5879-b48c-53ee466fde23",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_deactivated_bitly.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, headers.auth_summary, ml.link_analysis, profile.by_sender, sender.email, strings.ilike.",
+  "mitre": [
+    "T1566"
+  ]
+}

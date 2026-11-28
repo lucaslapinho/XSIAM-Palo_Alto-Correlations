@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8608cbe6b019ac78",
+  "titulo": "Impersonation: Legal firm with copyright infringement notice",
+  "origem": {
+    "id": "85bf58f6-3891-56ea-ae0a-d88073ade20f",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/impersonation_fake_copyright_infringement_notice_from_unsolicited_sender.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.scan_qr, body.current_thread, body.links, body.previous_threads, file.message_screenshot, regex.icontains, sender.display_name, sender.email, strings.icontains, strings.ilike.",
+  "mitre": [
+    "T1566"
+  ]
+}

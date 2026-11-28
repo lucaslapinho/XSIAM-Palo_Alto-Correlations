@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "af4ac0f731edbdb9",
+  "titulo": "Kubectl Apply Pod from URL",
+  "origem": {
+    "id": "eef9f8b5-48ec-44b5-b8bd-7b9b7d71853c",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/execution_kubectl_apply_pod_from_url.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1609",
+    "T1610"
+  ]
+}

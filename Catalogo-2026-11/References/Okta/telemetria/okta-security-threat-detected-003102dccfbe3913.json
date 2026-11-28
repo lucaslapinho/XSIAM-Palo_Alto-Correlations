@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "003102dccfbe3913",
+  "titulo": "Okta: Security Threat Detected",
+  "origem": {
+    "id": "9047.16102",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/application/okta_security_threat_detected/okta_security_threat_detected-snowflake-okta.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Okta",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Dataset, janela temporal ou SQL fora dos perfis CloudTrail e criação de processo.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Okta Reported Threat Detected",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/okta-reported-threat-detected.md",
+    "motivo": "O sinal original é o evento de ameaça detectada no Okta. O Analytics documenta uma janela de três horas e variação por repetição no IP; equivalência de emissão individual pendente."
+  }
+}

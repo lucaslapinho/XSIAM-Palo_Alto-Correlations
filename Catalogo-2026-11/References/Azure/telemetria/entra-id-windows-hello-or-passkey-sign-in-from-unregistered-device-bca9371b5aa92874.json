@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bca9371b5aa92874",
+  "titulo": "Entra ID Windows Hello or Passkey Sign-in from Unregistered Device",
+  "origem": {
+    "id": "763b0a74-2961-4396-bb4b-8cd850e1ebe4",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/defense_evasion_entra_id_whfb_key_from_unregistered_device.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1550",
+    "T1078",
+    "T1078.004"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2e465f4b022ea547",
+  "titulo": "AWS EC2 Multiple SSH Public Keys Uploaded by a Single Identity",
+  "origem": {
+    "id": "62afb4a9-d9d0-464a-9326-aacf61c5a9f2",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/aws_ec2_multiple_ssh_public_keys_uploaded_by_a_single_identity.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Maria Jose Erquiaga, Splunk"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

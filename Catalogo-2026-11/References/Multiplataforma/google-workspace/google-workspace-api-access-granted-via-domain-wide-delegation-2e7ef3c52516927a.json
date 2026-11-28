@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2e7ef3c52516927a",
+  "titulo": "Google Workspace API Access Granted via Domain-Wide Delegation",
+  "origem": {
+    "id": "acbc8bb9-2486-49a8-8779-45fb5f9a93ee",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/google_workspace/persistence_google_workspace_api_access_granted_via_dwd.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Google_Workspace",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1098"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "A Google Workspace admin has enabled domain-wide delegation to a GCP service account and granted him access to a sensitive scope",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-gcp-service-account-was-delegated-domain-wide-authority-in-google-workspace.md",
+    "motivo": "Termos do título: wide, delegation, grant, gworkspace, domain. Contexto: scope. Variante de A GCP service account was delegated domain-wide authority in Google Workspace. Plataforma: gws."
+  }
+}

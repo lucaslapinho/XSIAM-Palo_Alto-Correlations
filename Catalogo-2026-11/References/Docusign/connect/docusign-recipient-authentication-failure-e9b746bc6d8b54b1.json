@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e9b746bc6d8b54b1",
+  "titulo": "DocuSign Recipient Authentication Failure",
+  "origem": {
+    "id": "Docusign.Connect.RecipientAuthenticationFailure",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/docusign_rules/docusign_recipient_authentication_failure.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Docusign",
+  "servico": "Connect",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Docusign.Connect e tradução de função rule(event), limiar 5 e dependências utilizadas."
+}

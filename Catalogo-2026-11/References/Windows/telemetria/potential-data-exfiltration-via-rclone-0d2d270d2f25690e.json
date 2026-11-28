@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0d2d270d2f25690e",
+  "titulo": "Potential Data Exfiltration via Rclone",
+  "origem": {
+    "id": "3f4c2b18-9d2e-4b7a-a3c1-8e6d9f2b5c7e",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/exfiltration_rclone_cloud_upload.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: ?process.pe.original_file_name",
+  "mitre": [
+    "T1048",
+    "T1567",
+    "T1567.002",
+    "T1036",
+    "T1036.003"
+  ]
+}

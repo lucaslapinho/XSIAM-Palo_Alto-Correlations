@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e82dc1b1e16d502e",
+  "titulo": "M365 Teams Rogue Help Desk Chat Created",
+  "origem": {
+    "id": "e8e7b6b6-78b0-4015-97fe-c2f28468e0d4",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/o365/initial_access_teams_rogue_helpdesk_chat.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Teams",
+  "status": "Avaliar dependências",
+  "motivo": "Expressão booleana KQL requer revisão.",
+  "mitre": [
+    "T1566",
+    "T1566.003"
+  ]
+}

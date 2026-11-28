@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "76f5087bc17766c4",
+  "titulo": "Detect Certify Command Line Arguments",
+  "origem": {
+    "id": "e6d2dc61-a8b9-4b03-906c-da0ca75d71b8",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/detect_certify_command_line_arguments.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Steven Dick"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Avaliar dependências",
+  "motivo": "Tipo de literal sem correspondência."
+}

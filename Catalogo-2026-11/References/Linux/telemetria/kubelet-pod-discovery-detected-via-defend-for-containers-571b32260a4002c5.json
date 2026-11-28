@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "571b32260a4002c5",
+  "titulo": "Kubelet Pod Discovery Detected via Defend for Containers",
+  "origem": {
+    "id": "f596175f-b8fd-43ac-b9e9-ea2a96bb55d8",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/cloud_defend/discovery_kubelet_pod_discovery_via_builtin_utilities.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1083",
+    "T1613"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Kubelet server communication from a pod",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/kubelet-server-communication-from-a-pod.md",
+    "motivo": "Termos do título: kubelet, pod. Contexto: container. ATT&CK coincidente: T1613."
+  }
+}

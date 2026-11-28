@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "855852b2331c8419",
+  "titulo": "Azure Login Bypassing Conditional Access Policies",
+  "origem": {
+    "id": "13f2d3f5-6497-44a7-bf5f-dc13ffafe5dc",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/m365/audit/microsoft365_bypass_conditional_access.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Josh Nickels, Marius Rothenbücher"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "audit",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"service\":\"audit\",\"product\":\"m365\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1078"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "73ee7277b6277a2c",
+  "titulo": "Unusual Network Connection to Suspicious Top Level Domain",
+  "origem": {
+    "id": "ffa676dc-09b0-11f0-94ba-b66272739ecb",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/command_and_control_unusual_connection_to_suspicious_top_level_domain.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1071",
+    "T1071.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon recurring rare external host access with a rare top-level domain",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-recurring-rare-external-host-access.md",
+    "motivo": "Termos do título: top, level, domain. Variante de Uncommon recurring rare external host access. ATT&CK coincidente: T1071."
+  }
+}

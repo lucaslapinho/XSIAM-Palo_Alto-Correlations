@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d7e53fd3ac58aaec",
+  "titulo": "Temporarily Scheduled Task Creation",
+  "origem": {
+    "id": "81ff45f8-f8c2-4e28-992e-5a0e8d98e0fe",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/persistence_temp_scheduled_task.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1053",
+    "T1053.005"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Rare scheduled task created",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/rare-scheduled-task-created.md",
+    "motivo": "Termos do título: scheduledtask, create. ATT&CK coincidente: T1053."
+  }
+}

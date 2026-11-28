@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4d095a8a3d7534e3",
+  "titulo": "Yum/DNF Plugin Status Discovery",
+  "origem": {
+    "id": "78390eb5-c838-4c1d-8240-69dd7397cfb7",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/discovery_yum_dnf_plugin_detection.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1082",
+    "T1083",
+    "T1518"
+  ]
+}

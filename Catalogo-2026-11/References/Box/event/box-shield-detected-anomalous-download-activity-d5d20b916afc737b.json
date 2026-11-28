@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d5d20b916afc737b",
+  "titulo": "Box Shield Detected Anomalous Download Activity",
+  "origem": {
+    "id": "Box.Shield.Anomalous.Download",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/box_rules/box_anomalous_download.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Box",
+  "servico": "Event",
+  "status": "Avaliar dependências",
+  "motivo": "A função Panther usa lógica além das comparações estáticas de campos do audit log.",
+  "mitre": [
+    "T1567"
+  ]
+}

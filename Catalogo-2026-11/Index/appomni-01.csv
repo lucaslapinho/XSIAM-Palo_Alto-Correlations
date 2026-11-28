@@ -1,0 +1,2 @@
+id_catalogo,titulo,fonte,status,arquivo,licenca,autoria,url_origem
+3c96dd97a941d7bd,AppOmni Alert Passthrough,Panther Rules,Avaliar dependências,References/AppOmni/alerts/appomni-alert-passthrough-3c96dd97a941d7bd.json,Apache-2.0,,https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/appomni_rules/appomni_alert_passthrough.yml

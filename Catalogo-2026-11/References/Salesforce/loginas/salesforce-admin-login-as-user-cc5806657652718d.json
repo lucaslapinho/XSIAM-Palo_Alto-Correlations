@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cc5806657652718d",
+  "titulo": "Salesforce Admin Login As User",
+  "origem": {
+    "id": "Salesforce.Admin.Login.As.User",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/salesforce_rules/salesforce_admin_login_as_user.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Salesforce",
+  "servico": "LoginAs",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Salesforce.LoginAs e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "92878daa36d20388",
+  "titulo": "AWS CloudTrail Important Change",
+  "origem": {
+    "id": "4db60cc0-36fb-42b7-9b58-a5b53019fb74",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/aws/cloudtrail/aws_cloudtrail_disable_logging.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "vitaliy0x1"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw conforme perfil histórico do projeto. Validar tipos, campos e coleta da ação no tenant atual.",
+  "mitre": [
+    "T1685.002"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "AWS CloudTrail has been stopped",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-cloudtrail-has-been-stopped.md",
+    "motivo": "StopLogging está presente. A origem inclui DeleteTrail ou outras ações cuja cobertura geral pelo mesmo Analytics não foi estabelecida."
+  }
+}

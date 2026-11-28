@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7cea2e4bd3bc4039",
+  "titulo": "Windows Node.exe Executing JS Script In Immediate Folder",
+  "origem": {
+    "id": "b22af614-2e48-4d43-aea2-93017500ef0c",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_node_exe_executing_js_script_in_immediate_folder.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Onur Mustafa Erdogan, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Estágio SPL adicional afeta a seleção ou a agregação: eval",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon Node.js package initiated communication to an external host",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-node-js-package-initiated-communication-to-an-external-host.md",
+    "motivo": "Termos do título: js, node. Predicado-fonte e ficha nativa contêm node.exe. Contexto: package."
+  }
+}

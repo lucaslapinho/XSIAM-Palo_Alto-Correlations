@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "42bc34ab4c324878",
+  "titulo": "AppLocker Prevented Application or Script from Running",
+  "origem": {
+    "id": "401e5d00-b944-11ea-8f9a-00163ecd60ae",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/applocker/win_applocker_application_was_prevented_from_running.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Pushkarev Dmitry"
+  },
+  "plataforma": "Windows",
+  "servico": "applocker",
+  "status": "Avaliar dependências",
+  "motivo": "Canal, provedor ou categoria Windows sem mapeamento de esquema validado.",
+  "mitre": [
+    "T1204.002",
+    "T1059.001",
+    "T1059.003",
+    "T1059.005",
+    "T1059.006",
+    "T1059.007"
+  ]
+}

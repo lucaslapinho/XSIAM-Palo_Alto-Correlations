@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3d0dfe6b3d4442e1",
+  "titulo": "Network Connection to OAST Domain via Script Interpreter",
+  "origem": {
+    "id": "54214c47-be7c-4f6b-8ef2-78832f9f8f42",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/command_and_control_network_connection_to_oast_domain.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Cross-Platform",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1102",
+    "T1567",
+    "T1059",
+    "T1195",
+    "T1195.001"
+  ]
+}

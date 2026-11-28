@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e69067ede8ee7cd0",
+  "titulo": "Suspicious Double Extension Files",
+  "origem": {
+    "id": "b4926b47-a9d7-434c-b3a0-adc3fa0bd13e",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/file/file_event/file_event_win_susp_double_extension.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems), frack113"
+  },
+  "plataforma": "Windows",
+  "servico": "file_event",
+  "status": "Avaliar dependências",
+  "motivo": "Regex exige validação de dialeto PCRE/RE2 para ev_targetfilename",
+  "mitre": [
+    "T1036.007"
+  ]
+}

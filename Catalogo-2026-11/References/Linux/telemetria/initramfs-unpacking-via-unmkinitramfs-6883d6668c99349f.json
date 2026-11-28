@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6883d6668c99349f",
+  "titulo": "Initramfs Unpacking via unmkinitramfs",
+  "origem": {
+    "id": "c5fc788c-7576-4a02-b3d6-d2c016eb85a6",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_unpack_initramfs_via_unmkinitramfs.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1542",
+    "T1542.003",
+    "T1543",
+    "T1574",
+    "T1059",
+    "T1059.004"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ecff5ce26dea9661",
+  "titulo": "Powershell Install a DLL in System Directory",
+  "origem": {
+    "id": "63bf8794-9917-45bc-88dd-e1b5abc0ecfd",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/powershell/powershell_script/posh_ps_copy_item_system_directory.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "frack113, Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "ps_script",
+  "status": "Avaliar dependências",
+  "motivo": "Regex exige validação de dialeto PCRE/RE2 para ev_scriptblocktext",
+  "mitre": [
+    "T1556.002"
+  ]
+}

@@ -1,0 +1,2 @@
+id_catalogo,titulo,fonte,status,arquivo,licenca,autoria,url_origem
+e2c1ff2adb8b237e,Defender Detection Passthrough,Panther Rules,Avaliar dependências,References/Microsoft Defender/advancedhunting/defender-detection-passthrough-e2c1ff2adb8b237e.json,Apache-2.0,,https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/microsoft_defender_rules/defender_detection_passthrough.yml

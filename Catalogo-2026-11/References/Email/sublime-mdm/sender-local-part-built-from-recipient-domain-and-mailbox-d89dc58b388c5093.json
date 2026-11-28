@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d89dc58b388c5093",
+  "titulo": "Sender: Local part built from recipient domain and mailbox",
+  "origem": {
+    "id": "fce2ba42-17a2-5b84-8760-0a5e641f0bb8",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/sender_local_part_built_from_recipient.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: sender.email, strings.concat.",
+  "mitre": [
+    "T1566"
+  ]
+}

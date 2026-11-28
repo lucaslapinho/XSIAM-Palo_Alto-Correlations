@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2a70ebde3e883532",
+  "titulo": "AWS IAM Login Profile Created or Modified for an IAM User",
+  "origem": {
+    "id": "f4dc90eb-e77e-4f0e-b18b-eb50da9e827e",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/persistence_iam_login_profile_created_or_modified.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo ECS requer mapeamento adicional: aws.cloudtrail.user_identity.arn",
+  "mitre": [
+    "T1098",
+    "T1098.001"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "An identity created or updated password for an IAM user",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-identity-created-or-updated-password-for-an-iam-user.md",
+    "motivo": "O Analytics destaca senha IAM criada ou alterada por identidade suspeita. A fonte possui condições próprias sobre autor, alvo, criação, exclusão ou resultado."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b7d9d4ea3b153d61",
+  "titulo": "Attachment: ICS calendar file with recipient address in UID field",
+  "origem": {
+    "id": "507d814e-1db5-56ce-929f-13c4c78b345f",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_ics_uid_rcpt_email.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.file.",
+  "mitre": [
+    "T1566"
+  ]
+}

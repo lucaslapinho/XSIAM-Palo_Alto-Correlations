@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6cec792dff6ba7a2",
+  "titulo": "Potential Linux Local Account Brute Force Detected",
+  "origem": {
+    "id": "835c0622-114e-40b5-a346-f843ea5d01f1",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/credential_access_potential_linux_local_account_bruteforce.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1110",
+    "T1110.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Brute-force attempt on a local account",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/brute-force-attempt-on-a-local-account.md",
+    "motivo": "Termos do título: bruteforce, local. ATT&CK coincidente: T1110."
+  }
+}

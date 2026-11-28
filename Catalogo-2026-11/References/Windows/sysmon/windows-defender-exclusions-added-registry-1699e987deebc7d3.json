@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1699e987deebc7d3",
+  "titulo": "Windows Defender Exclusions Added - Registry",
+  "origem": {
+    "id": "a982fc9c-6333-4ffb-a51d-addb04e8b529",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/registry/registry_set/registry_set_defender_exclusions.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Christian Burkard (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 13. Campos EventData nomeados: TargetObject.",
+  "mitre": [
+    "T1685"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "New addition to Windows Defender exclusion list",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/new-addition-to-windows-defender-exclusion-list.md",
+    "motivo": "Ambos tratam exclusões do Defender. A fonte testa caminhos/valores específicos; a ficha documenta adições de processo, extensão ou caminho sem listar as chaves, tipos e operações originais."
+  }
+}

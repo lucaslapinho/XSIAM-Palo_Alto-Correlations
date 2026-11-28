@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "dd415f30d5deebdc",
+  "titulo": "Google Cloud Storage Buckets Enumeration",
+  "origem": {
+    "id": "e2feb918-4e77-4608-9697-990a1aaf74c3",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/gcp/audit/gcp_bucket_enumeration.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Songer @austinsonger"
+  },
+  "plataforma": "GCP",
+  "servico": "gcp.audit",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"gcp\",\"service\":\"gcp.audit\"} e os campos dos seletores no dataset XSIAM correspondente."
+}

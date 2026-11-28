@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7ec20b97f3690c76",
+  "titulo": "Excessive Sudo Authentication Failures via macOS Security Events",
+  "origem": {
+    "id": "4862d004-3f5f-4ce3-9c83-36cdd5dce8c6",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/macos/privilege_escalation_excessive_sudo_failures_macos_security_events.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1548",
+    "T1548.003",
+    "T1110",
+    "T1110.001"
+  ]
+}

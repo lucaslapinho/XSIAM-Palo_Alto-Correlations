@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "636a1ddac9746570",
+  "titulo": "Deprecated - AWS RDS Instance Creation",
+  "origem": {
+    "id": "f30f3443-4fbb-4c27-ab89-c3ad49d62315",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/_deprecated/persistence_rds_instance_creation.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic, Austin Songer"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw; confirmar projeção de campos e tipos do JSON. Semântica de event.outcome segundo o pipeline aws.cloudtrail da Elastic; aplicar intervalo original no Query Center.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "An AWS RDS instance was created from a snapshot",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-aws-rds-instance-was-created-from-a-snapshot.md",
+    "motivo": "Termos do título: rds, instance, aws, create. Plataforma: aws."
+  }
+}

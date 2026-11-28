@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "84630f1814b64609",
+  "titulo": "BEC/Fraud: Self-addressed reply with unrelated link in ongoing thread",
+  "origem": {
+    "id": "7d8cd472-97b1-5088-92fe-5174c19719d7",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/bec_fraud_unrealted_link_and_previous_threads.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.previous_threads, headers.reply_to, sender.display_name, sender.email, strings.icontains, strings.parse_domain.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ab3977ae6931711f",
+  "titulo": "Okta User Reported Suspicious Activity",
+  "origem": {
+    "id": "9280.12621",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/application/okta_user_reported_suspicious_activity/okta_user_reported_suspicious_activity-splunk-okta.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Okta",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "A user observed and reported unusual activity in Okta",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-user-observed-and-reported-unusual-activity-in-okta.md",
+    "motivo": "As duas detecções tratam do relato do usuário. O Analytics publica janela de teste de uma hora; a fonte seleciona cada evento individual."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "39a5efd3d03257f9",
+  "titulo": "HackTool - CobaltStrike Malleable Profile Patterns - Proxy",
+  "origem": {
+    "id": "f3f21ce1-cdef-4bfc-8328-ed2e826f5fac",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/web/proxy_generic/proxy_hktl_cobalt_strike_malleable_c2_requests.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Markus Neis, Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Proxy",
+  "servico": "proxy",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"category\":\"proxy\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1071.001"
+  ]
+}

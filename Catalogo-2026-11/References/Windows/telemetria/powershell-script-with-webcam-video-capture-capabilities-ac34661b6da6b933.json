@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ac34661b6da6b933",
+  "titulo": "PowerShell Script with Webcam Video Capture Capabilities",
+  "origem": {
+    "id": "eb44611f-62a8-4036-a5ef-587098be6c43",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/collection_posh_webcam_video_capture.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1125",
+    "T1059",
+    "T1059.001"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3188717b1c59aebb",
+  "titulo": "Cisco NVM - Suspicious Network Connection to IP Lookup Service API",
+  "origem": {
+    "id": "568cb83e-d79e-4a23-85ec-6e1f6c30cb2f",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/cisco_nvm___suspicious_network_connection_to_ip_lookup_service_api.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Nasreddine Bencherchali, Splunk, Janantha Marasinghe"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

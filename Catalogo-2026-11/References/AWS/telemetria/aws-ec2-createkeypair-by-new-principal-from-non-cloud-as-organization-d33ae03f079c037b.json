@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d33ae03f079c037b",
+  "titulo": "AWS EC2 CreateKeyPair by New Principal from Non-Cloud AS Organization",
+  "origem": {
+    "id": "c8e4f1a2-9b3d-4c5e-a6f7-8b9c0d1e2f3a",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/persistence_new_terms_ec2_create_keypair_unusual_source_as.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1098",
+    "T1552",
+    "T1552.004",
+    "T1021",
+    "T1021.004"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ae8ae3c756631455",
+  "titulo": "Body: Embedded email headers indicative of thread hijacking/abuse",
+  "origem": {
+    "id": "6e8eeebb-5ea2-53e0-b4a8-c07d1248d177",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/suspicious_headers_in_body.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.html, body.plain, body.previous_threads, headers.auth_summary, headers.in_reply_to, headers.references, regex.icontains, sender.email, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

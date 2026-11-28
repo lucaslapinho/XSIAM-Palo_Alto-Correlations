@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0a41b91a55afd25a",
+  "titulo": "File Transfer or Listener Established via Netcat",
+  "origem": {
+    "id": "adb961e0-cb74-42a0-af9e-29fc41f88f5f",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/execution_file_transfer_or_listener_established_via_netcat.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1059",
+    "T1059.004",
+    "T1095",
+    "T1048",
+    "T1048.003"
+  ]
+}

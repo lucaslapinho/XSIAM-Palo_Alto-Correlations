@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9e4c0d3ed9010c68",
+  "titulo": "Machine Learning Detected a Suspicious Windows Event with a High Malicious Probability Score",
+  "origem": {
+    "id": "994e40aa-8c85-43de-825e-15f665375ee8",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/problemchild/defense_evasion_ml_suspicious_windows_event_high_probability.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Token incompatível na expressão.",
+  "mitre": [
+    "T1036",
+    "T1036.004"
+  ]
+}

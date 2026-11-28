@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1d3ea9a60c6019c8",
+  "titulo": "Proxy Execution via Console Window Host",
+  "origem": {
+    "id": "fcd16fe8-eb29-42b3-8aee-6c9ad777a2f6",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_indirect_exec_conhost.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: process.args",
+  "mitre": [
+    "T1202",
+    "T1059",
+    "T1059.001",
+    "T1059.003"
+  ]
+}

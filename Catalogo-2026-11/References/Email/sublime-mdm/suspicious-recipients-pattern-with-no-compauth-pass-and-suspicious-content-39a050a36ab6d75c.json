@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "39a050a36ab6d75c",
+  "titulo": "Suspicious recipients pattern with no Compauth pass and suspicious content",
+  "origem": {
+    "id": "34fb65f6-03e8-5752-b602-4f294172b5db",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/recipients_undisclosed_compauth_check.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.links, headers.auth_summary, headers.hops, ml.link_analysis, ml.nlu_classifier, profile.by_sender, sender.email."
+}

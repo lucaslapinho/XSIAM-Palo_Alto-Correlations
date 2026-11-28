@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3d4b6afec96e1679",
+  "titulo": "AWS Discovery API Calls from VPN ASN for the First Time by Identity",
+  "origem": {
+    "id": "e3c7a891-4b2d-4e8c-a1f0-9d8e7c6b5a4d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/discovery_new_terms_vpn_asn_discovery_api_calls.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1526",
+    "T1580"
+  ]
+}

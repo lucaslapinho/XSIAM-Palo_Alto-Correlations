@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6f82e0a334194e8d",
+  "titulo": "File with Right-to-Left Override Character (RTLO) Created/Executed",
+  "origem": {
+    "id": "7e763fd1-228a-4d43-be88-3ffc14cd7de1",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_right_to_left_override.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1036",
+    "T1036.002",
+    "T1204",
+    "T1204.002"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Email attachment with Right-to-Left Override Unicode character",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/email-attachment-with-right-to-left-override-unicode-character.md",
+    "motivo": "Termos do título: left, right, override, character. ATT&CK coincidente: T1204."
+  }
+}

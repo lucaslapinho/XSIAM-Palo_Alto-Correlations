@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c42ead2fe87ba6ed",
+  "titulo": "VIP / Executive impersonation (strict match, untrusted)",
+  "origem": {
+    "id": "e42c84b7-9d50-5870-9a5d-311670a14bc1",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/vip_impersonation.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.profile, body.current_thread, headers.auth_summary, headers.reply_to, ml.nlu_classifier, profile.by_sender_email, sender.display_name, sender.email, strings.istarts_with, strings.like.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "32616d6d5fe7105f",
+  "titulo": "Webshell ReGeorg Detection Via Web Logs",
+  "origem": {
+    "id": "2ea44a60-cfda-11ea-87d0-0242ac130003",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/web/webserver_generic/web_webshell_regeorg.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Cian Heasley"
+  },
+  "plataforma": "Webserver",
+  "servico": "webserver",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"category\":\"webserver\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1505.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Possible webshell file written by a web server process",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/possible-webshell-file-written-by-a-web-server-process.md",
+    "motivo": "Termos do título: webshell, web. ATT&CK coincidente: T1505.003."
+  }
+}

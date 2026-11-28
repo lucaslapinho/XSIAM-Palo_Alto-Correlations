@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bdffd7abd7ef143d",
+  "titulo": "Number Of Resource Creation Or Deployment Activities",
+  "origem": {
+    "id": "d2d901db-7a75-45a1-bc39-0cbf00812192",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/activity_logs/azure_creating_number_of_resources_detection.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "sawwinnnaung"
+  },
+  "plataforma": "Azure",
+  "servico": "activitylogs",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"activitylogs\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1098"
+  ]
+}

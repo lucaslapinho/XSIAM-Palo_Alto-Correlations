@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9e61ffa9ed864f38",
+  "titulo": "Link: Direct MSI download from low reputation domain",
+  "origem": {
+    "id": "1eb77537-ae78-57c1-a5b5-a0aa65bddaf5",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_direct_msi_low_rep_domain.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, sender.email, strings.iends_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

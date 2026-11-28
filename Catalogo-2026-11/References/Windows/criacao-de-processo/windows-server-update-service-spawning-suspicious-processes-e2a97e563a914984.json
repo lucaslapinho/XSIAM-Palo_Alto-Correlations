@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e2a97e563a914984",
+  "titulo": "Windows Server Update Service Spawning Suspicious Processes",
+  "origem": {
+    "id": "1ac027c2-8c60-4715-af73-927b9c219e20",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/initial_access_suspicious_windows_server_update_svc.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: process.parent.args",
+  "mitre": [
+    "T1190",
+    "T1059",
+    "T1059.001",
+    "T1059.003",
+    "T1218",
+    "T1218.011",
+    "T1505",
+    "T1505.003"
+  ]
+}

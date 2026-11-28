@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "389f71a44779db73",
+  "titulo": "Win Susp Computer Name Containing Samtheadmin",
+  "origem": {
+    "id": "39698b3f-da92-4bc6-bfb5-645a98386e45",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/win_security_susp_computer_name.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "elhoim"
+  },
+  "plataforma": "Windows",
+  "servico": "security",
+  "status": "Avaliar dependências",
+  "motivo": "É preciso identificar o EventID e o canal do provedor.",
+  "mitre": [
+    "T1078"
+  ]
+}

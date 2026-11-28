@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "617e53c46ba0ec3d",
+  "titulo": "Windows User Execution Malicious URL Shortcut File",
+  "origem": {
+    "id": "5c7ee6ad-baf4-44fb-b2f0-0cfeddf82dbc",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_user_execution_malicious_url_shortcut_file.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Nasreddine Bencherchali, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

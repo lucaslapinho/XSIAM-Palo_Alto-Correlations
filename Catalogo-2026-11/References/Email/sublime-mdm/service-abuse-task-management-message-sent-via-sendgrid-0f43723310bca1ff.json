@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0f43723310bca1ff",
+  "titulo": "Service abuse: Task management message sent via SendGrid",
+  "origem": {
+    "id": "568a63f5-dbd2-5f9a-a84a-b4d8aa49c59b",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/abuse_todo_list.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, headers.auth_summary, headers.return_path, ml.nlu_classifier, profile.by_sender, regex.icontains, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

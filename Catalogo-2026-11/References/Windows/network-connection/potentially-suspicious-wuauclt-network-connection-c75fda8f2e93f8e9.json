@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c75fda8f2e93f8e9",
+  "titulo": "Potentially Suspicious Wuauclt Network Connection",
+  "origem": {
+    "id": "c649a6c7-cd8c-4a78-9c04-000fc76df954",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/network_connection/net_connection_win_wuauclt_network_connection.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Roberto Rodriguez (Cyb3rWard0g), OTR (Open Threat Research)"
+  },
+  "plataforma": "Windows",
+  "servico": "network_connection",
+  "status": "Avaliar dependências",
+  "motivo": "Campos sem equivalência no manifesto de sysmon / 3: CommandLine",
+  "mitre": [
+    "T1218"
+  ]
+}

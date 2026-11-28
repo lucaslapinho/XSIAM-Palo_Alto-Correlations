@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "16bf736fed8d5b90",
+  "titulo": "Windows List ENV Variables Via SET Command From Uncommon Parent",
+  "origem": {
+    "id": "aec157f4-8783-4584-aca6-754c4dc7fba9",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_list_env_variables_via_set_command_from_uncommon_parent.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Avaliar dependências",
+  "motivo": "Lista contém função ou expressão não mapeada."
+}

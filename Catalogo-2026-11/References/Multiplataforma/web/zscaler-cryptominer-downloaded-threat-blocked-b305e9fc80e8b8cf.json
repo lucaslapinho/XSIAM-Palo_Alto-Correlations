@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b305e9fc80e8b8cf",
+  "titulo": "Zscaler CryptoMiner Downloaded Threat Blocked",
+  "origem": {
+    "id": "ed76ce37-bab9-4ec0-bf3e-9c6a6cf43365",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/web/zscaler_cryptominer_downloaded_threat_blocked.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Gowthamaraj Rajendran, Rod Soto, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Web",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

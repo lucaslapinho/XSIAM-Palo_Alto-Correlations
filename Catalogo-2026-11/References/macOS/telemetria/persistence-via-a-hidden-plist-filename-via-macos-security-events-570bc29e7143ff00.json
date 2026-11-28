@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "570bc29e7143ff00",
+  "titulo": "Persistence via a Hidden Plist Filename via macOS Security Events",
+  "origem": {
+    "id": "fdff275f-83c2-4857-bedf-aee88f3442ed",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/macos/persistence_hidden_plist_filename_via_security_events.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1547",
+    "T1543",
+    "T1543.001",
+    "T1543.004",
+    "T1647",
+    "T1564",
+    "T1564.001"
+  ]
+}

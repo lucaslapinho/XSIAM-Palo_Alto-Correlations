@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3c5b1eb47701e869",
+  "titulo": "Deprecated - M365 Security Compliance User Restricted from Sending Email",
+  "origem": {
+    "id": "0136b315-b566-482f-866c-1d8e2477ba16",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/o365/initial_access_security_compliance_user_restricted_from_sending_email.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Austin Songer"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Workload Office 365 fora dos perfis Exchange e SharePoint."
+}

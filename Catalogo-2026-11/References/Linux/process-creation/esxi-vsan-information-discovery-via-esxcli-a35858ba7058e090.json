@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a35858ba7058e090",
+  "titulo": "ESXi VSAN Information Discovery Via ESXCLI",
+  "origem": {
+    "id": "d54c2f06-aca9-4e2b-81c9-5317858f4b79",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/process_creation/proc_creation_lnx_esxcli_vsan_discovery.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems), Cedric Maurugeon"
+  },
+  "plataforma": "Linux",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (linux).",
+  "mitre": [
+    "T1033",
+    "T1007",
+    "T1059.012"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon esxcli virtual machine or host disruption command",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-esxcli-virtual-machine-or-host-disruption-command.md",
+    "motivo": "Termos do título: esxcli. Contexto: virtual. ATT&CK coincidente: T1059.012."
+  }
+}

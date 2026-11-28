@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0afc08c4fb00c87c",
+  "titulo": "Removal Of SD Value to Hide Schedule Task - Registry",
+  "origem": {
+    "id": "acd74772-5f88-45c7-956b-6a7b36c294d2",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/registry/registry_delete/registry_delete_schtasks_hide_task_via_sd_value_removal.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Sittikorn S"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 12. Campos EventData nomeados: EventType, TargetObject.",
+  "mitre": [
+    "T1685"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Scheduled Task hidden by registry modification",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/scheduled-task-hidden-by-registry-modification.md",
+    "motivo": "O Analytics descreve exclusão do valor SD em TaskCache. O SPL admite nome de chave ou valor e exige SYSTEM; a Sigma usa correspondência textual a SD no caminho. A equivalência desses recortes não está documentada."
+  }
+}

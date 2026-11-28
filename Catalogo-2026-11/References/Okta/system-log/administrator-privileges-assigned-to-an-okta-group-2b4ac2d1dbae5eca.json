@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2b4ac2d1dbae5eca",
+  "titulo": "Administrator Privileges Assigned to an Okta Group",
+  "origem": {
+    "id": "b8075894-0b62-46e5-977c-31275da34419",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/okta/persistence_administrator_privileges_assigned_to_okta_group.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Okta",
+  "servico": "System Log",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Predicados keyword KQL sobre eventos okta. Confirmar dataset, capitalização e tipos de campos do payload original no tenant. Janela configurada no Query Center.",
+  "mitre": [
+    "T1098",
+    "T1098.003"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Okta admin privilege assignment",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/okta-admin-privilege-assignment.md",
+    "motivo": "A regra consulta concessão a usuário/grupo. O Analytics especifica concessão de privilégio administrativo a novo usuário/grupo. Validar recorte por papel, destinatário e sucesso."
+  }
+}

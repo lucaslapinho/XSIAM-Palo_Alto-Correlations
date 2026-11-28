@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6bd27f71aefd5fba",
+  "titulo": "BITSAdmin Download File",
+  "origem": {
+    "id": "80630ff4-8e4c-11eb-aab5-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/bitsadmin_download_file.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Sittikorn S, Nasreddine Bencherchali, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Estágio SPL adicional afeta a seleção ou a agregação: where",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "BITS job execution via bitsadmin",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/abusable-command-line-activity-by-untrusted-causality-actor.md",
+    "motivo": "Termos do título: bitsadmin. Contexto: job. Variante de Abusable command-line activity by untrusted causality actor."
+  }
+}

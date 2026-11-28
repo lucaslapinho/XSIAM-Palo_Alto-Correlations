@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2efe1e345f529fe7",
+  "titulo": "Accepted Default Telnet Port Connection",
+  "origem": {
+    "id": "34fde489-94b0-4500-a76f-b8a157cf9269",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/network/command_and_control_accepted_default_telnet_port_connection.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1071",
+    "T1021",
+    "T1133",
+    "T1190"
+  ]
+}

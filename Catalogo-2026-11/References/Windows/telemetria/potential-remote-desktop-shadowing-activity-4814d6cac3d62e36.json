@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4814d6cac3d62e36",
+  "titulo": "Potential Remote Desktop Shadowing Activity",
+  "origem": {
+    "id": "c57f8579-e2a5-4804-847f-f2732edc5156",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/lateral_movement_evasion_rdp_shadowing.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1021",
+    "T1021.001",
+    "T1563",
+    "T1563.002",
+    "T1113"
+  ]
+}

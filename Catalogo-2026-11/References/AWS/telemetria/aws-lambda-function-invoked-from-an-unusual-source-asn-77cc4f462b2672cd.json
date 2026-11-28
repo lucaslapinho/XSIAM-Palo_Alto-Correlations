@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "77cc4f462b2672cd",
+  "titulo": "AWS Lambda Function Invoked from an Unusual Source ASN",
+  "origem": {
+    "id": "c8cc8192-f4f5-4ed3-8368-544ca738d506",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/execution_lambda_function_invoked_from_unusual_source_asn.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1648"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "An AWS Lambda Function was created",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-aws-lambda-function-was-created.md",
+    "motivo": "Termos do título: lambda, function, aws. ATT&CK coincidente: T1648. Plataforma: aws."
+  }
+}

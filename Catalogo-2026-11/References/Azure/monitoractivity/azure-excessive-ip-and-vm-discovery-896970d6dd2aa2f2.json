@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "896970d6dd2aa2f2",
+  "titulo": "Azure Excessive IP and VM Discovery",
+  "origem": {
+    "id": "Azure.MonitorActivity.Network.IPDiscovery",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/azure_activity_rules/azure_network_ip_discovery.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Azure",
+  "servico": "MonitorActivity",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Azure.MonitorActivity e tradução de função rule(event), limiar 50 e dependências utilizadas.",
+  "mitre": [
+    "T1046",
+    "T1018",
+    "T1595.002"
+  ]
+}

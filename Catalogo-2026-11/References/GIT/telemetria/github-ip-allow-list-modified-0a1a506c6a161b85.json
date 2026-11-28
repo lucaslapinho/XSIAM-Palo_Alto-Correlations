@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0a1a506c6a161b85",
+  "titulo": "GitHub IP Allow List Modified",
+  "origem": {
+    "id": "aa11d33a-7c23-4e50-8d2e-f1c72803b61b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/github/defense_evasion_github_ip_allow_list_modified.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "GIT",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1562",
+    "T1562.007",
+    "T1556"
+  ]
+}

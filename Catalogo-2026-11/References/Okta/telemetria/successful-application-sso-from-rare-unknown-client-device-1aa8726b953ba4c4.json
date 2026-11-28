@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1aa8726b953ba4c4",
+  "titulo": "Successful Application SSO from Rare Unknown Client Device",
+  "origem": {
+    "id": "1502a836-84b2-11ef-b026-f661ea17fbcc",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/okta/initial_access_successful_application_sso_from_unknown_client_device.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Okta",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "KQL exige tipo query simples sem filtros externos.",
+  "mitre": [
+    "T1078",
+    "T1078.004"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Successful SSO authentication with suspicious characteristics",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/suspicious-sso-authentication.md",
+    "motivo": "Termos do título: sso, success. Variante de Suspicious SSO authentication. ATT&CK coincidente: T1078."
+  }
+}

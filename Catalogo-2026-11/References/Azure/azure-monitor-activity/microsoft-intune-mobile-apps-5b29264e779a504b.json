@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5b29264e779a504b",
+  "titulo": "Microsoft Intune Mobile Apps",
+  "origem": {
+    "id": "98e6b389-2806-4426-a580-8a92cb0d9710",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/microsoft_intune_mobile_apps.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Dean Luxton"
+  },
+  "plataforma": "Azure",
+  "servico": "Azure Monitor Activity",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

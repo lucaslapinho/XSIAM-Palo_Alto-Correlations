@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8c5b207c5a4a6fb6",
+  "titulo": "First Time Python Created a LaunchAgent or LaunchDaemon",
+  "origem": {
+    "id": "25368123-b7b8-4344-9fd4-df28051b4c6e",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/persistence_python_launch_agent_or_daemon_creation_first_occurrence.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1543",
+    "T1543.001",
+    "T1543.004"
+  ]
+}

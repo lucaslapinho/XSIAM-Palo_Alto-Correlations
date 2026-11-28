@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "486b504f125a8691",
+  "titulo": "Suspicious APT Package Manager Execution",
+  "origem": {
+    "id": "ad959eeb-2b7b-4722-ba08-a45f6622f005",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_apt_package_manager_execution.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1543",
+    "T1546",
+    "T1546.016",
+    "T1574",
+    "T1059",
+    "T1059.004",
+    "T1059.006"
+  ]
+}

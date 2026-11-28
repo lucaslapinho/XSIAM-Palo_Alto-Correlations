@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2c6bc3f9d4bbb4cf",
+  "titulo": "Flush Iptables Ufw Chain",
+  "origem": {
+    "id": "3be619f4-d9ec-4ea8-a173-18fdd01996ab",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/process_creation/proc_creation_lnx_iptables_flush_ufw.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Joseliyo Sanchez, @Joseliyo_Jstnk"
+  },
+  "plataforma": "Linux",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (linux).",
+  "mitre": [
+    "T1686"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "An uncommon iptables firewall rule flush",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/iptables-configuration-command-was-executed.md",
+    "motivo": "Termos do título: flush, iptable. Contexto: firewall. Variante de Iptables configuration command was executed. ATT&CK coincidente: T1686."
+  }
+}

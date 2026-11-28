@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d43732aef805eaa4",
+  "titulo": "Socat Network Listener Binding an Executable",
+  "origem": {
+    "id": "72482d45-1d05-46f5-bb6c-e2b709a8073a",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/socat_network_listener_binding_an_executable.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Maria Jose Erquiaga, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

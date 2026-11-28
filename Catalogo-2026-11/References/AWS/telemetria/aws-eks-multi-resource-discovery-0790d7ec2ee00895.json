@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0790d7ec2ee00895",
+  "titulo": "AWS EKS Multi-Resource Discovery",
+  "origem": {
+    "id": "67ff2b08-37af-53ce-a19e-00acca8515e0",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/discovery_kubernetes_multi_resource_setup_recon_aws_eks.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1613"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "AWS resource discovery",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-resource-discovery.md",
+    "motivo": "Termos do título: resource, enum, aws. Plataforma: aws."
+  }
+}

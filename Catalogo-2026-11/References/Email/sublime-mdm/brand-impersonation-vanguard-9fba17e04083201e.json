@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9fba17e04083201e",
+  "titulo": "Brand impersonation: Vanguard",
+  "origem": {
+    "id": "3bd048fe-5b3e-5050-b0d6-669653e14d9a",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/brand_impersonation_vanguard.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.ml_topic, beta.ocr, body.current_thread, file.message_screenshot, headers.auth_summary, ml.nlu_classifier, profile.by_sender, sender.display_name, sender.email, strings.ilevenshtein, strings.ilike, strings.replace_confusables.",
+  "mitre": [
+    "T1566"
+  ]
+}

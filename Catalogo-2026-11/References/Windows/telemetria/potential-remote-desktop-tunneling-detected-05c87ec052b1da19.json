@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "05c87ec052b1da19",
+  "titulo": "Potential Remote Desktop Tunneling Detected",
+  "origem": {
+    "id": "76fd43b7-3480-4dd9-8ad7-8bd36bfad92f",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/command_and_control_rdp_tunnel_plink.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: process.args",
+  "mitre": [
+    "T1572",
+    "T1021",
+    "T1021.001",
+    "T1021.004"
+  ]
+}

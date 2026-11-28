@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4bb521e711505ea2",
+  "titulo": "Potentially Suspicious Self Extraction Directive File Created",
+  "origem": {
+    "id": "ab90dab8-c7da-4010-9193-563528cfa347",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/file/file_executable_detected/file_executable_detected_win_susp_embeded_sed_file.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Joseliyo Sanchez, @Joseliyo_Jstnk"
+  },
+  "plataforma": "Windows",
+  "servico": "file_executable_detected",
+  "status": "Avaliar dependências",
+  "motivo": "EventID de sysmon ausente no manifesto verificado: 29",
+  "mitre": [
+    "T1218"
+  ]
+}

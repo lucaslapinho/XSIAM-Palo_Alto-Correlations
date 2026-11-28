@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c1fee0ab661d4cd6",
+  "titulo": "Potential SpEL Injection In Spring Framework",
+  "origem": {
+    "id": "e9edd087-89d8-48c9-b0b4-5b9bb10896b8",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/spring/spring_spel_injection.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Moti Harmats"
+  },
+  "plataforma": "Spring",
+  "servico": "application",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"category\":\"application\",\"product\":\"spring\",\"definition\":\"Requirements: application error logs must be collected (with LOG_LEVEL=ERROR and above)\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1190"
+  ]
+}

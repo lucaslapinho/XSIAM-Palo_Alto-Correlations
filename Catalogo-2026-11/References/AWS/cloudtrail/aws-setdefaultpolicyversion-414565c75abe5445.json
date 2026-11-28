@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "414565c75abe5445",
+  "titulo": "AWS SetDefaultPolicyVersion",
+  "origem": {
+    "id": "2a9b80d3-6340-4345-11ad-212bf3d0dac4",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/aws_setdefaultpolicyversion.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Bhavin Patel, Splunk"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "IAM policy default version was changed",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/iam-policy-default-version-was-changed.md",
+    "motivo": "A busca não exige sucesso explícito em SetDefaultPolicyVersion. O Analytics descreve a política padrão efetivamente definida."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "04cb396954c385d7",
+  "titulo": "High Confidence Prompt Injection in a GenAI User Message",
+  "origem": {
+    "id": "7c3e1a4e-9b2d-4f6a-8c15-2e9d4a6b1f70",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/security_ai/genai_user_message_high_confidence_prompt_injection.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Security_Ai",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM."
+}

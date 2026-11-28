@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "feac9948b0e35e20",
+  "titulo": "Unusual Parent Process For Cmd.EXE",
+  "origem": {
+    "id": "4b991083-3d0e-44ce-8fc4-b254025d8d4b",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_cmd_unusual_parent.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Tim Rauch, Elastic (idea)"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: Image, ParentImage.",
+  "mitre": [
+    "T1059"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious SearchProtocolHost.exe parent process",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/suspicious-searchprotocolhost-exe-parent-process.md",
+    "motivo": "Termos do título: parent. Predicado-fonte e ficha nativa contêm searchindexer.exe, searchprotocolhost.exe."
+  }
+}

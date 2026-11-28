@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b986c19d6aace634",
+  "titulo": "Potential EtherHiding C2 via Curl JSON-RPC Request",
+  "origem": {
+    "id": "54285d96-2b7c-4345-890e-3c40e173f099",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/command_and_control_etherhiding_c2_via_blockchain_rpc_request.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1102",
+    "T1102.001",
+    "T1102.002",
+    "T1059",
+    "T1059.002",
+    "T1059.004"
+  ]
+}

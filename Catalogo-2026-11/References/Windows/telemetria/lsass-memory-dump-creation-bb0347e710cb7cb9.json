@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bb0347e710cb7cb9",
+  "titulo": "LSASS Memory Dump Creation",
+  "origem": {
+    "id": "f2f46686-6f3c-4724-bd7d-24e31c70f98f",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/credential_access_lsass_memdump_file_created.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1003",
+    "T1003.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "LSASS memory dump via rundll32 comsvcs.dll",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/abusable-command-line-activity-by-untrusted-causality-actor.md",
+    "motivo": "Termos do título: memory, lsass, dump. Variante de Abusable command-line activity by untrusted causality actor. ATT&CK coincidente: T1003.001. Plataforma: windows."
+  }
+}

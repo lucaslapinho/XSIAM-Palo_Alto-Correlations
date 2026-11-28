@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "42c04c2f571b1e6a",
+  "titulo": "Service abuse: PayPal manager account creation with callback scam indicators",
+  "origem": {
+    "id": "4f379593-37e8-5a00-a724-08eb72d90062",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/service_abuse_paypal_manager_callback.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, ml.nlu_classifier, sender.email, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

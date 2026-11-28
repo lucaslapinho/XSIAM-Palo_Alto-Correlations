@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1a43f33c24d37624",
+  "titulo": "Unusual Number of Computer Service Tickets Requested",
+  "origem": {
+    "id": "ac3b81c0-52f4-11ec-ac44-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/unusual_number_of_computer_service_tickets_requested.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mauricio Velazco, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Log Security 4769",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Estágio SPL adicional afeta a seleção ou a agregação: bucket",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "A user requested multiple service tickets",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-user-requested-multiple-service-tickets.md",
+    "motivo": "Termos do título: requested, ticket, service."
+  }
+}

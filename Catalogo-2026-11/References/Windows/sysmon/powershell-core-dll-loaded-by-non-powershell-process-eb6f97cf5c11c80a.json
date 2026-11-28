@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "eb6f97cf5c11c80a",
+  "titulo": "PowerShell Core DLL Loaded By Non PowerShell Process",
+  "origem": {
+    "id": "092bc4b9-3d1d-43b4-a6b4-8c8acd83522f",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/image_load/image_load_dll_system_management_automation_susp_load.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Tom Kern, oscd.community, Natalia Shornikova, Tim Shelton, Roberto Rodriguez (Cyb3rWard0g), OTR (Open Threat Research)"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 7. Campos EventData nomeados: Description, Image, ImageLoaded, OriginalFileName.",
+  "mitre": [
+    "T1059.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Office process loads a known PowerShell DLL",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/suspicious-process-loads-a-known-powershell-module.md",
+    "motivo": "Termos do título: load, dll, powershell. Predicado-fonte e ficha nativa contêm powershell.exe. Contexto: non. Variante de Suspicious process loads a known PowerShell module. ATT&CK coincidente: T1059.001."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "238246d2e70ad970",
+  "titulo": "Windows Scheduled Task Created in a Group Policy Object",
+  "origem": {
+    "id": "350032cd-3d3f-4278-afc8-e01cf5c33524",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_scheduled_task_created_in_a_group_policy_object.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Raven Tait, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Estágio SPL adicional afeta a seleção ou a agregação: fillnull",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Rare scheduled task created",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/rare-scheduled-task-created.md",
+    "motivo": "Termos do título: scheduledtask, create."
+  }
+}

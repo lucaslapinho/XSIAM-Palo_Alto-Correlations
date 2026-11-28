@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 500084,
+    "name": "CAT_WINDOWS_Atera Agent Installation [09a7630c]",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer o dataset microsoft_windows_raw e ingestão do canal Application com event_id e provider_name.\nconfig case_sensitive = false\n| dataset = microsoft_windows_raw\n| filter channel = \"Application\"\n| alter ev_id = to_integer(event_id)\n| filter ((ev_id != null and ev_id = 1033) and (provider_name != null and provider_name = \"MsiInstaller\") and (message != null and message contains \"AteraAgent\"))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/application/msiinstaller/win_software_atera_rmm_agent_install.yml | Autoria Bhabesh Raj",
+    "alert_name": "CAT_WINDOWS_Atera Agent Installation [09a7630c]",
+    "alert_category": "OTHER",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Atera Agent Installation. Autoria da regra Sigma Bhabesh Raj.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0011 - Command and Control": [
+        "T1219.002 - Remote Access Tools: Remote Desktop Software"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

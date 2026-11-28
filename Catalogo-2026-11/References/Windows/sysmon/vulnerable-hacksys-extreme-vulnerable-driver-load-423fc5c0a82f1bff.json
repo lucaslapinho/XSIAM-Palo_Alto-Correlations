@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "423fc5c0a82f1bff",
+  "titulo": "Vulnerable HackSys Extreme Vulnerable Driver Load",
+  "origem": {
+    "id": "295c9289-acee-4503-a571-8eacaef36b28",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/driver_load/driver_load_win_vuln_hevd_driver.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 6. Campos EventData nomeados: Hashes, ImageLoaded.",
+  "mitre": [
+    "T1543.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon and known vulnerable driver loaded",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-driver-loaded.md",
+    "motivo": "Termos do título: vulnerable, driver, load. Variante de Uncommon driver loaded."
+  }
+}

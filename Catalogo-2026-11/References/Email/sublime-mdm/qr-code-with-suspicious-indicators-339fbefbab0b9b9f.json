@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "339fbefbab0b9b9f",
+  "titulo": "QR Code with suspicious indicators",
+  "origem": {
+    "id": "04f5c34f-6518-512d-916c-4c2c2827c6a9",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/qr_code_suspicious_indicators.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.parse_exif, beta.scan_qr, body.current_thread, body.html, file.explode, file.message_screenshot, headers.auth_summary, headers.in_reply_to, headers.references, ml.link_analysis, ml.logo_detect, profile.by_sender_email.",
+  "mitre": [
+    "T1566"
+  ]
+}

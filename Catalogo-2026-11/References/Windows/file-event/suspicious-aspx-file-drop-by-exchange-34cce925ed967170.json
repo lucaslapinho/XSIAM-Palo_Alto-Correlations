@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "34cce925ed967170",
+  "titulo": "Suspicious ASPX File Drop by Exchange",
+  "origem": {
+    "id": "bd1212e5-78da-431e-95fa-c58e3237a8e6",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/file/file_event/file_event_win_exchange_webshell_drop.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems), MSTI (query, idea)"
+  },
+  "plataforma": "Windows",
+  "servico": "file_event",
+  "status": "Avaliar dependências",
+  "motivo": "Campos sem equivalência no manifesto de sysmon / 11: CommandLine",
+  "mitre": [
+    "T1505.003"
+  ]
+}

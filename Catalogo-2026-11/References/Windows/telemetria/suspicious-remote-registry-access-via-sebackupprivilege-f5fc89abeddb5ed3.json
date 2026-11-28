@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f5fc89abeddb5ed3",
+  "titulo": "Suspicious Remote Registry Access via SeBackupPrivilege",
+  "origem": {
+    "id": "47e22836-4a16-4b35-beee-98f6c4ee9bf2",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/credential_access_suspicious_winreg_access_via_sebackup_priv.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1003",
+    "T1003.002",
+    "T1003.004",
+    "T1021",
+    "T1021.002"
+  ]
+}

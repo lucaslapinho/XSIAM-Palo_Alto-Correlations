@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bae212f296a693ec",
+  "titulo": "Suspicious Execution From Outlook Temporary Folder",
+  "origem": {
+    "id": "a018fdc3-46a3-44e5-9afb-2cd4af1d4b39",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_office_outlook_execution_from_temp.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows).",
+  "mitre": [
+    "T1566.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Screensaver process executed from Users or temporary folder",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/screensaver-process-executed-from-users-or-temporary-folder.md",
+    "motivo": "Termos do título: temporary, folder, execute."
+  }
+}

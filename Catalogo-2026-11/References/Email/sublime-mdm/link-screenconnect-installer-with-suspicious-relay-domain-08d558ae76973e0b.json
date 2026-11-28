@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "08d558ae76973e0b",
+  "titulo": "Link: ScreenConnect installer with suspicious relay domain",
+  "origem": {
+    "id": "37d21eef-c45c-5348-b764-a6dc48261a91",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_screenconnect.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, file.explode, ml.link_analysis, profile.by_sender_email, regex.extract, sender.email, strings.concat, strings.ends_with, strings.icontains, strings.parse_url, strings.strings.",
+  "mitre": [
+    "T1566"
+  ]
+}

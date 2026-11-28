@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a3126fae1d189abb",
+  "titulo": "CodeIntegrity - Unmet WHQL Requirements For Loaded Kernel Module",
+  "origem": {
+    "id": "2f8cd7a0-9d5a-4f62-9f8b-2c951aa0dd1f",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/code_integrity/win_codeintegrity_whql_failure.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "CodeIntegrity",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-CodeIntegrity no preset xdr_event_log, Event ID 3082, 3083. Campos EventData nomeados: FileNameBuffer.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon kernel module load",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-kernel-module-load.md",
+    "motivo": "Termos do título: kernel, module, load."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a0fc81d7e6b48130",
+  "titulo": "Sysmon Driver Altitude Change",
+  "origem": {
+    "id": "4916a35e-bfc4-47d0-8e25-a003d7067061",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/registry/registry_set/registry_set_change_sysmon_driver_altitude.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "B.Talebi"
+  },
+  "plataforma": "Windows",
+  "servico": "registry_set",
+  "status": "Avaliar dependências",
+  "motivo": "Valor não textual para ev_details.",
+  "mitre": [
+    "T1685"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9adfe1f5bc83c1e9",
+  "titulo": "AWS EC2 Multi Instance Connect",
+  "origem": {
+    "id": "AWS.EC2.MultiInstanceConnect",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_cloudtrail_rules/aws_ec2_multi_instance_connect.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Avaliar dependências",
+  "motivo": "Regra Panther depende de limiar, pré-filtro ou detecção declarativa.",
+  "mitre": [
+    "T1021.005"
+  ]
+}

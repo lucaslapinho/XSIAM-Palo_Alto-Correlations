@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "85eed7efbcb620f6",
+  "titulo": "AWS Bedrock Guardrails Detected Multiple Policy Violations Within a Single Blocked Request",
+  "origem": {
+    "id": "f4c2515a-18bb-47ce-a768-1dc4e7b0fe6c",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws_bedrock/aws_bedrock_guardrails_multiple_violations_in_single_request.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM."
+}

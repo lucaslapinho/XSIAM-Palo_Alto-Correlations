@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3959c509bfc43363",
+  "titulo": "Attachment: QR code with suspicious URL patterns in EML file",
+  "origem": {
+    "id": "2289acd5-c3dc-58c2-81f6-4e1b0cc30064",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_eml_qr_with_recipient_targeting_and_special_characters.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.scan_qr, file.explode, file.parse_eml, regex.icontains, strings.contains, strings.count, strings.icontains, strings.scan_base64.",
+  "mitre": [
+    "T1566"
+  ]
+}

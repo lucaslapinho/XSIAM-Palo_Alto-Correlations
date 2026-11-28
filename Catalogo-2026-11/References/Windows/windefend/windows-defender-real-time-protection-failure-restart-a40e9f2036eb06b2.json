@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a40e9f2036eb06b2",
+  "titulo": "Windows Defender Real-Time Protection Failure/Restart",
+  "origem": {
+    "id": "dd80db93-6ec2-4f4c-a017-ad40da6ffe81",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/windefend/win_defender_real_time_protection_errors.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems), Christopher Peacock '@securepeacock' (Update)"
+  },
+  "plataforma": "Windows",
+  "servico": "windefend",
+  "status": "Avaliar dependências",
+  "motivo": "Campos sem equivalência no manifesto de windefend / 3002,3007: Feature_Name",
+  "mitre": [
+    "T1685"
+  ]
+}

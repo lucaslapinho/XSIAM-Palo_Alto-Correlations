@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c9ee4479f66fb9dd",
+  "titulo": "Entra ID Kali365 Default User-Agent Detected",
+  "origem": {
+    "id": "4b11dbab-ce37-49c4-bdf1-cdf64b405d96",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/initial_access_entra_id_kali365_user_agent.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Literal KQL sem equivalência exata.",
+  "mitre": [
+    "T1078",
+    "T1078.004",
+    "T1566",
+    "T1566.002",
+    "T1528",
+    "T1550",
+    "T1550.001"
+  ]
+}

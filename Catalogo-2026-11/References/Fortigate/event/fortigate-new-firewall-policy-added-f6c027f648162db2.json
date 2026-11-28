@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f6c027f648162db2",
+  "titulo": "FortiGate - New Firewall Policy Added",
+  "origem": {
+    "id": "f24ab7a8-f09a-4319-82c1-915586aa642b",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/network/fortinet/fortigate/fortinet_fortigate_new_firewall_policy_added.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Marco Pedrinazzi (@pedrinazziM) (InTheCyber)"
+  },
+  "plataforma": "Fortigate",
+  "servico": "event",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"fortigate\",\"service\":\"event\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1686.002"
+  ]
+}

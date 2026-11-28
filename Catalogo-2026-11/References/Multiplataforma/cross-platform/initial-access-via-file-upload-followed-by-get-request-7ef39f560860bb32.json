@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7ef39f560860bb32",
+  "titulo": "Initial Access via File Upload Followed by GET Request",
+  "origem": {
+    "id": "1d306bf0-7bcf-4acd-83fd-042f5711acc9",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/initial_access_file_upload_followed_by_get_request.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Cross-Platform",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1190",
+    "T1505",
+    "T1505.003",
+    "T1105"
+  ]
+}

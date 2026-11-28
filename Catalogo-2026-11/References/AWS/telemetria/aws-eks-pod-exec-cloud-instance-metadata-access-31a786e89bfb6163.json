@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "31a786e89bfb6163",
+  "titulo": "AWS EKS Pod Exec Cloud Instance Metadata Access",
+  "origem": {
+    "id": "401e6554-f679-5241-9e49-8f2e2b752132",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/credential_access_kubernetes_pod_exec_cloud_instance_metadata_aws_eks.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1552",
+    "T1552.005",
+    "T1609"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Unusual cloud Instance Metadata Service (IMDS) access",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/unusual-cloud-instance-metadata-service-imds-access.md",
+    "motivo": "Termos do título: metadata, instance, cloud, access. Contexto: imds. ATT&CK coincidente: T1552.005."
+  }
+}

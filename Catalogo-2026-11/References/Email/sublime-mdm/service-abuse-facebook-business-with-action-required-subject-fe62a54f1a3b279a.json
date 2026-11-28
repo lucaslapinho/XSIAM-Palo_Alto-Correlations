@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "fe62a54f1a3b279a",
+  "titulo": "Service abuse: Facebook business with action required subject",
+  "origem": {
+    "id": "64297d2f-a5bd-5336-8db7-ec00df59411f",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/service_abuse_meta_business.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.ocr, body.current_thread, body.links, ml.link_analysis, ml.nlu_classifier, network.whois, sender.email, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

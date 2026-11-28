@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 501169,
+    "name": "CAT_WINDOWS_Potential Python DLL SideLoading [789bd28b]",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 7. Campos EventData nomeados: Company, Description, ImageLoaded, Product, Signed.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 7\n| alter ev_company = json_extract_scalar(action_evtlog_data_fields, \"$.Company\")\n| alter ev_description = json_extract_scalar(action_evtlog_data_fields, \"$.Description\")\n| alter ev_imageloaded = json_extract_scalar(action_evtlog_data_fields, \"$.ImageLoaded\")\n| alter ev_product = json_extract_scalar(action_evtlog_data_fields, \"$.Product\")\n| alter ev_signed = json_extract_scalar(action_evtlog_data_fields, \"$.Signed\")\n| filter ((ev_imageloaded != null and (ev_imageloaded ~= \"\"\"(?is)^.*\\\\x5cpython39\\\\x2edll$\"\"\" or ev_imageloaded ~= \"\"\"(?is)^.*\\\\x5cpython310\\\\x2edll$\"\"\" or ev_imageloaded ~= \"\"\"(?is)^.*\\\\x5cpython311\\\\x2edll$\"\"\" or ev_imageloaded ~= \"\"\"(?is)^.*\\\\x5cpython312\\\\x2edll$\"\"\")) and (not ((((ev_imageloaded != null and (ev_imageloaded ~= \"\"\"(?is)^C:\\\\x5cProgram Files\\\\x5cPython3.*$\"\"\" or ev_imageloaded ~= \"\"\"(?is)^C:\\\\x5cProgram Files \\\\x28x86\\\\x29\\\\x5cPython3.*$\"\"\")) or (ev_imageloaded != null and ev_imageloaded ~= \"\"\"(?is)^.*\\\\x5cAppData\\\\x5cLocal\\\\x5cPrograms\\\\x5cPython\\\\x5cPython3.*$\"\"\")) or ((ev_product != null and ev_product = \"Python\") and (ev_signed != null and ev_signed = \"true\") and (ev_description != null and ev_description = \"Python\") and (ev_company != null and ev_company = \"Python Software Foundation\"))))) and (not (((ev_imageloaded != null and ev_imageloaded ~= \"\"\"(?is)^C:\\\\x5cProgram Files\\\\x5cMicrosoft Visual Studio\\\\x5c.*$\"\"\") or (ev_imageloaded != null and ev_imageloaded ~= \"\"\"(?is)^C:\\\\x5cProgramData\\\\x5cAnaconda3\\\\x5c.*$\"\"\") or (ev_imageloaded != null and (ev_imageloaded ~= \"\"\"(?is)^.*\\\\x5ccpython\\\\x5cexternals\\\\x5c.*$\"\"\" or ev_imageloaded ~= \"\"\"(?is)^.*\\\\x5ccpython\\\\x5cPCbuild\\\\x5c.*$\"\"\")) or ((ev_imageloaded != null and ev_imageloaded ~= \"\"\"(?is)^C:\\\\x5cUsers.*$\"\"\") and (ev_imageloaded != null and ev_imageloaded ~= \"\"\"(?is)^.*\\\\x5cAppData\\\\x5cLocal\\\\x5cTemp\\\\x5c_MEI.*$\"\"\"))))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/image_load/image_load_side_load_python.yml | Autoria Swachchhanda Shrawan Poudel",
+    "alert_name": "CAT_WINDOWS_Potential Python DLL SideLoading [789bd28b]",
+    "alert_category": "EXECUTION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Potential Python DLL SideLoading. Endpoint $agent_hostname . Autoria da regra Sigma Swachchhanda Shrawan Poudel.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0002 - Execution": [
+        "T1574.001 - Hijack Execution Flow: DLL"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

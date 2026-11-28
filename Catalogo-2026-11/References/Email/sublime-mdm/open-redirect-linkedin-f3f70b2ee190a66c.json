@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f3f70b2ee190a66c",
+  "titulo": "Open redirect: Linkedin",
+  "origem": {
+    "id": "5ad2ffae-fca7-58ff-90bd-8efbd98c0a72",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/open_redirect_linkedin.yml",
+    "licenca": "MIT",
+    "autoria": "{'twitter': 'xNymia'}"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, file.explode, sender.email, strings.icontains, strings.ilike.",
+  "mitre": [
+    "T1566"
+  ]
+}

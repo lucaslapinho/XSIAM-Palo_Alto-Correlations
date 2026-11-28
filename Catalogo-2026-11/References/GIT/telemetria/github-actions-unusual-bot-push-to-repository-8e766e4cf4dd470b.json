@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8e766e4cf4dd470b",
+  "titulo": "GitHub Actions Unusual Bot Push to Repository",
+  "origem": {
+    "id": "03245b25-3849-4052-ab48-72de65a82c35",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/github/initial_access_github_actions_bot_first_push_to_repo.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "GIT",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1195",
+    "T1195.002",
+    "T1059",
+    "T1565",
+    "T1565.001"
+  ]
+}

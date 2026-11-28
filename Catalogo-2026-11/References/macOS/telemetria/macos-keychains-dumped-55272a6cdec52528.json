@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "55272a6cdec52528",
+  "titulo": "MacOS Keychains Dumped",
+  "origem": {
+    "id": "dcb45a09-5e6f-441e-b2f8-cbbf923e36d9",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/macos_keychains_dumped.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Raven Tait, Jamie Windley, Splunk"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

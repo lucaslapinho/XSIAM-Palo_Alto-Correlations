@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d0fc745b53315bdf",
+  "titulo": "AWS Lambda Function Deletion by Unusual User",
+  "origem": {
+    "id": "bb3ac0e3-2c9c-4069-a26d-75ca6a6e547b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/impact_lambda_function_deleted.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1485",
+    "T1489"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "An AWS Lambda function was modified",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-aws-lambda-function-was-modified.md",
+    "motivo": "Termos do título: lambda, function, aws. Plataforma: aws."
+  }
+}

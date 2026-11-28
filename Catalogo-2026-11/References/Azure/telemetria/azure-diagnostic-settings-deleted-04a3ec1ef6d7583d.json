@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "04a3ec1ef6d7583d",
+  "titulo": "Azure Diagnostic Settings Deleted",
+  "origem": {
+    "id": "5370d4cd-2bb3-4d71-abf5-1e1d0ff5a2de",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/defense_evasion_insights_diagnostic_settings_deletion.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1562",
+    "T1562.001",
+    "T1562.008"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Azure diagnostic configuration deletion",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/azure-diagnostic-configuration-deletion.md",
+    "motivo": "Termos do título: diagnostic, azure, delete. Contexto: setting. Plataforma: azure."
+  }
+}

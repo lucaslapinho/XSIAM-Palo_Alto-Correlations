@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4df79cf647b55322",
+  "titulo": "Link: Base64 encoded recipient address in URL fragment with subject hash",
+  "origem": {
+    "id": "eb9694b8-f4dc-5e82-8d05-c359dbf179cc",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_fragment_contains_subject_blob_and_email.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, regex.iextract, strings.contains, strings.scan_base64.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b442eebc0c20485b",
+  "titulo": "Attachment: PDF generated with wkhtmltopdf tool and default title",
+  "origem": {
+    "id": "64e6c8a8-b75b-5c43-acb8-765ce05dca36",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_pdf_wkhtmltopdf_default.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.parse_exif, strings.icontains, strings.istarts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

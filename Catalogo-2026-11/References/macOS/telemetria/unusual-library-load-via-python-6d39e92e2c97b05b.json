@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6d39e92e2c97b05b",
+  "titulo": "Unusual Library Load via Python",
+  "origem": {
+    "id": "ab9a334a-f2c3-4f49-879f-480de71020d3",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/execution_unusual_library_load_via_python.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1059",
+    "T1059.006",
+    "T1129"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "fe57b040c1743305",
+  "titulo": "Suspicious Content Extracted or Decompressed via Funzip",
+  "origem": {
+    "id": "dc0b7782-0df0-47ff-8337-db0d678bdb66",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/execution_sus_extraction_or_decrompression_via_funzip.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1059",
+    "T1059.004",
+    "T1027",
+    "T1027.015",
+    "T1140"
+  ]
+}

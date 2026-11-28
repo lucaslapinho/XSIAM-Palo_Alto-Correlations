@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8a9b2e7b30e66c9e",
+  "titulo": "Windows Chrome Enable Extension Loading via Command-Line",
+  "origem": {
+    "id": "da355155-1d23-48f9-bf95-e534ae273ab0",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_chrome_enable_extension_loading_via_command_line.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Agregação, datamodel ou medidas do tstats requerem tradução específica.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon browser extension loaded",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-browser-extension-loaded.md",
+    "motivo": "Termos do título: extension, load. Contexto: browser."
+  }
+}

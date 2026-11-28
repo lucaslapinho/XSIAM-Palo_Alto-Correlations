@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9a7a734a4d555e88",
+  "titulo": "Windows AD Short Lived Domain Account ServicePrincipalName",
+  "origem": {
+    "id": "b681977c-d90c-4efc-81a5-c58f945fb541",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_ad_short_lived_domain_account_serviceprincipalname.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mauricio Velazco, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Estágio SPL adicional afeta a seleção ou a agregação: transaction",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Short-lived user account",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/short-lived-user-account.md",
+    "motivo": "Termos do título: lived, short. Plataforma: windows."
+  }
+}

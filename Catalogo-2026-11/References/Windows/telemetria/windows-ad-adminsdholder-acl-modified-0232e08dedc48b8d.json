@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0232e08dedc48b8d",
+  "titulo": "Windows AD AdminSDHolder ACL Modified",
+  "origem": {
+    "id": "00d877c3-7b7b-443d-9562-6b231e2abab9",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_ad_adminsdholder_acl_modified.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mauricio Velazco, Dean Luxton, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL comentado ou com múltiplos estágios requer revisão.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Suspicious modification of the AdminSDHolder's ACL",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/suspicious-modification-of-the-adminsdholder-s-acl.md",
+    "motivo": "O SPL reconstrói ACEs novas, seleciona permissões concedidas e consulta tabelas de direitos. O nativo identifica modificação de ACL do AdminSDHolder sem expor os mesmos critérios por ACE."
+  }
+}

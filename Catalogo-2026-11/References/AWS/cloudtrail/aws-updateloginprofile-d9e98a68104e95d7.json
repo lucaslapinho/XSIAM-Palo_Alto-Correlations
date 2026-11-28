@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d9e98a68104e95d7",
+  "titulo": "AWS UpdateLoginProfile",
+  "origem": {
+    "id": "2a9b80d3-6a40-4115-11ad-212bf3d0d111",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/aws_updateloginprofile.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Bhavin Patel, Splunk"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "An identity created or updated password for an IAM user",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-identity-created-or-updated-password-for-an-iam-user.md",
+    "motivo": "O Analytics destaca senha IAM criada ou alterada por identidade suspeita. A fonte possui condições próprias sobre autor, alvo, criação, exclusão ou resultado."
+  }
+}

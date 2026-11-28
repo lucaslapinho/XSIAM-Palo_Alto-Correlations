@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f093a2d7a27b4776",
+  "titulo": "Service abuse: Vimeo with external plain-text links in message",
+  "origem": {
+    "id": "ba94ae6b-d554-55ef-a039-ad1d73b84ed0",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/abuse_vimeo_message_with_plaintext_link.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, sender.email, strings.ends_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2deb7899a35563d2",
+  "titulo": "Entra ID ROPC Authentication with Unknown Client ID",
+  "origem": {
+    "id": "a222b46e-eba8-492f-a376-b7f5f397a34f",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/credential_access_entra_id_ropc_unknown_client_id.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1110",
+    "T1110.003",
+    "T1087",
+    "T1087.004"
+  ]
+}

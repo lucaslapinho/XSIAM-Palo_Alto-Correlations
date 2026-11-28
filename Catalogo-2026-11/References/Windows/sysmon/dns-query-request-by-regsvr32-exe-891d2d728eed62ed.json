@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "891d2d728eed62ed",
+  "titulo": "DNS Query Request By Regsvr32.EXE",
+  "origem": {
+    "id": "36e037c4-c228-4866-b6a3-48eb292b9955",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/dns_query/dns_query_win_regsvr32_dns_query.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Dmitriy Lifanov, oscd.community"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 22. Campos EventData nomeados: Image.",
+  "mitre": [
+    "T1559.001",
+    "T1218.010"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Possible code downloading from a remote host by Regsvr32",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/possible-code-downloading-from-a-remote-host-by-regsvr32.md",
+    "motivo": "Termos do título: regsvr32. ATT&CK coincidente: T1218.010."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4d0f657dedae413b",
+  "titulo": "Unusual Linux Network Port Activity",
+  "origem": {
+    "id": "3c7e32e6-6104-46d9-a06e-da0f8b5795a0",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/ml/ml_linux_anomalous_network_port_activity.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "machine_learning: mapear a fonte ECS e preservar a semântica machine_learning no XSIAM.",
+  "mitre": [
+    "T1071",
+    "T1571",
+    "T1205",
+    "T1205.001",
+    "T1041"
+  ]
+}

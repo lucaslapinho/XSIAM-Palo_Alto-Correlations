@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a46725a4459d3755",
+  "titulo": "Box Shield Suspicious Alert Triggered",
+  "origem": {
+    "id": "Box.Shield.Suspicious.Alert",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/box_rules/box_suspicious_login_or_session.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Box",
+  "servico": "Event",
+  "status": "Avaliar dependências",
+  "motivo": "A função Panther usa lógica além das comparações estáticas de campos do audit log.",
+  "mitre": [
+    "T1078"
+  ]
+}

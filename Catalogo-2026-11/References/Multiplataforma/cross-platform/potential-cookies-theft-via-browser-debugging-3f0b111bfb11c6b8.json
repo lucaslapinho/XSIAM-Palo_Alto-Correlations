@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3f0b111bfb11c6b8",
+  "titulo": "Potential Cookies Theft via Browser Debugging",
+  "origem": {
+    "id": "027ff9ea-85e7-42e3-99d2-bbb7069e02eb",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/credential_access_cookies_chromium_browsers_debugging.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Cross-Platform",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1539"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Unusual process accessed web browser cookies",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/unusual-process-accessed-web-browser-cookies.md",
+    "motivo": "Termos do título: cookie, browser. Contexto: web. ATT&CK coincidente: T1539."
+  }
+}

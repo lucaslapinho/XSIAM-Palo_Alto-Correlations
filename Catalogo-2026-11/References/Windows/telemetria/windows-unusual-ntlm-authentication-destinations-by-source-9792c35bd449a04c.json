@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9792c35bd449a04c",
+  "titulo": "Windows Unusual NTLM Authentication Destinations By Source",
+  "origem": {
+    "id": "ae9b0df5-5fb0-477f-abc9-47faf42aa91d",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_unusual_ntlm_authentication_destinations_by_source.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Steven Dick"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL comentado ou com múltiplos estágios requer revisão.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious NTLM authentication with machine account",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/suspicious-ntlm-authentication-with-machine-account.md",
+    "motivo": "Termos do título: ntlm, auth."
+  }
+}

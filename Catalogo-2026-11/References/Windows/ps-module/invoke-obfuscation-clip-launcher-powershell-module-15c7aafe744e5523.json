@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "15c7aafe744e5523",
+  "titulo": "Invoke-Obfuscation CLIP+ Launcher - PowerShell Module",
+  "origem": {
+    "id": "a136cde0-61ad-4a61-9b82-8dc490e60dd2",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/powershell/powershell_module/posh_pm_invoke_obfuscation_clip.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Jonathan Cheong, oscd.community"
+  },
+  "plataforma": "Windows",
+  "servico": "ps_module",
+  "status": "Avaliar dependências",
+  "motivo": "Regex exige validação de dialeto PCRE/RE2 para ev_payload",
+  "mitre": [
+    "T1027",
+    "T1059.001"
+  ]
+}

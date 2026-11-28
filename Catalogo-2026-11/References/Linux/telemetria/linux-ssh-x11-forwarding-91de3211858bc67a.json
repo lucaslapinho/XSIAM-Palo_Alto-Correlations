@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "91de3211858bc67a",
+  "titulo": "Linux SSH X11 Forwarding",
+  "origem": {
+    "id": "29f0cf93-d17c-4b12-b4f3-a433800539fa",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/command_and_control_linux_ssh_x11_forwarding.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Operador de origem sem tradutor.",
+  "mitre": [
+    "T1572",
+    "T1021",
+    "T1021.004"
+  ]
+}

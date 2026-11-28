@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f71b25cb6ad56126",
+  "titulo": "Privileged User Has Been Created",
+  "origem": {
+    "id": "0ac15ec3-d24f-4246-aa2a-3077bb1cf90e",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/builtin/lnx_privileged_user_creation.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Pawel Mazur"
+  },
+  "plataforma": "Linux",
+  "servico": "Geral",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"linux\",\"definition\":\"/var/log/secure on REHL systems or /var/log/auth.log on debian like Systems needs to be collected in order for this detection to work\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1136.001",
+    "T1098"
+  ]
+}

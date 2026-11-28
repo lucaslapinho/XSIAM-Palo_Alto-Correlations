@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "70d74311cbc960b7",
+  "titulo": "Attachment: PDF with specific W-9 lure",
+  "origem": {
+    "id": "531760d2-f7e5-5fa9-9ccf-e5fbdba2a6a3",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_pdf_w9_signature_lure_003.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: file.explode.",
+  "mitre": [
+    "T1566"
+  ]
+}

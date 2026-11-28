@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bcc5e4e9b2b64636",
+  "titulo": "Executable Bit Set for Potential Persistence Script",
+  "origem": {
+    "id": "94418745-529f-4259-8d25-a713a6feb6ae",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_potential_persistence_script_executable_bit_set.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Tipo de literal sem correspondência.",
+  "mitre": [
+    "T1037",
+    "T1037.004",
+    "T1053",
+    "T1053.003",
+    "T1546",
+    "T1546.017",
+    "T1547",
+    "T1547.013",
+    "T1222",
+    "T1222.002"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1403b7e7dfefd0ce",
+  "titulo": "Okta: MFA Reset or Deactivated",
+  "origem": {
+    "id": "9052.12176",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/application/okta_mfa_reset_or_deactivated/okta_mfa_reset_or_deactivated-splunk-okta.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Okta",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "A user modified an Okta MFA factor",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-user-modified-an-okta-mfa-factor.md",
+    "motivo": "A fonte avalia eventos específicos de reset/desativação, em alguns casos com sequência. O Analytics documenta modificação por evento sem garantia da mesma sequência ou conjunto de ações."
+  }
+}

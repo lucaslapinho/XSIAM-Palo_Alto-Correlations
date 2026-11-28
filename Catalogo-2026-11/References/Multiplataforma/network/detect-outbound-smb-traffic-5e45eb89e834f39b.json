@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5e45eb89e834f39b",
+  "titulo": "Detect Outbound SMB Traffic",
+  "origem": {
+    "id": "1bed7774-304a-4e8f-9d72-d80e45ff492b",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/network/detect_outbound_smb_traffic.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Bhavin Patel, Stuart Hopkins, Patrick Bareiss"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "SMB Traffic from Non-Standard Process",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/smb-traffic-from-non-standard-process.md",
+    "motivo": "Termos do título: smb, traffic. Contexto: standard."
+  }
+}

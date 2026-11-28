@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b95818166d8755f4",
+  "titulo": "Unusual Process Connection to Docker or Containerd Socket",
+  "origem": {
+    "id": "d70c966f-c5ef-4228-9548-346593cd422d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/discovery_unusual_process_connection_to_container_runtime_socket.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Criacao de Processo",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1613",
+    "T1611",
+    "T1550"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Information gathering via docker.sock via a programmatic socket connection",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/information-gathering-via-docker-sock.md",
+    "motivo": "Termos do título: socket, docker, connect. Variante de Information gathering via docker.sock. ATT&CK coincidente: T1613."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "50f8f58b733ac035",
+  "titulo": "Anomalous Linux Compiler Activity",
+  "origem": {
+    "id": "cd66a419-9b3f-4f57-8ff8-ac4cd2d5f530",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/ml/resource_development_ml_linux_anomalous_compiler_activity.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "machine_learning: mapear a fonte ECS e preservar a semântica machine_learning no XSIAM.",
+  "mitre": [
+    "T1588",
+    "T1588.001",
+    "T1127",
+    "T1068"
+  ]
+}

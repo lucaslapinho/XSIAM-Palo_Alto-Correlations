@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0deed51a6b8b9930",
+  "titulo": "Potential Destructive AWS CLI Command Executed by GenAI Agent",
+  "origem": {
+    "id": "2635d2ba-51e7-404a-9b17-db413a1351d5",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/impact_destructive_aws_cli_execution_by_genai_agent.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1485",
+    "T1531",
+    "T1562",
+    "T1562.008"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "A Command Line Interface (AWS-CLI) command was executed from an AWS serverless compute service",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-command-line-interface-cli-command-was-executed-from-an-aws-serverless-compute-service.md",
+    "motivo": "Termos do título: cli, command, aws, execute. Variante de A Command Line Interface (CLI) command was executed from an AWS serverless compute service. Plataforma: aws."
+  }
+}

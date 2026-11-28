@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c890f5d05b3f1ce7",
+  "titulo": "AWS CloudTrail SES Enumeration",
+  "origem": {
+    "id": "AWS.CloudTrail.SES.SESEnumeration",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_cloudtrail_rules/aws_cloudtrail_ses_enumeration.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Reproduzir consulta agendada ou sequência, parâmetros de tempo e chaves conservados em configuracao_origem_json.",
+  "mitre": [
+    "T1580"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "AWS CloudTrail modification",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-cloudtrail-modification.md",
+    "motivo": "Termos do título: cloudtrail, aws. Plataforma: aws."
+  }
+}

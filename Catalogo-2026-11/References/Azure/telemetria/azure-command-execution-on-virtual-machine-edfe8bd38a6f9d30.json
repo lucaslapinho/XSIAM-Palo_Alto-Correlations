@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "edfe8bd38a6f9d30",
+  "titulo": "Azure Command Execution on Virtual Machine",
+  "origem": {
+    "id": "5733.6084",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/cloud/azure_command_execution_on_virtual_machine/azure_command_execution_on_virtual_machine-splunk-azure.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Azure virtual machine commands execution",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/azure-virtual-machine-commands-execution.md",
+    "motivo": "Termos do título: virtual, command, azure, execute. Plataforma: azure."
+  }
+}

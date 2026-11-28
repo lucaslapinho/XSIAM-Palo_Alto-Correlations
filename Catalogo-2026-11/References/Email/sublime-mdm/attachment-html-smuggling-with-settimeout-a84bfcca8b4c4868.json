@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a84bfcca8b4c4868",
+  "titulo": "Attachment: HTML smuggling with setTimeout",
+  "origem": {
+    "id": "4e0b2c32-d176-5351-9b74-1636179a8cda",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_html_smuggling_settimeout.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: file.explode, strings.ilike, strings.strings.",
+  "mitre": [
+    "T1566"
+  ]
+}

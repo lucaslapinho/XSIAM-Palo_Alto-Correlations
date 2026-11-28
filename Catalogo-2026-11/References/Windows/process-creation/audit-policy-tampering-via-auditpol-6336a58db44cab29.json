@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6336a58db44cab29",
+  "titulo": "Audit Policy Tampering Via Auditpol",
+  "origem": {
+    "id": "0a13e132-651d-11eb-ae93-0242ac130002",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_auditpol_susp_execution.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Janantha Marasinghe (https://github.com/blueteam0ps)"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.",
+  "mitre": [
+    "T1685.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Audit policy clearing via auditpol /clear",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/abusable-command-line-activity-by-untrusted-causality-actor.md",
+    "motivo": "Termos do título: auditpol, audit, policy. Variante de Abusable command-line activity by untrusted causality actor. ATT&CK coincidente: T1685.001."
+  }
+}

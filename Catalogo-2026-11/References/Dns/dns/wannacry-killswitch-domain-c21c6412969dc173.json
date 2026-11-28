@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c21c6412969dc173",
+  "titulo": "Wannacry Killswitch Domain",
+  "origem": {
+    "id": "3eaf6218-3bed-4d8a-8707-274096f12a18",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/network/dns/net_dns_wannacry_killswitch_domain.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Mike Wade"
+  },
+  "plataforma": "Dns",
+  "servico": "dns",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"category\":\"dns\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1071.001"
+  ]
+}

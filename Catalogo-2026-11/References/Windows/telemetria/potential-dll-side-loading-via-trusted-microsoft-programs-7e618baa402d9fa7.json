@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7e618baa402d9fa7",
+  "titulo": "Potential DLL Side-Loading via Trusted Microsoft Programs",
+  "origem": {
+    "id": "1160dcdb-0a0a-4a79-91d8-9b84616edebd",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_execution_suspicious_explorer_winword.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: ?process.pe.original_file_name",
+  "mitre": [
+    "T1036",
+    "T1574",
+    "T1574.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Possible DLL Side-Loading into a Microsoft process from a suspicious folder",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/possible-dll-hijack-into-a-microsoft-process.md",
+    "motivo": "Termos do título: side, load, microsoft, dll. Variante de Possible DLL Hijack into a Microsoft process. ATT&CK coincidente: T1574.001."
+  }
+}

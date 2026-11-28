@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "43eeb058f3107501",
+  "titulo": "Brand impersonation: PNC",
+  "origem": {
+    "id": "1b5ae4fb-da62-5e6b-a831-d727ce038cde",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/impersonation_pnc_bank.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.previous_threads, file.message_screenshot, headers.auth_summary, headers.in_reply_to, headers.references, ml.logo_detect, profile.by_sender, regex.icontains, sender.display_name, sender.email, strings.ilike.",
+  "mitre": [
+    "T1566"
+  ]
+}

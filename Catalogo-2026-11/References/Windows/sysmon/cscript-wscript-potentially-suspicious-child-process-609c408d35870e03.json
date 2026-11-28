@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "609c408d35870e03",
+  "titulo": "Cscript/Wscript Potentially Suspicious Child Process",
+  "origem": {
+    "id": "b6676963-0353-4f88-90f5-36c20d443c6a",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_wscript_cscript_susp_child_processes.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems), Alejandro Houspanossian ('@lekz86')"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: CommandLine, Image, ParentImage.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Wscript/Cscript loads .NET DLLs",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/wscript-cscript-loads-net-dlls.md",
+    "motivo": "Termos do título: cscript, wscript."
+  }
+}

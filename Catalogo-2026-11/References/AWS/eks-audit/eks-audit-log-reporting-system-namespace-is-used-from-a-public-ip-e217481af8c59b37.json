@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e217481af8c59b37",
+  "titulo": "EKS Audit Log Reporting system Namespace is Used From A Public IP",
+  "origem": {
+    "id": "Amazon.EKS.Audit.SystemNamespaceFromPublicIP",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_eks_rules/system_namespace_public_ip.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "EKS.Audit",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Amazon.EKS.Audit e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1190",
+    "T1201.007"
+  ]
+}

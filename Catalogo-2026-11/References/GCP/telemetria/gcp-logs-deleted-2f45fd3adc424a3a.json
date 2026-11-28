@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2f45fd3adc424a3a",
+  "titulo": "GCP: Logs Deleted",
+  "origem": {
+    "id": "20966.37307",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/cloud/gcp_logs_deleted/gcp_logs_deleted-snowflake-gcpaudit.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "GCP",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Dataset, janela temporal ou SQL fora dos perfis CloudTrail e criação de processo."
+}

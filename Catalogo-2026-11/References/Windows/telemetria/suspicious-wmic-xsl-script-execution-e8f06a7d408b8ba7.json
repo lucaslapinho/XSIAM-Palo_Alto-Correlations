@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e8f06a7d408b8ba7",
+  "titulo": "Suspicious WMIC XSL Script Execution",
+  "origem": {
+    "id": "7f370d54-c0eb-4270-ac5a-9a6020585dc6",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_suspicious_wmi_script.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1218",
+    "T1220",
+    "T1047"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Remote command execution via wmic.exe",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/remote-command-execution-via-wmic-exe.md",
+    "motivo": "Termos do título: wmic, execute. Predicado-fonte e ficha nativa contêm wmic.exe. ATT&CK coincidente: T1047."
+  }
+}

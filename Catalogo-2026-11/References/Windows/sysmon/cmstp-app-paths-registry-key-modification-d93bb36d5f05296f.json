@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d93bb36d5f05296f",
+  "titulo": "CMSTP App Paths Registry Key Modification",
+  "origem": {
+    "id": "b6d235fc-1d38-4b12-adbe-325f06728f37",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/registry/registry_event/registry_event_cmstp_execution_by_registry.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nik Seetharaman"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 12, 13, 14. Campos EventData nomeados: Details, TargetObject.",
+  "mitre": [
+    "T1218.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "CMSTP proxy execution",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/abusable-command-line-activity-by-untrusted-causality-actor.md",
+    "motivo": "Termos do título: cmstp. Variante de Abusable command-line activity by untrusted causality actor. ATT&CK coincidente: T1218.003."
+  }
+}

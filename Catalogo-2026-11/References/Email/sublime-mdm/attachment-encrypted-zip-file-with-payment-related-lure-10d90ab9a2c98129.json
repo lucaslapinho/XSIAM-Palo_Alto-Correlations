@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "10d90ab9a2c98129",
+  "titulo": "Attachment: Encrypted zip file with payment-related lure",
+  "origem": {
+    "id": "5d1eb7af-178b-50a0-85ee-d9eb4ffe4c6c",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/body_encrypted_zip_password_attachment.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, regex.contains, regex.icontains, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

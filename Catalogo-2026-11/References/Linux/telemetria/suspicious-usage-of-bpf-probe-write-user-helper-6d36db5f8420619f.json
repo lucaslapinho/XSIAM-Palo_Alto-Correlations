@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6d36db5f8420619f",
+  "titulo": "Suspicious Usage of bpf_probe_write_user Helper",
+  "origem": {
+    "id": "c37ffc64-da75-447e-ad1c-cbc64727b3b8",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_bpf_probe_write_user.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1547",
+    "T1547.006",
+    "T1014"
+  ]
+}

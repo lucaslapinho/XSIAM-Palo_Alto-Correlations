@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2b0bc8b796f57634",
+  "titulo": "Windows Registry Certificate Added",
+  "origem": {
+    "id": "5ee98b2f-8b9e-457a-8bdc-dd41aaba9e87",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_registry_certificate_added.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Teodeerick Contreras, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

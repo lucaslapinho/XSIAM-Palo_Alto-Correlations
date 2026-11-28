@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a4b7baa58f3cf3db",
+  "titulo": "Volume Shadow Copy Deletion via WMIC",
+  "origem": {
+    "id": "dc9c1f74-dac3-48e3-b47f-eb79db358f57",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/impact_volume_shadow_copy_deletion_via_wmic.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: ?process.pe.original_file_name",
+  "mitre": [
+    "T1490",
+    "T1047"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Remote command execution via wmic.exe",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/remote-command-execution-via-wmic-exe.md",
+    "motivo": "Termos do título: wmic. Predicado-fonte e ficha nativa contêm wmic.exe. ATT&CK coincidente: T1047."
+  }
+}

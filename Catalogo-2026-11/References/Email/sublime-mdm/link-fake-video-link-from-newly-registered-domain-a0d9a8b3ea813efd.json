@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a0d9a8b3ea813efd",
+  "titulo": "Link: Fake video link from newly registered domain",
+  "origem": {
+    "id": "dc1f5d72-233b-5c20-8573-bdebf23552ce",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_fake_video_new_domain.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, network.whois, sender.email, strings.contains.",
+  "mitre": [
+    "T1566"
+  ]
+}

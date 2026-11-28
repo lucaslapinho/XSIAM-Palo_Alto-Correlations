@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a18a009005402d65",
+  "titulo": "GCP IAM Role Deletion",
+  "origem": {
+    "id": "e2fb5b18-e33c-4270-851e-c3d675c9afcd",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/gcp/impact_gcp_iam_role_deletion.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "GCP",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1531"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "GCP IAM Role Deletion",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/gcp-iam-role-deletion.md",
+    "motivo": "Termos do título: iam, role, gcp, delete. ATT&CK coincidente: T1531. Plataforma: gcp."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "fd8ea0dfc3dcdb87",
+  "titulo": "LLM-Driven Penetration Testing Framework User Agent",
+  "origem": {
+    "id": "5a773283-3663-42ba-8862-287823c69750",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/initial_access_llm_pentest_framework_user_agent.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Cross-Platform",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1078",
+    "T1078.004",
+    "T1595",
+    "T1595.002",
+    "T1505",
+    "T1505.003"
+  ]
+}

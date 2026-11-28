@@ -1,0 +1,31 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3e3135046cab1f27",
+  "titulo": "Potential Suspicious File Edit",
+  "origem": {
+    "id": "3728c08d-9b70-456b-b6b8-007c7d246128",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_suspicious_file_opened_through_editor.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1037",
+    "T1037.004",
+    "T1098",
+    "T1543",
+    "T1543.002",
+    "T1546",
+    "T1546.004",
+    "T1574",
+    "T1574.006",
+    "T1548",
+    "T1548.003",
+    "T1003",
+    "T1003.008"
+  ]
+}

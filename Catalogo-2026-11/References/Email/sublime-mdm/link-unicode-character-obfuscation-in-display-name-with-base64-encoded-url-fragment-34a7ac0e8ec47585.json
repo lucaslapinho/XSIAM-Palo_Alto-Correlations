@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "34a7ac0e8ec47585",
+  "titulo": "Link: Unicode character obfuscation in display name with base64-encoded URL fragment",
+  "origem": {
+    "id": "8619dce9-142e-5b3a-981a-1ac58960b221",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_format_char_base64_fragment.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, regex.contains, regex.icontains, sender.display_name.",
+  "mitre": [
+    "T1566"
+  ]
+}

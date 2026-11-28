@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 500811,
+    "name": "CAT_LINUX_Python WebServer Execution - Linux [52ce1b02]",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Telemetria de início de processo Cortex EDR (linux).\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter agent_os_type = ENUM.AGENT_OS_LINUX\n| filter event_type = ENUM.PROCESS and event_sub_type = ENUM.PROCESS_START\n| filter (((action_process_image_path != null and (action_process_image_path ~= \"\"\"(?is)^.*/python$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/python2$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/python3$\"\"\")) or (action_process_image_path != null and (action_process_image_path contains \"/python2.\" or action_process_image_path contains \"/python3.\"))) and (action_process_image_command_line != null and (action_process_image_command_line contains \"http.server\" or action_process_image_command_line contains \"SimpleHTTPServer\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/process_creation/proc_creation_lnx_python_http_server_execution.yml | Autoria Mohamed LAKRI",
+    "alert_name": "CAT_LINUX_Python WebServer Execution - Linux [52ce1b02]",
+    "alert_category": "EXFILTRATION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Python WebServer Execution - Linux. Endpoint $agent_hostname . Autoria da regra Sigma Mohamed LAKRI.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0010 - Exfiltration": [
+        "T1048.003 - Exfiltration Over Alternative Protocol: Exfiltration Over Unencrypted Non-C2 Protocol"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "rule_id": 502117,
+    "name": "CAT_LINUX_Pluggable Authentication Module (PAM) Creation in Unusual Directory [dc1ff384]",
+    "severity": "SEV_020_LOW",
+    "xql_query": "// Criação/exclusão de arquivo no xdr_data com operação explícita. Processo mapeado ao ator da operação de arquivo. Confirmar cobertura de auditoria, ações registradas e retenção no tenant.\nconfig case_sensitive = true\n| dataset = xdr_data\n| filter event_type = ENUM.FILE\n| filter (((((agent_os_type = ENUM.AGENT_OS_LINUX) and (event_sub_type = ENUM.FILE_CREATE_NEW)) and (action_file_name ~= \"\"\"(?s)\\\\Apam_.*\\\\.so\\\\z\"\"\")) and (not (action_file_path ~= \"\"\"(?s)\\\\A/lib/security/.*\\\\z\"\"\" or action_file_path ~= \"\"\"(?s)\\\\A/lib64/security/.*\\\\z\"\"\" or action_file_path ~= \"\"\"(?s)\\\\A/lib/x86_64-linux-gnu/security/.*\\\\z\"\"\" or action_file_path ~= \"\"\"(?s)\\\\A/usr/lib/security/.*\\\\z\"\"\" or action_file_path ~= \"\"\"(?s)\\\\A/usr/lib64/security/.*\\\\z\"\"\" or action_file_path ~= \"\"\"(?s)\\\\A/usr/lib/x86_64-linux-gnu/security/.*\\\\z\"\"\"))) and (not ((actor_process_image_name = \"dockerd\" or actor_process_image_name = \"containerd\" or actor_process_image_name = \"steam\" or actor_process_image_name = \"buildkitd\" or actor_process_image_name = \"unsquashfs\" or actor_process_image_name = \"pacman\" or actor_process_image_name = \"executor\") or (action_file_path ~= \"\"\"(?s)\\\\A/build/rootImage/nix/store/.*\\\\z\"\"\" or action_file_path ~= \"\"\"(?s)\\\\A/home/.*/\\\\.local/share/containers/.*\\\\z\"\"\" or action_file_path ~= \"\"\"(?s)\\\\A/nix/store/.*\\\\z\"\"\" or action_file_path ~= \"\"\"(?s)\\\\A/var/lib/containerd/.*\\\\z\"\"\" or action_file_path ~= \"\"\"(?s)\\\\A/var/snap/.*\\\\z\"\"\" or action_file_path ~= \"\"\"(?s)\\\\A/usr/share/nix/nix/store/.*\\\\z\"\"\" or action_file_path ~= \"\"\"(?s)\\\\A/tmp/cura/squashfs-root/.*\\\\z\"\"\" or action_file_path ~= \"\"\"(?s)\\\\A/home/.*/docker/.*\\\\z\"\"\" or action_file_path ~= \"\"\"(?s)\\\\A/tmp/containerd.*\\\\z\"\"\" or action_file_path ~= \"\"\"(?s)\\\\A/var/lib/rancher/.*/agent/containerd/.*\\\\z\"\"\" or action_file_path ~= \"\"\"(?s)\\\\A/var/lib/lxc/.*\\\\z\"\"\" or action_file_path ~= \"\"\"(?s)\\\\A/var/lib/containers/storage/.*\\\\z\"\"\" or action_file_path ~= \"\"\"(?s)\\\\A/var/lib/checkpoint.*\\\\z\"\"\" or action_file_path ~= \"\"\"(?s)\\\\A/var/lib/docker/overlay2/.*\\\\z\"\"\" or action_file_path ~= \"\"\"(?s)\\\\A/srv/docker/.*\\\\z\"\"\" or action_file_path ~= \"\"\"(?s)\\\\A/podman/storage/.*\\\\z\"\"\" or action_file_path ~= \"\"\"(?s)\\\\A/opt/jail/driver-jail.*\\\\z\"\"\" or action_file_path ~= \"\"\"(?s)\\\\A/build/tmp/work/iot.*\\\\z\"\"\" or action_file_path ~= \"\"\"(?s)\\\\A/tmp/containers-root/.*\\\\z\"\"\" or action_file_path ~= \"\"\"(?s)\\\\A/cce-14/.*\\\\z\"\"\" or action_file_path ~= \"\"\"(?s)\\\\A/cce-usr/.*\\\\z\"\"\" or action_file_path ~= \"\"\"(?s)\\\\A/var/tmp/portage/.*\\\\z\"\"\" or action_file_path ~= \"\"\"(?s)\\\\A/media/.*\\\\z\"\"\" or action_file_path ~= \"\"\"(?s)\\\\A/data/var/lib/docker/overlay2/.*\\\\z\"\"\" or action_file_path ~= \"\"\"(?s)\\\\A/home/.*/\\\\.cache/bazel/.*\\\\z\"\"\" or action_file_path ~= \"\"\"(?s)\\\\A/home/.*/\\\\.cache/umu/.*/SteamLinuxRuntime.*\\\\z\"\"\"))))\n| fields _time, agent_hostname, agent_os_type, event_sub_type, action_file_name, action_file_path, actor_process_image_name, actor_process_image_path, actor_process_command_line",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Elastic Detection Rules (Elastic-2.0). Origem https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_pluggable_authentication_module_creation_in_unusual_dir.toml | Autoria Elastic",
+    "alert_name": "CAT_LINUX_Pluggable Authentication Module (PAM) Creation in Unusual Directory [dc1ff384]",
+    "alert_category": "PERSISTENCE",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Pluggable Authentication Module (PAM) Creation in Unusual Directory.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0003 - Persistence": [
+        "T1543 - Create or Modify System Process",
+        "T1556 - Modify Authentication Process",
+        "T1556.003 - Modify Authentication Process: Pluggable Authentication Modules"
+      ],
+      "TA0004 - Privilege Escalation": [
+        "T1543 - Create or Modify System Process"
+      ],
+      "TA0006 - Credential Access": [
+        "T1556 - Modify Authentication Process",
+        "T1556.003 - Modify Authentication Process: Pluggable Authentication Modules"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

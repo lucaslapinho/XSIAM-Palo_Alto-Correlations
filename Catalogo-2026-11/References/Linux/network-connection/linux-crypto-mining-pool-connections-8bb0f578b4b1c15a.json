@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8bb0f578b4b1c15a",
+  "titulo": "Linux Crypto Mining Pool Connections",
+  "origem": {
+    "id": "a46c93b7-55ed-4d27-a41b-c259456c4746",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/network_connection/net_connection_lnx_crypto_mining_indicators.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Linux",
+  "servico": "network_connection",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"linux\",\"category\":\"network_connection\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1496"
+  ]
+}

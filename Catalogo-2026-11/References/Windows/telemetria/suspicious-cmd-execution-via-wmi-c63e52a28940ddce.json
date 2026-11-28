@@ -1,0 +1,29 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c63e52a28940ddce",
+  "titulo": "Suspicious Cmd Execution via WMI",
+  "origem": {
+    "id": "12f07955-1674-44f7-86b5-c35da0a6f41a",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/execution_suspicious_cmd_wmi.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: process.args",
+  "mitre": [
+    "T1047",
+    "T1059",
+    "T1059.003",
+    "T1021",
+    "T1021.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious remote WMI process execution",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/remote-wmi-process-execution.md",
+    "motivo": "Termos do título: wmi, execute. Variante de Remote WMI process execution. ATT&CK coincidente: T1021."
+  }
+}

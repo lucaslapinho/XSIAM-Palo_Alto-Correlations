@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "718ecfe2fff3f2ea",
+  "titulo": "Suspicious Kernel Feature Activity",
+  "origem": {
+    "id": "3aff6ab1-18bd-427e-9d4c-c5732110c261",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/defense_evasion_sysctl_kernel_feature_activity.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Operador de origem sem tradutor.",
+  "mitre": [
+    "T1553",
+    "T1562",
+    "T1562.001",
+    "T1562.006",
+    "T1082"
+  ]
+}

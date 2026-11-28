@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "40680d80c62b3411",
+  "titulo": "Potential Impersonation Attempt via Kubectl",
+  "origem": {
+    "id": "3c6685eb-9eaa-43a4-be1b-a7f9f1f5e63d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/defense_evasion_potential_kubectl_impersonation.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1078",
+    "T1550",
+    "T1550.001",
+    "T1528",
+    "T1552"
+  ]
+}

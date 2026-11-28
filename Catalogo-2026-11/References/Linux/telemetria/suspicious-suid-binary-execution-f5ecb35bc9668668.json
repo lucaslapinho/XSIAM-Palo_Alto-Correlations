@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f5ecb35bc9668668",
+  "titulo": "Suspicious SUID Binary Execution",
+  "origem": {
+    "id": "e7856173-6489-449f-80ec-c1f5fcd7b87c",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/privilege_escalation_suspicious_suid_binary_execution.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Operador de origem sem tradutor.",
+  "mitre": [
+    "T1548",
+    "T1548.001",
+    "T1548.003"
+  ]
+}

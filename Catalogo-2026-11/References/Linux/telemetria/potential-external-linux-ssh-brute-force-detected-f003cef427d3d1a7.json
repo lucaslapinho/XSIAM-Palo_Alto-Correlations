@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f003cef427d3d1a7",
+  "titulo": "Potential External Linux SSH Brute Force Detected",
+  "origem": {
+    "id": "fa210b61-b627-4e5e-86f4-17e8270656ab",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/credential_access_potential_linux_ssh_bruteforce_external.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1110",
+    "T1110.001",
+    "T1110.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Possible SSH Brute Force",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/ssh-authentication-brute-force-attempts.md",
+    "motivo": "Termos do título: bruteforce, ssh. Variante de SSH authentication brute force attempts. ATT&CK coincidente: T1110."
+  }
+}

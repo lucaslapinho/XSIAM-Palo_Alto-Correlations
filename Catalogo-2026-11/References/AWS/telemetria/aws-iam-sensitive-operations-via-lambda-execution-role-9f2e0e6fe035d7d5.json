@@ -1,0 +1,29 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9f2e0e6fe035d7d5",
+  "titulo": "AWS IAM Sensitive Operations via Lambda Execution Role",
+  "origem": {
+    "id": "a8f3c2e1-4d5b-4e6f-8a9b-0c1d2e3f4a5b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/privilege_escalation_iam_privilege_operations_via_lambda_execution_role.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Operador KQL fora do perfil CloudTrail.",
+  "mitre": [
+    "T1078",
+    "T1078.004",
+    "T1136",
+    "T1136.003",
+    "T1098"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious usage of AWS Lambda's role",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/remote-usage-of-aws-lambda-s-role.md",
+    "motivo": "Termos do título: lambda, role, aws. Variante de Remote usage of AWS Lambda's role. ATT&CK coincidente: T1078.004. Plataforma: aws."
+  }
+}

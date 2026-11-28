@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9fef482941d3c27c",
+  "titulo": "Link: Multistage landing - FreshDesk knowledge base abuse",
+  "origem": {
+    "id": "edd6acf7-907f-5b06-aa2b-30ecc4982841",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_multistage_freshdesk.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, ml.link_analysis, ml.nlu_classifier, sender.email, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

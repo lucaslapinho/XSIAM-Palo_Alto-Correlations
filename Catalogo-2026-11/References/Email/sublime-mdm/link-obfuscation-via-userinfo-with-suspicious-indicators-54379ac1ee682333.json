@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "54379ac1ee682333",
+  "titulo": "Link: Obfuscation via userinfo with suspicious indicators",
+  "origem": {
+    "id": "9f9aefd1-4474-5a91-833b-d6bc00ee0b59",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_hidden_domain_using_at_symbol_with_suspicious_indicators.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, regex.icontains, strings.contains, strings.parse_domain, strings.parse_email.",
+  "mitre": [
+    "T1566"
+  ]
+}

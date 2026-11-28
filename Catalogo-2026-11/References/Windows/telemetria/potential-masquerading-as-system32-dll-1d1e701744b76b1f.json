@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1d1e701744b76b1f",
+  "titulo": "Potential Masquerading as System32 DLL",
+  "origem": {
+    "id": "fb01d790-9f74-4e76-97dd-b4b0f7bf6435",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_masquerading_windows_dll.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1036",
+    "T1036.001",
+    "T1036.005",
+    "T1553",
+    "T1553.002",
+    "T1574",
+    "T1574.001",
+    "T1554"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "aa0580b8b85b4122",
+  "titulo": "Message traversed multiple onmicrosoft.com tenants",
+  "origem": {
+    "id": "9cf01c0d-95d5-5ea6-8150-cf5879834e06",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/header_onmicrosoft_traversal.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: headers.hops, headers.return_path, strings.contains, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

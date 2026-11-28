@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "df14165342d97406",
+  "titulo": "Open redirect: g7.fr",
+  "origem": {
+    "id": "4a8dbc58-955c-5005-8444-57c985b49237",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/open_redirect_g7fr.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, headers.auth_summary, sender.email, strings.ends_with, strings.starts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

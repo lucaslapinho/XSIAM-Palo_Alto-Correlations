@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "13379b8a1b1c90d7",
+  "titulo": "M365 Identity User Brute Force Attempted",
+  "origem": {
+    "id": "26f68dba-ce29-497b-8e13-b4fde1db5a2d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/o365/credential_access_entra_id_potential_user_account_brute_force.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic, Willem D'Haese, Austin Songer"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Unified Audit",
+  "status": "Reter • revisar Analytics",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1110",
+    "T1110.001",
+    "T1110.003",
+    "T1110.004"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Possible Brute-Force attempt",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/possible-brute-force-attempt.md",
+    "motivo": "Termos do título: bruteforce. ATT&CK coincidente: T1110."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ac06ae7353dfe800",
+  "titulo": "Cloud Offensive Framework Execution",
+  "origem": {
+    "id": "77c476eb-6a49-402a-a561-267ae66daa5e",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/discovery_cloud_offensive_framework_execution.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1580",
+    "T1069",
+    "T1069.003",
+    "T1059",
+    "T1059.006"
+  ]
+}

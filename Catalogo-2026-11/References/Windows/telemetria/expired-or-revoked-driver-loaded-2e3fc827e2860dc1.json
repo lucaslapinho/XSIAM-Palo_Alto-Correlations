@@ -1,0 +1,29 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2e3fc827e2860dc1",
+  "titulo": "Expired or Revoked Driver Loaded",
+  "origem": {
+    "id": "d12bac54-ab2a-4159-933f-d7bcefa7b61d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/privilege_escalation_expired_driver_loaded.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1068",
+    "T1036",
+    "T1036.001",
+    "T1553",
+    "T1553.002"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Known malicious driver loaded",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-driver-loaded.md",
+    "motivo": "Termos do título: driver, load. Variante de Uncommon driver loaded."
+  }
+}

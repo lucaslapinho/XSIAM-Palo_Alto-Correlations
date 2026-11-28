@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d3c3e5e70cac90ca",
+  "titulo": "Brand impersonation: Microsoft fake sign-in alert",
+  "origem": {
+    "id": "3f4c9e7a-4d85-5bee-bc8c-3a737924c236",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/impersonation_microsoft_fake_sign_in_alert.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.links, headers.hops, headers.reply_to, headers.return_path, ml.logo_detect, network.whois, regex.contains, sender.display_name, sender.email, strings.contains, strings.starts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

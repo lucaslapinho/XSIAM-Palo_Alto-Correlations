@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "98b23d74b49832f0",
+  "titulo": "HTML: Bidirectional (BIDI) HTML override with right to left obfuscation",
+  "origem": {
+    "id": "f93940d2-0713-5a4c-8864-3d3441b5fd5a",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/html_bidi_rtl_override.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.html, regex.icontains, regex.icount.",
+  "mitre": [
+    "T1566"
+  ]
+}

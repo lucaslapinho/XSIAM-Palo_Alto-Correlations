@@ -1,0 +1,33 @@
+[
+  {
+    "rule_id": 501958,
+    "name": "CAT_WINDOWS_HackTool - DiagTrackEoP Default Named Pipe [cb591b55]",
+    "severity": "SEV_050_CRITICAL",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 17, 18. Campos EventData nomeados: PipeName.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id in (17, 18)\n| alter ev_pipename = json_extract_scalar(action_evtlog_data_fields, \"$.PipeName\")\n| filter (ev_pipename != null and ev_pipename contains \"thisispipe\")",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/pipe_created/pipe_created_hktl_diagtrack_eop.yml | Autoria Nasreddine Bencherchali (Nextron Systems)",
+    "alert_name": "CAT_WINDOWS_HackTool - DiagTrackEoP Default Named Pipe [cb591b55]",
+    "alert_category": "OTHER",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra HackTool - DiagTrackEoP Default Named Pipe. Endpoint $agent_hostname . Autoria da regra Sigma Nasreddine Bencherchali (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {},
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

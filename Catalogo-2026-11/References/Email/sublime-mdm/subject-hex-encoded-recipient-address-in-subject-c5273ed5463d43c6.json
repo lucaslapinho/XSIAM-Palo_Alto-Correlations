@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c5273ed5463d43c6",
+  "titulo": "Subject: Hex-encoded recipient address in subject",
+  "origem": {
+    "id": "310a5e51-1f39-5bfe-a448-f31bb3ac8913",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/hex_encoded_rcpt_subject.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: regex.iextract, strings.decode_hex.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3d82d7da0139ba3a",
+  "titulo": "Initramfs Extraction via CPIO",
+  "origem": {
+    "id": "17b3fcd1-90fb-4f5d-858c-dc1d998fa368",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_extract_initramfs_via_cpio.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1542",
+    "T1543",
+    "T1574"
+  ]
+}

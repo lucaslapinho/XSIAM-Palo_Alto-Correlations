@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "db7f3fa8b7fabced",
+  "titulo": "Callback phishing via Intuit service abuse",
+  "origem": {
+    "id": "f2fe1294-ca43-5290-84fd-02f8149c5de7",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/callback_phishing_intuit.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.profile, body.current_thread, body.html, file.explode, headers.auth_summary, headers.reply_to, ml.logo_detect, regex.icontains, sender.email, strings.icontains, strings.ilike, strings.replace_confusables.",
+  "mitre": [
+    "T1566"
+  ]
+}

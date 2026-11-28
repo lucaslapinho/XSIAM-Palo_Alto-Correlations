@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bc3b6e694cd9f663",
+  "titulo": "Employee impersonation: Payroll fraud",
+  "origem": {
+    "id": "2beb7d85-dfe3-5ecc-9b2a-d7416a3ef992",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/impersonation_employee_payroll_fraud.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.links, body.previous_threads, headers.auth_summary, headers.hops, headers.in_reply_to, headers.references, headers.reply_to, ml.nlu_classifier, profile.by_sender, profile.by_sender_email, regex.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

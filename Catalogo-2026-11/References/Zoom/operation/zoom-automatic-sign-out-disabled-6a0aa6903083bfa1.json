@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6a0aa6903083bfa1",
+  "titulo": "Zoom Automatic Sign Out Disabled",
+  "origem": {
+    "id": "Zoom.Automatic.Sign.Out.Disabled",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/zoom_operation_rules/zoom_automatic_sign_out_disabled.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Zoom",
+  "servico": "Operation",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Zoom.Operation e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

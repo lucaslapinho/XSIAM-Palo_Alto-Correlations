@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c4bfab0ae995ec12",
+  "titulo": "Okta Multi-Factor Authentication Disabled",
+  "origem": {
+    "id": "7c0348ce-bdf9-45f6-8a57-c18b5976f00a",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/okta_multi_factor_authentication_disabled.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mauricio Velazco, Splunk"
+  },
+  "plataforma": "Okta",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "A user modified an Okta MFA factor",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-user-modified-an-okta-mfa-factor.md",
+    "motivo": "A fonte avalia eventos específicos de reset/desativação, em alguns casos com sequência. O Analytics documenta modificação por evento sem garantia da mesma sequência ou conjunto de ações."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e1d764496ad36876",
+  "titulo": "Quarantine Attrib Removed by Unsigned or Untrusted Process",
+  "origem": {
+    "id": "f0b48bbc-549e-4bcf-8ee0-a7a72586c6a7",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/defense_evasion_attempt_del_quarantine_attrib.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "macOS",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1553",
+    "T1553.001",
+    "T1562",
+    "T1562.001"
+  ]
+}

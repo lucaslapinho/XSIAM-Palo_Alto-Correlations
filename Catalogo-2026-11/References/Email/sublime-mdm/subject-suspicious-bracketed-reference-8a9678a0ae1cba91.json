@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8a9678a0ae1cba91",
+  "titulo": "Subject: Suspicious bracketed reference",
+  "origem": {
+    "id": "663dbce4-0403-5baf-bf30-45c38a09f9c7",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/subject_sus_bracket_ref.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: regex.contains, regex.extract, regex.match, strings.contains, strings.ends_with, strings.istarts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

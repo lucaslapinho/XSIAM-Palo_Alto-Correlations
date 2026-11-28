@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "599901a62fb1af4e",
+  "titulo": "Attachment: Duplicated header pages in fraudulent multi-page PDF Request for Quotation",
+  "origem": {
+    "id": "947071ba-ae40-5ac2-b5cb-9d939dea268f",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_pdf_rfq_terms_template.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.ocr, beta.parse_exif, regex.iextract, strings.icontains, strings.levenshtein.",
+  "mitre": [
+    "T1566"
+  ]
+}

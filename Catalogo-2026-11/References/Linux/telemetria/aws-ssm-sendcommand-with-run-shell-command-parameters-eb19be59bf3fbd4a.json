@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "eb19be59bf3fbd4a",
+  "titulo": "AWS SSM `SendCommand` with Run Shell Command Parameters",
+  "origem": {
+    "id": "c371e9fc-6a10-11ef-a0ac-f661ea17fbcc",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/execution_aws_ssm_sendcommand_with_command_parameters.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1059",
+    "T1059.001",
+    "T1059.004",
+    "T1651"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "AWS SSM SendCommand targeting multiple instances",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-ssm-send-command-attempt.md",
+    "motivo": "Termos do título: sendcommand, ssm, aws. Contexto: instance. Variante de AWS SSM send command attempt. ATT&CK coincidente: T1651. Plataforma: aws."
+  }
+}

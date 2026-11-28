@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9b6bf7154df35d8f",
+  "titulo": "Microsoft Foundry Jailbreak Detected",
+  "origem": {
+    "id": "a8eadd55-e6da-4df6-becd-910cd0da19f7",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure_ai_foundry/defense_evasion_azure_ai_foundry_jailbreak_detected.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Azure_Ai_Foundry",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1562"
+  ]
+}

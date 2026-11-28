@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c395775e4c2cb69a",
+  "titulo": "Suspicious Network Activity to the Internet by Previously Unknown Executable",
+  "origem": {
+    "id": "53617418-17b4-4e9c-8a2c-8deb8086ca4b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/command_and_control_suspicious_network_activity_from_unknown_executable.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1071",
+    "T1037",
+    "T1037.004",
+    "T1053",
+    "T1053.003"
+  ]
+}

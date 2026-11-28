@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cd32961eeb7bfd98",
+  "titulo": "ESXi Syslog Config Change",
+  "origem": {
+    "id": "e530beb9-9b8c-4c9b-9776-0a05521ff32d",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/esxi_syslog_config_change.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Raven Tait, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Application",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon ESXi syslog configuration change",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-esxcli-logging-or-time-configuration-command.md",
+    "motivo": "Termos do título: syslog, esxi, change. Variante de Uncommon esxcli logging or time configuration command."
+  }
+}

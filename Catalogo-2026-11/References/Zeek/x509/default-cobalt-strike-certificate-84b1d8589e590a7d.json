@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "84b1d8589e590a7d",
+  "titulo": "Default Cobalt Strike Certificate",
+  "origem": {
+    "id": "7100f7e3-92ce-4584-b7b7-01b40d3d4118",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/network/zeek/zeek_default_cobalt_strike_certificate.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Bhabesh Raj"
+  },
+  "plataforma": "Zeek",
+  "servico": "x509",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"zeek\",\"service\":\"x509\"} e os campos dos seletores no dataset XSIAM correspondente."
+}

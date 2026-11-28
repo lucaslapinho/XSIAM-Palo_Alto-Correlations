@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "585922a3018f467d",
+  "titulo": "Virtual Machine Fingerprinting via Grep",
+  "origem": {
+    "id": "c85eb82c-d2c8-485c-a36f-534f914b7663",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/discovery_virtual_machine_fingerprinting_grep.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Cross-Platform",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1082",
+    "T1497",
+    "T1497.001"
+  ]
+}

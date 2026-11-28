@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d8cc27d4e0dd495e",
+  "titulo": "Kubernetes Cron Job Creation",
+  "origem": {
+    "id": "5984dbe8-572f-47d7-9251-3dff6c3f0c0d",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/kubernetes_cron_job_creation.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Patrick Bareiss, Splunk"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "A Kubernetes Cronjob was created",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-kubernetes-cronjob-was-created.md",
+    "motivo": "O SPL aceita auditoria de create para cronjobs inclusive sem condição de sucesso. A ficha Analytics descreve o recurso criado."
+  }
+}

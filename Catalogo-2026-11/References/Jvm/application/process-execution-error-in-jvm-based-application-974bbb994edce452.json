@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "974bbb994edce452",
+  "titulo": "Process Execution Error In JVM Based Application",
+  "origem": {
+    "id": "d65f37da-a26a-48f8-8159-3dde96680ad2",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/jvm/java_rce_exploitation_attempt.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Moti Harmats"
+  },
+  "plataforma": "Jvm",
+  "servico": "application",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"category\":\"application\",\"product\":\"jvm\",\"definition\":\"Requirements: application error logs must be collected (with LOG_LEVEL=ERROR and above)\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1190"
+  ]
+}

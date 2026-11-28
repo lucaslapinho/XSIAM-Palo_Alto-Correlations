@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "60924932879bf2fb",
+  "titulo": "Suspicious DNS Z Flag Bit Set",
+  "origem": {
+    "id": "ede05abc-2c9e-4624-9944-9ff17fdc0bf5",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/network/zeek/zeek_dns_susp_zbit_flag.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "@neu5ron, SOC Prime Team, Corelight"
+  },
+  "plataforma": "Zeek",
+  "servico": "dns",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"zeek\",\"service\":\"dns\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1095",
+    "T1571"
+  ]
+}

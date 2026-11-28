@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ade93961a92bb9b5",
+  "titulo": "BEC/Fraud: Unsolicited business acquisition offer",
+  "origem": {
+    "id": "b79e655b-5b3f-5857-9849-39de16937a51",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/bec_unsolicated_acquisiton_offer.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.plain, ml.nlu_classifier, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

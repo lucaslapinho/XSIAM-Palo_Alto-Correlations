@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "52300f04957a7c9d",
+  "titulo": "Cisco SA - Automated Web Reconnaissance via HTTP Access Errors",
+  "origem": {
+    "id": "4cd44520-d404-4ca8-b736-c9d6b86ecf31",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/network/cisco_sa___automated_web_reconnaissance_via_http_access_errors.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mahamudul Chowdhury, Bhavin Patel, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

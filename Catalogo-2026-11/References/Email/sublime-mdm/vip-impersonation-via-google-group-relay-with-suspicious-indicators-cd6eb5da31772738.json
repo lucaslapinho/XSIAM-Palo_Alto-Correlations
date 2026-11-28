@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cd6eb5da31772738",
+  "titulo": "VIP Impersonation via Google Group relay with suspicious indicators",
+  "origem": {
+    "id": "57f9cd3b-ddac-5ef5-96dd-374dbd03f5cd",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/impersonation_google_groups_suspicious.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, headers.auth_summary, headers.hops, headers.in_reply_to, headers.references, headers.reply_to, headers.return_path, ml.nlu_classifier, sender.display_name, sender.email, strings.contains, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

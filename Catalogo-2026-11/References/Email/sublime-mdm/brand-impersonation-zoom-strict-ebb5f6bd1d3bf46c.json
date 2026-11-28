@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ebb5f6bd1d3bf46c",
+  "titulo": "Brand impersonation: Zoom (strict)",
+  "origem": {
+    "id": "00f3d94f-7ed2-5dde-a48d-fb5fcbc20cd2",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/impersonation_zoom_strict.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: profile.by_sender, sender.display_name, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

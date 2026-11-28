@@ -1,0 +1,33 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "34e849c1feb69ab1",
+  "titulo": "Node.js Pre or Post-Install Script Execution",
+  "origem": {
+    "id": "0871a5d8-6b5f-4a12-a568-fd7bc05bd8db",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/execution_nodejs_pre_or_post_install_script_execution.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Cross-Platform",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1059",
+    "T1059.004",
+    "T1059.007",
+    "T1204",
+    "T1204.005",
+    "T1543",
+    "T1574",
+    "T1195",
+    "T1195.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon Node.js package process execution",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-node-js-package-process-execution.md",
+    "motivo": "Termos do título: js, node, execute. Contexto: package. ATT&CK coincidente: T1059."
+  }
+}

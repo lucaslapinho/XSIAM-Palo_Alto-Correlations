@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b94869bcc1687994",
+  "titulo": "Juniper BGP Missing MD5",
+  "origem": {
+    "id": "a7c0ae48-8df8-42bf-91bd-2ea57e2f9d43",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/network/juniper/bgp/juniper_bgp_missing_md5.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Tim Brown"
+  },
+  "plataforma": "Juniper",
+  "servico": "bgp",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"juniper\",\"service\":\"bgp\",\"definition\":\"Requirements: juniper bgp logs need to be enabled and ingested\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1078",
+    "T1110",
+    "T1557"
+  ]
+}

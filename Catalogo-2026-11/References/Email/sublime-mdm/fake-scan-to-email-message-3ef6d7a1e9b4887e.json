@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3ef6d7a1e9b4887e",
+  "titulo": "Fake scan-to-email message",
+  "origem": {
+    "id": "78851fbe-9481-5fda-b472-f0b8dfb35e1a",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/fake_scan_to_email.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.ocr, body.current_thread, body.links, file.message_screenshot, profile.by_sender, sender.email, strings.ilike.",
+  "mitre": [
+    "T1566"
+  ]
+}

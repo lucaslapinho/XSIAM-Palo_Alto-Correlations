@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a6694eb8119947f6",
+  "titulo": "Endpoint Security (Elastic Defend)",
+  "origem": {
+    "id": "9a1a2dae-0b5f-4c3d-8305-a268d404c306",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/endpoint/elastic_endpoint_security.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Avaliar dependências",
+  "motivo": "Filtros ou exceções adicionais externos à query."
+}

@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b8ab03a8bc22e587",
+  "titulo": "Persistence via Hidden Run Key Detected",
+  "origem": {
+    "id": "a9b05c3b-b304-4bf9-970d-acdfaef2944c",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/persistence_via_hidden_run_key_valuename.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1547",
+    "T1547.001",
+    "T1106",
+    "T1112",
+    "T1564"
+  ]
+}

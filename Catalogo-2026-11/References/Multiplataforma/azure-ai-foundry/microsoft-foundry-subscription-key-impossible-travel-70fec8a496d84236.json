@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "70fec8a496d84236",
+  "titulo": "Microsoft Foundry Subscription Key Impossible Travel",
+  "origem": {
+    "id": "49fcbc29-675b-487e-88a2-655ec067a1cc",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure_ai_foundry/credential_access_azure_ai_foundry_subscription_key_impossible_travel.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Azure_Ai_Foundry",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1528",
+    "T1078",
+    "T1078.004"
+  ]
+}

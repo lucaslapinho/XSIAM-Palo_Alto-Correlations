@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8c41de759fba2d44",
+  "titulo": "File Transfer Utility Launched from Unusual Parent",
+  "origem": {
+    "id": "8eeeda11-dca6-4c3e-910f-7089db412d1c",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/exfiltration_unusual_file_transfer_utility_launched.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1048",
+    "T1059",
+    "T1059.004"
+  ]
+}

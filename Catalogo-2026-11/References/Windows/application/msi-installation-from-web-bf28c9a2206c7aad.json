@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bf28c9a2206c7aad",
+  "titulo": "MSI Installation From Web",
+  "origem": {
+    "id": "5594e67a-7f92-4a04-b65d-1a42fd824a60",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/application/msiinstaller/win_msi_install_from_web.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Stamatis Chatzimangou"
+  },
+  "plataforma": "Windows",
+  "servico": "application",
+  "status": "Avaliar dependências",
+  "motivo": "Canal, provedor ou categoria Windows sem mapeamento de esquema validado.",
+  "mitre": [
+    "T1218",
+    "T1218.007"
+  ]
+}

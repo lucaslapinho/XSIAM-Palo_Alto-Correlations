@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "90f8e5d61edd0ad2",
+  "titulo": "Privilege Escalation via Parallels Appliance Extract Argument Injection",
+  "origem": {
+    "id": "448dbe05-07b1-46bb-b3e3-ac9790387948",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/privilege_escalation_parallels_appliance_tar_arg_injection_esql.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1068",
+    "T1202"
+  ]
+}

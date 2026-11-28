@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3ce2430b43a24c21",
+  "titulo": "Service abuse: Zoom Clips with suspicious reply-to address or links",
+  "origem": {
+    "id": "a00900fd-1b91-568e-ab9b-bd33873af253",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/service_abuse_zoom_clips_unregistered_reply_to_domain.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.profile, body.links, headers.reply_to, network.whois, sender.email, strings.istarts_with, strings.starts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

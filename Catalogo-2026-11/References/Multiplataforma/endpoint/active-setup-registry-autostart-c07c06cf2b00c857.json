@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c07c06cf2b00c857",
+  "titulo": "Active Setup Registry Autostart",
+  "origem": {
+    "id": "f64579c0-203f-11ec-abcc-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/active_setup_registry_autostart.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Steven Dick, Teoderick Contreras, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

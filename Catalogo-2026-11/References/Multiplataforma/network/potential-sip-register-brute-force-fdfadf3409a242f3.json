@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "fdfadf3409a242f3",
+  "titulo": "Potential SIP REGISTER Brute Force",
+  "origem": {
+    "id": "1ca59146-7386-4033-a010-1c32717e9321",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/network/credential_access_potential_sip_register_brute_force.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Reter • revisar Analytics",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1110",
+    "T1110.001",
+    "T1110.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Possible Brute-Force attempt",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/possible-brute-force-attempt.md",
+    "motivo": "Termos do título: bruteforce. ATT&CK coincidente: T1110."
+  }
+}

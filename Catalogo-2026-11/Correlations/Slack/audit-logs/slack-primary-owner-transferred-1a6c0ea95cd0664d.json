@@ -1,0 +1,51 @@
+[
+  {
+    "rule_id": 500240,
+    "name": "CAT_SLACK_Slack Primary Owner Transferred [1a6c0ea9]",
+    "severity": "SEV_050_CRITICAL",
+    "xql_query": "// Slack.AuditLogs em slack_slack_raw. Predicado de evento conferido com 2 fixtures Panther. Deduplicação e destino do alerta dependem da implantação.\nconfig case_sensitive = true\n| dataset = slack_slack_raw\n| filter (action != null and action = \"\"\"service_owner_transferred\"\"\")",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Panther Rules (Apache-2.0). Origem https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/slack_rules/slack_service_owner_transferred.yml",
+    "alert_name": "CAT_SLACK_Slack Primary Owner Transferred [1a6c0ea9]",
+    "alert_category": "EVASION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Slack Primary Owner Transferred.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0005 - Stealth": [
+        "T1078.004 - Valid Accounts: Cloud Accounts"
+      ],
+      "TA0003 - Persistence": [
+        "T1078.004 - Valid Accounts: Cloud Accounts",
+        "T1098 - Account Manipulation"
+      ],
+      "TA0004 - Privilege Escalation": [
+        "T1078.004 - Valid Accounts: Cloud Accounts",
+        "T1098 - Account Manipulation"
+      ],
+      "TA0001 - Initial Access": [
+        "T1078.004 - Valid Accounts: Cloud Accounts"
+      ],
+      "TA0040 - Impact": [
+        "T1531 - Account Access Removal"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

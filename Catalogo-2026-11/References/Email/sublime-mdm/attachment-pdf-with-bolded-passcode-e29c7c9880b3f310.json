@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e29c7c9880b3f310",
+  "titulo": "Attachment: PDF with bolded passcode",
+  "origem": {
+    "id": "f6b680d3-cc80-5039-a14c-5301170c1477",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_pdf_bolded_passcode.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.html, regex.contains, regex.extract.",
+  "mitre": [
+    "T1566"
+  ]
+}

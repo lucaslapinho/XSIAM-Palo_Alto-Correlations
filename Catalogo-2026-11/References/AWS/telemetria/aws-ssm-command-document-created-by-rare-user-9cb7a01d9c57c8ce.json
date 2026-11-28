@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9cb7a01d9c57c8ce",
+  "titulo": "AWS SSM Command Document Created by Rare User",
+  "origem": {
+    "id": "50a2bdea-9876-11ef-89db-f661ea17fbcd",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/execution_ssm_command_document_created_by_rare_user.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1651"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "AWS SSM association created with inventory collection document",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-ssm-association-created-with-inventory-collection-document.md",
+    "motivo": "Termos do título: ssm, document, aws, create. ATT&CK coincidente: T1651. Plataforma: aws."
+  }
+}

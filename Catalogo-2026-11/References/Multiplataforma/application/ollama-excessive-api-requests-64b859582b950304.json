@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "64b859582b950304",
+  "titulo": "Ollama Excessive API Requests",
+  "origem": {
+    "id": "1cfab663-9adc-4169-a88c-6bae29ba3c70",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/ollama_excessive_api_requests.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Rod Soto, Nasreddine Bencherchali, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Application",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

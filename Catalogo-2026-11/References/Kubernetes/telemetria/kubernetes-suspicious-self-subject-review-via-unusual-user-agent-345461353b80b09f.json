@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "345461353b80b09f",
+  "titulo": "Kubernetes Suspicious Self-Subject Review via Unusual User Agent",
+  "origem": {
+    "id": "12a2f15d-597e-4334-88ff-38a02cb1330b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/kubernetes/discovery_suspicious_self_subject_review.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1069",
+    "T1069.003",
+    "T1613"
+  ]
+}

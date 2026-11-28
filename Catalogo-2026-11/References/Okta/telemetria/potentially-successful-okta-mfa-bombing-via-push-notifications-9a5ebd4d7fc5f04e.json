@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9a5ebd4d7fc5f04e",
+  "titulo": "Potentially Successful Okta MFA Bombing via Push Notifications",
+  "origem": {
+    "id": "97a8e584-fd3b-421f-9b9d-9c9d9e57e9d7",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/okta/credential_access_okta_potentially_successful_okta_bombing_via_push_notifications.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Okta",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1621",
+    "T1078",
+    "T1078.004"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "A successful bypass of Okta MFA",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-user-attempted-to-bypass-okta-mfa.md",
+    "motivo": "Termos do título: success, mfa, okta. Contexto: bypass. Variante de A user attempted to bypass Okta MFA. ATT&CK coincidente: T1621. Plataforma: okta."
+  }
+}

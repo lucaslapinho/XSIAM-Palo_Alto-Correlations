@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "28d2494001644e7f",
+  "titulo": "Potential NetScaler Log Poisoning Command Injection Attempt",
+  "origem": {
+    "id": "afaece21-6631-440b-87d3-1d0a2013576e",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/network/initial_access_netscaler_log_poisoning_command_injection.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1190",
+    "T1059",
+    "T1059.004"
+  ]
+}

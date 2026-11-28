@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ee975f458b7ffbaf",
+  "titulo": "Potential Reverse Shell via UDP",
+  "origem": {
+    "id": "a5eb21b7-13cc-4b94-9fe2-29bb2914e037",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/execution_shell_via_udp_cli_utility_linux.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1059",
+    "T1059.004",
+    "T1059.006",
+    "T1059.011",
+    "T1071",
+    "T1095"
+  ]
+}

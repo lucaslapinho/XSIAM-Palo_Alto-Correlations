@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b7dfa17e9d730430",
+  "titulo": "Evasion: Hidden content divs from freemail sender",
+  "origem": {
+    "id": "15548316-19ca-5f81-91d4-98a877bae765",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/evasion_hidden_content_freemail.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.html, sender.email, strings.count.",
+  "mitre": [
+    "T1566"
+  ]
+}

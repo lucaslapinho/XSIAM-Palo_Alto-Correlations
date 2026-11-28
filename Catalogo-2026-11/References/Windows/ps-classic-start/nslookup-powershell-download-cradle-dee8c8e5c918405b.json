@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "dee8c8e5c918405b",
+  "titulo": "Nslookup PowerShell Download Cradle",
+  "origem": {
+    "id": "999bff6d-dc15-44c9-9f5c-e1051bfc86e1",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/powershell/powershell_classic/posh_pc_abuse_nslookup_with_dns_records.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Sai Prashanth Pulisetti @pulisettis, Aishwarya Singam"
+  },
+  "plataforma": "Windows",
+  "servico": "ps_classic_start",
+  "status": "Avaliar dependências",
+  "motivo": "Canal, provedor ou categoria Windows sem mapeamento de esquema validado.",
+  "mitre": [
+    "T1059.001"
+  ]
+}

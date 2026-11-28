@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2e296befa87eaec2",
+  "titulo": "AWS S3 Ransomware Note Upload Detection",
+  "origem": {
+    "id": "AWS.S3.RansomwareNoteUpload",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_cloudtrail_rules/aws_s3_ransomware_note_upload.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Avaliar dependências",
+  "motivo": "Panther usa enriquecimento, função auxiliar, transformação ou campo dinâmico."
+}

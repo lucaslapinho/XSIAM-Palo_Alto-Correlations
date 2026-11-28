@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5bc5f2d5486a5500",
+  "titulo": "Invoke-Obfuscation VAR+ Launcher - PowerShell Module",
+  "origem": {
+    "id": "6bfb8fa7-b2e7-4f6c-8d9d-824e5d06ea9e",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/powershell/powershell_module/posh_pm_invoke_obfuscation_var.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Jonathan Cheong, oscd.community"
+  },
+  "plataforma": "Windows",
+  "servico": "ps_module",
+  "status": "Avaliar dependências",
+  "motivo": "Regex exige validação de dialeto PCRE/RE2 para ev_payload",
+  "mitre": [
+    "T1027",
+    "T1059.001"
+  ]
+}

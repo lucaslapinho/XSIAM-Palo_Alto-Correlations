@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1310b7837cfda0e1",
+  "titulo": "Web Server Cloud Metadata SSRF Request",
+  "origem": {
+    "id": "8670bf41-cb64-4d65-a0d6-78af17cf8f30",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/credential_access_web_server_cloud_imds_ssrf_request.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Cross-Platform",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1552",
+    "T1552.005",
+    "T1190"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Unusual cloud Instance Metadata Service (IMDS) access from an unusual known web service",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/unusual-cloud-instance-metadata-service-imds-access.md",
+    "motivo": "Termos do título: metadata, web, cloud. Contexto: instance, request. Variante de Unusual cloud Instance Metadata Service (IMDS) access. ATT&CK coincidente: T1552.005."
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3fc1051d352851ff",
+  "titulo": "AWS SES Account Email Sending Enabled",
+  "origem": {
+    "id": "e3f4a5b6-c7d8-9012-cdef-34567890abcd",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/resource_development_ses_account_sending_enabled.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo ECS requer mapeamento adicional: aws.cloudtrail.request_parameters",
+  "mitre": [
+    "T1608"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "AWS SES account sending settings modified",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-ses-account-sending-settings-modified.md",
+    "motivo": "A origem exige habilitação, filtros de IaC e duas APIs de envio. A documentação pública descreve alteração de configuração sem listar as duas assinaturas."
+  }
+}

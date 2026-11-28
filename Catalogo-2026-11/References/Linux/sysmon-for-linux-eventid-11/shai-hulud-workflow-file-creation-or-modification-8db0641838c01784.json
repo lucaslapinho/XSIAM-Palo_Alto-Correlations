@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8db0641838c01784",
+  "titulo": "Shai-Hulud Workflow File Creation or Modification",
+  "origem": {
+    "id": "6b4a0a7f-10d1-4d72-9c4c-5c6a3d9f9d6a",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/shai_hulud_workflow_file_creation_or_modification.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Splunk"
+  },
+  "plataforma": "Linux",
+  "servico": "Sysmon for Linux EventID 11",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

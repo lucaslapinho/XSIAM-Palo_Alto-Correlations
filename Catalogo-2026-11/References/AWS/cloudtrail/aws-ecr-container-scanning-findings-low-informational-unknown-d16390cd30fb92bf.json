@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d16390cd30fb92bf",
+  "titulo": "AWS ECR Container Scanning Findings Low Informational Unknown",
+  "origem": {
+    "id": "cbc95e44-7c22-443f-88fd-0424478f5589",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/aws_ecr_container_scanning_findings_low_informational_unknown.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Patrick Bareiss, Eric McGinnis Splunk"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

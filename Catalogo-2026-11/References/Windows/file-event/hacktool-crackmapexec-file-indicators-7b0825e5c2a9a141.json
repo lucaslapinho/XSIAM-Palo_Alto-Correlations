@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7b0825e5c2a9a141",
+  "titulo": "HackTool - CrackMapExec File Indicators",
+  "origem": {
+    "id": "736ffa74-5f6f-44ca-94ef-1c0df4f51d2a",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/file/file_event/file_event_win_hktl_crackmapexec_indicators.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "file_event",
+  "status": "Avaliar dependências",
+  "motivo": "Regex exige validação de dialeto PCRE/RE2 para ev_targetfilename",
+  "mitre": [
+    "T1003.001"
+  ]
+}

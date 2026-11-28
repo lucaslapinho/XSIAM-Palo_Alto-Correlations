@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0ae89c3d93e23732",
+  "titulo": "Change to Authentication Method",
+  "origem": {
+    "id": "4d78a000-ab52-4564-88a5-7ab5242b20c7",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/audit_logs/azure_change_to_authentication_method.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "AlertIQ"
+  },
+  "plataforma": "Azure",
+  "servico": "auditlogs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"auditlogs\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1556",
+    "T1098"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Authentication method was added to Azure account",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/authentication-method-was-added-to-azure-account.md",
+    "motivo": "Termos do título: method, auth. ATT&CK coincidente: T1556. Plataforma: azure."
+  }
+}

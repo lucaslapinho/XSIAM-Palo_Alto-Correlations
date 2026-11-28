@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "57217c36a9d9d8f9",
+  "titulo": "File With Uncommon Extension Created By An Office Application",
+  "origem": {
+    "id": "c7a74c80-ba5a-486e-9974-ab9e682bc5e4",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/file/file_event/file_event_win_office_susp_file_extension.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Vadim Khrykov (ThreatIntel), Cyb3rEng (Rule), Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 11. Campos EventData nomeados: Image, TargetFilename.",
+  "mitre": [
+    "T1204.002"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "A suspicious executable with multiple file extensions was created",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-suspicious-executable-with-multiple-file-extensions-was-created.md",
+    "motivo": "Termos do título: extension, create, file. ATT&CK coincidente: T1204.002."
+  }
+}

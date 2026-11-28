@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "04aabefd534a2911",
+  "titulo": "MacOS Emond Launch Daemon",
+  "origem": {
+    "id": "23c43900-e732-45a4-8354-63e4a6c187ce",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/macos/file_event/file_event_macos_emond_launch_daemon.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Alejandro Ortuno, oscd.community"
+  },
+  "plataforma": "macOS",
+  "servico": "file_event",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"category\":\"file_event\",\"product\":\"macos\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1546.014"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9958719fbabecaee",
+  "titulo": "M365 Identity OAuth Flow by First-Party Microsoft App from Multiple IPs",
+  "origem": {
+    "id": "36188365-f88f-4f70-8c1d-0b9554186b9c",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/o365/defense_evasion_entra_id_susp_oauth2_authorization.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Unified Audit",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1550",
+    "T1550.001",
+    "T1528",
+    "T1078",
+    "T1078.004",
+    "T1566",
+    "T1566.002"
+  ]
+}

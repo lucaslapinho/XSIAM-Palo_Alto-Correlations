@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b4e2bee03cb0ebd2",
+  "titulo": "Program Executions in Suspicious Folders",
+  "origem": {
+    "id": "a39d7fa7-3fbd-4dc2-97e1-d87f546b1bbc",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/auditd/syscall/lnx_auditd_susp_exe_folders.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Linux",
+  "servico": "auditd",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"linux\",\"service\":\"auditd\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1587",
+    "T1584"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Rare unsigned process execution from a suspicious folder by scheduled task",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/rare-unsigned-process-execution-by-scheduled-task.md",
+    "motivo": "Termos do título: folder, execute. Variante de Rare unsigned process execution by scheduled task."
+  }
+}

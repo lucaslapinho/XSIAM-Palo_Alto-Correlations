@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "61c9e722c6042835",
+  "titulo": "Potential Secure File Deletion via SDelete Utility",
+  "origem": {
+    "id": "5aee924b-6ceb-4633-980e-1bde8cdb40c5",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_sdelete_like_filename_rename.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1070",
+    "T1070.004",
+    "T1485"
+  ]
+}

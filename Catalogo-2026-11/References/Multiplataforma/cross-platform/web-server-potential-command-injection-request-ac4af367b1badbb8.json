@@ -1,0 +1,35 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ac4af367b1badbb8",
+  "titulo": "Web Server Potential Command Injection Request",
+  "origem": {
+    "id": "f3ac6734-7e52-4a0d-90b7-6847bf4308f2",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/persistence_web_server_potential_command_injection.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Cross-Platform",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1505",
+    "T1505.003",
+    "T1059",
+    "T1059.004",
+    "T1059.006",
+    "T1059.011",
+    "T1071",
+    "T1105",
+    "T1595",
+    "T1595.002",
+    "T1595.003",
+    "T1003",
+    "T1003.008",
+    "T1552",
+    "T1552.001",
+    "T1140",
+    "T1190"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "93e2c5f2fe4fd6f5",
+  "titulo": "Admin Role Assigned",
+  "origem": {
+    "id": "Standard.AdminRoleAssigned",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/standard_rules/admin_assigned.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "SaaS",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Asana.Audit, Atlassian.Audit, GCP.AuditLog, GitHub.Audit, GSuite.ActivityEvent, OneLogin.Events, Zendesk.Audit e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1078"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "A non-administrative Google Workspace identity created, assigned or modified a role",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-google-workspace-identity-created-assigned-or-modified-a-role.md",
+    "motivo": "Termos do título: assigned, role, admin. Variante de A Google Workspace identity created, assigned or modified a role. ATT&CK coincidente: T1078. Plataforma: gws."
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "516927927e485f6d",
+  "titulo": "Azure AKS Kubernetes Events Deleted",
+  "origem": {
+    "id": "9bc14983-fabc-4a3e-896d-3632a902f17c",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/defense_evasion_azure_aks_events_deleted.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1070"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Azure Kubernetes events were deleted",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/azure-kubernetes-events-were-deleted.md",
+    "motivo": "Termos do título: kubernete, azure, delete. Plataforma: azure, k8s."
+  }
+}

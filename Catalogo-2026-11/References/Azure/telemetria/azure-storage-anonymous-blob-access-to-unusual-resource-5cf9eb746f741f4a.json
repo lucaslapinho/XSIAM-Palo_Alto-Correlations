@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5cf9eb746f741f4a",
+  "titulo": "Azure Storage Anonymous Blob Access to Unusual Resource",
+  "origem": {
+    "id": "eabaf807-e710-4f0f-8943-8d1b436d834a",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/discovery_azure_storage_anonymous_blob_access_unusual_resource.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1580",
+    "T1530"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Azure storage account blob anonymous access is enabled",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/azure-storage-account-blob-anonymous-access-is-enabled.md",
+    "motivo": "Termos do título: blob, anonymous, storage, azure, access. Plataforma: azure."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e76875d5fc4b4faa",
+  "titulo": "Microsoft 365 - Unusual Volume of File Deletion",
+  "origem": {
+    "id": "78a34b67-3c39-4886-8fb4-61c46dc18ecd",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/m365/threat_management/microsoft365_unusual_volume_of_file_deletion.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "austinsonger"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "threat_management",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"service\":\"threat_management\",\"product\":\"m365\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1485"
+  ]
+}

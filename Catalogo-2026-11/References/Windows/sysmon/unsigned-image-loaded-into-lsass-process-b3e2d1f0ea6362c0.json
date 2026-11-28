@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b3e2d1f0ea6362c0",
+  "titulo": "Unsigned Image Loaded Into LSASS Process",
+  "origem": {
+    "id": "857c8db3-c89b-42fb-882b-f681c7cf4da2",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/image_load/image_load_lsass_unsigned_image_load.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Teymur Kheirkhabarov, oscd.community"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 7. Campos EventData nomeados: Image, Signed.",
+  "mitre": [
+    "T1003.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Globally uncommon unsigned image side loaded to a signed process",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/globally-uncommon-image-load-from-a-signed-process.md",
+    "motivo": "Termos do título: image, unsigned, load. Variante de Globally uncommon image load from a signed process."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c437e904d278eb0c",
+  "titulo": "BEC: Executive coaching vendor impersonation",
+  "origem": {
+    "id": "e9223f0f-6b74-5d26-a7ed-90cfa0a36d99",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/bec_executive_coaching_impersonation.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, ml.nlu_classifier, regex.icontains, strings.icontains, strings.replace_confusables.",
+  "mitre": [
+    "T1566"
+  ]
+}

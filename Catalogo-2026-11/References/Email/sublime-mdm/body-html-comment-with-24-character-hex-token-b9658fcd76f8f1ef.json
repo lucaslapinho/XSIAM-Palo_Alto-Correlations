@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b9658fcd76f8f1ef",
+  "titulo": "Body HTML: Comment with 24-character hex token",
+  "origem": {
+    "id": "2a5da530-3c80-5b05-83cd-ae092ef68a0d",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/html_hex_token_in_coment.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.html, headers.auth_summary, ml.nlu_classifier, regex.imatch, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

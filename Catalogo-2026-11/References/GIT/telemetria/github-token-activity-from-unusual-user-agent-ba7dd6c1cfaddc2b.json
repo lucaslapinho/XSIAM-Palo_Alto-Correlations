@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ba7dd6c1cfaddc2b",
+  "titulo": "GitHub Token Activity from Unusual User Agent",
+  "origem": {
+    "id": "702f8d5d-04be-4ef6-a2be-4a3a331530ca",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/github/initial_access_github_token_activity_from_unusual_user_agent.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "GIT",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1078",
+    "T1078.004",
+    "T1550",
+    "T1550.001",
+    "T1213",
+    "T1213.003"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "fdb0209190843904",
+  "titulo": "Impacket Lateral Movement WMIExec Commandline Parameters",
+  "origem": {
+    "id": "d6e464e4-5c6a-474e-82d2-aed616a3a492",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/impacket_lateral_movement_wmiexec_commandline_parameters.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Avaliar dependências",
+  "motivo": "Estágio SPL adicional afeta a seleção ou a agregação: where"
+}

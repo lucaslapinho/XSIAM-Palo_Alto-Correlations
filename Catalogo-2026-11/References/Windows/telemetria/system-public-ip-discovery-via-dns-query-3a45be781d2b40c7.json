@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3a45be781d2b40c7",
+  "titulo": "System Public IP Discovery via DNS Query",
+  "origem": {
+    "id": "642ce354-4252-4d43-80c9-6603f16571c1",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/discovery_host_public_ip_address_lookup.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1016",
+    "T1016.001",
+    "T1071",
+    "T1071.004"
+  ]
+}

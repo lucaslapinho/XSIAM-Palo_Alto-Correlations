@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bde89124fd1ade50",
+  "titulo": "Callback phishing via extensionless rfc822 attachment",
+  "origem": {
+    "id": "197722c4-a22a-5c36-85d0-085f4b11c44e",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/callback_phishing_extensionless_rfc822_image.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, file.explode, headers.auth_summary, ml.nlu_classifier, profile.by_sender, sender.email, strings.icontains, strings.ilike, strings.starts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

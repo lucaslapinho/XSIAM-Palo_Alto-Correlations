@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "46ad553aeb109f77",
+  "titulo": "Windows Local LLM Framework Execution",
+  "origem": {
+    "id": "a3f8e2c9-7d4b-4e1f-9c6a-2b5d8f3e1a7c",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_local_llm_framework_execution.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Rod Soto, Nasreddine Bencherchali, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Avaliar dependências",
+  "motivo": "Estágio SPL adicional afeta a seleção ou a agregação: eval"
+}

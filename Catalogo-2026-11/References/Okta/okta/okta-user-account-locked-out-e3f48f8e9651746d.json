@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e3f48f8e9651746d",
+  "titulo": "Okta User Account Locked Out",
+  "origem": {
+    "id": "14701da0-4b0f-4ee6-9c95-2ffb4e73bb9a",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/identity/okta/okta_user_account_locked_out.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Songer @austinsonger"
+  },
+  "plataforma": "Okta",
+  "servico": "okta",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"okta\",\"service\":\"okta\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1531"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Failed Login For Locked-Out Account",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/failed-login-for-locked-out-account.md",
+    "motivo": "Termos do título: locked, out."
+  }
+}

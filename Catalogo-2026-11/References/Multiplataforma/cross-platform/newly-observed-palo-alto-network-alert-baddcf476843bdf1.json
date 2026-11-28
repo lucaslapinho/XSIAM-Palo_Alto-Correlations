@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "baddcf476843bdf1",
+  "titulo": "Newly Observed Palo Alto Network Alert",
+  "origem": {
+    "id": "283683eb-f2ce-40a5-be16-fa931cb5f504",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/newly_observed_panos_alert.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Cross-Platform",
+  "status": "Reter • revisar Analytics",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Known Palo Alto service name with an uncommon image-path",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/known-service-name-with-an-uncommon-image-path.md",
+    "motivo": "Termos do título: alto, palo. Variante de Known service name with an uncommon image-path."
+  }
+}

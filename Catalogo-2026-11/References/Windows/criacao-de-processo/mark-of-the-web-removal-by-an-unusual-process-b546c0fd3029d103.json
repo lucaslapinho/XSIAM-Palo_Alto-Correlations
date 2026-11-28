@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b546c0fd3029d103",
+  "titulo": "Mark-of-the-Web Removal by an Unusual Process",
+  "origem": {
+    "id": "757371cd-5e9e-4adb-bc4e-d81f0ad0ec4d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_mark_of_the_web_removal_unusual_process.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1553",
+    "T1553.005"
+  ]
+}

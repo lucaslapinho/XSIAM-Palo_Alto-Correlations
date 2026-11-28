@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3004427916194f8f",
+  "titulo": "ETW Logging Disabled In .NET Processes - Sysmon Registry",
+  "origem": {
+    "id": "bf4fc428-dcc3-4bbd-99fe-2422aeee2544",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/registry/registry_set/registry_set_dot_net_etw_tamper.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Roberto Rodriguez (Cyb3rWard0g), OTR (Open Threat Research)"
+  },
+  "plataforma": "Windows",
+  "servico": "registry_set",
+  "status": "Avaliar dependências",
+  "motivo": "Valor não textual para ev_details.",
+  "mitre": [
+    "T1112",
+    "T1685"
+  ]
+}

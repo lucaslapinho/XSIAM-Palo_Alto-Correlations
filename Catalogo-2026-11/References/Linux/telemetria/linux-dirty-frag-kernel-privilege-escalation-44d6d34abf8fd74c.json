@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "44d6d34abf8fd74c",
+  "titulo": "Linux Dirty Frag Kernel Privilege Escalation",
+  "origem": {
+    "id": "517e7bf8-d0aa-46ac-80e1-f9f498944b71",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/linux_dirty_frag_kernel_privilege_escalation.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Axsel Riando Soplanit, Alexander Wijaya, Matthew Roytua, Muhammad Rafdi Aufar Ahmad, Brian Stevan Ambarita, Ensign Infosecurity"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

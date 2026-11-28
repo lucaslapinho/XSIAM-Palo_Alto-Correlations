@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1e43a72aa2b01ce7",
+  "titulo": "AWS Lambda UpdateFunctionCode",
+  "origem": {
+    "id": "211b80d3-6340-4345-11ad-212bf3d0d111",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/aws_lambda_updatefunctioncode.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Bhavin Patel, Splunk"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "An AWS Lambda function was modified",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-aws-lambda-function-was-modified.md",
+    "motivo": "O Analytics descreve alteração de Lambda, sem explicitar predicados de camada, versão, identidade e APIs de cada regra-fonte."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "634dd1e7359f7c4c",
+  "titulo": "Exec Into Container Detected via Defend for Containers",
+  "origem": {
+    "id": "420e5bb4-93bf-40a3-8f4a-4cc1af90eca1",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/cloud_defend/execution_interactive_exec_to_container.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Tipo de literal sem correspondência.",
+  "mitre": [
+    "T1059",
+    "T1059.004",
+    "T1609"
+  ]
+}

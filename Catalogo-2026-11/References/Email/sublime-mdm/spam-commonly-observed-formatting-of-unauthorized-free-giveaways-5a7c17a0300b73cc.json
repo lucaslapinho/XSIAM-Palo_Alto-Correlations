@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5a7c17a0300b73cc",
+  "titulo": "Spam: Commonly observed formatting of unauthorized free giveaways",
+  "origem": {
+    "id": "8bc49fa3-5fdc-5eca-a9cd-f9f5ecf04a7c",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/spam_free_giveaways.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.html, body.links, regex.contains, regex.count, regex.extract, regex.icontains, sender.display_name, strings.count, strings.ends_with, strings.icontains, strings.replace_confusables, strings.starts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

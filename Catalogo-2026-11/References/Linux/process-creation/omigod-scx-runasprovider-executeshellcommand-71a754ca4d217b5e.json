@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "71a754ca4d217b5e",
+  "titulo": "OMIGOD SCX RunAsProvider ExecuteShellCommand",
+  "origem": {
+    "id": "21541900-27a9-4454-9c4c-3f0a4240344a",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/process_creation/proc_creation_lnx_omigod_scx_runasprovider_executeshellcommand.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Roberto Rodriguez (Cyb3rWard0g), OTR (Open Threat Research), MSTIC"
+  },
+  "plataforma": "Linux",
+  "servico": "process_creation",
+  "status": "Avaliar dependências",
+  "motivo": "Campos sem equivalência nativa verificada: LogonId",
+  "mitre": [
+    "T1068",
+    "T1190",
+    "T1203"
+  ]
+}

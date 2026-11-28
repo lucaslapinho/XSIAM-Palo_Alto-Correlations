@@ -1,0 +1,37 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c87a80286080d45a",
+  "titulo": "Unusual DNS Request to Suspicious Top Level Domain",
+  "origem": {
+    "id": "44a2de72-fe41-4558-b7ec-3e42de5f0432",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/command_and_control_dns_query_to_sus_top_level_domain.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1071",
+    "T1071.004",
+    "T1090",
+    "T1090.002",
+    "T1102",
+    "T1102.001",
+    "T1102.002",
+    "T1568",
+    "T1568.002",
+    "T1567",
+    "T1567.001",
+    "T1567.002",
+    "T1567.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon recurring rare external host access with a rare top-level domain",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-recurring-rare-external-host-access.md",
+    "motivo": "Termos do título: top, level, domain. Variante de Uncommon recurring rare external host access. ATT&CK coincidente: T1071."
+  }
+}

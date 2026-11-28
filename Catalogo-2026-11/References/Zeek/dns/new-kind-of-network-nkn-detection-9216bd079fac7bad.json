@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9216bd079fac7bad",
+  "titulo": "New Kind of Network (NKN) Detection",
+  "origem": {
+    "id": "fa7703d6-0ee8-4949-889c-48c84bc15b6f",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/network/zeek/zeek_dns_nkn.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Michael Portera (@mportatoes)"
+  },
+  "plataforma": "Zeek",
+  "servico": "dns",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"zeek\",\"service\":\"dns\"} e os campos dos seletores no dataset XSIAM correspondente."
+}

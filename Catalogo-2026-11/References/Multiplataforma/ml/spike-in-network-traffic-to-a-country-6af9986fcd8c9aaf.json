@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6af9986fcd8c9aaf",
+  "titulo": "Spike in Network Traffic To a Country",
+  "origem": {
+    "id": "c7db5533-ca2a-41f6-a8b0-ee98abe0f573",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/ml/ml_spike_in_traffic_to_a_country.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Ml",
+  "status": "Avaliar dependências",
+  "motivo": "machine_learning: mapear a fonte ECS e preservar a semântica machine_learning no XSIAM.",
+  "mitre": [
+    "T1041",
+    "T1048",
+    "T1071",
+    "T1046",
+    "T1595",
+    "T1595.001"
+  ]
+}

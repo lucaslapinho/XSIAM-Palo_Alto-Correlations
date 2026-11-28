@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0c54d34e55f82c1c",
+  "titulo": "Curl or Wget Spawned via Node.js",
+  "origem": {
+    "id": "d9af2479-ad13-4471-a312-f586517f1243",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/command_and_control_curl_wget_spawn_via_nodejs_parent.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Cross-Platform",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1071",
+    "T1071.001",
+    "T1105"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon Node.js package process execution using curl or wget",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-node-js-package-process-execution.md",
+    "motivo": "Termos do título: js, wget, node, curl. Variante de Uncommon Node.js package process execution. ATT&CK coincidente: T1105."
+  }
+}

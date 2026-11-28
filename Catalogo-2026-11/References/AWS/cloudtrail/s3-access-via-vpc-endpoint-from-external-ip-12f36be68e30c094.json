@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "12f36be68e30c094",
+  "titulo": "S3 Access Via VPC Endpoint From External IP",
+  "origem": {
+    "id": "AWS.CloudTrail.VPCE.S3ExternalIP",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_cloudtrail_rules/aws_vpce_s3_external_ip.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Avaliar dependências",
+  "motivo": "Fluxo Python exige tradução de controle, listas, estado ou função auxiliar."
+}

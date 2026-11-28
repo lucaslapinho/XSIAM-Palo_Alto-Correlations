@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "628ec2201b719c91",
+  "titulo": "AWS Defense Evasion PutBucketLifecycle",
+  "origem": {
+    "id": "ce1c0e2b-9303-4903-818b-0d9002fc6ea4",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/aws_defense_evasion_putbucketlifecycle.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Bhavin Patel"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

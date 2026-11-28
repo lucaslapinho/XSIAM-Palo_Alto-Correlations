@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "29986213d66f1c2e",
+  "titulo": "VPC Flow Logs Inbound Port Allowlist",
+  "origem": {
+    "id": "AWS.VPC.InboundPortWhitelist",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_vpc_flow_rules/aws_vpc_inbound_traffic_port_allowlist.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "SaaS",
+  "status": "Avaliar dependências",
+  "motivo": "Requer AWS.VPCFlow, OCSF.NetworkActivity e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1571"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "95f1f7a01a02d8f9",
+  "titulo": "Detect ARP Poisoning",
+  "origem": {
+    "id": "b44bebd6-bd39-467b-9321-73971bcd1aac",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/network/detect_arp_poisoning.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mikael Bjerkeland, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

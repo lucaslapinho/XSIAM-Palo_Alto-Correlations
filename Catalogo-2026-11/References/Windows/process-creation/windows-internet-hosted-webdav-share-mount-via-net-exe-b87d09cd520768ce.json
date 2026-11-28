@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b87d09cd520768ce",
+  "titulo": "Windows Internet Hosted WebDav Share Mount Via Net.EXE",
+  "origem": {
+    "id": "7e6237fe-3ddb-438f-9381-9bf9de5af8d0",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_net_use_mount_internet_share.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.",
+  "mitre": [
+    "T1021.002"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "WebDAV drive mounted from net.exe over HTTPS",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/webdav-drive-mounted-from-net-exe-over-https.md",
+    "motivo": "Termos do título: webdav, net. Predicado-fonte e ficha nativa contêm net.exe. Contexto: mounted, mount."
+  }
+}

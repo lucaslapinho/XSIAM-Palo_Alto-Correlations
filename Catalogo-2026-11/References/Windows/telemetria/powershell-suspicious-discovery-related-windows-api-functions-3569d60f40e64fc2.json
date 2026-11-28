@@ -1,0 +1,35 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3569d60f40e64fc2",
+  "titulo": "PowerShell Suspicious Discovery Related Windows API Functions",
+  "origem": {
+    "id": "61ac3638-40a3-44b2-855a-985636ca985e",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/discovery_posh_suspicious_api_functions.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Filtros ou exceções adicionais externos à query.",
+  "mitre": [
+    "T1007",
+    "T1016",
+    "T1033",
+    "T1069",
+    "T1069.001",
+    "T1069.002",
+    "T1082",
+    "T1087",
+    "T1087.001",
+    "T1087.002",
+    "T1135",
+    "T1201",
+    "T1482",
+    "T1059",
+    "T1059.001",
+    "T1106",
+    "T1039"
+  ]
+}

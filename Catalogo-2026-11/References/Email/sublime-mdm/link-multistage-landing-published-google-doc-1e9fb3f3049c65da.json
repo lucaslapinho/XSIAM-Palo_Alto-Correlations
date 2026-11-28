@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1e9fb3f3049c65da",
+  "titulo": "Link: Multistage landing - Published Google Doc",
+  "origem": {
+    "id": "031e1ff8-3d7d-5bbe-8e61-f5f3d19e9760",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_published_google_doc.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, headers.reply_to, ml.link_analysis, ml.nlu_classifier, network.whois, sender.email, strings.istarts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

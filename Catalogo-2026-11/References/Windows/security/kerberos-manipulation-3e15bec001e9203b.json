@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3e15bec001e9203b",
+  "titulo": "Kerberos Manipulation",
+  "origem": {
+    "id": "f7644214-0eb0-4ace-9455-331ec4c09253",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/win_security_susp_kerberos_manipulation.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "Security",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer o dataset microsoft_windows_raw e ingestão do canal Security com event_id e provider_name. Conferir chaves do payload em event_data/user_data: Status.",
+  "mitre": [
+    "T1212"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Multiple TGT requests for users without Kerberos pre-authentication",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/multiple-tgt-requests-for-users-without-kerberos-pre-authentication.md",
+    "motivo": "Termos do título: kerberos. Contexto: tgt. Plataforma: windows."
+  }
+}

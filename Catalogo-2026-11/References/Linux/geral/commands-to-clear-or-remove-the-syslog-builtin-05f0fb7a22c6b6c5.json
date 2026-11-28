@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "05f0fb7a22c6b6c5",
+  "titulo": "Commands to Clear or Remove the Syslog - Builtin",
+  "origem": {
+    "id": "e09eb557-96d2-4de9-ba2d-30f712a5afd3",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/builtin/lnx_clear_syslog.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Max Altgelt (Nextron Systems)"
+  },
+  "plataforma": "Linux",
+  "servico": "Geral",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"linux\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1565.001"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "40e938b2fce007dc",
+  "titulo": "Ivanti EPM SQL Injection Remote Code Execution",
+  "origem": {
+    "id": "e20564ca-c86c-4e30-acdb-a8486673426f",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/web/ivanti_epm_sql_injection_remote_code_execution.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Web",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

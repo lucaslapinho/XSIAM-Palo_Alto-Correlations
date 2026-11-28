@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9cb0304a546d30c2",
+  "titulo": "Attachment: HTML smuggling with raw array buffer",
+  "origem": {
+    "id": "a0d5c3dc-0763-5579-919e-456e5a37bd6f",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_html_smuggling_raw_buffer.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: file.explode, regex.icontains, strings.contains, strings.strings.",
+  "mitre": [
+    "T1566"
+  ]
+}

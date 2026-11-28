@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7b3e51c29956ad9c",
+  "titulo": "External Remote SMB Logon from Public IP",
+  "origem": {
+    "id": "78d5cab4-557e-454f-9fb9-a222bd0d5edc",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/account_management/win_security_successful_external_remote_smb_login.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Micah Babinski (@micahbabinski), Zach Mathis (@yamatosecurity)"
+  },
+  "plataforma": "Windows",
+  "servico": "security",
+  "status": "Avaliar dependências",
+  "motivo": "Modificador Sigma exige revisão: IpAddress|cidr",
+  "mitre": [
+    "T1133",
+    "T1078",
+    "T1110"
+  ]
+}

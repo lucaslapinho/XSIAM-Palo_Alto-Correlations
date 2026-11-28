@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bbbf09a42f8d54e3",
+  "titulo": "M365 Exchange Mailbox Audit Logging Bypass Added",
+  "origem": {
+    "id": "675239ea-c1bc-4467-a6d3-b9e2cc7f676d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/o365/defense_evasion_exchange_mailbox_audit_bypass_association.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Exchange",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Predicados keyword KQL sobre eventos o365. Confirmar dataset, capitalização e tipos de campos do payload original no tenant. Janela configurada no Query Center.",
+  "mitre": [
+    "T1562",
+    "T1562.001",
+    "T1098"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Exchange mailbox audit bypass",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/exchange-mailbox-audit-bypass.md",
+    "motivo": "O filtro identifica execução do cmdlet. O Analytics descreve a ativação do bypass; uma chamada ao cmdlet também pode desativá-lo."
+  }
+}

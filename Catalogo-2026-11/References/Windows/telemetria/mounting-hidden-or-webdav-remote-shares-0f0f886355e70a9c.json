@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0f0f886355e70a9c",
+  "titulo": "Mounting Hidden or WebDav Remote Shares",
+  "origem": {
+    "id": "c4210e1c-64f2-4f48-b67e-b5a8ffe3aa14",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/lateral_movement_mount_hidden_or_webdav_share_net.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: ?process.pe.original_file_name",
+  "mitre": [
+    "T1021",
+    "T1021.002",
+    "T1078",
+    "T1078.003",
+    "T1087",
+    "T1087.001",
+    "T1087.002"
+  ]
+}

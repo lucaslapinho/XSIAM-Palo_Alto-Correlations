@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e2e97117e4bd9a95",
+  "titulo": "PayPal invoice abuse",
+  "origem": {
+    "id": "0ff7a0d4-164d-5ff1-8765-783fa2008b0f",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/paypal_invoice_abuse.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.html, regex.icontains, sender.email, strings.icontains, strings.istarts_with, strings.replace_confusables.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 500945,
+    "name": "CAT_WINDOWS_Alternate PowerShell Hosts Pipe [5efefded]",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 17, 18. Campos EventData nomeados: Image, PipeName.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id in (17, 18)\n| alter ev_image = json_extract_scalar(action_evtlog_data_fields, \"$.Image\")\n| alter ev_pipename = json_extract_scalar(action_evtlog_data_fields, \"$.PipeName\")\n| filter ((ev_pipename != null and ev_pipename ~= \"\"\"(?is)^\\\\x5cPSHost.*$\"\"\") and (not ((((ev_image != null and (ev_image ~= \"\"\"(?is)^.*:\\\\x5cProgram Files\\\\x5cPowerShell\\\\x5c7-preview\\\\x5cpwsh\\\\x2eexe.*$\"\"\" or ev_image ~= \"\"\"(?is)^.*:\\\\x5cProgram Files\\\\x5cPowerShell\\\\x5c7\\\\x5cpwsh\\\\x2eexe.*$\"\"\" or ev_image ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5csystem32\\\\x5cdsac\\\\x2eexe.*$\"\"\" or ev_image ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5csystem32\\\\x5cinetsrv\\\\x5cw3wp\\\\x2eexe.*$\"\"\" or ev_image ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cSystem32\\\\x5csdiagnhost\\\\x2eexe.*$\"\"\" or ev_image ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5csystem32\\\\x5cServerManager\\\\x2eexe.*$\"\"\" or ev_image ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5csystem32\\\\x5cwbem\\\\x5cwmiprvse\\\\x2eexe.*$\"\"\" or ev_image ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cSystem32\\\\x5cWindowsPowerShell\\\\x5cv1\\\\x2e0\\\\x5cpowershell_ise\\\\x2eexe.*$\"\"\" or ev_image ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cSystem32\\\\x5cWindowsPowerShell\\\\x5cv1\\\\x2e0\\\\x5cpowershell\\\\x2eexe.*$\"\"\" or ev_image ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cSystem32\\\\x5cwsmprovhost\\\\x2eexe.*$\"\"\" or ev_image ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cSysWOW64\\\\x5cWindowsPowerShell\\\\x5cv1\\\\x2e0\\\\x5cpowershell_ise\\\\x2eexe.*$\"\"\" or ev_image ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cSysWOW64\\\\x5cWindowsPowerShell\\\\x5cv1\\\\x2e0\\\\x5cpowershell\\\\x2eexe.*$\"\"\")) or (ev_image != null and (ev_image ~= \"\"\"(?is)^.*C:\\\\x5cProgram Files\\\\x5cWindowsApps\\\\x5cMicrosoft\\\\x2ePowerShellPreview.*$\"\"\" and ev_image ~= \"\"\"(?is)^.*\\\\x5cpwsh\\\\x2eexe.*$\"\"\")) or (ev_image != null and (ev_image ~= \"\"\"(?is)^.*\\\\x5cAppData\\\\x5cLocal\\\\x5cMicrosoft\\\\x5cWindowsApps\\\\x5cMicrosoft\\\\x2ePowerShellPreview.*$\"\"\" and ev_image ~= \"\"\"(?is)^.*\\\\x5cpwsh\\\\x2eexe.*$\"\"\"))) or ev_image = null))) and (not ((((ev_image != null and (ev_image ~= \"\"\"(?is)^C:\\\\x5cProgram Files \\\\x28x86\\\\x29\\\\x5c.*$\"\"\" or ev_image ~= \"\"\"(?is)^C:\\\\x5cProgram Files\\\\x5c.*$\"\"\")) and (ev_image != null and ev_image ~= \"\"\"(?is)^.*\\\\x5cMicrosoft SQL Server\\\\x5c.*$\"\"\") and (ev_image != null and ev_image ~= \"\"\"(?is)^.*\\\\x5cTools\\\\x5cBinn\\\\x5cSQLPS\\\\x2eexe$\"\"\")) or ((ev_image != null and ev_image ~= \"\"\"(?is)^C:\\\\x5cProgram Files\\\\x5cAzureConnectedMachineAgent\\\\x5cGCArcService.*$\"\"\") and (ev_image != null and ev_image ~= \"\"\"(?is)^.*\\\\x5cGC\\\\x5cgc_worker\\\\x2eexe$\"\"\")) or (ev_image != null and ev_image ~= \"\"\"(?is)^C:\\\\x5cProgram Files\\\\x5cCitrix\\\\x5c.*$\"\"\") or (ev_image != null and ev_image ~= \"\"\"(?is)^C:\\\\x5cProgram Files\\\\x5cMicrosoft\\\\x5cExchange Server\\\\x5c.*$\"\"\")))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/pipe_created/pipe_created_powershell_alternate_host_pipe.yml | Autoria Roberto Rodriguez @Cyb3rWard0g, Tim Shelton",
+    "alert_name": "CAT_WINDOWS_Alternate PowerShell Hosts Pipe [5efefded]",
+    "alert_category": "EXECUTION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Alternate PowerShell Hosts Pipe. Endpoint $agent_hostname . Autoria da regra Sigma Roberto Rodriguez @Cyb3rWard0g, Tim Shelton.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0002 - Execution": [
+        "T1059.001 - Command and Scripting Interpreter: PowerShell"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

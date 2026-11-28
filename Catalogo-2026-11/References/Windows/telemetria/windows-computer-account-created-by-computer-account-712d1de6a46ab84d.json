@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "712d1de6a46ab84d",
+  "titulo": "Windows Computer Account Created by Computer Account",
+  "origem": {
+    "id": "97a8dc5f-8a7c-4fed-9e3e-ec407fd0268a",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_computer_account_created_by_computer_account.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo extraído do Splunk requer mapeamento: user_type"
+}

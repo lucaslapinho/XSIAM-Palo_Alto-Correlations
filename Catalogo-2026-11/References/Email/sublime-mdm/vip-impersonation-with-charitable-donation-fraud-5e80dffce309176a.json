@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5e80dffce309176a",
+  "titulo": "VIP impersonation with charitable donation fraud",
+  "origem": {
+    "id": "35a56b8e-9293-5ccf-95d3-c990152d8f48",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/vip_impersonation_charity.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.html, body.plain, body.previous_threads, headers.in_reply_to, headers.references, ml.nlu_classifier, profile.by_sender, strings.icontains, strings.ilike.",
+  "mitre": [
+    "T1566"
+  ]
+}

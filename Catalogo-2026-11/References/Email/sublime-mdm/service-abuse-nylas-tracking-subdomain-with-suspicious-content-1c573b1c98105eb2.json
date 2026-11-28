@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1c573b1c98105eb2",
+  "titulo": "Service abuse: Nylas tracking subdomain with suspicious content",
+  "origem": {
+    "id": "a3a6c896-1d1e-5a7c-ad72-6adda57a329f",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/service_abuse_nylas_suspect_content.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, ml.nlu_classifier, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

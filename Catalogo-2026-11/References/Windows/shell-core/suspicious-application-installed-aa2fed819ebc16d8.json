@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "aa2fed819ebc16d8",
+  "titulo": "Suspicious Application Installed",
+  "origem": {
+    "id": "83c161b6-ca67-4f33-8ad0-644a0737cf07",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/shell_core/win_shell_core_susp_packages_installed.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "shell-core",
+  "status": "Avaliar dependências",
+  "motivo": "Confirmar escopo de EventID nas alternativas da condição."
+}

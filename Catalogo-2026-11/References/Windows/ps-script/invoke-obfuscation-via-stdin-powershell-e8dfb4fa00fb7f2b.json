@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e8dfb4fa00fb7f2b",
+  "titulo": "Invoke-Obfuscation Via Stdin - Powershell",
+  "origem": {
+    "id": "86b896ba-ffa1-4fea-83e3-ee28a4c915c7",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/powershell/powershell_script/posh_ps_invoke_obfuscation_via_stdin.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nikita Nazarov, oscd.community"
+  },
+  "plataforma": "Windows",
+  "servico": "ps_script",
+  "status": "Avaliar dependências",
+  "motivo": "Regex exige validação de dialeto PCRE/RE2 para ev_scriptblocktext",
+  "mitre": [
+    "T1027",
+    "T1059.001"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "29aef031e2ac369d",
+  "titulo": "Account Discovery Command via SYSTEM Account",
+  "origem": {
+    "id": "2856446a-34e6-435b-9fb5-f8f040bfa7ed",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/discovery_command_system_account.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: ?process.Ext.token.integrity_level_name",
+  "mitre": [
+    "T1033",
+    "T1087",
+    "T1078",
+    "T1078.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Multiple discovery commands",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/multiple-discovery-commands.md",
+    "motivo": "Termos do título: command, enum."
+  }
+}

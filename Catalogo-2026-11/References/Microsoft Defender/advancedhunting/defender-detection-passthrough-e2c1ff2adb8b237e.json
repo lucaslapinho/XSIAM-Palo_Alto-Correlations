@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e2c1ff2adb8b237e",
+  "titulo": "Defender Detection Passthrough",
+  "origem": {
+    "id": "Defender.Detection.passthrough",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/microsoft_defender_rules/defender_detection_passthrough.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Microsoft Defender",
+  "servico": "AdvancedHunting",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MicrosoftDefenderXDR.AdvancedHunting e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

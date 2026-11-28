@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ee1ea47706144dde",
+  "titulo": "Split A File Into Pieces - Linux",
+  "origem": {
+    "id": "2dad0cba-c62a-4a4f-949f-5f6ecd619769",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/auditd/syscall/lnx_auditd_split_file_into_pieces.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Igor Fits, oscd.community"
+  },
+  "plataforma": "Linux",
+  "servico": "auditd",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"linux\",\"service\":\"auditd\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1030"
+  ]
+}

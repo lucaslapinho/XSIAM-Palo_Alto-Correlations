@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "91c15d5c113fc408",
+  "titulo": "Brand impersonation: Fake DocuSign HTML table not linking to DocuSign domains",
+  "origem": {
+    "id": "28923dde-09fc-5b49-8263-ed2ab41b5c08",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/credential_phishing_docusign_html_table_forgery.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.html, body.links, headers.auth_summary, headers.hops, headers.in_reply_to, headers.references, profile.by_sender, regex.contains, regex.icontains, regex.icount, sender.email, strings.ends_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

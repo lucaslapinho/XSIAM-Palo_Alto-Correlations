@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5497e711c9929e60",
+  "titulo": "Container With A hostPath Mount Created",
+  "origem": {
+    "id": "402b955c-8fe0-4a8c-b635-622b4ac5f902",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/kubernetes/audit/kubernetes_audit_hostpath_mount.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Leo Tsaousis (@laripping)"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "audit",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"category\":\"application\",\"product\":\"kubernetes\",\"service\":\"audit\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1611"
+  ]
+}

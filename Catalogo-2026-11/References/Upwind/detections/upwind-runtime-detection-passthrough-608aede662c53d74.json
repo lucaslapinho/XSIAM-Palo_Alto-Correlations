@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "608aede662c53d74",
+  "titulo": "Upwind Runtime Detection Passthrough",
+  "origem": {
+    "id": "Upwind.Detection.Runtime.Passthrough",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/upwind_rules/upwind_runtime_detection_passthrough.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Upwind",
+  "servico": "Detections",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Upwind.Detections e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1059",
+    "T1611"
+  ]
+}

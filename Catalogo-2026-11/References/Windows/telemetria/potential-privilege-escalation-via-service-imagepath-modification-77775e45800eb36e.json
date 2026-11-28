@@ -1,0 +1,31 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "77775e45800eb36e",
+  "titulo": "Potential Privilege Escalation via Service ImagePath Modification",
+  "origem": {
+    "id": "b66b7e2b-d50a-49b9-a6fc-3a383baedc6b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/privilege_escalation_reg_service_imagepath_mod.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1543",
+    "T1543.003",
+    "T1574",
+    "T1574.011",
+    "T1569",
+    "T1569.002",
+    "T1112"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Windows Installer exploitation for local privilege escalation",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/windows-installer-exploitation-for-local-privilege-escalation.md",
+    "motivo": "Termos do título: escalation, privilege. Predicado-fonte e ficha nativa contêm msiexec.exe. Plataforma: windows."
+  }
+}

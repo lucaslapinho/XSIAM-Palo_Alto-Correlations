@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bb5d65337ac72fbd",
+  "titulo": "Entra ID Potential AiTM Sign-In via OfficeHome (Tycoon2FA)",
+  "origem": {
+    "id": "6e6376c1-a71e-4789-a795-198b05664064",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/initial_access_tycoon_entra_id.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1566",
+    "T1539"
+  ]
+}

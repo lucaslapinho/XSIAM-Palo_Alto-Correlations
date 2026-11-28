@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3b21de4338d2c7d4",
+  "titulo": "Cisco SA - Access to Anonymizer Services",
+  "origem": {
+    "id": "a7c8613a-92e2-4232-b64d-bd39d33dee8b",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/network/cisco_sa___access_to_anonymizer_services.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mahamudul Chowdhury, Bhavin Patel, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

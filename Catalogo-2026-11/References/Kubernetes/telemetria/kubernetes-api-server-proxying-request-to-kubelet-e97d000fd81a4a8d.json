@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e97d000fd81a4a8d",
+  "titulo": "Kubernetes API Server Proxying Request to Kubelet",
+  "origem": {
+    "id": "332ecb5b-08b6-47e9-885b-3cee1de74bac",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/kubernetes/privilege_escalation_api_proxy_to_node.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1611",
+    "T1550",
+    "T1550.001",
+    "T1613"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious access to Kubernetes API with kubelet credentials from unusual pod",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/suspicious-access-to-kubernetes-api-with-kubelet-credentials.md",
+    "motivo": "Termos do título: kubelet, api, kubernete. Contexto: pod. Variante de Suspicious access to Kubernetes API with kubelet credentials. Plataforma: k8s."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5ece0222ba552553",
+  "titulo": "Disabling Remote User Account Control",
+  "origem": {
+    "id": "bbc644bc-37df-4e1a-9c88-ec9a53e2038c",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/disabling_remote_user_account_control.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "David Dorsey, Patrick Bareiss, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Tampering with the Windows User Account Controls (UAC) configuration by a remote host",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/tampering-with-the-windows-user-account-controls-uac-configuration.md",
+    "motivo": "Termos do título: control, remote. Predicado-fonte e ficha nativa contêm enablelua. Contexto: uac. Variante de Tampering with the Windows User Account Controls (UAC) configuration."
+  }
+}

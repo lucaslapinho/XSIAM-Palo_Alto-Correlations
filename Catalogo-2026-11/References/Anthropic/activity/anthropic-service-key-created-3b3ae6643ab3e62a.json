@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3b3ae6643ab3e62a",
+  "titulo": "Anthropic Service Key Created",
+  "origem": {
+    "id": "Anthropic.Activity.Service.Key.Created",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/anthropic_rules/anthropic_service_key_created.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Anthropic",
+  "servico": "Activity",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Anthropic.Activity e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1098.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "GCP Service Account key creation",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/gcp-service-account-key-creation.md",
+    "motivo": "Termos do título: key, service, create. ATT&CK coincidente: T1098.001."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "764f7432a481ea01",
+  "titulo": "AWS IAM Permissions Boundary Modified or Removed",
+  "origem": {
+    "id": "0f5d410c-a594-4cdb-8b48-f36a61838d67",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/privilege_escalation_iam_permissions_boundary_modified.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS requer mapeamento adicional: aws.cloudtrail.user_identity.arn",
+  "mitre": [
+    "T1098"
+  ]
+}

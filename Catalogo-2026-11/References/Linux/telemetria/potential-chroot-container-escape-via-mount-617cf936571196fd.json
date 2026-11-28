@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "617cf936571196fd",
+  "titulo": "Potential Chroot Container Escape via Mount",
+  "origem": {
+    "id": "5ae02ebc-a5de-4eac-afe6-c88de696477d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/privilege_escalation_docker_mount_chroot_container_escape.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1611"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Pod Escape Using Log Mounts",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/pod-escape-using-log-mounts.md",
+    "motivo": "Termos do título: escape, mount. Contexto: container. ATT&CK coincidente: T1611."
+  }
+}

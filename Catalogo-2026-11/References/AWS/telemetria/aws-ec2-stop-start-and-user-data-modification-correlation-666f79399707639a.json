@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "666f79399707639a",
+  "titulo": "AWS EC2 Stop, Start, and User Data Modification Correlation",
+  "origem": {
+    "id": "7e5c0e5a-95a5-404e-a5b0-278d35dc3325",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/execution_ec2_stop_start_with_user_data_modification.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1059",
+    "T1059.009",
+    "T1578"
+  ]
+}

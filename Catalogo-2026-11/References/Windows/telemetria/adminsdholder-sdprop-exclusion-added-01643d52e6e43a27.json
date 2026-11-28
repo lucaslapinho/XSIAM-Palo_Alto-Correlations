@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "01643d52e6e43a27",
+  "titulo": "AdminSDHolder SDProp Exclusion Added",
+  "origem": {
+    "id": "61d29caf-6c15-4d1e-9ccb-7ad12ccc0bc7",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/persistence_sdprop_exclusion_dsheuristics.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1078",
+    "T1078.002",
+    "T1098",
+    "T1484"
+  ]
+}

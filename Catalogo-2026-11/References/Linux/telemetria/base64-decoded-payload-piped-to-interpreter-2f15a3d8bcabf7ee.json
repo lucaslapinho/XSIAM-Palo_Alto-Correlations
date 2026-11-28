@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2f15a3d8bcabf7ee",
+  "titulo": "Base64 Decoded Payload Piped to Interpreter",
+  "origem": {
+    "id": "5bdad1d5-5001-4a13-ae99-fa8619500f1a",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/defense_evasion_interpreter_launched_from_decoded_payload.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1027",
+    "T1140",
+    "T1059",
+    "T1059.004",
+    "T1059.006",
+    "T1059.011",
+    "T1204",
+    "T1204.002"
+  ]
+}

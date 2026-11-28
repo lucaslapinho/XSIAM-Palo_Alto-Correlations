@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8583ac4aeee6c15f",
+  "titulo": "Local Privilege Escalation Indicator TabTip",
+  "origem": {
+    "id": "bc2e25ed-b92b-4daa-b074-b502bdd1982b",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/system/microsoft_windows_distributed_com/win_system_lpe_indicators_tabtip.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "system",
+  "status": "Avaliar dependências",
+  "motivo": "Valor não textual para ev_param2.",
+  "mitre": [
+    "T1557.001"
+  ]
+}

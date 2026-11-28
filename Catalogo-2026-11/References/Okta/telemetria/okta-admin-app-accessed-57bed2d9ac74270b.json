@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "57bed2d9ac74270b",
+  "titulo": "Okta: Admin App Accessed",
+  "origem": {
+    "id": "13773.20213",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/application/okta_admin_app_accessed/okta_admin_app_accessed-splunk-okta.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Okta",
+  "servico": "Telemetria",
+  "status": "Ignorar • Analytics",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem.",
+  "analytics": {
+    "status": "Cobertura nativa documentada",
+    "detector": "A user accessed Okta's admin application",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-user-accessed-okta-s-admin-application.md",
+    "motivo": "O filtro seleciona o acesso à aplicação administrativa do Okta. O Analytics cobre tentativas de acesso a essa mesma aplicação por evento no Okta Audit Log."
+  }
+}

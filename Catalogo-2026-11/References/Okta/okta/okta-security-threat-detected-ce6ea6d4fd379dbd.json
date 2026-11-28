@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ce6ea6d4fd379dbd",
+  "titulo": "Okta Security Threat Detected",
+  "origem": {
+    "id": "5c82f0b9-3c6d-477f-a318-0e14a1df73e0",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/identity/okta/okta_security_threat_detected.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Austin Songer @austinsonger"
+  },
+  "plataforma": "Okta",
+  "servico": "okta",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"okta\",\"service\":\"okta\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Okta Reported Threat Detected",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/okta-reported-threat-detected.md",
+    "motivo": "O sinal original é o evento de ameaça detectada no Okta. O Analytics documenta uma janela de três horas e variação por repetição no IP; equivalência de emissão individual pendente."
+  }
+}

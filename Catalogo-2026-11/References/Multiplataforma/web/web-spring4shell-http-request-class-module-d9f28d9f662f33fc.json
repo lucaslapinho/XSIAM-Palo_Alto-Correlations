@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d9f28d9f662f33fc",
+  "titulo": "Web Spring4Shell HTTP Request Class Module",
+  "origem": {
+    "id": "fcdfd69d-0ca3-4476-920e-9b633cb4593e",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/web/web_spring4shell_http_request_class_module.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Web",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious HTTP request - potential Spring4Shell exploit",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/suspicious-failed-http-request-potential-spring4shell-exploit.md",
+    "motivo": "Termos do título: spring4shell, http, request. Contexto: exploit. Variante de Suspicious failed HTTP request - potential Spring4Shell exploit."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "03b355f069199aa0",
+  "titulo": "Linux Crontab Enumeration",
+  "origem": {
+    "id": "8ef82980-0e95-43d7-a802-b488b668d14f",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/linux_crontab_enumeration.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Teoderick Contreras, Bhavin Patel, Onur Mustafa Erdogan, Splunk"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

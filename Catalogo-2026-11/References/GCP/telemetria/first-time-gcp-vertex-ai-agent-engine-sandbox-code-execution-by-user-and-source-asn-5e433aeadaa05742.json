@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5e433aeadaa05742",
+  "titulo": "First Time GCP Vertex AI Agent Engine Sandbox Code Execution by User and Source ASN",
+  "origem": {
+    "id": "0280de77-4296-42e0-b986-60da7e7ba15d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/gcp_vertexai/execution_gcp_vertexai_agent_engine_sandbox_code_execution.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "GCP",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1059",
+    "T1059.006"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b12c4d6a843c5ad3",
+  "titulo": "CrowdStrike MacOS Added Trusted Cert",
+  "origem": {
+    "id": "Crowdstrike.Macos.Add.Trusted.Cert",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/crowdstrike_rules/crowdstrike_macos_add_trusted_cert.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Crowdstrike",
+  "servico": "FDREvent",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Crowdstrike.FDREvent e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

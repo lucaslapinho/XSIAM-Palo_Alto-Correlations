@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "42104f6de02bdc86",
+  "titulo": "Azure Storage Account Blob Public Access Enabled",
+  "origem": {
+    "id": "4c5a4e8b-3f2d-4a6e-9b5c-7d8f9e0a1b2c",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/collection_azure_storage_account_blob_public_access_enabled.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1530"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Azure storage account blob anonymous access is enabled",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/azure-storage-account-blob-anonymous-access-is-enabled.md",
+    "motivo": "Termos do título: blob, enable, storage, azure, access. Plataforma: azure."
+  }
+}

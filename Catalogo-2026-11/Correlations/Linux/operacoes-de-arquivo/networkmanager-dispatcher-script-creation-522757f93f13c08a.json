@@ -1,0 +1,50 @@
+[
+  {
+    "rule_id": 500801,
+    "name": "CAT_LINUX_NetworkManager Dispatcher Script Creation [522757f9]",
+    "severity": "SEV_020_LOW",
+    "xql_query": "// Criação/exclusão de arquivo no xdr_data com operação explícita. Processo mapeado ao ator da operação de arquivo. Confirmar cobertura de auditoria, ações registradas e retenção no tenant.\nconfig case_sensitive = true\n| dataset = xdr_data\n| filter event_type = ENUM.FILE\n| filter ((((agent_os_type = ENUM.AGENT_OS_LINUX) and (event_sub_type = ENUM.FILE_CREATE_NEW)) and (action_file_path ~= \"\"\"(?s)\\\\A/etc/NetworkManager/dispatcher\\\\.d/.*\\\\z\"\"\")) and (not (((((actor_process_image_path = \"/bin/dpkg\" or actor_process_image_path = \"/usr/bin/dpkg\" or actor_process_image_path = \"/bin/dockerd\" or actor_process_image_path = \"/usr/bin/dockerd\" or actor_process_image_path = \"/usr/sbin/dockerd\" or actor_process_image_path = \"/bin/microdnf\" or actor_process_image_path = \"/usr/bin/microdnf\" or actor_process_image_path = \"/bin/rpm\" or actor_process_image_path = \"/usr/bin/rpm\" or actor_process_image_path = \"/bin/snapd\" or actor_process_image_path = \"/usr/bin/snapd\" or actor_process_image_path = \"/bin/yum\" or actor_process_image_path = \"/usr/bin/yum\" or actor_process_image_path = \"/bin/dnf\" or actor_process_image_path = \"/usr/bin/dnf\" or actor_process_image_path = \"/bin/podman\" or actor_process_image_path = \"/usr/bin/podman\" or actor_process_image_path = \"/bin/dnf-automatic\" or actor_process_image_path = \"/usr/bin/dnf-automatic\" or actor_process_image_path = \"/bin/pacman\" or actor_process_image_path = \"/usr/bin/pacman\" or actor_process_image_path = \"/usr/bin/dpkg-divert\" or actor_process_image_path = \"/bin/dpkg-divert\" or actor_process_image_path = \"/sbin/apk\" or actor_process_image_path = \"/usr/sbin/apk\" or actor_process_image_path = \"/usr/local/sbin/apk\" or actor_process_image_path = \"/usr/bin/apt\" or actor_process_image_path = \"/usr/sbin/pacman\" or actor_process_image_path = \"/bin/podman\" or actor_process_image_path = \"/usr/bin/podman\" or actor_process_image_path = \"/usr/bin/puppet\" or actor_process_image_path = \"/bin/puppet\" or actor_process_image_path = \"/opt/puppetlabs/puppet/bin/puppet\" or actor_process_image_path = \"/usr/bin/chef-client\" or actor_process_image_path = \"/bin/chef-client\" or actor_process_image_path = \"/bin/autossl_check\" or actor_process_image_path = \"/usr/bin/autossl_check\" or actor_process_image_path = \"/proc/self/exe\" or actor_process_image_path = \"/usr/bin/pamac-daemon\" or actor_process_image_path = \"./usr/bin/podman\" or actor_process_image_path = \"/bin/pamac-daemon\" or actor_process_image_path = \"/usr/lib/snapd/snapd\" or actor_process_image_path = \"/usr/local/bin/dockerd\" or actor_process_image_path = \"/usr/bin/crio\" or actor_process_image_path = \"/usr/sbin/crond\" or actor_process_image_path = \"/opt/puppetlabs/puppet/bin/ruby\" or actor_process_image_path = \"/usr/libexec/platform-python\" or actor_process_image_path = \"/kaniko/kaniko-executor\" or actor_process_image_path = \"/usr/local/bin/dockerd\" or actor_process_image_path = \"/usr/bin/podman\" or actor_process_image_path = \"/bin/install\" or actor_process_image_path = \"/proc/self/exe\" or actor_process_image_path = \"/usr/lib/systemd/systemd\" or actor_process_image_path = \"/usr/sbin/sshd\" or actor_process_image_path = \"/usr/bin/gitlab-runner\" or actor_process_image_path = \"/opt/gitlab/embedded/bin/ruby\" or actor_process_image_path = \"/usr/sbin/gdm\" or actor_process_image_path = \"/usr/bin/install\" or actor_process_image_path = \"/usr/local/manageengine/uems_agent/bin/dcregister\" or actor_process_image_path = \"/usr/local/bin/pacman\" or actor_process_image_path = \"./usr/bin/qemu-aarch64-static\") or (actor_process_image_path ~= \"\"\"(?is)\\\\A/nix/store/.*\\\\z\"\"\" or actor_process_image_path ~= \"\"\"(?is)\\\\A/var/lib/dpkg/.*\\\\z\"\"\" or actor_process_image_path ~= \"\"\"(?is)\\\\A/tmp/vmis\\\\..*\\\\z\"\"\" or actor_process_image_path ~= \"\"\"(?is)\\\\A/snap/.*\\\\z\"\"\" or actor_process_image_path ~= \"\"\"(?is)\\\\A/dev/fd/.*\\\\z\"\"\" or actor_process_image_path ~= \"\"\"(?is)\\\\A/usr/lib/virtualbox/.*\\\\z\"\"\")) or (action_file_extension = \"swp\" or action_file_extension = \"swpx\" or action_file_extension = \"swx\" or action_file_extension = \"dpkg-remove\")) or ((actor_process_image_name = \"sed\") and (action_file_name ~= \"\"\"(?is)\\\\Ased.*\\\\z\"\"\"))) or ((actor_process_image_path ~= \"\"\"(?s)\\\\A/kaniko/executor\\\\z\"\"\" or actor_process_image_path ~= \"\"\"(?s)\\\\A/usr/libexec/platform-python.*\\\\z\"\"\") and (action_file_path ~= \"\"\"(?s)\\\\A/etc/NetworkManager/dispatcher\\\\.d/11-dhclient.*\\\\z\"\"\")))))\n| fields _time, agent_hostname, agent_os_type, event_sub_type, action_file_name, action_file_path, actor_process_image_name, actor_process_image_path, actor_process_command_line",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Elastic Detection Rules (Elastic-2.0). Origem https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_network_manager_dispatcher_persistence.toml | Autoria Elastic",
+    "alert_name": "CAT_LINUX_NetworkManager Dispatcher Script Creation [522757f9]",
+    "alert_category": "PERSISTENCE",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra NetworkManager Dispatcher Script Creation.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0003 - Persistence": [
+        "T1543 - Create or Modify System Process",
+        "T1546 - Event Triggered Execution"
+      ],
+      "TA0004 - Privilege Escalation": [
+        "T1543 - Create or Modify System Process",
+        "T1546 - Event Triggered Execution"
+      ],
+      "TA0005 - Stealth": [
+        "T1574 - Hijack Execution Flow"
+      ],
+      "TA0002 - Execution": [
+        "T1574 - Hijack Execution Flow",
+        "T1059 - Command and Scripting Interpreter",
+        "T1059.004 - Command and Scripting Interpreter: Unix Shell"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

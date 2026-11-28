@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0514f274176fa9c5",
+  "titulo": "Potential Low-Packet Port Scan Detected",
+  "origem": {
+    "id": "bbaa96b9-f36c-4898-ace2-581acb00a409",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/network/discovery_potential_syn_port_scan_detected.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica threshold no XSIAM.",
+  "mitre": [
+    "T1046",
+    "T1595",
+    "T1595.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Port Scan",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/port-scan.md",
+    "motivo": "Termos do título: scan, port. ATT&CK coincidente: T1046."
+  }
+}

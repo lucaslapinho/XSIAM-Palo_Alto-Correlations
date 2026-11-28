@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1833b8cbd6f152be",
+  "titulo": "AWS Defense Evasion Impair Security Services",
+  "origem": {
+    "id": "b28c4957-96a6-47e0-a965-6c767aac1458",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/aws_defense_evasion_impair_security_services.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Bhavin Patel, Gowthamaraj Rajendran, Splunk, PashFW, Github Community"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "AWS Guard-Duty detector deletion",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-guard-duty-detector-deletion.md",
+    "motivo": "A regra-fonte agrega diferentes serviços e ações. A exclusão de detector do GuardDuty constitui uma delas."
+  }
+}

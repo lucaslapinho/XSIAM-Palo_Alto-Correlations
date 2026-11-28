@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0ac2545b91e8a198",
+  "titulo": "Carbon Black Passthrough Rule",
+  "origem": {
+    "id": "CarbonBlack.AlertV2.Passthrough",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/carbonblack_rules/cb_passthrough.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "CarbonBlack",
+  "servico": "AlertV2",
+  "status": "Avaliar dependências",
+  "motivo": "Requer CarbonBlack.AlertV2 e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

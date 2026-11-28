@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6d8f581e8acee806",
+  "titulo": "Suspicious SQL Query",
+  "origem": {
+    "id": "d84c0ded-edd7-4123-80ed-348bb3ccc4d5",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/category/database/db_anomalous_query.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "@juju4"
+  },
+  "plataforma": "Database",
+  "servico": "database",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"category\":\"database\",\"definition\":\"Requirements: Must be able to log the SQL queries\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1190",
+    "T1505.001"
+  ]
+}

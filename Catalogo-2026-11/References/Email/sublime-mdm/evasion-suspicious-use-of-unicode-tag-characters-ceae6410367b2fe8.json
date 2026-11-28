@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ceae6410367b2fe8",
+  "titulo": "Evasion: Suspicious use of Unicode tag characters",
+  "origem": {
+    "id": "45a895a6-b1ba-53d1-9116-7c3cf21c4e99",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/evasion_unicode_tag_chars_not_attachment.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.html, regex.contains, regex.count.",
+  "mitre": [
+    "T1566"
+  ]
+}

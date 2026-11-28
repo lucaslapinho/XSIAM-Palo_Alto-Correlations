@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "476fd779791d154a",
+  "titulo": "Crowdstrike Remote Access Tool Execution",
+  "origem": {
+    "id": "Crowdstrike.Remote.Access.Tool.Execution",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/crowdstrike_rules/crowdstrike_remote_access_tool_execution.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Crowdstrike",
+  "servico": "FDREvent",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Crowdstrike.FDREvent e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

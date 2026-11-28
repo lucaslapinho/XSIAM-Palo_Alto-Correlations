@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6cf6936e271c299c",
+  "titulo": "ELF Binary Created in System Directory by Suspicious Process",
+  "origem": {
+    "id": "8dfe89d9-e3e2-4036-9440-911f1e0230d2",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/defense_evasion_elf_binary_creation_in_system_directory_by_suspicious_process.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1036",
+    "T1036.005"
+  ]
+}

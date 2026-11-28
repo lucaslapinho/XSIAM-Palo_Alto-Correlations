@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2ad21e36734ecaed",
+  "titulo": "Kubernetes API Multiple 403 Responses from Single Public IP",
+  "origem": {
+    "id": "Kubernetes.API.Multiple403.PublicIP",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/kubernetes_rules/k8s_multiple_403_public_ip.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "SaaS",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Amazon.EKS.Audit, Azure.MonitorActivity, GCP.AuditLog e tradução de função rule(event), limiar 10 e dependências utilizadas.",
+  "mitre": [
+    "T1613"
+  ]
+}

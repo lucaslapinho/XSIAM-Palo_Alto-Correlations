@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "26313d9aff3c5707",
+  "titulo": "Callback phishing via Microsoft comment",
+  "origem": {
+    "id": "8346c7b9-1b46-50e7-b04e-b32969db8737",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/callback_phishing_microsoft_comment.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, ml.nlu_classifier, regex.count, regex.icontains, sender.email, strings.ilike.",
+  "mitre": [
+    "T1566"
+  ]
+}

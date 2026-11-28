@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d4773a5e6218476e",
+  "titulo": "AWS Config Resource Deletion",
+  "origem": {
+    "id": "7024e2a0-315d-4334-bb1a-552d604f27bc",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/defense_evasion_config_service_rule_deletion.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic, Austin Songer"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo ECS requer mapeamento adicional: aws.cloudtrail.user_identity.invoked_by",
+  "mitre": [
+    "T1562",
+    "T1562.001",
+    "T1562.008"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "AWS config resource deletion",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-config-resource-deletion.md",
+    "motivo": "As duas detecções abrangem exclusões AWS Config. A lista pública de categorias não distingue todas as variantes de conformidade e organização presentes no filtro da origem."
+  }
+}

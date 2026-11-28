@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "deda50318a69a913",
+  "titulo": "Svchost spawning Cmd",
+  "origem": {
+    "id": "fd7a6052-58fa-4397-93c3-4795249ccfa2",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/execution_command_shell_started_by_svchost.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1059",
+    "T1569",
+    "T1569.002"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Conhost.exe spawned a suspicious cmd process",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/conhost-exe-spawned-a-suspicious-cmd-process.md",
+    "motivo": "Termos do título: cmd, spawn."
+  }
+}

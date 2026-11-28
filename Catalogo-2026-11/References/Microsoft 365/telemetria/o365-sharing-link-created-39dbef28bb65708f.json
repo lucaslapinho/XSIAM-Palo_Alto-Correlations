@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "39dbef28bb65708f",
+  "titulo": "O365 Sharing Link Created",
+  "origem": {
+    "id": "38194.68668",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/cloud/o365_sharing_link_created/o365_sharing_link_created-splunk-o365.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Unusual file-sharing links for organization",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/unusual-file-sharing-links-for-mailbox-owner.md",
+    "motivo": "Termos do título: share, link. Variante de Unusual file-sharing links for mailbox owner. Plataforma: o365."
+  }
+}

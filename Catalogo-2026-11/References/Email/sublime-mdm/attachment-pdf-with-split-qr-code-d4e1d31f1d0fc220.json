@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d4e1d31f1d0fc220",
+  "titulo": "Attachment: PDF with split QR code",
+  "origem": {
+    "id": "b6889ea1-522b-5410-8ccf-ce261fa1fd5f",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_pdf_split_qr_code_yara.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: file.explode, strings.istarts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

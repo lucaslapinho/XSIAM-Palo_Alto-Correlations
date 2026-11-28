@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2c8c490d8a54b8cc",
+  "titulo": "HTTP Request to Low Reputation TLD or Suspicious File Extension",
+  "origem": {
+    "id": "68c2c604-92ad-468b-bf4a-aac49adad08c",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/network/zeek/zeek_http_susp_file_ext_from_susp_tld.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "@signalblur, Corelight"
+  },
+  "plataforma": "Zeek",
+  "servico": "http",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"zeek\",\"service\":\"http\"} e os campos dos seletores no dataset XSIAM correspondente."
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f8d4f83cb4b06ba0",
+  "titulo": "Host File System Changes via Windows Subsystem for Linux",
+  "origem": {
+    "id": "e88d1fe9-b2f4-48d4-bace-a026dc745d4b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_wsl_filesystem.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1202",
+    "T1059",
+    "T1059.004"
+  ]
+}

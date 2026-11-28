@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "314d9f552389be02",
+  "titulo": "ConnectWise ScreenConnect Path Traversal Windows SACL",
+  "origem": {
+    "id": "4e127857-1fc9-4c95-9d69-ba24c91d52d7",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/connectwise_screenconnect_path_traversal_windows_sacl.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo extraído do Splunk requer mapeamento: file_path"
+}

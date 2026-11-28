@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5ccf6c14451796a9",
+  "titulo": "Windows New Custom Security Descriptor Set On EventLog Channel",
+  "origem": {
+    "id": "c0e5dd5a-2117-41d5-a04c-82a762a86a38",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_new_custom_security_descriptor_set_on_eventlog_channel.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Nasreddine Bencherchali, Michael Haag, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

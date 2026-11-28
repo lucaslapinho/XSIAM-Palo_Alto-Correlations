@@ -1,0 +1,29 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ccff74047c2635df",
+  "titulo": "Modification of Persistence Relevant Files Detected via Defend for Containers",
+  "origem": {
+    "id": "f246e70e-5e20-4006-8460-d72b023d6adf",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/cloud_defend/persistence_modification_of_persistence_relevant_files.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1037",
+    "T1053",
+    "T1053.002",
+    "T1053.003",
+    "T1053.006",
+    "T1543",
+    "T1543.002",
+    "T1546",
+    "T1546.004",
+    "T1548",
+    "T1548.003"
+  ]
+}

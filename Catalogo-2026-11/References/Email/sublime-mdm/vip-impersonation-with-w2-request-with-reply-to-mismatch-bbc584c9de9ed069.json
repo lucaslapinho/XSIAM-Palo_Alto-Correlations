@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bbc584c9de9ed069",
+  "titulo": "VIP impersonation with w2 request with reply-to mismatch",
+  "origem": {
+    "id": "e7e73fad-6ce6-51f9-9b52-40eaef71f5a1",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/impersonation_vip_w2_request.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, headers.auth_summary, headers.reply_to, ml.nlu_classifier, regex.extract, sender.display_name, sender.email, strings.contains, strings.icontains, strings.replace_confusables.",
+  "mitre": [
+    "T1566"
+  ]
+}

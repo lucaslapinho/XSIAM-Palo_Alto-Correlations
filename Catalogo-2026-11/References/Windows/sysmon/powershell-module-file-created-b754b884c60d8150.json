@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b754b884c60d8150",
+  "titulo": "PowerShell Module File Created",
+  "origem": {
+    "id": "e36941d0-c0f0-443f-bc6f-cb2952eb69ea",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/file/file_event/file_event_win_powershell_module_creation.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 11. Campos EventData nomeados: Image, TargetFilename.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious process loads a known PowerShell module",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/suspicious-process-loads-a-known-powershell-module.md",
+    "motivo": "Termos do título: module, powershell. Predicado-fonte e ficha nativa contêm powershell.exe."
+  }
+}

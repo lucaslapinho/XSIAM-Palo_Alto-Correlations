@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "82fd0ad18648f9e9",
+  "titulo": "Brand impersonation: Box file sharing service",
+  "origem": {
+    "id": "03da310c-e0b3-50cf-89d7-750295578f7a",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/impersonation_box_file_share.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, file.message_screenshot, headers.auth_summary, headers.domains, headers.in_reply_to, headers.references, ml.logo_detect, regex.icontains, sender.email, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

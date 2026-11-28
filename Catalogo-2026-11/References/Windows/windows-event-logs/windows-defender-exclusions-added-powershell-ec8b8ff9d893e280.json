@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ec8b8ff9d893e280",
+  "titulo": "Windows Defender Exclusions Added - PowerShell",
+  "origem": {
+    "id": "c1344fa2-323b-4d2e-9176-84b4d4821c88",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/powershell/powershell_script/posh_ps_win_defender_exclusions_added.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Tim Rauch, Elastic (idea)"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-PowerShell/PowerShellCore no preset xdr_event_log, Event ID 4104. Campos EventData nomeados: ScriptBlockText.",
+  "mitre": [
+    "T1685",
+    "T1059"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "New addition to Windows Defender exclusion list",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/new-addition-to-windows-defender-exclusion-list.md",
+    "motivo": "A fonte detecta comandos que tentam configurar exclusões. O detector do agente observa adição efetiva na lista do Defender pelo registro. Uma tentativa sem alteração pode satisfazer a origem."
+  }
+}

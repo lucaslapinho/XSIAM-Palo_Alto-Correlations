@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a67af03f53e47314",
+  "titulo": "Attachment: PDF banking detail change request",
+  "origem": {
+    "id": "463001fc-a731-5b26-9cfa-9bd13d98d59d",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_pdf_banking_change_request.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, file.explode, sender.display_name, sender.email, strings.icontains, strings.strings.",
+  "mitre": [
+    "T1566"
+  ]
+}

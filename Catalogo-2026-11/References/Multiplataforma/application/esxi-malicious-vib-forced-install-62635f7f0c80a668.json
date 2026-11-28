@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "62635f7f0c80a668",
+  "titulo": "ESXi Malicious VIB Forced Install",
+  "origem": {
+    "id": "5d4d2cd2-7b65-4474-97cf-e9b203bcd770",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/esxi_malicious_vib_forced_install.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Raven Tait, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Application",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon VIB or component removal from an ESXi host",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-esxcli-software-management-command.md",
+    "motivo": "Termos do título: vib, esxi. Contexto: install. Variante de Uncommon esxcli software management command."
+  }
+}

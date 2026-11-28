@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "43a6a473cc3a401d",
+  "titulo": "Security Support Provider (SSP) Added to LSA Configuration",
+  "origem": {
+    "id": "eeb30123-9fbd-4ee8-aaa0-2e545bbed6dc",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/registry/registry_event/registry_event_ssp_added_lsa_config.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "iwillkeepwatch"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 12, 13, 14. Campos EventData nomeados: Image, TargetObject.",
+  "mitre": [
+    "T1547.005"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon Security Support Provider (SSP) registered via a registry key",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-security-support-provider-ssp-registered-via-a-registry-key.md",
+    "motivo": "Termos do título: ssp, support, provider. ATT&CK coincidente: T1547.005."
+  }
+}

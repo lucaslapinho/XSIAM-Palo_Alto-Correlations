@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "fdde1b3c123aaa95",
+  "titulo": "Kubernetes RBAC Wildcard Elevation on Existing Role",
+  "origem": {
+    "id": "c8f4a2e1-9b3d-4c7e-8f2a-1d0e5b6c7a89",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/kubernetes/privilege_escalation_role_patch_wildcard_verbs_resources_response.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1098",
+    "T1098.006"
+  ]
+}

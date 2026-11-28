@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c8a6a9aa0e5f76f4",
+  "titulo": "AWS Snapshot Backup Exfiltration",
+  "origem": {
+    "id": "abae8fec-57bd-4f87-aff6-6e3db989843d",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/aws/cloudtrail/aws_snapshot_backup_exfiltration.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Darin Smith"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw conforme perfil histórico do projeto. Validar tipos, campos e coleta da ação no tenant atual.",
+  "mitre": [
+    "T1537"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "A cloud snapshot of AWS database or storage was modified or shared",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-cloud-snapshot-of-aws-database-or-storage-was-modified-or-shared.md",
+    "motivo": "Há modificações ou compartilhamentos de snapshot. A origem possui condições de conta, ACL, API, resultado ou sequência diferentes da descrição publicada."
+  }
+}

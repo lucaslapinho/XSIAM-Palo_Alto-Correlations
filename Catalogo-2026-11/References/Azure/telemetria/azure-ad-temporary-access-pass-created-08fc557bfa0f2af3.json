@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "08fc557bfa0f2af3",
+  "titulo": "Azure AD Temporary Access Pass Created",
+  "origem": {
+    "id": "f820b423-7299-4bb6-9bf3-860bd475cddb",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/azure_ad_temporary_access_pass_created.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "descambiado"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Abnormal Azure Temporary Access Pass (TAP) account registration",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/azure-temporary-access-pass-tap-registered-to-an-account.md",
+    "motivo": "Termos do título: pass, temporary, azure, access. Contexto: tap. Variante de Azure Temporary Access Pass (TAP) registered to an account. Plataforma: azure."
+  }
+}

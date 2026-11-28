@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ad9fa1437e62b5c7",
+  "titulo": "Entra ID Illicit Consent Grant via Registered Application",
+  "origem": {
+    "id": "1c6a8c7a-5cb6-4a82-ba27-d5a5b8a40a38",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/initial_access_entra_id_illicit_consent_grant_via_registered_application.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1566",
+    "T1566.002",
+    "T1199",
+    "T1528"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ee6bc3c2a7627e7a",
+  "titulo": "GCP: Firewall Rule Modified",
+  "origem": {
+    "id": "12495.18523",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/cloud/gcp_firewall_rule_modified/gcp_firewall_rule_modified-snowflake-gcpaudit.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "GCP",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Dataset, janela temporal ou SQL fora dos perfis CloudTrail e criação de processo.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "GCP Firewall Rule Modification",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/gcp-firewall-rule-modification.md",
+    "motivo": "Termos do título: firewall, rule, gcp, change. Plataforma: gcp."
+  }
+}

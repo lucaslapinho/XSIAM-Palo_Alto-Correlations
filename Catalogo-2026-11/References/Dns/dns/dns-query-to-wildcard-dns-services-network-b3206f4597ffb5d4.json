@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b3206f4597ffb5d4",
+  "titulo": "DNS Query to Wildcard DNS Services - Network",
+  "origem": {
+    "id": "139ddcb3-ba90-4407-b0b1-1838131ce8e7",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/network/dns/net_dns_wildcard_dns_service.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "MahirAli Khan"
+  },
+  "plataforma": "Dns",
+  "servico": "dns",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"category\":\"dns\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1071.004",
+    "T1568"
+  ]
+}

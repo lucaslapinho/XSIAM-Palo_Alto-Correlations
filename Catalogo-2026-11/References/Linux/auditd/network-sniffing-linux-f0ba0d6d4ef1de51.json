@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f0ba0d6d4ef1de51",
+  "titulo": "Network Sniffing - Linux",
+  "origem": {
+    "id": "f4d3748a-65d1-4806-bd23-e25728081d01",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/auditd/execve/lnx_auditd_network_sniffing.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Timur Zinniatullin, oscd.community"
+  },
+  "plataforma": "Linux",
+  "servico": "auditd",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"linux\",\"service\":\"auditd\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1040"
+  ]
+}

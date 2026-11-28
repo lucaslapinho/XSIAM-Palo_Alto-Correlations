@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b5bfc670ec6194a0",
+  "titulo": "AWS SSM Distributed Command",
+  "origem": {
+    "id": "AWS.SSM.DistributedCommand",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_cloudtrail_rules/aws_ssm_distributed_command.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Panther usa enriquecimento, função auxiliar, transformação ou campo dinâmico.",
+  "mitre": [
+    "T1203"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "AWS SSM send command attempt",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-ssm-send-command-attempt.md",
+    "motivo": "As regras observam SendCommand. As variações públicas usam múltiplas instâncias ou atividade incomum. O escopo e os critérios da regra-fonte não foram comprovados como equivalentes."
+  }
+}

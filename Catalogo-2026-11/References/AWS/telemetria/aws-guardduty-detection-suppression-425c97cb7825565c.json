@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "425c97cb7825565c",
+  "titulo": "AWS GuardDuty Detection Suppression",
+  "origem": {
+    "id": "e515aeb2-3d47-4925-b6fc-3f92b0d40d5b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/defense_evasion_guardduty_finding_suppression.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Operador KQL fora do perfil CloudTrail.",
+  "mitre": [
+    "T1562",
+    "T1562.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "An AWS GuardDuty IP set was created",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-aws-guardduty-ip-set-was-created.md",
+    "motivo": "Termos do título: guardduty, aws. Contexto: set. Plataforma: aws."
+  }
+}

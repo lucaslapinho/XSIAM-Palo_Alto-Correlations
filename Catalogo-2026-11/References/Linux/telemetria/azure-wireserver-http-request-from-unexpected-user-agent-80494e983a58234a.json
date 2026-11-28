@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "80494e983a58234a",
+  "titulo": "Azure WireServer HTTP Request from Unexpected User Agent",
+  "origem": {
+    "id": "359b5925-a625-4803-90d2-19e44a37d98e",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/network/credential_access_azure_wireserver_http_request_unexpected_user_agent.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1552",
+    "T1552.005",
+    "T1082"
+  ]
+}

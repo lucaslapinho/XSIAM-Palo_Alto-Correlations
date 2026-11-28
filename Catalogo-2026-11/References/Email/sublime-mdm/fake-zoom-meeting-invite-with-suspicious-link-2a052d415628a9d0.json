@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2a052d415628a9d0",
+  "titulo": "Fake Zoom meeting invite with suspicious link",
+  "origem": {
+    "id": "aba95f23-b8d5-5764-9729-d2db50464760",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_fake_zoom_invite.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.links, body.previous_threads, headers.auth_summary, headers.in_reply_to, headers.references, ml.link_analysis, ml.nlu_classifier, sender.email, strings.icontains, strings.ilike, strings.istarts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

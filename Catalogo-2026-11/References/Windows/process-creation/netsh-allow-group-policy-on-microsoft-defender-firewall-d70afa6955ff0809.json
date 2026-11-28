@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d70afa6955ff0809",
+  "titulo": "Netsh Allow Group Policy on Microsoft Defender Firewall",
+  "origem": {
+    "id": "347906f3-e207-4d18-ae5b-a9403d6bcdef",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_netsh_fw_enable_group_rule.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "frack113"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.",
+  "mitre": [
+    "T1686.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Legacy firewall state query via netsh",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/abusable-command-line-activity-by-untrusted-causality-actor.md",
+    "motivo": "Termos do título: netsh, firewall. Variante de Abusable command-line activity by untrusted causality actor."
+  }
+}

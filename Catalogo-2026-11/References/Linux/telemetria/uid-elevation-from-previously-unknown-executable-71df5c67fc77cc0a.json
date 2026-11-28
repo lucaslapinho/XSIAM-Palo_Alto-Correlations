@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "71df5c67fc77cc0a",
+  "titulo": "UID Elevation from Previously Unknown Executable",
+  "origem": {
+    "id": "7787362c-90ff-4b1a-b313-8808b1020e64",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/privilege_escalation_uid_elevation_from_unknown_executable.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1548",
+    "T1548.001",
+    "T1574",
+    "T1574.013",
+    "T1014"
+  ]
+}

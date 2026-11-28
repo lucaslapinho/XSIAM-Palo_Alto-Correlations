@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a6e426ef9a56ee99",
+  "titulo": "Potential Server Side Template Injection In Velocity",
+  "origem": {
+    "id": "16c86189-b556-4ee8-b4c7-7e350a195a4f",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/velocity/velocity_ssti_injection.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Moti Harmats"
+  },
+  "plataforma": "Velocity",
+  "servico": "application",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"category\":\"application\",\"product\":\"velocity\",\"definition\":\"Requirements: application error logs must be collected (with LOG_LEVEL=ERROR and above)\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1190"
+  ]
+}

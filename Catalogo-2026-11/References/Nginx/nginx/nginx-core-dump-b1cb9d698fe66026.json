@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b1cb9d698fe66026",
+  "titulo": "Nginx Core Dump",
+  "origem": {
+    "id": "59ec40bb-322e-40ab-808d-84fa690d7e56",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/web/product/nginx/web_nginx_core_dump.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Nginx",
+  "servico": "nginx",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"service\":\"nginx\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1499.004"
+  ]
+}

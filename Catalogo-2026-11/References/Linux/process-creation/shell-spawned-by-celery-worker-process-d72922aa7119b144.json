@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d72922aa7119b144",
+  "titulo": "Shell Spawned by Celery Worker Process",
+  "origem": {
+    "id": "904f6442-3b57-4b3f-987c-1559f58ce8d8",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/process_creation/proc_creation_lnx_celery_worker_shell_spawn.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Jennifer Batina"
+  },
+  "plataforma": "Linux",
+  "servico": "process_creation",
+  "status": "Avaliar dependências",
+  "motivo": "Campos sem equivalência nativa verificada: ParentCommandLine, ParentImage",
+  "mitre": [
+    "T1059.004"
+  ]
+}

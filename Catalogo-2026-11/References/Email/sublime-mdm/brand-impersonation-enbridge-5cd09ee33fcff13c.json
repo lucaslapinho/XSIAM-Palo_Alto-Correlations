@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5cd09ee33fcff13c",
+  "titulo": "Brand impersonation: Enbridge",
+  "origem": {
+    "id": "203a6a28-d569-590a-9551-24b4b716b469",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/brand_impersonation_enbridge.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, headers.in_reply_to, headers.references, sender.display_name, sender.email, strings.ilike.",
+  "mitre": [
+    "T1566"
+  ]
+}

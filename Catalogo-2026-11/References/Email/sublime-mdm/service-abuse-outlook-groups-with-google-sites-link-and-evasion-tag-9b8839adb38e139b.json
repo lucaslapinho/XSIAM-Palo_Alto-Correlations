@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9b8839adb38e139b",
+  "titulo": "Service abuse: Outlook Groups with Google Sites link and evasion tag",
+  "origem": {
+    "id": "c4a6c6bf-2d07-550e-8d67-8d8c6658b1a1",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/service_abuse_outlook_groups_google_sites.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, headers.return_path, regex.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

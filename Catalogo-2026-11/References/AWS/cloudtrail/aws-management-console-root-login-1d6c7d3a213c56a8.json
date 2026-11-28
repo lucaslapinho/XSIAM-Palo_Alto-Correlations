@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1d6c7d3a213c56a8",
+  "titulo": "AWS Management Console Root Login",
+  "origem": {
+    "id": "e2a67480-3b79-403d-96e3-fdd2992c50ef",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/initial_access_console_login_root.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw; confirmar projeção de campos e tipos do JSON. Semântica de event.outcome segundo o pipeline aws.cloudtrail da Elastic; aplicar intervalo original no Query Center.",
+  "mitre": [
+    "T1078",
+    "T1078.004"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "AWS root account activity",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-root-account-activity.md",
+    "motivo": "O Analytics descreve operações bem-sucedidas com root. A regra destaca o login interativo de root, com filtro adicional de MFA quando aplicável. A documentação não discrimina ConsoleLogin."
+  }
+}

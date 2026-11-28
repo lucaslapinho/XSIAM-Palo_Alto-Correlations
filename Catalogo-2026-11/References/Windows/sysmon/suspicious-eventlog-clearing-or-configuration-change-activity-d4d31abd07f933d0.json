@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d4d31abd07f933d0",
+  "titulo": "Suspicious Eventlog Clearing or Configuration Change Activity",
+  "origem": {
+    "id": "cc36992a-4671-4f21-a91d-6c2b72a2edf5",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_susp_eventlog_clear.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Ecco, Daniil Yugoslavskiy, oscd.community, D3F7A5105, Swachchhanda Shrawan Poudel (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: CommandLine, Image, OriginalFileName, ParentImage.",
+  "mitre": [
+    "T1685.005",
+    "T1685.001"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Windows Event Log was cleared using wevtutil.exe",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/windows-event-log-was-cleared-using-wevtutil-exe.md",
+    "motivo": "A regra também admite alteração da configuração ou via PowerShell. A ficha indicada documenta limpeza por wevtutil.exe. A cobertura de limpeza por PowerShell aparece em outra ficha, com pré-requisito XTH."
+  }
+}

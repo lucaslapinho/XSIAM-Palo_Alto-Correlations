@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "4de28401868a97df",
+  "titulo": "Proofpoint Phishing Email Detected",
+  "origem": {
+    "id": "Proofpoint.PhishingDetected",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/proofpoint_rules/proofpoint_phishing_detected.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Proofpoint",
+  "servico": "Event",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Proofpoint.Event e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1566",
+    "T1598"
+  ]
+}

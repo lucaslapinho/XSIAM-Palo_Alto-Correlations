@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9c1cf84c4109dd0c",
+  "titulo": "Launch Item Registration with Suspicious Executable Path via macOS Security Events",
+  "origem": {
+    "id": "0c5fb993-afea-4dcc-853d-1769f79d5d4d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/macos/persistence_launch_item_suspicious_executable_via_security_events.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1543",
+    "T1543.001",
+    "T1543.004"
+  ]
+}

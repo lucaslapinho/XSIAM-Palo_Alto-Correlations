@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "167e92623b84f8f0",
+  "titulo": "AWS SES Enumeration via Long-Term Access Key",
+  "origem": {
+    "id": "8d05971b-5858-4b72-b09a-17e3cee0af54",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/discovery_ses_enumeration_via_long_term_access_key.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS requer mapeamento adicional: aws.cloudtrail.user_identity.access_key_id",
+  "mitre": [
+    "T1526"
+  ]
+}

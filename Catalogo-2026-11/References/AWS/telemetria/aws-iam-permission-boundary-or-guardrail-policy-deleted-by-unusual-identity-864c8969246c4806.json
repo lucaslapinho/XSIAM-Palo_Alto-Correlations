@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "864c8969246c4806",
+  "titulo": "AWS IAM Permission Boundary or Guardrail Policy Deleted by Unusual Identity",
+  "origem": {
+    "id": "f4a82031-9c8e-4b23-a7d5-6e1094b2c539",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/defense_evasion_iam_managed_policy_deleted_unusual_identity.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1562",
+    "T1098"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "49caef08a4bceceb",
+  "titulo": "Attachment: Oversized guest-list calendar invite with purchase order lure",
+  "origem": {
+    "id": "78f55688-b8f6-5587-81c5-db166e910eae",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_ics_large_guest_purchase_order.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.file, body.current_thread, headers.auth_summary, ml.nlu_classifier, sender.email, strings.contains.",
+  "mitre": [
+    "T1566"
+  ]
+}

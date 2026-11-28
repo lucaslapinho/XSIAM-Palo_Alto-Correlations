@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1308c1b51f9b5e3e",
+  "titulo": "Okta App Unauthorized Access Attempt",
+  "origem": {
+    "id": "Okta.App.Unauthorized.Access.Attempt",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/okta_rules/okta_app_unauthorized_access_attempt.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Okta",
+  "servico": "SystemLog",
+  "status": "Avaliar dependências",
+  "motivo": "Panther exige contagem em janela e chave de deduplicação."
+}

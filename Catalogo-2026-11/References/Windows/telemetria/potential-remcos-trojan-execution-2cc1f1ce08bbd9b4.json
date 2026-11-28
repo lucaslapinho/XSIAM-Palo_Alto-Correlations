@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2cc1f1ce08bbd9b4",
+  "titulo": "Potential REMCOS Trojan Execution",
+  "origem": {
+    "id": "d8b2f85a-cf1c-40fc-acf0-bb5d588a8ea6",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/command_and_control_remcos_rat_iocs.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1219",
+    "T1070",
+    "T1070.004",
+    "T1547",
+    "T1547.001"
+  ]
+}

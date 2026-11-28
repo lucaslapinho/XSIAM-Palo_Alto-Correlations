@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "dc370f04e6099d0d",
+  "titulo": "Potential Fileless Execution via Unusual memfd Create Call",
+  "origem": {
+    "id": "42663c0e-572e-4459-bf61-476a81d6aab1",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/defense_evasion_fileless_execution_via_unusual_memfd_create.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1620",
+    "T1055",
+    "T1055.009",
+    "T1106"
+  ]
+}

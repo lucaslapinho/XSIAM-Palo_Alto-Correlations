@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7dbd7ca267a8d888",
+  "titulo": "Suspicious sender display name with long procedurally generated text blob",
+  "origem": {
+    "id": "2a40b043-52dc-59ca-8519-3793e8817d07",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/suspicious_sender_display_name_procedurally_generated_blob.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: headers.auth_summary, profile.by_sender_email, regex.icontains, regex.match, sender.display_name, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

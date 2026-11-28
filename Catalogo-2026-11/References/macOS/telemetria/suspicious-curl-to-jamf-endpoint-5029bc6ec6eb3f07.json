@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5029bc6ec6eb3f07",
+  "titulo": "Suspicious Curl to Jamf Endpoint",
+  "origem": {
+    "id": "a8256685-9736-465b-b159-f25a172d08e8",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/lateral_movement_suspicious_curl_to_jamf_endpoint.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Tipo de literal sem correspondência.",
+  "mitre": [
+    "T1072",
+    "T1059",
+    "T1059.002",
+    "T1059.006",
+    "T1059.007"
+  ]
+}

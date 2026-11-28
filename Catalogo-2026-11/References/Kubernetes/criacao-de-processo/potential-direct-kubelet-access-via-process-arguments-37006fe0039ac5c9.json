@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "37006fe0039ac5c9",
+  "titulo": "Potential Direct Kubelet Access via Process Arguments",
+  "origem": {
+    "id": "6aa52f86-18f1-4a5a-a0ac-e2b5db8af589",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/lateral_movement_direct_kubelet_access_via_process_args.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1021",
+    "T1613",
+    "T1059",
+    "T1059.004"
+  ]
+}

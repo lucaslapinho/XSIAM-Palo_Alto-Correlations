@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "17a2c7b934999c94",
+  "titulo": "AWS SNS Topic Message Publish by Rare User",
+  "origem": {
+    "id": "2112ecce-cd34-11ef-873f-f661ea17fbcd",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/lateral_movement_sns_topic_message_publish_by_rare_user.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1534",
+    "T1567",
+    "T1496",
+    "T1496.004",
+    "T1102"
+  ]
+}

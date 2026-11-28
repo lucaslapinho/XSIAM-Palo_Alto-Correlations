@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0585079d170cad12",
+  "titulo": "Okta API Key Created",
+  "origem": {
+    "id": "Okta.APIKeyCreated",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/okta_rules/okta_api_key_created.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Okta",
+  "servico": "System Log",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Okta.SystemLog em okta_sso_raw. Predicado de evento conferido com 1 fixtures Panther. Deduplicação e destino do alerta dependem da implantação.",
+  "mitre": [
+    "T1528"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Okta API Token Created",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/okta-api-token-created.md",
+    "motivo": "Termos do título: api, okta, create. Plataforma: okta."
+  }
+}

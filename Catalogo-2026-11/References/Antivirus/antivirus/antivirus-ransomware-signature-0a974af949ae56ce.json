@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0a974af949ae56ce",
+  "titulo": "Antivirus - Ransomware Signature",
+  "origem": {
+    "id": "4c6ca276-d4d0-4a8c-9e4c-d69832f8671f",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/category/antivirus/av_ransomware.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems), Arnim Rupp"
+  },
+  "plataforma": "Antivirus",
+  "servico": "antivirus",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"category\":\"antivirus\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1486"
+  ]
+}

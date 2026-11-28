@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e54a2ec6a35be38c",
+  "titulo": "MFA Deactivation with no Re-Activation for Okta User Account",
+  "origem": {
+    "id": "cd89602e-9db0-48e3-9391-ae3bf241acd8",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/okta/persistence_mfa_deactivation_with_no_reactivation.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Okta",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1556",
+    "T1556.006"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "A user modified an Okta MFA factor",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-user-modified-an-okta-mfa-factor.md",
+    "motivo": "A fonte avalia eventos específicos de reset/desativação, em alguns casos com sequência. O Analytics documenta modificação por evento sem garantia da mesma sequência ou conjunto de ações."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "358223bd412b09b7",
+  "titulo": "SIGNAL - Role Assumed by User",
+  "origem": {
+    "id": "Role.Assumed.by.User",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_cloudtrail_rules/role_assumed_by_user.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Avaliar dependências",
+  "motivo": "Panther usa enriquecimento, função auxiliar, transformação ou campo dinâmico."
+}

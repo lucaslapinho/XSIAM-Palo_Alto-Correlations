@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3bb65fa511cb3008",
+  "titulo": "Potential Ransomware Note File Dropped via SMB",
+  "origem": {
+    "id": "02bab13d-fb14-4d7c-b6fe-4a28874d37c5",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/impact_ransomware_note_file_over_smb.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1485",
+    "T1486",
+    "T1490",
+    "T1021",
+    "T1021.002"
+  ]
+}

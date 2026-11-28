@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3c68ef52fe32735e",
+  "titulo": "Spam: Unsolicited malformed PDF",
+  "origem": {
+    "id": "f0c50031-8782-5f0a-aee0-68284651df63",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/spam_single_malformed_pdf_romance.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.links, file.explode, profile.by_sender, strings.ends_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

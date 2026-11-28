@@ -1,0 +1,33 @@
+[
+  {
+    "rule_id": 501253,
+    "name": "CAT_WINDOWS_Suspicious Environment Variable Has Been Registered [817181d3]",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 13. Campos EventData nomeados: Details, TargetObject.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 13\n| alter ev_details = json_extract_scalar(action_evtlog_data_fields, \"$.Details\")\n| alter ev_targetobject = json_extract_scalar(action_evtlog_data_fields, \"$.TargetObject\")\n| filter ((ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cEnvironment\\\\x5c.*$\"\"\") and ((ev_details != null and (ev_details = \"powershell\" or ev_details = \"pwsh\")) or (ev_details != null and (ev_details ~= \"\"\"(?is)^.*\\\\x5cAppData\\\\x5cLocal\\\\x5cTemp\\\\x5c.*$\"\"\" or ev_details ~= \"\"\"(?is)^.*C:\\\\x5cUsers\\\\x5cPublic\\\\x5c.*$\"\"\" or ev_details contains \"TVqQAAMAAAAEAAAA\" or ev_details contains \"TVpQAAIAAAAEAA8A\" or ev_details contains \"TVqAAAEAAAAEABAA\" or ev_details contains \"TVoAAAAAAAAAAAAA\" or ev_details contains \"TVpTAQEAAAAEAAAA\" or ev_details contains \"SW52b2tlL\" or ev_details contains \"ludm9rZS\" or ev_details contains \"JbnZva2Ut\" or ev_details contains \"SQBuAHYAbwBrAGUALQ\" or ev_details contains \"kAbgB2AG8AawBlAC0A\" or ev_details contains \"JAG4AdgBvAGsAZQAtA\")) or (ev_details != null and (ev_details ~= \"\"\"(?is)^SUVY.*$\"\"\" or ev_details ~= \"\"\"(?is)^SQBFAF.*$\"\"\" or ev_details ~= \"\"\"(?is)^SQBuAH.*$\"\"\" or ev_details ~= \"\"\"(?is)^cwBhA.*$\"\"\" or ev_details ~= \"\"\"(?is)^aWV4.*$\"\"\" or ev_details ~= \"\"\"(?is)^aQBlA.*$\"\"\" or ev_details ~= \"\"\"(?is)^R2V0.*$\"\"\" or ev_details ~= \"\"\"(?is)^dmFy.*$\"\"\" or ev_details ~= \"\"\"(?is)^dgBhA.*$\"\"\" or ev_details ~= \"\"\"(?is)^dXNpbm.*$\"\"\" or ev_details ~= \"\"\"(?is)^H4sIA.*$\"\"\" or ev_details ~= \"\"\"(?is)^Y21k.*$\"\"\" or ev_details ~= \"\"\"(?is)^cABhAH.*$\"\"\" or ev_details ~= \"\"\"(?is)^Qzpc.*$\"\"\" or ev_details ~= \"\"\"(?is)^Yzpc.*$\"\"\"))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/registry/registry_set/registry_set_suspicious_env_variables.yml | Autoria Nasreddine Bencherchali (Nextron Systems)",
+    "alert_name": "CAT_WINDOWS_Suspicious Environment Variable Has Been Registered [817181d3]",
+    "alert_category": "OTHER",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Suspicious Environment Variable Has Been Registered. Endpoint $agent_hostname . Autoria da regra Sigma Nasreddine Bencherchali (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {},
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

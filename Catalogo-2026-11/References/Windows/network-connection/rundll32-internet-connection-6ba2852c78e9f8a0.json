@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6ba2852c78e9f8a0",
+  "titulo": "Rundll32 Internet Connection",
+  "origem": {
+    "id": "cdc8da7d-c303-42f8-b08c-b4ab47230263",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/network_connection/net_connection_win_rundll32_net_connections.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "network_connection",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campos sem equivalência no manifesto de sysmon / 3: CommandLine, ParentImage",
+  "mitre": [
+    "T1218.011"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Rundll32.exe executes a rare unsigned module",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/rundll32-exe-executes-a-rare-unsigned-module.md",
+    "motivo": "Termos do título: rundll32. Predicado-fonte e ficha nativa contêm rundll32.exe. ATT&CK coincidente: T1218.011."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c7cf1e942d8c74fd",
+  "titulo": "Microsoft Graph Request User Impersonation by Unusual Client",
+  "origem": {
+    "id": "2a3f38a8-204e-11f0-9c1f-f661ea17fbcd",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/initial_access_graph_first_occurrence_of_client_request.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1078",
+    "T1078.004",
+    "T1528",
+    "T1550",
+    "T1550.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Azure sensitive resources enumeration activity using Microsoft Graph API",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/azure-enumeration-activity-using-microsoft-graph-api.md",
+    "motivo": "Termos do título: graph, microsoft. Contexto: resource. Variante de Azure enumeration activity using Microsoft Graph API."
+  }
+}

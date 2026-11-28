@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "81d8deb4df4d7de0",
+  "titulo": "Tampering with RUNNER_TRACKING_ID in GitHub Actions Runners",
+  "origem": {
+    "id": "df0553c8-2296-45ef-b4dc-3b88c4c130a7",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/execution_via_github_runner_with_runner_tracking_id_tampering_via_env_vars.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "GIT",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1059",
+    "T1195",
+    "T1195.001",
+    "T1036",
+    "T1036.009",
+    "T1562",
+    "T1562.001"
+  ]
+}

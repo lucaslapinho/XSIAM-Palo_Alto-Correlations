@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c4eb7feb7f8a6030",
+  "titulo": "OpenAI Successful Login (Base Rule)",
+  "origem": {
+    "id": "OpenAI.Login.Success",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/openai_rules/openai_login_success.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "OpenAI",
+  "servico": "Audit",
+  "status": "Avaliar dependências",
+  "motivo": "Requer OpenAI.Audit e tradução de função rule(event), limiar 999999 e dependências utilizadas."
+}

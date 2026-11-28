@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "04506ed5fb6926fd",
+  "titulo": "Rundll32 with no Command Line Arguments with Network",
+  "origem": {
+    "id": "35307032-a12d-11eb-835f-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/rundll32_with_no_command_line_arguments_with_network.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Steven Dick, Michael Haag, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Rundll32.exe running with no command-line arguments",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/rundll32-exe-running-with-no-command-line-arguments.md",
+    "motivo": "Termos do título: no, argument, rundll32. Predicado-fonte e ficha nativa contêm rundll32.exe."
+  }
+}

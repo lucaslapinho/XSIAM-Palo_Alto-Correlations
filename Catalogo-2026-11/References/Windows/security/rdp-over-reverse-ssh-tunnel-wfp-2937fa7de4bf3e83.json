@@ -1,0 +1,27 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2937fa7de4bf3e83",
+  "titulo": "RDP over Reverse SSH Tunnel WFP",
+  "origem": {
+    "id": "5bed80b6-b3e8-428e-a3ae-d3c757589e41",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/win_security_rdp_reverse_tunnel.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Samir Bousseaden"
+  },
+  "plataforma": "Windows",
+  "servico": "security",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campos sem equivalência no manifesto de security / 5156: FilterOrigin",
+  "mitre": [
+    "T1090.001",
+    "T1090.002",
+    "T1021.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious successful RDP connection to localhost via reverse SSH tunnel",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/suspicious-successful-rdp-connection-to-localhost.md",
+    "motivo": "Termos do título: reverse, tunnel, rdp, ssh. Variante de Suspicious successful RDP connection to localhost."
+  }
+}

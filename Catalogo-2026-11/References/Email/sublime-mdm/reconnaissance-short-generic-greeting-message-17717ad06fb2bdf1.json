@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "17717ad06fb2bdf1",
+  "titulo": "Reconnaissance: Short generic greeting message",
+  "origem": {
+    "id": "c67dedab-91f5-5bbe-af81-f9895a02c065",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/recon_short_generic_greeting.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.previous_threads, headers.auth_summary, ml.nlu_classifier, profile.by_sender_email, regex.icontains, regex.match, sender.display_name, sender.email, strings.icontains, strings.ilike."
+}

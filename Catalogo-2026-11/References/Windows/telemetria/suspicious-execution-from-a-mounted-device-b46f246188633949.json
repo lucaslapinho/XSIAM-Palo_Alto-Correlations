@@ -1,0 +1,31 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b46f246188633949",
+  "titulo": "Suspicious Execution from a Mounted Device",
+  "origem": {
+    "id": "8a1d4831-3ce6-4859-9891-28931fa6101d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_suspicious_execution_from_mounted_device.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: process.working_directory",
+  "mitre": [
+    "T1127",
+    "T1127.001",
+    "T1218",
+    "T1218.005",
+    "T1218.007",
+    "T1218.010",
+    "T1218.011",
+    "T1047",
+    "T1059",
+    "T1059.001",
+    "T1059.003",
+    "T1204",
+    "T1204.002"
+  ]
+}

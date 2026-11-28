@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c5baead31fe5fcbd",
+  "titulo": "Run PowerShell Script from ADS",
+  "origem": {
+    "id": "45a594aa-1fbd-4972-a809-ff5a99dd81b8",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_powershell_run_script_from_ads.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Sergey Soldatov, Kaspersky Lab, oscd.community"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: CommandLine, Image, ParentImage.",
+  "mitre": [
+    "T1564.004"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "LOLBIN created a PSScriptPolicyTest PowerShell script file",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/lolbin-created-a-psscriptpolicytest-powershell-script-file.md",
+    "motivo": "Termos do título: script, powershell. Predicado-fonte e ficha nativa contêm powershell.exe."
+  }
+}

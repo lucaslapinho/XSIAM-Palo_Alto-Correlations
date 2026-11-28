@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "052f7aa54c24948b",
+  "titulo": "Service abuse: Google Tag Manager debug cookie clearing with open redirect potential",
+  "origem": {
+    "id": "a69a939a-7c2d-537d-b476-ac99daf6d3d9",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_googletagmanager_debugcookie.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, strings.parse_url.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8ad3b9e86c95dea3",
+  "titulo": "User Couldn't Call a Privileged Service 'LsaRegisterLogonProcess'",
+  "origem": {
+    "id": "6daac7fc-77d1-449a-a71a-e6b4d59a0e54",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/win_security_user_couldnt_call_priv_service_lsaregisterlogonprocess.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Roberto Rodriguez (source), Ilyas Ochkov (rule), oscd.community"
+  },
+  "plataforma": "Windows",
+  "servico": "security",
+  "status": "Avaliar dependências",
+  "motivo": "Campos sem equivalência no manifesto de security / 4673: Keywords",
+  "mitre": [
+    "T1558.003"
+  ]
+}

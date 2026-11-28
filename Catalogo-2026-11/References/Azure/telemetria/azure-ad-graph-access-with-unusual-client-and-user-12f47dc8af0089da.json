@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "12f47dc8af0089da",
+  "titulo": "Azure AD Graph Access with Unusual Client and User",
+  "origem": {
+    "id": "fd9d2933-f0f9-4aac-810c-a31f6a4a7890",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/discovery_aad_graph_unusual_client_for_user.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1087",
+    "T1087.004",
+    "T1550",
+    "T1550.001"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f9abfce79516a1e4",
+  "titulo": "Cleartext Protocol Usage",
+  "origem": {
+    "id": "d7fb8f0e-bd5f-45c2-b467-19571c490d7e",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/network/firewall/net_firewall_cleartext_protocols.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Alexandr Yampolskyi, SOC Prime, Tim Shelton"
+  },
+  "plataforma": "Firewall",
+  "servico": "firewall",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"category\":\"firewall\"} e os campos dos seletores no dataset XSIAM correspondente."
+}

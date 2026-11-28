@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ccd8368e94380fac",
+  "titulo": "Potential AS-REP Roasting via Kerberos TGT Requests",
+  "origem": {
+    "id": "3e2f1b2c-4d5e-11ee-be56-0242ac120002",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/win_security_kerberos_asrep_roasting.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "ANosir"
+  },
+  "plataforma": "Windows",
+  "servico": "security",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Valor não textual para ev_preauthtype.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Possible AS-REP Roasting Attack",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/possible-as-rep-roasting-attack.md",
+    "motivo": "A origem seleciona um 4768 para krbtgt com preautenticação zero e RC4. O Analytics correlaciona enumeração e solicitação de tickets para aquelas contas em uma hora."
+  }
+}

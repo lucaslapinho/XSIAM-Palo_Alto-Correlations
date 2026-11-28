@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1dcb652d092bef99",
+  "titulo": "Suspicious Shell Execution via Velociraptor",
+  "origem": {
+    "id": "9aeca498-1e3d-4496-9e12-6ef40047eb23",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/command_and_control_velociraptor_shell_execution.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: process.args",
+  "mitre": [
+    "T1219",
+    "T1219.002",
+    "T1218",
+    "T1218.011",
+    "T1059",
+    "T1059.001",
+    "T1059.003"
+  ]
+}

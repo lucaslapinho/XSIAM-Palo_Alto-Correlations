@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "95cfd6b7c3d0e9f7",
+  "titulo": "Microsoft Management Console File from Unusual Path",
+  "origem": {
+    "id": "7e23dfef-da2c-4d64-b11d-5f285b638853",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/execution_via_mmc_console_file_unusual_path.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: process.args",
+  "mitre": [
+    "T1059",
+    "T1059.005",
+    "T1059.007",
+    "T1204",
+    "T1204.002",
+    "T1218",
+    "T1218.014"
+  ]
+}

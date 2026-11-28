@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1f217d00633641e4",
+  "titulo": "Malicious Powershell Executed As A Service",
+  "origem": {
+    "id": "8e204dfd-cae0-4ea8-a61d-e972a1ff2ff8",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/malicious_powershell_executed_as_a_service.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Ryan Becwar"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Log System 7045",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

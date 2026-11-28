@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "99ecf193acadf1d3",
+  "titulo": "Windows AD SID History Attribute Modified",
+  "origem": {
+    "id": "1155e47d-307f-4247-beab-71071e3a458c",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_ad_sid_history_attribute_modified.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mauricio Velazco, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Estágio SPL adicional afeta a seleção ou a agregação: stats",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "User added SID History to an account",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/user-added-sid-history-to-an-account.md",
+    "motivo": "A fonte usa 5136 com sIDHistory e operação de adição para objetos de diretório. O nativo documenta adição a uma conta. A ficha não identifica os mesmos tipos de objeto ou campo OperationType."
+  }
+}

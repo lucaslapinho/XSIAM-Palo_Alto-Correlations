@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0643dac0ebe28467",
+  "titulo": "ROT Encoded Python Script Execution",
+  "origem": {
+    "id": "5ab49127-b1b3-46e6-8a38-9e8512a2a363",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/defense_evasion_encoding_rot13_python_script.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Cross-Platform",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1027",
+    "T1027.013",
+    "T1140",
+    "T1059",
+    "T1059.006"
+  ]
+}

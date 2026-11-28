@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "505b421a8f2e7443",
+  "titulo": "Databricks Terms of Service Changes",
+  "origem": {
+    "id": "Databricks.Audit.TermsOfServiceChanges",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/databricks_rules/databricks_terms_of_service_changes.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Databricks",
+  "servico": "Audit",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Databricks.Audit e tradução de função rule(event), limiar 1 e dependências utilizadas."
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "21c756b7c4e2cf6b",
+  "titulo": "New Root Certificate Installed Via Certutil.EXE",
+  "origem": {
+    "id": "d2125259-ddea-4c1c-9c22-977eb5b29cf0",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_certutil_certificate_installation.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "oscd.community, @redcanary, Zach Stanford @svch0st"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.",
+  "mitre": [
+    "T1553.004"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Certutil pfx parsing",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/certutil-pfx-parsing.md",
+    "motivo": "Termos do título: certutil. Contexto: certificate."
+  }
+}

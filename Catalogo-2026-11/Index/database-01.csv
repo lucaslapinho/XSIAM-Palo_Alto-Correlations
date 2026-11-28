@@ -1,0 +1,2 @@
+id_catalogo,titulo,fonte,status,arquivo,licenca,autoria,url_origem
+6d8f581e8acee806,Suspicious SQL Query,Sigma Rules,Avaliar dependências,References/Database/database/suspicious-sql-query-6d8f581e8acee806.json,DRL-1.1,'@juju4,https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/category/database/db_anomalous_query.yml

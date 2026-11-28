@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bb11ea03c106b212",
+  "titulo": "Link: URL redirecting to blob URL",
+  "origem": {
+    "id": "1677135b-5d97-55fc-8fe7-11aa19dd165c",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_url_redirecting_to_blob_url.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, ml.link_analysis.",
+  "mitre": [
+    "T1566"
+  ]
+}

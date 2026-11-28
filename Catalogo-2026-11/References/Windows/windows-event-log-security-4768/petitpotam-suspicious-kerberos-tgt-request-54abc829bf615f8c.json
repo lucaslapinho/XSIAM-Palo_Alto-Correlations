@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "54abc829bf615f8c",
+  "titulo": "PetitPotam Suspicious Kerberos TGT Request",
+  "origem": {
+    "id": "e3ef244e-0a67-11ec-abf2-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/petitpotam_suspicious_kerberos_tgt_request.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Haag, Mauricio Velazco, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Log Security 4768",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo extraído do Splunk requer mapeamento: src",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Multiple TGT requests for users without Kerberos pre-authentication",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/multiple-tgt-requests-for-users-without-kerberos-pre-authentication.md",
+    "motivo": "Termos do título: tgt, kerberos, request."
+  }
+}

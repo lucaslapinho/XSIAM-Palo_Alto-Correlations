@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2efb6330d8df07d4",
+  "titulo": "Azure Automation Webhook Created",
+  "origem": {
+    "id": "e9ff9c1c-fe36-4d0d-b3fd-9e0bf4853a62",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/persistence_automation_webhook_created.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1546",
+    "T1608"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Azure Automation Webhook creation",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/azure-automation-webhook-creation.md",
+    "motivo": "Termos do título: webhook, automation, azure, create. Plataforma: azure."
+  }
+}

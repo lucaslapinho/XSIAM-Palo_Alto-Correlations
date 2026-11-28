@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bb55194ed184866a",
+  "titulo": "Azure AKS API Server Proxying Request to Kubelet",
+  "origem": {
+    "id": "dd43c618-6a5b-465b-8ae4-ce69e34ddac0",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/lateral_movement_azure_aks_api_server_proxy_to_kubelet.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1210",
+    "T1609"
+  ]
+}

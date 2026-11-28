@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "aa86e51e4ccefc40",
+  "titulo": "Brand impersonation: Wix",
+  "origem": {
+    "id": "45e7b99f-94fc-5ae4-b5c9-ebfb59b04fe9",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/impersonation_brand_wix.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, headers.auth_summary, headers.domains, ml.nlu_classifier, profile.by_sender, regex.icontains, regex.imatch, sender.display_name, sender.email, strings.icontains, strings.ilike, strings.replace_confusables.",
+  "mitre": [
+    "T1566"
+  ]
+}

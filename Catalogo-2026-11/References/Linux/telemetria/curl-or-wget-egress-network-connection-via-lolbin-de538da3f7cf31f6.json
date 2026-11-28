@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "de538da3f7cf31f6",
+  "titulo": "Curl or Wget Egress Network Connection via LoLBin",
+  "origem": {
+    "id": "d1ee711a-a3ba-4d73-b5ab-84cab5b37fb3",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/defense_evasion_curl_or_wget_executed_via_lolbin.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1202",
+    "T1218",
+    "T1059",
+    "T1059.004",
+    "T1105"
+  ]
+}

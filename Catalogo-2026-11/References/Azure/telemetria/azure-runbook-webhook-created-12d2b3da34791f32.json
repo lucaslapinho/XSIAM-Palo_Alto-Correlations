@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "12d2b3da34791f32",
+  "titulo": "Azure Runbook Webhook Created",
+  "origem": {
+    "id": "e98944a9-92e4-443c-81b8-a322e33ce75a",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/azure_runbook_webhook_created.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mauricio Velazco, Brian Serocki, Splunk"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Azure Automation Webhook creation",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/azure-automation-webhook-creation.md",
+    "motivo": "Termos do título: webhook, azure, create. Contexto: runbook, automation. Plataforma: azure."
+  }
+}

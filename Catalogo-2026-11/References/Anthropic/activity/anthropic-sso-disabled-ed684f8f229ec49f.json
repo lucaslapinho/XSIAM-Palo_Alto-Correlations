@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ed684f8f229ec49f",
+  "titulo": "Anthropic SSO Disabled",
+  "origem": {
+    "id": "Anthropic.Activity.SSO.Disabled",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/anthropic_rules/anthropic_sso_disabled.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Anthropic",
+  "servico": "Activity",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Anthropic.Activity e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1562.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "A disabled user attempted to authenticate via SSO",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-disabled-user-attempted-to-authenticate-via-sso.md",
+    "motivo": "Termos do título: sso, disable."
+  }
+}

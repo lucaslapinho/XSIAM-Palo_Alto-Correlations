@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b1ae6216e5024058",
+  "titulo": "Xero invoice abuse",
+  "origem": {
+    "id": "6538c600-06a5-5a2e-ab76-8dd7f77b2fa3",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/xero_invoice_abuse.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.ml_topic, body.current_thread, body.links, ml.nlu_classifier, regex.icontains, sender.display_name, sender.email, strings.replace_confusables.",
+  "mitre": [
+    "T1566"
+  ]
+}

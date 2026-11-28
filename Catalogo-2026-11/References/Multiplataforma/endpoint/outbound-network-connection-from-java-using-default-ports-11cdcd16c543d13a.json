@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "11cdcd16c543d13a",
+  "titulo": "Outbound Network Connection from Java Using Default Ports",
+  "origem": {
+    "id": "d2c14d28-5c47-11ec-9892-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/outbound_network_connection_from_java_using_default_ports.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mauricio Velazco, Lou Stella, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

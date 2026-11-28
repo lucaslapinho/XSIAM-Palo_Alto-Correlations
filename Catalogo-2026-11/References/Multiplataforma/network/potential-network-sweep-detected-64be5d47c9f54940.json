@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "64be5d47c9f54940",
+  "titulo": "Potential Network Sweep Detected",
+  "origem": {
+    "id": "781f8746-2180-4691-890c-4c96d11ca91d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/network/discovery_potential_network_sweep_detected.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica threshold no XSIAM.",
+  "mitre": [
+    "T1018",
+    "T1046",
+    "T1595",
+    "T1595.001"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0bb49b243ad6fd58",
+  "titulo": "NTLM Brute Force",
+  "origem": {
+    "id": "9c8acf1a-cbf9-4db6-b63c-74baabe03e59",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/ntlm/win_susp_ntlm_brute_force.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Jerry Shockley '@jsh0x'"
+  },
+  "plataforma": "Windows",
+  "servico": "ntlm",
+  "status": "Reter • revisar Analytics",
+  "motivo": "EventID de ntlm ausente no manifesto verificado: 8004",
+  "mitre": [
+    "T1110"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "NTLM Brute Force",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/ntlm-brute-force.md",
+    "motivo": "Termos do título: ntlm, bruteforce. ATT&CK coincidente: T1110."
+  }
+}

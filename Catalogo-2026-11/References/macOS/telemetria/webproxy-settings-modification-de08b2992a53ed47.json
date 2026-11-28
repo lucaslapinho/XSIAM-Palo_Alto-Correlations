@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "de08b2992a53ed47",
+  "titulo": "WebProxy Settings Modification",
+  "origem": {
+    "id": "10a500bb-a28f-418e-ba29-ca4c8d1a9f2f",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/macos/credential_access_mitm_localhost_webproxy.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Tipo de literal sem correspondência.",
+  "mitre": [
+    "T1539",
+    "T1557"
+  ]
+}

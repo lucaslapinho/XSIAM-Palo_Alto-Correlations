@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0acb22c73190ff53",
+  "titulo": "Link: Abused Trac-link URL",
+  "origem": {
+    "id": "b00f3aa4-aae4-5353-a8a4-508a580cd1aa",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_abused_trac_link_url.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.html, file.explode, strings.icontains, strings.istarts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

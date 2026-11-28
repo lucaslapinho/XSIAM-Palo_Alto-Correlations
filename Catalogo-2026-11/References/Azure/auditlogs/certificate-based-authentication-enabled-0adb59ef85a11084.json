@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0adb59ef85a11084",
+  "titulo": "Certificate-Based Authentication Enabled",
+  "origem": {
+    "id": "c2496b41-16a9-4016-a776-b23f8910dc58",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/azure/audit_logs/azure_ad_certificate_based_authencation_enabled.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Harjot Shah Singh, '@cyb3rjy0t'"
+  },
+  "plataforma": "Azure",
+  "servico": "auditlogs",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"azure\",\"service\":\"auditlogs\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1556"
+  ]
+}

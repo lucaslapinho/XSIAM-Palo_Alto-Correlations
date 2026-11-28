@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d9c2254c565a6e7e",
+  "titulo": "System Network Connections Discovery Via Net.EXE",
+  "origem": {
+    "id": "1c67a717-32ba-409b-a45d-0fb704a73a81",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_net_use_network_connections_discovery.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "frack113"
+  },
+  "plataforma": "Windows",
+  "servico": "process_creation",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.",
+  "mitre": [
+    "T1049"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Network share enumeration via net share",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/abusable-command-line-activity-by-untrusted-causality-actor.md",
+    "motivo": "Termos do título: net, network, enum. Variante de Abusable command-line activity by untrusted causality actor."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1c169df7ebbe7dff",
+  "titulo": "Attachment: Excel file with suspicious template identifier",
+  "origem": {
+    "id": "40f84b4b-396b-52e8-8d2c-f30016e4096d",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_xlxs_sus_templates.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.parse_exif.",
+  "mitre": [
+    "T1566"
+  ]
+}

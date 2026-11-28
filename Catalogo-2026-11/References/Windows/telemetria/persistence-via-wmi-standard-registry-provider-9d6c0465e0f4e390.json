@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "9d6c0465e0f4e390",
+  "titulo": "Persistence via WMI Standard Registry Provider",
+  "origem": {
+    "id": "70d12c9c-0dbd-4a1a-bc44-1467502c9cf6",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/persistence_via_wmi_stdregprov_run_services.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1543",
+    "T1543.003",
+    "T1547",
+    "T1547.001",
+    "T1547.004",
+    "T1047"
+  ]
+}

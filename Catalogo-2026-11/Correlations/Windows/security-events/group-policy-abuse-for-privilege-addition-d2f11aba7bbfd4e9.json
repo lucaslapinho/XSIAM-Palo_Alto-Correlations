@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 502021,
+    "name": "CAT_WINDOWS_Group Policy Abuse for Privilege Addition [d2f11aba]",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Security-Auditing no preset xdr_event_log, Event ID 5136. Campos EventData nomeados: AttributeLDAPDisplayName, AttributeValue.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Security-Auditing\"\n| alter ev_attributeldapdisplayname = json_extract_scalar(action_evtlog_data_fields, \"$.AttributeLDAPDisplayName\")\n| alter ev_attributevalue = json_extract_scalar(action_evtlog_data_fields, \"$.AttributeValue\")\n| filter ((action_evtlog_event_id != null and action_evtlog_event_id = 5136) and (ev_attributeldapdisplayname != null and ev_attributeldapdisplayname = \"gPCMachineExtensionNames\") and (ev_attributevalue != null and (ev_attributevalue contains \"827D319E-6EAC-11D2-A4EA-00C04F79F83A\" or ev_attributevalue contains \"803E14A0-B4FB-11D0-A0D0-00A0C90F574B\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/win_security_susp_group_policy_abuse_privilege_addition.yml | Autoria Elastic, Josh Nickels, Marius Rothenbücher",
+    "alert_name": "CAT_WINDOWS_Group Policy Abuse for Privilege Addition [d2f11aba]",
+    "alert_category": "PRIVILEGE_ESCALATION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Group Policy Abuse for Privilege Addition. Endpoint $agent_hostname . Autoria da regra Sigma Elastic, Josh Nickels, Marius Rothenbücher.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0004 - Privilege Escalation": [
+        "T1484.001 - Domain or Tenant Policy Modification: Group Policy Modification"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

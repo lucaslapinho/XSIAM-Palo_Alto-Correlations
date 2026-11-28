@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 500005,
+    "name": "CAT_WINDOWS_NetNTLM Downgrade Attack - Registry [00365fd5]",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 12, 13, 14. Campos EventData nomeados: Details, TargetObject.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id in (12, 13, 14)\n| alter ev_details = json_extract_scalar(action_evtlog_data_fields, \"$.Details\")\n| alter ev_targetobject = json_extract_scalar(action_evtlog_data_fields, \"$.TargetObject\")\n| filter ((ev_targetobject != null and (ev_targetobject ~= \"\"\"(?is)^.*SYSTEM\\\\x5c.*$\"\"\" and ev_targetobject contains \"ControlSet\" and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cControl\\\\x5cLsa.*$\"\"\")) and (((ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5clmcompatibilitylevel$\"\"\") and (ev_details != null and (ev_details = \"DWORD (0x00000000)\" or ev_details = \"DWORD (0x00000001)\" or ev_details = \"DWORD (0x00000002)\"))) or ((ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cNtlmMinClientSec$\"\"\") and (ev_details != null and (ev_details = \"DWORD (0x00000000)\" or ev_details = \"DWORD (0x00000010)\" or ev_details = \"DWORD (0x00000020)\" or ev_details = \"DWORD (0x00000030)\"))) or (ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cRestrictSendingNTLMTraffic$\"\"\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/registry/registry_event/registry_event_net_ntlm_downgrade.yml | Autoria Florian Roth (Nextron Systems), wagga, Nasreddine Bencherchali (Splunk STRT)",
+    "alert_name": "CAT_WINDOWS_NetNTLM Downgrade Attack - Registry [00365fd5]",
+    "alert_category": "PERSISTENCE",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra NetNTLM Downgrade Attack - Registry. Endpoint $agent_hostname . Autoria da regra Sigma Florian Roth (Nextron Systems), wagga, Nasreddine Bencherchali (Splunk STRT).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0003 - Persistence": [
+        "T1112 - Modify Registry"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

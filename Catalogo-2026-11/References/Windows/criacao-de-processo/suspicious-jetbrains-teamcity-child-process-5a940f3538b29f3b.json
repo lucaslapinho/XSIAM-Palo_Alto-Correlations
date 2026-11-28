@@ -1,0 +1,37 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5a940f3538b29f3b",
+  "titulo": "Suspicious JetBrains TeamCity Child Process",
+  "origem": {
+    "id": "730ed57d-ae0f-444f-af50-78708b57edd5",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/initial_access_exploit_jetbrains_teamcity.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: process.args",
+  "mitre": [
+    "T1190",
+    "T1059",
+    "T1059.001",
+    "T1059.003",
+    "T1218",
+    "T1218.003",
+    "T1218.004",
+    "T1218.005",
+    "T1218.007",
+    "T1218.008",
+    "T1218.010",
+    "T1218.011",
+    "T1016",
+    "T1033",
+    "T1049",
+    "T1057",
+    "T1082",
+    "T1087",
+    "T1482"
+  ]
+}

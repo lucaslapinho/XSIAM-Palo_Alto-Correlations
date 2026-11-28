@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "874178f88c548ebe",
+  "titulo": "Potential Masquerading as Business App Installer",
+  "origem": {
+    "id": "feafdc51-c575-4ed2-89dd-8e20badc2d6c",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_masquerading_business_apps_installer.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Tipo de literal sem correspondência.",
+  "mitre": [
+    "T1036",
+    "T1036.001",
+    "T1036.005",
+    "T1189",
+    "T1204",
+    "T1204.002"
+  ]
+}

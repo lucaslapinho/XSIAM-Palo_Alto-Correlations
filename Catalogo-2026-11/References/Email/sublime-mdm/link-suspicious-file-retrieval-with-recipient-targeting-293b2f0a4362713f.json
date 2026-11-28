@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "293b2f0a4362713f",
+  "titulo": "Link: Suspicious file retrieval with recipient targeting",
+  "origem": {
+    "id": "4acdc184-3fcc-558c-8364-2fe74f413ca3",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_getfile_rcpt_email.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

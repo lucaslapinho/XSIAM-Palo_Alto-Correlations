@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f38311ca490dd10d",
+  "titulo": "Service abuse: Google application integration redirecting to suspicious hosts",
+  "origem": {
+    "id": "473d3247-8f99-5130-b091-ed95a6fff5ba",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/service_abuse_google_app_integration.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, headers.auth_summary, network.whois, sender.email, strings.parse_domain.",
+  "mitre": [
+    "T1566"
+  ]
+}

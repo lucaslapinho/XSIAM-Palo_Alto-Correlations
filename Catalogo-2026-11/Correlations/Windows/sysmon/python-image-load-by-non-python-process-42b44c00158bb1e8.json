@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 500649,
+    "name": "CAT_WINDOWS_Python Image Load By Non-Python Process [42b44c00]",
+    "severity": "SEV_020_LOW",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 7. Campos EventData nomeados: Description, Image.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 7\n| alter ev_description = json_extract_scalar(action_evtlog_data_fields, \"$.Description\")\n| alter ev_image = json_extract_scalar(action_evtlog_data_fields, \"$.Image\")\n| filter ((ev_description != null and ev_description = \"Python Core\") and (not (((ev_image != null and ev_image contains \"Python\") or (ev_image != null and (ev_image ~= \"\"\"(?is)^C:\\\\x5cProgram Files\\\\x5c.*$\"\"\" or ev_image ~= \"\"\"(?is)^C:\\\\x5cProgram Files \\\\x28x86\\\\x29\\\\x5c.*$\"\"\" or ev_image ~= \"\"\"(?is)^C:\\\\x5cProgramData\\\\x5cAnaconda3\\\\x5c.*$\"\"\"))))) and (not (ev_image = null)))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/image_load/image_load_susp_python_image_load.yml | Autoria Patrick St. John, OTR (Open Threat Research)",
+    "alert_name": "CAT_WINDOWS_Python Image Load By Non-Python Process [42b44c00]",
+    "alert_category": "EVASION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Python Image Load By Non-Python Process. Endpoint $agent_hostname . Autoria da regra Sigma Patrick St. John, OTR (Open Threat Research).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0005 - Stealth": [
+        "T1027.002 - Obfuscated Files or Information: Software Packing"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

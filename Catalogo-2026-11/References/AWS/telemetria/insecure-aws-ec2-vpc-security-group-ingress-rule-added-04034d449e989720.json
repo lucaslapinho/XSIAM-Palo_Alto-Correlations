@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "04034d449e989720",
+  "titulo": "Insecure AWS EC2 VPC Security Group Ingress Rule Added",
+  "origem": {
+    "id": "25e7fee6-fc25-11ee-ba0f-f661ea17fbce",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/defense_evasion_vpc_security_group_ingress_rule_added_for_remote_connections.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS requer mapeamento adicional: aws.cloudtrail.flattened.request_parameters.ipPermissions.items.ipRanges.items.cidrIp",
+  "mitre": [
+    "T1562",
+    "T1562.007",
+    "T1133"
+  ]
+}

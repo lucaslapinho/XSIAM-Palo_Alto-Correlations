@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c137d88188709593",
+  "titulo": "Unusual Azure VM Extension Detected",
+  "origem": {
+    "id": "d29b0a67-178d-4381-92c5-02e9fd9a6ef6",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/execution_azure_vm_extension_unusual_for_host.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1651",
+    "T1037"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Azure VM extension abuse attempt",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/azure-vm-extension-abuse-attempt.md",
+    "motivo": "Termos do título: vm, extension, azure. ATT&CK coincidente: T1651. Plataforma: azure."
+  }
+}

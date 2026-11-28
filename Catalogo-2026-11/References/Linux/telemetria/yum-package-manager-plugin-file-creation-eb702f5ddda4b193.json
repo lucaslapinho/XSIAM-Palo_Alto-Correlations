@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "eb702f5ddda4b193",
+  "titulo": "Yum Package Manager Plugin File Creation",
+  "origem": {
+    "id": "0b15bcad-aff1-4250-a5be-5d1b7eb56d07",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_yum_package_manager_plugin_file_creation.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1543",
+    "T1546",
+    "T1546.016",
+    "T1574"
+  ]
+}

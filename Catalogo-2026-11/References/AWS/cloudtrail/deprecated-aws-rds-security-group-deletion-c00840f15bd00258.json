@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c00840f15bd00258",
+  "titulo": "Deprecated - AWS RDS Security Group Deletion",
+  "origem": {
+    "id": "863cdf31-7fd3-41cf-a185-681237ea277b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/_deprecated/impact_rds_group_deletion.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic, Austin Songer"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw; confirmar projeção de campos e tipos do JSON. Semântica de event.outcome segundo o pipeline aws.cloudtrail da Elastic; aplicar intervalo original no Query Center.",
+  "mitre": [
+    "T1531"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "AWS RDS cluster deletion",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-rds-cluster-deletion.md",
+    "motivo": "Termos do título: rds, delete, aws. Plataforma: aws."
+  }
+}

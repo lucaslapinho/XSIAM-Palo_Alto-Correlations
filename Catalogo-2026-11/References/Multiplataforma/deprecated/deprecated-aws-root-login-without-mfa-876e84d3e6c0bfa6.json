@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "876e84d3e6c0bfa6",
+  "titulo": "Deprecated - AWS Root Login Without MFA",
+  "origem": {
+    "id": "bc0c6f0d-dab0-47a3-b135-0925f0a333bc",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/_deprecated/privilege_escalation_root_login_without_mfa.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "_Deprecated",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo ECS requer mapeamento adicional: aws.cloudtrail.console_login.additional_eventdata.mfa_used",
+  "mitre": [
+    "T1078"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "AWS root account activity",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-root-account-activity.md",
+    "motivo": "O Analytics descreve operações bem-sucedidas com root. A regra destaca o login interativo de root, com filtro adicional de MFA quando aplicável. A documentação não discrimina ConsoleLogin."
+  }
+}

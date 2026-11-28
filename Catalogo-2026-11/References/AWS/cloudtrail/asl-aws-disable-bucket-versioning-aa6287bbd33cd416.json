@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "aa6287bbd33cd416",
+  "titulo": "ASL AWS Disable Bucket Versioning",
+  "origem": {
+    "id": "f32598bb-fa5f-4afd-8ab3-0263cc28efbc",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/asl_aws_disable_bucket_versioning.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Patrick Bareiss, Splunk"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Object versioning was disabled",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/object-versioning-was-disabled.md",
+    "motivo": "O predicado identifica chamadas que solicitam Suspended. Inclui tentativas sem sucesso; o Analytics descreve desativação efetiva. Fonte requerida: AWS Audit Log."
+  }
+}

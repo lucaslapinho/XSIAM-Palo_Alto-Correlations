@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "48ab3b1899fd6460",
+  "titulo": "Remote File Download via MpCmdRun",
+  "origem": {
+    "id": "c6453e73-90eb-4fe7-a98c-cde7bbfc504a",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/command_and_control_remote_file_copy_mpcmdrun.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: ?process.pe.original_file_name",
+  "mitre": [
+    "T1105"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "MpCmdRun.exe was used to download files into the system",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/mpcmdrun-exe-was-used-to-download-files-into-the-system.md",
+    "motivo": "Termos do título: mpcmdrun, download, file. Predicado-fonte e ficha nativa contêm mpcmdrun.exe. ATT&CK coincidente: T1105."
+  }
+}

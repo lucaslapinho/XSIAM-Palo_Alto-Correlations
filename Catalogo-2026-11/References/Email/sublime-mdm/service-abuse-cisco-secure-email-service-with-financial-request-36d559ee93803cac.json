@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "36d559ee93803cac",
+  "titulo": "Service abuse: Cisco secure email service with financial request",
+  "origem": {
+    "id": "43a6daa8-e401-5b49-a6a2-ee9ed7e379fd",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/service_abuse_cisco_secure_email.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, headers.reply_to, ml.nlu_classifier, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "90626834e26bec20",
+  "titulo": "Whitespace Padding in Process Command Line",
+  "origem": {
+    "id": "e0dacebe-4311-4d50-9387-b17e89c2e7fd",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/_deprecated/defense_evasion_whitespace_padding_in_command_line.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "_Deprecated",
+  "status": "Avaliar dependências",
+  "motivo": "Operador de origem sem tradutor."
+}

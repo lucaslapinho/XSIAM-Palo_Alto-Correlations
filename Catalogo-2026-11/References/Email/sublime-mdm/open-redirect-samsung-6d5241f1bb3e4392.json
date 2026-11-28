@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6d5241f1bb3e4392",
+  "titulo": "Open redirect: Samsung",
+  "origem": {
+    "id": "164ece9a-26ca-5872-9604-7e948722d627",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/open_redirect_samsung.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, regex.icontains, sender.email, strings.icontains, strings.iends_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

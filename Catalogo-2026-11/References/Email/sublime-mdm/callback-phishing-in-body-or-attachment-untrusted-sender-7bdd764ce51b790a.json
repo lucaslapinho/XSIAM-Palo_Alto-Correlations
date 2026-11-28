@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7bdd764ce51b790a",
+  "titulo": "Callback phishing in body or attachment (untrusted sender)",
+  "origem": {
+    "id": "b93c6f94-c9a3-587a-8eb5-6856754f8222",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/callback_phishing_nlu_body_or_attachments.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.ocr, body.current_thread, body.html, body.previous_threads, file.explode, file.message_screenshot, headers.auth_summary, headers.domains, ml.logo_detect, ml.nlu_classifier, profile.by_sender_email, regex.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c468c99488370370",
+  "titulo": "AWS Bedrock Unusually Large Tool-Request Batch",
+  "origem": {
+    "id": "08a00802-7b17-4160-96d0-4bb8d4abbfb6",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/security_ai/genai_bedrock_unusually_large_tool_request_batch.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "machine_learning: mapear a fonte ECS e preservar a semântica machine_learning no XSIAM.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Unusual AWS Bedrock model access request",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/unusual-aws-bedrock-model-access-request.md",
+    "motivo": "Termos do título: bedrock, request, aws. Contexto: model. Plataforma: aws."
+  }
+}

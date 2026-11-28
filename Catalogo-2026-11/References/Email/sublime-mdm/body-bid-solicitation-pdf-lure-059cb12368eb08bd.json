@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "059cb12368eb08bd",
+  "titulo": "Body: Bid solicitation PDF lure",
+  "origem": {
+    "id": "7447b00f-e916-5911-a1af-ca73708ca713",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/body_bid_solicitation_pdf_lure.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.html, strings.contains, strings.ends_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

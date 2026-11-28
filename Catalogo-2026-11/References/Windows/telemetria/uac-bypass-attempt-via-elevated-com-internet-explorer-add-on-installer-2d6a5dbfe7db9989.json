@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2d6a5dbfe7db9989",
+  "titulo": "UAC Bypass Attempt via Elevated COM Internet Explorer Add-On Installer",
+  "origem": {
+    "id": "fc7c0fa4-8f03-4b3e-8336-c5feab0be022",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/privilege_escalation_uac_bypass_com_ieinstal.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: process.parent.args",
+  "mitre": [
+    "T1548",
+    "T1548.002",
+    "T1218",
+    "T1559",
+    "T1559.001"
+  ]
+}

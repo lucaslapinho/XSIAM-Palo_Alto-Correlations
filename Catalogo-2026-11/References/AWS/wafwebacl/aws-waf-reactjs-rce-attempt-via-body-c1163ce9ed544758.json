@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c1163ce9ed544758",
+  "titulo": "AWS WAF ReactJS RCE Attempt via Body",
+  "origem": {
+    "id": "AWS.WAF.ReactJSRCE.Body",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/aws_waf_rules/aws_waf_reactjsrce_body.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "AWS",
+  "servico": "WAFWebACL",
+  "status": "Avaliar dependências",
+  "motivo": "Requer AWS.WAFWebACL e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1190",
+    "T1059"
+  ]
+}

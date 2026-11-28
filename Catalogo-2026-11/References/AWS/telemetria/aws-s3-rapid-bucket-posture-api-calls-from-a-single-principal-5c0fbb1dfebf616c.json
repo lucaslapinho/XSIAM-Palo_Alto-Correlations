@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5c0fbb1dfebf616c",
+  "titulo": "AWS S3 Rapid Bucket Posture API Calls from a Single Principal",
+  "origem": {
+    "id": "a7577205-88a1-4a08-85d4-7b72a9a2e969",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/discovery_s3_rapid_bucket_posture_api_calls.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1526",
+    "T1580",
+    "T1619",
+    "T1530"
+  ]
+}

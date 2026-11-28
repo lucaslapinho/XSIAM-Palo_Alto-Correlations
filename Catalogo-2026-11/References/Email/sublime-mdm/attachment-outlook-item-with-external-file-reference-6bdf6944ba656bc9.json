@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6bdf6944ba656bc9",
+  "titulo": "Attachment: Outlook item with external file reference",
+  "origem": {
+    "id": "724376a8-d396-5492-a768-caf31d8916e4",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_msg_external_file.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: file.explode, regex.icontains, regex.imatch, strings.ends_with, strings.parse_html, strings.raw.",
+  "mitre": [
+    "T1566"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f1d267f6e8982762",
+  "titulo": "Curl SOCKS Proxy Detected via Defend for Containers",
+  "origem": {
+    "id": "eb958cb3-dead-42b6-94ff-b9de6721fab2",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/cloud_defend/command_and_control_curl_socks_proxy_detected_inside_container.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1090",
+    "T1572"
+  ]
+}

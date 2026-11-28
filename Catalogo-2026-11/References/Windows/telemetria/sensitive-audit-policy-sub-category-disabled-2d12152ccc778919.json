@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2d12152ccc778919",
+  "titulo": "Sensitive Audit Policy Sub-Category Disabled",
+  "origem": {
+    "id": "0ef5d3eb-67ef-43ab-93b7-305cfa5a21f6",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_audit_policy_disabled_winlog.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1070",
+    "T1070.001",
+    "T1562",
+    "T1562.002",
+    "T1562.006"
+  ]
+}

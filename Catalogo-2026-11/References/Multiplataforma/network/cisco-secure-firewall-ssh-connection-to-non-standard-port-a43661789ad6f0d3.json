@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a43661789ad6f0d3",
+  "titulo": "Cisco Secure Firewall - SSH Connection to Non-Standard Port",
+  "origem": {
+    "id": "9b0c2d3e-4f5a-6b7c-8d9e-0f1a2b3c4d5e",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/network/cisco_secure_firewall___ssh_connection_to_non_standard_port.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Nasreddine Bencherchali, Michael Haag, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte."
+}

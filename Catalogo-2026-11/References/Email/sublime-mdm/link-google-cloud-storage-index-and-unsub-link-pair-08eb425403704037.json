@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "08eb425403704037",
+  "titulo": "Link: Google Cloud Storage /index and /unsub link pair",
+  "origem": {
+    "id": "15739766-9335-5e84-973b-12503ded014e",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/links_storage_google_index_unsub_pair.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, regex.extract, regex.imatch.",
+  "mitre": [
+    "T1566"
+  ]
+}

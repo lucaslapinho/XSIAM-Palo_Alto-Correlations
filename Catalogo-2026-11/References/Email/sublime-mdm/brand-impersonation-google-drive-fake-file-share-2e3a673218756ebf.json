@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2e3a673218756ebf",
+  "titulo": "Brand impersonation: Google Drive fake file share",
+  "origem": {
+    "id": "b424a941-2623-50f5-a3be-e90130e538d2",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/impersonation_google_drive_file_share.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.ocr, body.current_thread, body.html, body.links, body.plain, body.previous_threads, file.message_screenshot, headers.auth_summary, headers.references, headers.return_path, ml.logo_detect, network.whois.",
+  "mitre": [
+    "T1566"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "External Sharing was turned on for Google Drive",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/external-sharing-was-turned-on-for-google-drive.md",
+    "motivo": "Termos do título: drive, google, share."
+  }
+}

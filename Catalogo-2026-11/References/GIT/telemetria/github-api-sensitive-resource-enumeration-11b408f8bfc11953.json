@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "11b408f8bfc11953",
+  "titulo": "GitHub API Sensitive Resource Enumeration",
+  "origem": {
+    "id": "ad112f18-b658-4cd8-ae1e-cb3c18a938ca",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/github/discovery_github_api_sensitive_resource_enumeration.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "GIT",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "esql: mapear a fonte ECS e preservar a semântica esql no XSIAM.",
+  "mitre": [
+    "T1526",
+    "T1552",
+    "T1213",
+    "T1213.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "AWS resource discovery",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-resource-discovery.md",
+    "motivo": "Termos do título: resource, enum."
+  }
+}

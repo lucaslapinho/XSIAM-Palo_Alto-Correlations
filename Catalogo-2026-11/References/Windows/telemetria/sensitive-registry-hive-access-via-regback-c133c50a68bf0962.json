@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c133c50a68bf0962",
+  "titulo": "Sensitive Registry Hive Access via RegBack",
+  "origem": {
+    "id": "63e381a6-0ffe-4afb-9a26-72a59ad16d7b",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/credential_access_regback_sam_security_hives.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1003",
+    "T1003.002",
+    "T1003.004",
+    "T1003.005"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon sensitive filesystem registry hive access",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-sensitive-filesystem-registry-hive-access.md",
+    "motivo": "Termos do título: hive, registry, access. ATT&CK coincidente: T1003, T1003.002."
+  }
+}

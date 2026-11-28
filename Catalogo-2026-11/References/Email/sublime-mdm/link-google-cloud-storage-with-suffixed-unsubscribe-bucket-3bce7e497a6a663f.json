@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3bce7e497a6a663f",
+  "titulo": "Link: Google Cloud Storage with suffixed unsubscribe bucket",
+  "origem": {
+    "id": "7e303d15-f91d-59ef-b4b7-12a799b05f34",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_storage_google_unsub_bucket_suffix.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, regex.extract, strings.starts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

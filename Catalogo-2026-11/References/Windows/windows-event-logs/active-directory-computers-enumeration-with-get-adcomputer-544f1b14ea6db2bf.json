@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "544f1b14ea6db2bf",
+  "titulo": "Active Directory Computers Enumeration With Get-AdComputer",
+  "origem": {
+    "id": "36bed6b2-e9a0-4fff-beeb-413a92b86138",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/powershell/powershell_script/posh_ps_get_adcomputer.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "frack113"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-PowerShell/PowerShellCore no preset xdr_event_log, Event ID 4104. Campos EventData nomeados: ScriptBlockText.",
+  "mitre": [
+    "T1018",
+    "T1087.002"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "System information discovery via Get-ComputerInfo",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/abusable-command-line-activity-by-untrusted-causality-actor.md",
+    "motivo": "Termos do título: get, enum. Variante de Abusable command-line activity by untrusted causality actor."
+  }
+}

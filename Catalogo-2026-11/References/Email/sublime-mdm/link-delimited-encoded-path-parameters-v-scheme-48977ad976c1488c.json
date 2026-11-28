@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "48977ad976c1488c",
+  "titulo": "Link: Delimited encoded path parameters (~V~ scheme)",
+  "origem": {
+    "id": "c5f4af12-9328-5d83-9a6d-c2ea569ab709",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_tilde_v_chars_obfuscation.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, regex.count.",
+  "mitre": [
+    "T1566"
+  ]
+}

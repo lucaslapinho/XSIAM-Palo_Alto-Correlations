@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d52934882159fa53",
+  "titulo": "Creation of a Hidden Local User Account",
+  "origem": {
+    "id": "2edc8076-291e-41e9-81e4-e3fcbc97ae5e",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/persistence_evasion_hidden_local_account_creation.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1136",
+    "T1136.001",
+    "T1564",
+    "T1564.002"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Suspicious hidden user created",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/suspicious-hidden-user-created.md",
+    "motivo": "Termos do título: hidden, create. ATT&CK coincidente: T1136, T1564.002. Plataforma: windows."
+  }
+}

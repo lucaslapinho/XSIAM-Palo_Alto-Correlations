@@ -1,0 +1,32 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b3fdca4b5eaf6102",
+  "titulo": "Unsigned DLL Loaded by Svchost",
+  "origem": {
+    "id": "78ef0c95-9dc2-40ac-a8da-5deb6293a14e",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/persistence_service_dll_unsigned.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1543",
+    "T1543.003",
+    "T1574",
+    "T1574.011",
+    "T1036",
+    "T1036.001",
+    "T1569",
+    "T1569.002"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Svchost.exe loads a rare unsigned module",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/svchost-exe-loads-a-rare-unsigned-module.md",
+    "motivo": "Termos do título: svchost, unsigned, load. Predicado-fonte e ficha nativa contêm svchost.exe. ATT&CK coincidente: T1543.003."
+  }
+}

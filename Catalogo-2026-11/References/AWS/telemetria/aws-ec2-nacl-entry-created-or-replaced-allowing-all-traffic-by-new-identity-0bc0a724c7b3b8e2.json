@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0bc0a724c7b3b8e2",
+  "titulo": "AWS EC2 NACL Entry Created or Replaced Allowing All Traffic by New Identity",
+  "origem": {
+    "id": "5d9a3c71-2b84-4e58-f693-1c7f0a4e8b26",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/defense_evasion_ec2_nacl_all_traffic_allowed_new_identity.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "AWS",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1562",
+    "T1562.007"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "AWS network ACL rule creation",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-network-acl-rule-creation.md",
+    "motivo": "Há sobreposição na criação de regra de ACL. A fonte inclui criação da ACL, substituição de regra, controles de abertura ou contexto da identidade."
+  }
+}

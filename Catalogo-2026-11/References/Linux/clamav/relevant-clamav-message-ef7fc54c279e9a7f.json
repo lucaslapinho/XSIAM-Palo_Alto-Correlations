@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ef7fc54c279e9a7f",
+  "titulo": "Relevant ClamAV Message",
+  "origem": {
+    "id": "36aa86ca-fd9d-4456-814e-d3b1b8e1e0bb",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/builtin/clamav/lnx_clamav_relevant_message.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Florian Roth (Nextron Systems)"
+  },
+  "plataforma": "Linux",
+  "servico": "clamav",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"linux\",\"service\":\"clamav\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1588.001"
+  ]
+}

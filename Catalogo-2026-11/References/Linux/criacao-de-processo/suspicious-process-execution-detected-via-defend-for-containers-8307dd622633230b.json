@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8307dd622633230b",
+  "titulo": "Suspicious Process Execution Detected via Defend for Containers",
+  "origem": {
+    "id": "279e272a-91d9-4780-878c-bfcac76e6e31",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/cloud_defend/defense_evasion_interactive_process_execution_from_suspicious_directory.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Operador de origem sem tradutor.",
+  "mitre": [
+    "T1564",
+    "T1564.001",
+    "T1620",
+    "T1059",
+    "T1059.004",
+    "T1071"
+  ]
+}

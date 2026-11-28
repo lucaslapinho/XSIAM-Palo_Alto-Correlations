@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ad16c3c91055886d",
+  "titulo": "Potential Polyglot Bypass File Created by Web Server",
+  "origem": {
+    "id": "82f6fa8d-ea35-4329-b334-f1a557dc58c7",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/persistence_webserver_file_polyglot_bypass.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1505",
+    "T1505.003",
+    "T1190",
+    "T1210"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon AT task-job creation by user from a web server process",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-at-task-job-creation-by-user.md",
+    "motivo": "Termos do título: web, server, create. Variante de Uncommon AT task-job creation by user."
+  }
+}

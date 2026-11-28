@@ -1,0 +1,31 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1c9afaeb92b222e4",
+  "titulo": "Suspicious Execution from VS Code Extension",
+  "origem": {
+    "id": "c3d4e5f6-a7b8-6c9d-0e1f-2a3b4c5d6e7f",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/initial_access_suspicious_execution_from_vscode_extension.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Operador de origem sem tradutor.",
+  "mitre": [
+    "T1195",
+    "T1195.002",
+    "T1059",
+    "T1059.001",
+    "T1059.003",
+    "T1059.007",
+    "T1204",
+    "T1204.002",
+    "T1105",
+    "T1218",
+    "T1218.005",
+    "T1218.007",
+    "T1218.011"
+  ]
+}

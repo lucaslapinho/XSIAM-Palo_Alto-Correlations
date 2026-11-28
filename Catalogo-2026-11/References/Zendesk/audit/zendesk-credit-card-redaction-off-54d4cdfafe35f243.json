@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "54d4cdfafe35f243",
+  "titulo": "Zendesk Credit Card Redaction Off",
+  "origem": {
+    "id": "Zendesk.SensitiveDataRedactionOff",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/zendesk_rules/zendesk_sensitive_data_redaction.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Zendesk",
+  "servico": "Audit",
+  "status": "Avaliar dependências",
+  "motivo": "Requer Zendesk.Audit e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1213"
+  ]
+}

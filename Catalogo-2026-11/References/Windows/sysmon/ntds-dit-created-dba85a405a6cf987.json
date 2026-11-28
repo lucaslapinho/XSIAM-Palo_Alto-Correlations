@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "dba85a405a6cf987",
+  "titulo": "NTDS.DIT Created",
+  "origem": {
+    "id": "0b8baa3f-575c-46ee-8715-d6f28cc7d33c",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/file/file_event/file_event_win_ntds_dit_creation.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nasreddine Bencherchali (Nextron Systems)"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 11. Campos EventData nomeados: TargetFilename.",
+  "mitre": [
+    "T1003.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "NTDS.dit file written by an uncommon executable",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/ntds-dit-file-written-by-an-uncommon-executable.md",
+    "motivo": "Termos do título: dit, ntds. ATT&CK coincidente: T1003.003. Plataforma: windows."
+  }
+}

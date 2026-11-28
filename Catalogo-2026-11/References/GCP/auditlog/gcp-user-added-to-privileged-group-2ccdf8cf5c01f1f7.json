@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2ccdf8cf5c01f1f7",
+  "titulo": "GCP User Added to Privileged Group",
+  "origem": {
+    "id": "GCP.User.Added.To.Privileged.Group",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/gcp_audit_rules/gcp_user_added_to_privileged_group.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "GCP",
+  "servico": "AuditLog",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer GCP.AuditLog e tradução de função rule(event), limiar 1 e dependências utilizadas.",
+  "mitre": [
+    "T1078.004",
+    "T1484.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "User added to a privileged group and removed",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/user-added-to-a-group-and-removed.md",
+    "motivo": "Termos do título: privileged, group, add. Variante de User added to a group and removed."
+  }
+}

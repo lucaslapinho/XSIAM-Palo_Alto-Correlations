@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5f693721f1f577f6",
+  "titulo": "Attachment: ICS calendar invite with Google share.google URL shortener in undocumented redirect forms",
+  "origem": {
+    "id": "49d95b8b-e2c6-5ac1-8a41-61afff9da2c2",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_ics_google_share_google_link.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.file, strings.istarts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

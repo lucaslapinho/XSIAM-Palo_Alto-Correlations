@@ -1,0 +1,31 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c6503e52145234cc",
+  "titulo": "Suspicious Microsoft HTML Application Child Process",
+  "origem": {
+    "id": "48e60a73-08e8-42aa-8f51-4ed92c64dbea",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_mshta_susp_child.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Criação de processo em xdr_data. O pai corresponde ao processo pai registrado pelo SO. Validar cobertura do agente, campos nulos, escopo dos índices Elastic e intervalo original no Query Center.",
+  "mitre": [
+    "T1218",
+    "T1218.005",
+    "T1218.007",
+    "T1218.011",
+    "T1059",
+    "T1059.001",
+    "T1059.003"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Microsoft HTML Application Host spawns from CMD or PowerShell",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/microsoft-html-application-host-spawns-from-cmd-or-powershell.md",
+    "motivo": "Termos do título: html, application, microsoft. ATT&CK coincidente: T1218.005."
+  }
+}

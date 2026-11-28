@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8f887e862821886b",
+  "titulo": "Suspicious newly registered reply-to domain with engaging financial or urgent language",
+  "origem": {
+    "id": "db4d9bb3-0eca-5525-9a99-7c1c773b580f",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/headers_replyto_new_domain_nlu_request.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.profile, body.current_thread, headers.auth_summary, headers.reply_to, ml.nlu_classifier, network.whois, profile.by_sender, regex.iextract, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

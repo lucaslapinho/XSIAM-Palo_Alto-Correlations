@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "59f2dc515e71b54b",
+  "titulo": "Unsigned Module Loaded by ClickOnce Application",
+  "origem": {
+    "id": "060d5ad4-3153-47bb-8382-43e5e29eda92",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/image_load/image_load_susp_clickonce_unsigned_module_loaded.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "@SerkinValery"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 7. Campos EventData nomeados: Image, SignatureStatus, Signed.",
+  "mitre": [
+    "T1574.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Unsigned DLL Side-Loading by a rarely-seen process masquerading as a known module load",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/unsigned-dll-side-loading.md",
+    "motivo": "Termos do título: module, unsigned, load. Variante de Unsigned DLL Side-Loading. ATT&CK coincidente: T1574.001."
+  }
+}

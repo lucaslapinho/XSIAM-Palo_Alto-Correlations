@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "723004af62f1b023",
+  "titulo": "FortiGate - VPN SSL Settings Modified",
+  "origem": {
+    "id": "8b5dacf2-aeb7-459d-b133-678eb696d410",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/network/fortinet/fortigate/fortinet_fortigate_vpn_ssl_settings_modified.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Marco Pedrinazzi (@pedrinazziM) (InTheCyber)"
+  },
+  "plataforma": "Fortigate",
+  "servico": "event",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"fortigate\",\"service\":\"event\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1133"
+  ]
+}

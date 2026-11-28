@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b6729b106441f04c",
+  "titulo": "Malformed URL prefix",
+  "origem": {
+    "id": "4e659d28-53fa-51ca-888d-a7cab1e4bcad",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/malformed_url_prefix.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.links, body.plain, regex.icontains, strings.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

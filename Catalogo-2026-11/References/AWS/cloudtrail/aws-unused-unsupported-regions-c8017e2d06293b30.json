@@ -1,0 +1,15 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c8017e2d06293b30",
+  "titulo": "AWS Unused_Unsupported Regions",
+  "origem": {
+    "id": "8610.13681",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/cloud/aws_unused_unsupported_regions/aws_unused_unsupported_regions-snowflake-awscloudtrail.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Avaliar dependências",
+  "motivo": "O predicado seleciona qualquer região preenchida. Definir e testar a lista de regiões autorizadas antes de correlacionar."
+}

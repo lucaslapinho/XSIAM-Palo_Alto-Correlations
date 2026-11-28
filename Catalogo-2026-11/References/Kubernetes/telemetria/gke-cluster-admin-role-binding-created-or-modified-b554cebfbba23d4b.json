@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b554cebfbba23d4b",
+  "titulo": "GKE Cluster-Admin Role Binding Created or Modified",
+  "origem": {
+    "id": "16708afb-4904-4d3c-af78-63640a075cb0",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/gcp/persistence_gcp_gke_cluster_admin_role_binding.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Kubernetes",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1098",
+    "T1098.006"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "A Kubernetes cluster role binding was created or deleted",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/a-kubernetes-cluster-role-binding-was-created-or-deleted.md",
+    "motivo": "Termos do título: binding, cluster, role, create. ATT&CK coincidente: T1098.006. Plataforma: k8s."
+  }
+}

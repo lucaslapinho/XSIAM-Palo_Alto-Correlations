@@ -1,0 +1,33 @@
+[
+  {
+    "rule_id": 500927,
+    "name": "CAT_WINDOWS_Windows WinRAR Launched Outside Default Installation Directory [5d80fa56]",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Predicado por evento no preset; Sysmon Operational EID 1. Requer os campos EventData indicados. Adaptação para uma linha por evento correspondente. O SPL agrupa por chaves e pode suprimir grupos com chave nula; a consulta XQL mantém ocorrências individuais, inclusive com chave de agrupamento ausente. Considera a macro final de tuning padrão sem exclusões locais.\nconfig case_sensitive = true\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 1\n| alter src_image = json_extract_scalar(action_evtlog_data_fields, \"$.Image\")\n| filter ((src_image != null and (src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Winrar\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?rar\\\\.exe\\\\z\"\"\")) and (not (src_image != null and (src_image ~= \"\"\"(?is)\\\\A.*:\\\\\\\\Program Files \\\\(x86\\\\)\\\\\\\\WinRAR\\\\\\\\.*\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A.*:\\\\\\\\Program Files\\\\\\\\WinRAR\\\\\\\\.*\\\\z\"\"\"))))\n| fields _time, agent_hostname, action_evtlog_provider_name, action_evtlog_event_id, action_evtlog_data_fields",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Splunk Security Content (Apache-2.0). Origem https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_winrar_launched_outside_default_installation_directory.yml | Autoria Teoderick Contreras, Splunk",
+    "alert_name": "CAT_WINDOWS_Windows WinRAR Launched Outside Default Installation Directory [5d80fa56]",
+    "alert_category": "OTHER",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Windows WinRAR Launched Outside Default Installation Directory.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {},
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

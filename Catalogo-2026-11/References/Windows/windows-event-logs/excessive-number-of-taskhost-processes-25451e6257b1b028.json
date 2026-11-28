@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "25451e6257b1b028",
+  "titulo": "Excessive number of taskhost processes",
+  "origem": {
+    "id": "f443dac2-c7cf-11eb-ab51-acde48001122",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/excessive_number_of_taskhost_processes.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Michael Hart"
+  },
+  "plataforma": "Windows",
+  "servico": "Windows Event Logs",
+  "status": "Avaliar dependências",
+  "motivo": "Agregação, datamodel ou medidas do tstats requerem tradução específica."
+}

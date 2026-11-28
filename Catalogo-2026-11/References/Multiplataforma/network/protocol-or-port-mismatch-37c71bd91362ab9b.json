@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "37c71bd91362ab9b",
+  "titulo": "Protocol or Port Mismatch",
+  "origem": {
+    "id": "54dc1265-2f74-4b6d-b30d-49eb506a31b3",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/network/protocol_or_port_mismatch.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Rico Valdez, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

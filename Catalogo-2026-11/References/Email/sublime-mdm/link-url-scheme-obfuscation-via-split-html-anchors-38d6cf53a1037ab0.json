@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "38d6cf53a1037ab0",
+  "titulo": "Link: URL scheme obfuscation via split HTML anchors",
+  "origem": {
+    "id": "10375948-f8dd-542c-bd58-e258ef82076d",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_obfuscation_split_anchor_scheme.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.html, strings.starts_with.",
+  "mitre": [
+    "T1566"
+  ]
+}

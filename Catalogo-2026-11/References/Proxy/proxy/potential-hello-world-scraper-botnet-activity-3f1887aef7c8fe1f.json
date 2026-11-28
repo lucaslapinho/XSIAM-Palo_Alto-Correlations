@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3f1887aef7c8fe1f",
+  "titulo": "Potential Hello-World Scraper Botnet Activity",
+  "origem": {
+    "id": "1712bafe-be05-4a0e-89d4-17a3ed151bf5",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/web/proxy_generic/proxy_hello_world_user_agent.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Joseph A. M."
+  },
+  "plataforma": "Proxy",
+  "servico": "proxy",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"category\":\"proxy\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1595"
+  ]
+}

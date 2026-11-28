@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6bfae2a4e62dc1ed",
+  "titulo": "Suspicious Microsoft OneNote Child Process",
+  "origem": {
+    "id": "c27515df-97a9-4162-8a60-dc0eeb51b775",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_office_onenote_susp_child_processes.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Tim Rauch (Nextron Systems), Nasreddine Bencherchali (Nextron Systems), Elastic (idea)"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: CommandLine, Image, OriginalFileName, ParentImage.",
+  "mitre": [
+    "T1566",
+    "T1566.001"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Microsoft OneNote enumeration activity",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/microsoft-onenote-enumeration-activity.md",
+    "motivo": "Termos do título: onenote, microsoft."
+  }
+}

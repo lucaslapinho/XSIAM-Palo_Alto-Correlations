@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "01eae45b0f418033",
+  "titulo": "Suspicious WSMAN Provider Image Loads",
+  "origem": {
+    "id": "ad1f4bb9-8dfb-4765-adb6-2a7cfb6c0f94",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/image_load/image_load_wsman_provider_image_load.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Roberto Rodriguez (Cyb3rWard0g), OTR (Open Threat Research)"
+  },
+  "plataforma": "Windows",
+  "servico": "image_load",
+  "status": "Avaliar dependências",
+  "motivo": "Campos sem equivalência no manifesto de sysmon / 7: CommandLine",
+  "mitre": [
+    "T1059.001",
+    "T1021.003"
+  ]
+}

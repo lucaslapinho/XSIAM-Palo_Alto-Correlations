@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e9befd6824629f3a",
+  "titulo": "Windows Defender Exclusion List Modified",
+  "origem": {
+    "id": "46a68649-f218-4f86-aea1-16a759d81820",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/win_security_windows_defender_exclusions_registry_modified.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "@BarryShooshooga"
+  },
+  "plataforma": "Windows",
+  "servico": "Security Events",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer coleta de Microsoft-Windows-Security-Auditing no preset xdr_event_log, Event ID 4657. Campos EventData nomeados: ObjectName.",
+  "mitre": [
+    "T1685"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "New addition to Windows Defender exclusion list",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/new-addition-to-windows-defender-exclusion-list.md",
+    "motivo": "A origem identifica modificação ou solicitação de escrita no objeto de registro. O Analytics trata a adição efetiva de uma exclusão; pedido de acesso e atualização sem adição ficam fora da descrição."
+  }
+}

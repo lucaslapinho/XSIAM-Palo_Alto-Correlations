@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ab7d83a0485e9787",
+  "titulo": "Brand impersonation: DocuSign",
+  "origem": {
+    "id": "4d29235c-08b9-5f9b-950e-60b05c4691fb",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/impersonation_docusign.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.html, body.links, file.parse_html, headers.auth_summary, headers.domains, headers.hops, headers.references, regex.icontains, regex.iextract, regex.imatch, sender.display.",
+  "mitre": [
+    "T1566"
+  ]
+}

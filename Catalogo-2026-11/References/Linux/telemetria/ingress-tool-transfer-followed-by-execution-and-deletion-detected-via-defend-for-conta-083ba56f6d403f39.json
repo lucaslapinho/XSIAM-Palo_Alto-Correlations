@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "083ba56f6d403f39",
+  "titulo": "Ingress Tool Transfer Followed by Execution and Deletion Detected via Defend for Containers",
+  "origem": {
+    "id": "1dc56174-5d02-4ca4-af92-e391f096fb21",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/cloud_defend/defense_evasion_file_creation_execution_deletion_cradle.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1070",
+    "T1070.004",
+    "T1059",
+    "T1059.004",
+    "T1204",
+    "T1204.002",
+    "T1105"
+  ]
+}

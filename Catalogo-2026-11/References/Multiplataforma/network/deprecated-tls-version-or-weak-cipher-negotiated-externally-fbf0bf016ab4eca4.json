@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "fbf0bf016ab4eca4",
+  "titulo": "Deprecated TLS Version or Weak Cipher Negotiated Externally",
+  "origem": {
+    "id": "d994a184-ab93-4cff-8fb6-31a4b4dd18b1",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/network/credential_access_tls_deprecated_or_weak_cipher_negotiation.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Network",
+  "status": "Avaliar dependências",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1557",
+    "T1573"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "79d0fc0dfc81b88f",
+  "titulo": "Brand impersonation: Evite",
+  "origem": {
+    "id": "9e867a2b-0175-5d8a-b22f-29bfb3ba6a60",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/brand_impersonation_evite.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.html, body.links, body.previous_threads, headers.auth_summary, headers.in_reply_to, headers.references, regex.imatch, sender.email, strings.icontains, strings.parse_url.",
+  "mitre": [
+    "T1566"
+  ]
+}

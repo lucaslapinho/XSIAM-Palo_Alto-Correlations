@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "222df885fd25cddb",
+  "titulo": "Okta Admin Role Assignment Created",
+  "origem": {
+    "id": "139bdd4b-9cd7-49ba-a2f4-744d0a8f5d8c",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/identity/okta/okta_admin_role_assignment_created.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Nikita Khalimonenkov"
+  },
+  "plataforma": "Okta",
+  "servico": "okta",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Mapear a origem {\"product\":\"okta\",\"service\":\"okta\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Okta admin privilege assignment",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/okta-admin-privilege-assignment.md",
+    "motivo": "Termos do título: assignment, okta, admin. Plataforma: okta."
+  }
+}

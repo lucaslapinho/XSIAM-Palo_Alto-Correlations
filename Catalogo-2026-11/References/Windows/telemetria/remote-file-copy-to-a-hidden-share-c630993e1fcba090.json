@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c630993e1fcba090",
+  "titulo": "Remote File Copy to a Hidden Share",
+  "origem": {
+    "id": "fa01341d-6662-426b-9d0c-6d81e33c8a9d",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/lateral_movement_remote_file_copy_hidden_share.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Campo ECS sem mapeamento para Sysmon EID 1: user.id",
+  "mitre": [
+    "T1021",
+    "T1021.002",
+    "T1570",
+    "T1074",
+    "T1074.002"
+  ]
+}

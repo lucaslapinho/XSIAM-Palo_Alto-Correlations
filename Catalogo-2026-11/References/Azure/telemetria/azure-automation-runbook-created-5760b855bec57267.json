@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "5760b855bec57267",
+  "titulo": "Azure Automation Runbook Created",
+  "origem": {
+    "id": "178d696d-6dc6-4ee8-9d25-93fee34eaf5b",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/azure_automation_runbook_created.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Mauricio Velazco, Brian Serocki, Splunk"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Azure Automation Runbook Creation/Modification",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/azure-automation-runbook-creation-modification.md",
+    "motivo": "Termos do título: runbook, automation, azure, create. Plataforma: azure."
+  }
+}

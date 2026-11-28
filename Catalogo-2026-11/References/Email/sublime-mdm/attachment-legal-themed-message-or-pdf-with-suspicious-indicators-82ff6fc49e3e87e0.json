@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "82ff6fc49e3e87e0",
+  "titulo": "Attachment: Legal themed message or PDF with suspicious indicators",
+  "origem": {
+    "id": "19133301-8bc0-5a91-b044-fb72cba16bbe",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_legal_pdf.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, body.plain, file.explode, headers.in_reply_to, headers.references, ml.link_analysis, ml.nlu_classifier, network.whois, regex.contains, regex.extract, regex.icontains, regex.imatch.",
+  "mitre": [
+    "T1566"
+  ]
+}

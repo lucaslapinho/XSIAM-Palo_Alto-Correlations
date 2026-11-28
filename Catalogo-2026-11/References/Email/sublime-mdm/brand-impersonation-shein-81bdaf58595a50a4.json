@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "81bdaf58595a50a4",
+  "titulo": "Brand Impersonation: Shein",
+  "origem": {
+    "id": "b5843f22-9b49-56a0-a6db-259920a0c7fa",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/brand_impersonation_shein.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.ocr, beta.parse_exif, body.current_thread, body.links, file.message_screenshot, headers.auth_summary, ml.logo_detect, ml.nlu_classifier, profile.by_sender, regex.icontains, sender.display_name, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

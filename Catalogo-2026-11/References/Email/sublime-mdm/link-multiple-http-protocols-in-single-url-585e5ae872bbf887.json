@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "585e5ae872bbf887",
+  "titulo": "Link: Multiple HTTP protocols in single URL",
+  "origem": {
+    "id": "92f9d241-ebd2-53b8-9c67-6f9ec3e263b8",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_multiple_http_protocols_in_single_url.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, regex.contains, regex.count, regex.extract, regex.iextract, sender.email, strings.icontains, strings.parse_domain.",
+  "mitre": [
+    "T1566"
+  ]
+}

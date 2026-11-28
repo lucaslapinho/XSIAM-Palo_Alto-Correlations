@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "95327c7624bda6a9",
+  "titulo": "Potential Linux Tunneling and/or Port Forwarding via SSH Option",
+  "origem": {
+    "id": "ef395dff-be12-4a6e-8919-d87d627c2174",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/command_and_control_linux_tunneling_via_ssh_option.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1090",
+    "T1572"
+  ]
+}

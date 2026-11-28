@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "89f0461f3d4c6ce6",
+  "titulo": "ASL AWS Defense Evasion Stop Logging Cloudtrail",
+  "origem": {
+    "id": "0b78a8f9-1d31-4d23-85c8-56ad13d5b4c1",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/cloud/asl_aws_defense_evasion_stop_logging_cloudtrail.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Patrick Bareiss, Splunk"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "AWS CloudTrail has been stopped",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/aws-cloudtrail-has-been-stopped.md",
+    "motivo": "A busca aceita chamadas StopLogging sem exigir sucesso. O Analytics descreve a gravação efetivamente interrompida."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2e6e85c4d23f0569",
+  "titulo": "New AWS Lambda Function URL Configuration Created",
+  "origem": {
+    "id": "ec541962-c05a-4420-b9ea-84de072d18f4",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/aws/cloudtrail/aws_lambda_function_url.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Ivan Saakov"
+  },
+  "plataforma": "AWS",
+  "servico": "CloudTrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "CloudTrail em amazon_aws_raw conforme perfil histórico do projeto. Validar tipos, campos e coleta da ação no tenant atual.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "An AWS Lambda Function was created",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-aws-lambda-function-was-created.md",
+    "motivo": "Termos do título: lambda, function, aws, create. Plataforma: aws."
+  }
+}

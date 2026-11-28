@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c33ba47710d55194",
+  "titulo": "External Remote RDP Logon from Public IP",
+  "origem": {
+    "id": "259a9cdf-c4dd-4fa2-b243-2269e5ab18a2",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/account_management/win_security_successful_external_remote_rdp_login.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Micah Babinski (@micahbabinski), Zach Mathis (@yamatosecurity)"
+  },
+  "plataforma": "Windows",
+  "servico": "security",
+  "status": "Avaliar dependências",
+  "motivo": "Modificador Sigma exige revisão: IpAddress|cidr",
+  "mitre": [
+    "T1133",
+    "T1078",
+    "T1110"
+  ]
+}

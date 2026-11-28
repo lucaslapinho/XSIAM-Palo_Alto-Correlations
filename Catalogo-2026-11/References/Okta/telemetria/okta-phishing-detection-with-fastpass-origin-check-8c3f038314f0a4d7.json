@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "8c3f038314f0a4d7",
+  "titulo": "Okta Phishing Detection with FastPass Origin Check",
+  "origem": {
+    "id": "f4ca0057-cbf3-44f8-82ea-4e330ee901d3",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/application/okta_phishing_detection_with_fastpass_origin_check.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Okta, Inc, Michael Haag, Splunk"
+  },
+  "plataforma": "Okta",
+  "servico": "Telemetria",
+  "status": "Ignorar • Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Cobertura nativa documentada",
+    "detector": "Okta FastPass reported phishing attack suspected",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/okta-fastpass-reported-phishing-attack-suspected.md",
+    "motivo": "A fonte verifica a autenticação MFA recusada pelo FastPass por phishing. O Analytics usa a mesma notificação de suspeita do FastPass no audit log do Okta, por evento."
+  }
+}

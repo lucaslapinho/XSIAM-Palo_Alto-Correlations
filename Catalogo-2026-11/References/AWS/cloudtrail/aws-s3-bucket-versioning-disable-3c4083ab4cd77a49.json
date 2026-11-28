@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3c4083ab4cd77a49",
+  "titulo": "AWS S3 Bucket Versioning Disable",
+  "origem": {
+    "id": "a136ac98-b2bc-4189-a14d-f0d0388e57a7",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/aws/cloudtrail/aws_disable_bucket_versioning.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Sean Johnstone | Unit 42"
+  },
+  "plataforma": "AWS",
+  "servico": "cloudtrail",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Campo CloudTrail sem equivalência escalar validada: requestParameters",
+  "mitre": [
+    "T1490"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Object versioning was disabled",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/object-versioning-was-disabled.md",
+    "motivo": "O predicado identifica chamadas que solicitam Suspended. Inclui tentativas sem sucesso; o Analytics descreve desativação efetiva. Fonte requerida: AWS Audit Log."
+  }
+}

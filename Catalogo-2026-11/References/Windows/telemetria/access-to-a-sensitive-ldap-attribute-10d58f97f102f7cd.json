@@ -1,0 +1,25 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "10d58f97f102f7cd",
+  "titulo": "Access to a Sensitive LDAP Attribute",
+  "origem": {
+    "id": "764c9fcd-4c4c-41e6-a0c7-d6c46c2eff66",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/credential_access_ldap_attributes.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1003",
+    "T1552",
+    "T1552.004",
+    "T1649",
+    "T1078",
+    "T1078.002",
+    "T1213"
+  ]
+}

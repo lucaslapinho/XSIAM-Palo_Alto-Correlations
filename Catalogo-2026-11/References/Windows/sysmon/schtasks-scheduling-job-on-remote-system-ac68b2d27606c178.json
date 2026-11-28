@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "ac68b2d27606c178",
+  "titulo": "Schtasks scheduling job on remote system",
+  "origem": {
+    "id": "1297fb80-f42a-4b4a-9c8a-88c066237cf6",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/schtasks_scheduling_job_on_remote_system.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "David Dorsey, Mauricio Velazco, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Sysmon",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Predicado por evento no preset; Sysmon Operational EID 1. Requer os campos EventData indicados. Adaptação para uma linha por evento correspondente. O SPL agrupa por chaves e pode suprimir grupos com chave nula; a consulta XQL mantém ocorrências individuais, inclusive com chave de agrupamento ausente. Considera a macro final de tuning padrão sem exclusões locais.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Uncommon local scheduled task creation via schtasks.exe by a remote actor",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/uncommon-local-scheduled-task-creation-via-schtasks-exe.md",
+    "motivo": "Termos do título: schtasks, remote. Predicado-fonte e ficha nativa contêm schtasks.exe. Contexto: scheduledtask. Variante de Uncommon local scheduled task creation via schtasks.exe."
+  }
+}

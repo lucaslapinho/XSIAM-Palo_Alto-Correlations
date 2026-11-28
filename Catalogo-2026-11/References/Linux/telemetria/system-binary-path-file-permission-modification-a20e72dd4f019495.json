@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a20e72dd4f019495",
+  "titulo": "System Binary Path File Permission Modification",
+  "origem": {
+    "id": "0049cf71-fe13-4d79-b767-f7519921ffb5",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/execution_system_binary_file_permission_change.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Escopo Windows não garantido por todos os ramos EQL.",
+  "mitre": [
+    "T1059",
+    "T1222",
+    "T1222.002",
+    "T1548",
+    "T1548.001"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "a28185cadab228e8",
+  "titulo": "Azure Kubernetes Services (AKS) Kubernetes Pods Deleted",
+  "origem": {
+    "id": "83a1931d-8136-46fc-b7b9-2db4f639e014",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/azure/impact_kubernetes_pod_deleted.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Austin Songer"
+  },
+  "plataforma": "Azure",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica query no XSIAM.",
+  "mitre": [
+    "T1489",
+    "T1529"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "An Azure Kubernetes Service Account was modified or deleted",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/an-azure-kubernetes-service-account-was-modified-or-deleted.md",
+    "motivo": "Termos do título: kubernete, azure, delete, service. Plataforma: azure, k8s."
+  }
+}

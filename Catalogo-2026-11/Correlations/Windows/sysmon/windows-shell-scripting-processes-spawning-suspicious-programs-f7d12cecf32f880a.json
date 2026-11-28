@@ -1,0 +1,38 @@
+[
+  {
+    "rule_id": 502432,
+    "name": "CAT_WINDOWS_Windows Shell/Scripting Processes Spawning Suspicious Programs [f7d12cec]",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: CommandLine, CurrentDirectory, Image, ParentCommandLine, ParentImage.\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter event_type = ENUM.EVENT_LOG\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 1\n| alter sm_commandline = json_extract_scalar(action_evtlog_data_fields, \"$.CommandLine\")\n| alter sm_currentdirectory = json_extract_scalar(action_evtlog_data_fields, \"$.CurrentDirectory\")\n| alter sm_image = json_extract_scalar(action_evtlog_data_fields, \"$.Image\")\n| alter sm_parentcommandline = json_extract_scalar(action_evtlog_data_fields, \"$.ParentCommandLine\")\n| alter sm_parentimage = json_extract_scalar(action_evtlog_data_fields, \"$.ParentImage\")\n| filter (((sm_parentimage != null and (sm_parentimage ~= \"\"\"(?is)^.*\\\\x5cmshta\\\\x2eexe$\"\"\" or sm_parentimage ~= \"\"\"(?is)^.*\\\\x5cpowershell\\\\x2eexe$\"\"\" or sm_parentimage ~= \"\"\"(?is)^.*\\\\x5cpwsh\\\\x2eexe$\"\"\" or sm_parentimage ~= \"\"\"(?is)^.*\\\\x5crundll32\\\\x2eexe$\"\"\" or sm_parentimage ~= \"\"\"(?is)^.*\\\\x5ccscript\\\\x2eexe$\"\"\" or sm_parentimage ~= \"\"\"(?is)^.*\\\\x5cwscript\\\\x2eexe$\"\"\" or sm_parentimage ~= \"\"\"(?is)^.*\\\\x5cwmiprvse\\\\x2eexe$\"\"\" or sm_parentimage ~= \"\"\"(?is)^.*\\\\x5cregsvr32\\\\x2eexe$\"\"\")) and (sm_image != null and (sm_image ~= \"\"\"(?is)^.*\\\\x5cschtasks\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cnslookup\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5ccertutil\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cbitsadmin\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cmshta\\\\x2eexe$\"\"\"))) and (not (((sm_currentdirectory != null and sm_currentdirectory ~= \"\"\"(?is)^.*\\\\x5cccmcache\\\\x5c.*$\"\"\") or (sm_parentcommandline != null and (sm_parentcommandline ~= \"\"\"(?is)^.*\\\\x5cProgram Files\\\\x5cAmazon\\\\x5cWorkSpacesConfig\\\\x5cScripts\\\\x5csetup-scheduledtask\\\\x2eps1.*$\"\"\" or sm_parentcommandline ~= \"\"\"(?is)^.*\\\\x5cProgram Files\\\\x5cAmazon\\\\x5cWorkSpacesConfig\\\\x5cScripts\\\\x5cset-selfhealing\\\\x2eps1.*$\"\"\" or sm_parentcommandline ~= \"\"\"(?is)^.*\\\\x5cProgram Files\\\\x5cAmazon\\\\x5cWorkSpacesConfig\\\\x5cScripts\\\\x5ccheck-workspacehealth\\\\x2eps1.*$\"\"\" or sm_parentcommandline ~= \"\"\"(?is)^.*\\\\x5cnessus_.*$\"\"\")) or (sm_commandline != null and sm_commandline ~= \"\"\"(?is)^.*\\\\x5cnessus_.*$\"\"\") or ((sm_parentimage != null and sm_parentimage ~= \"\"\"(?is)^.*\\\\x5cmshta\\\\x2eexe$\"\"\") and (sm_image != null and sm_image ~= \"\"\"(?is)^.*\\\\x5cmshta\\\\x2eexe$\"\"\") and (sm_parentcommandline != null and (sm_parentcommandline ~= \"\"\"(?is)^.*C:\\\\x5cMEM_Configmgr_.*$\"\"\" and sm_parentcommandline ~= \"\"\"(?is)^.*\\\\x5csplash\\\\x2ehta.*$\"\"\" and sm_parentcommandline contains \"{1E460BD7-F1C3-4B2E-88BF-4E770A288AF5}\")) and (sm_commandline != null and (sm_commandline ~= \"\"\"(?is)^.*C:\\\\x5cMEM_Configmgr_.*$\"\"\" and sm_commandline ~= \"\"\"(?is)^.*\\\\x5cSMSSETUP\\\\x5cBIN\\\\x5c.*$\"\"\" and sm_commandline ~= \"\"\"(?is)^.*\\\\x5cautorun\\\\x2ehta.*$\"\"\" and sm_commandline contains \"{1E460BD7-F1C3-4B2E-88BF-4E770A288AF5}\")))))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_susp_shell_spawn_susp_program.yml | Autoria Florian Roth (Nextron Systems), Tim Shelton",
+    "alert_name": "CAT_WINDOWS_Windows Shell/Scripting Processes Spawning Suspicious Programs [f7d12cec]",
+    "alert_category": "EXECUTION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Windows Shell/Scripting Processes Spawning Suspicious Programs. Endpoint $agent_hostname . Autoria da regra Sigma Florian Roth (Nextron Systems), Tim Shelton.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0002 - Execution": [
+        "T1059.005 - Command and Scripting Interpreter: Visual Basic",
+        "T1059.001 - Command and Scripting Interpreter: PowerShell"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

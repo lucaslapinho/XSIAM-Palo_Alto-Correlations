@@ -1,0 +1,26 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0b1734fe27ed9fdd",
+  "titulo": "M365 Exchange Mailbox High-Risk Permission Delegated",
+  "origem": {
+    "id": "0ce6487d-8069-4888-9ddd-61b52490cebc",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/o365/persistence_exchange_suspicious_mailbox_permission_delegation.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic, Austin Songer"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Exchange",
+  "status": "Reter • revisar Analytics",
+  "motivo": "KQL exige tipo query simples sem filtros externos.",
+  "mitre": [
+    "T1098",
+    "T1098.002"
+  ],
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Exchange mailbox delegation permissions added",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/exchange-mailbox-delegation-permissions-added.md",
+    "motivo": "A fonte especifica direitos e condições particulares sobre delegação. O Analytics documenta adição de delegação com janela de quatro horas; não especifica todos os direitos ou a mesma granularidade."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "b3a02d8e34983579",
+  "titulo": "Service abuse: Amazon SES with newly registered reply-to domain",
+  "origem": {
+    "id": "54158d1a-2e67-51b7-840a-b3e1652ae29f",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/service_abuse_amazon_ses_new_reply_to.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: headers.reply_to, headers.return_path, network.whois, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

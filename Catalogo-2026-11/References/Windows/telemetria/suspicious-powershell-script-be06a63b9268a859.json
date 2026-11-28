@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "be06a63b9268a859",
+  "titulo": "Suspicious Powershell Script",
+  "origem": {
+    "id": "1781d055-5c66-4adf-9d60-fc0fa58337b6",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/ml/execution_ml_windows_anomalous_script.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "machine_learning: mapear a fonte ECS e preservar a semântica machine_learning no XSIAM.",
+  "mitre": [
+    "T1059",
+    "T1059.001",
+    "T1027",
+    "T1027.010"
+  ]
+}

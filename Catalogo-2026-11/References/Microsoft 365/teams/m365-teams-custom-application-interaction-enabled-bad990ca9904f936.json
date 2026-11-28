@@ -1,0 +1,20 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "bad990ca9904f936",
+  "titulo": "M365 Teams Custom Application Interaction Enabled",
+  "origem": {
+    "id": "bbd1a775-8267-41fa-9232-20e5582596ac",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/o365/defense_evasion_teams_custom_app_interaction_allowed.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Microsoft 365",
+  "servico": "Teams",
+  "status": "Avaliar dependências",
+  "motivo": "Workload Office 365 fora dos perfis Exchange e SharePoint.",
+  "mitre": [
+    "T1484",
+    "T1562"
+  ]
+}

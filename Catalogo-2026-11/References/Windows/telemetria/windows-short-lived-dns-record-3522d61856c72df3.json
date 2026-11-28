@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "3522d61856c72df3",
+  "titulo": "Windows Short Lived DNS Record",
+  "origem": {
+    "id": "d585e253-1859-4170-977d-09376c731f74",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/windows_short_lived_dns_record.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Raven Tait, Splunk"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Estágio SPL adicional afeta a seleção ou a agregação: stats",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Short-lived user account",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/short-lived-user-account.md",
+    "motivo": "Termos do título: lived, short. Plataforma: windows."
+  }
+}

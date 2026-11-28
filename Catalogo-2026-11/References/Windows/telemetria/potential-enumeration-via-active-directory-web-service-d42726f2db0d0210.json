@@ -1,0 +1,23 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d42726f2db0d0210",
+  "titulo": "Potential Enumeration via Active Directory Web Service",
+  "origem": {
+    "id": "9c951837-7d13-4b0c-be7a-f346623c8795",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/discovery_active_directory_webservice.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Sequência EQL exige chaves, janela e ordenação equivalentes.",
+  "mitre": [
+    "T1018",
+    "T1069",
+    "T1069.002",
+    "T1087",
+    "T1087.002"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1f2cb4aef354dcf4",
+  "titulo": "Unusual Executable File Creation by a System Critical Process",
+  "origem": {
+    "id": "e94262f2-c1e9-4d3f-a907-aeab16712e1a",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_system_critical_proc_abnormal_file_activity.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Avaliar dependências",
+  "motivo": "Categoria de evento EQL requer mapeamento de telemetria.",
+  "mitre": [
+    "T1211",
+    "T1203",
+    "T1068"
+  ]
+}

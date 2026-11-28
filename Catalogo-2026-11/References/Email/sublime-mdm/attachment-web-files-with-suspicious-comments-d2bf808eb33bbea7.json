@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d2bf808eb33bbea7",
+  "titulo": "Attachment: Web files with suspicious comments",
+  "origem": {
+    "id": "93061d17-730a-5b33-955d-8f8f6cc5cca9",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_web_suspicious_comments.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: file.parse_text, regex.count, regex.extract.",
+  "mitre": [
+    "T1566"
+  ]
+}

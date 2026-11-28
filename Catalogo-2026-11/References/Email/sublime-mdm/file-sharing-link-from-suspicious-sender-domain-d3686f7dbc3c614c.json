@@ -1,0 +1,24 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "d3686f7dbc3c614c",
+  "titulo": "File sharing link from suspicious sender domain",
+  "origem": {
+    "id": "95f20354-3091-537e-9fe0-80ea8b64913b",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/file_sharing_link_from_suspicious_sender_domain.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.links, profile.by_sender, sender.email, strings.concat, strings.iends_with.",
+  "mitre": [
+    "T1566"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Unusual file-sharing links for organization",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/unusual-file-sharing-links-for-mailbox-owner.md",
+    "motivo": "Termos do título: share, link, file. Variante de Unusual file-sharing links for mailbox owner."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "7925e3aa719fc258",
+  "titulo": "Attachment: Calendar invite with Google redirect and invoice request",
+  "origem": {
+    "id": "8ea3cff8-f2ee-5190-8530-a79beab60a3b",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_ics_google_redirect_invoice.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: body.current_thread, file.parse_text, ml.nlu_classifier, regex.icontains.",
+  "mitre": [
+    "T1566"
+  ]
+}

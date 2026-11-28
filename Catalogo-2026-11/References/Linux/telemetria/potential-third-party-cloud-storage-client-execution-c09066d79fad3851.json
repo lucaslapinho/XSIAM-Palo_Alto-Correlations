@@ -1,0 +1,28 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "c09066d79fad3851",
+  "titulo": "Potential Third-Party Cloud Storage Client Execution",
+  "origem": {
+    "id": "ab05c807-e12b-4ec1-8380-844a65c9fef1",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/cross-platform/exfiltration_third_party_cloud_storage_client_execution.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Linux",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "kuery: mapear a fonte ECS e preservar a semântica new_terms no XSIAM.",
+  "mitre": [
+    "T1537",
+    "T1567",
+    "T1567.002",
+    "T1530"
+  ],
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Execution of masqueraded third-party utility",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/execution-of-masqueraded-third-party-utility.md",
+    "motivo": "Termos do título: third, party, execute."
+  }
+}

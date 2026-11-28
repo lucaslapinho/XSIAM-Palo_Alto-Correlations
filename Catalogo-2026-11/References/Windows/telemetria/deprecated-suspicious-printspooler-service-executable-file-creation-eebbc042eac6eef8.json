@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "eebbc042eac6eef8",
+  "titulo": "Deprecated - Suspicious PrintSpooler Service Executable File Creation",
+  "origem": {
+    "id": "5bb4a95d-5a08-48eb-80db-4c3a63ec78a8",
+    "fonte": "Elastic Detection Rules",
+    "url": "https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/_deprecated/privilege_escalation_printspooler_service_suspicious_file.toml",
+    "licenca": "Elastic-2.0",
+    "autoria": "Elastic"
+  },
+  "plataforma": "Windows",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Filtros ou exceções adicionais externos à query.",
+  "mitre": [
+    "T1068",
+    "T1574",
+    "T1574.001"
+  ]
+}

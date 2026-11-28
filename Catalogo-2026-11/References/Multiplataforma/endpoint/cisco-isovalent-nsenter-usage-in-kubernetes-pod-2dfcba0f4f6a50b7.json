@@ -1,0 +1,22 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "2dfcba0f4f6a50b7",
+  "titulo": "Cisco Isovalent - Nsenter Usage in Kubernetes Pod",
+  "origem": {
+    "id": "cd07120d-4265-481a-ba0f-3b91fbc5a02f",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/cisco_isovalent___nsenter_usage_in_kubernetes_pod.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Bhavin Patel, Splunk"
+  },
+  "plataforma": "Multiplataforma",
+  "servico": "Endpoint",
+  "status": "Reter • revisar Analytics",
+  "motivo": "SPL requer modelo de dados, macro de ingestão ou estágios específicos da fonte.",
+  "analytics": {
+    "status": "Possível sobreposição",
+    "detector": "Kubernetes nsenter container escape from a new Pod",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/kubernetes-nsenter-container-escape.md",
+    "motivo": "Termos do título: nsenter, pod, kubernete. Contexto: escape, container. Variante de Kubernetes nsenter container escape. Plataforma: k8s."
+  }
+}

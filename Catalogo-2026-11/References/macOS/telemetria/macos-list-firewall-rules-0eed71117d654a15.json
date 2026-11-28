@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "0eed71117d654a15",
+  "titulo": "MacOS List Firewall Rules",
+  "origem": {
+    "id": "f8db6e0b-55bb-40ca-bc85-2b3700adb0f8",
+    "fonte": "Splunk Security Content",
+    "url": "https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/macos_list_firewall_rules.yml",
+    "licenca": "Apache-2.0",
+    "autoria": "Jamie Windley, Splunk"
+  },
+  "plataforma": "macOS",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Fonte Sysmon EventID 1 não consta entre as fontes verificadas da regra."
+}

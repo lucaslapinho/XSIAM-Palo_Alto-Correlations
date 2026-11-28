@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "f317ef79a8cbd134",
+  "titulo": "Okta AD Agent Token Abuse - Behavioral",
+  "origem": {
+    "id": "Okta.ADAgent.TokenAbuse.Behavioral",
+    "fonte": "Panther Rules",
+    "url": "https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/okta_rules/okta_ad_agent_token_abuse_behavioral.yml",
+    "licenca": "Apache-2.0"
+  },
+  "plataforma": "Okta",
+  "servico": "Telemetria",
+  "status": "Avaliar dependências",
+  "motivo": "Reproduzir consulta agendada ou sequência, parâmetros de tempo e chaves conservados em configuracao_origem_json.",
+  "mitre": [
+    "T1528",
+    "T1098"
+  ]
+}

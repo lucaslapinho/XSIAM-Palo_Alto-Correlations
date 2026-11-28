@@ -1,0 +1,18 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "1994503a50899ee4",
+  "titulo": "Brand Impersonation: Google (QR Code)",
+  "origem": {
+    "id": "7ffd184c-d936-5894-9d5a-cd1fbd105a0d",
+    "fonte": "Sublime Rules",
+    "url": "https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/attachment_google_image_lure_qr_code.yml",
+    "licenca": "MIT"
+  },
+  "plataforma": "Email",
+  "servico": "Sublime MDM",
+  "status": "Avaliar dependências",
+  "motivo": "Requer MDM Sublime e equivalência dos recursos MQL: beta.parse_exif, beta.scan_qr, body.current_thread, file.explode, file.message_screenshot, headers.auth_summary, ml.logo_detect, profile.by_sender, regex.contains, regex.icontains, sender.display_name, sender.email.",
+  "mitre": [
+    "T1566"
+  ]
+}

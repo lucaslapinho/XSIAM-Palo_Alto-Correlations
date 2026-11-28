@@ -1,0 +1,21 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "afbe20bc507af9c5",
+  "titulo": "Okta: Security Threat Detected",
+  "origem": {
+    "id": "9047.12170",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/application/okta_security_threat_detected/okta_security_threat_detected-splunk-okta.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Okta",
+  "servico": "Telemetria",
+  "status": "Reter • revisar Analytics",
+  "motivo": "Macros de seleção Anvilogic e campos extraídos pelo Splunk requerem mapeamento de origem.",
+  "analytics": {
+    "status": "Sobreposição parcial documentada",
+    "detector": "Okta Reported Threat Detected",
+    "url": "https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-name/okta-reported-threat-detected.md",
+    "motivo": "O sinal original é o evento de ameaça detectada no Okta. O Analytics documenta uma janela de três horas e variação por repetição no IP; equivalência de emissão individual pendente."
+  }
+}

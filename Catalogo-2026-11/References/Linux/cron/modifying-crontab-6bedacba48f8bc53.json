@@ -1,0 +1,19 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "6bedacba48f8bc53",
+  "titulo": "Modifying Crontab",
+  "origem": {
+    "id": "af202fd3-7bff-4212-a25a-fb34606cfcbe",
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/builtin/cron/lnx_cron_crontab_file_modification.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Pawel Mazur"
+  },
+  "plataforma": "Linux",
+  "servico": "cron",
+  "status": "Avaliar dependências",
+  "motivo": "Mapear a origem {\"product\":\"linux\",\"service\":\"cron\"} e os campos dos seletores no dataset XSIAM correspondente.",
+  "mitre": [
+    "T1053.003"
+  ]
+}
