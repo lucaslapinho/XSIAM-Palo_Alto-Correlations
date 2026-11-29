@@ -1,0 +1,44 @@
+[
+  {
+    "rule_id": 500838,
+    "name": "WIN_User Added to Remote Desktop Users Group",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Telemetria de início de processo Cortex EDR (windows).\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter agent_os_type = ENUM.AGENT_OS_WINDOWS\n| filter event_type = ENUM.PROCESS and event_sub_type = ENUM.PROCESS_START\n| filter (((action_process_image_command_line != null and (action_process_image_command_line contains \"localgroup \" and action_process_image_command_line contains \" /add\")) or (action_process_image_command_line != null and (action_process_image_command_line contains \"Add-LocalGroupMember \" and action_process_image_command_line contains \" -Group \"))) and (action_process_image_command_line != null and (action_process_image_command_line contains \"Remote Desktop Users\" or action_process_image_command_line contains \"Utilisateurs du Bureau à distance\" or action_process_image_command_line contains \"Usuarios de escritorio remoto\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_susp_add_user_remote_desktop_group.yml | Autoria Florian Roth (Nextron Systems)",
+    "alert_name": "WIN_User Added to Remote Desktop Users Group",
+    "alert_category": "PERSISTENCE",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra User Added to Remote Desktop Users Group. Endpoint $agent_hostname . Autoria da regra Sigma Florian Roth (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0003 - Persistence": [
+        "T1133 - External Remote Services",
+        "T1136.001 - Create Account: Local Account"
+      ],
+      "TA0001 - Initial Access": [
+        "T1133 - External Remote Services"
+      ],
+      "TA0008 - Lateral Movement": [
+        "T1021.001 - Remote Services: Remote Desktop Protocol"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

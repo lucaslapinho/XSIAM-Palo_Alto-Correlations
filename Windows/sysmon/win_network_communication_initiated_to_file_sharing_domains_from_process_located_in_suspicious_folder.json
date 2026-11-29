@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 500636,
+    "name": "WIN_Network Communication Initiated To File Sharing Domains From Process Located In Suspicious Folder",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 3. Campos EventData nomeados: DestinationHostname, Image, Initiated.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 3\n| alter ev_destinationhostname = json_extract_scalar(action_evtlog_data_fields, \"$.DestinationHostname\")\n| alter ev_image = json_extract_scalar(action_evtlog_data_fields, \"$.Image\")\n| alter ev_initiated = json_extract_scalar(action_evtlog_data_fields, \"$.Initiated\")\n| filter ((ev_image != null and (ev_image ~= \"\"\"(?is)^.*:\\\\x5c\\\\x24Recycle\\\\x2ebin.*$\"\"\" or ev_image ~= \"\"\"(?is)^.*:\\\\x5cPerflogs\\\\x5c.*$\"\"\" or ev_image ~= \"\"\"(?is)^.*:\\\\x5cTemp\\\\x5c.*$\"\"\" or ev_image ~= \"\"\"(?is)^.*:\\\\x5cUsers\\\\x5cDefault\\\\x5c.*$\"\"\" or ev_image ~= \"\"\"(?is)^.*:\\\\x5cUsers\\\\x5cPublic\\\\x5c.*$\"\"\" or ev_image ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cFonts\\\\x5c.*$\"\"\" or ev_image ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cIME\\\\x5c.*$\"\"\" or ev_image ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cSystem32\\\\x5cTasks\\\\x5c.*$\"\"\" or ev_image ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cTasks\\\\x5c.*$\"\"\" or ev_image ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cTemp\\\\x5c.*$\"\"\" or ev_image ~= \"\"\"(?is)^.*\\\\x5cAppData\\\\x5cTemp\\\\x5c.*$\"\"\" or ev_image ~= \"\"\"(?is)^.*\\\\x5cconfig\\\\x5csystemprofile\\\\x5c.*$\"\"\" or ev_image ~= \"\"\"(?is)^.*\\\\x5cWindows\\\\x5caddins\\\\x5c.*$\"\"\")) and ((ev_initiated != null and ev_initiated = \"true\") and (ev_destinationhostname != null and (ev_destinationhostname ~= \"\"\"(?is)^.*\\\\x2egithubusercontent\\\\x2ecom$\"\"\" or ev_destinationhostname ~= \"\"\"(?is)^.*0x0\\\\x2est$\"\"\" or ev_destinationhostname ~= \"\"\"(?is)^.*anonfiles\\\\x2ecom$\"\"\" or ev_destinationhostname ~= \"\"\"(?is)^.*bashupload\\\\x2ecom$\"\"\" or ev_destinationhostname ~= \"\"\"(?is)^.*cdn\\\\x2ediscordapp\\\\x2ecom$\"\"\" or ev_destinationhostname ~= \"\"\"(?is)^.*chunk\\\\x2eio$\"\"\" or ev_destinationhostname ~= \"\"\"(?is)^.*ddns\\\\x2enet$\"\"\" or ev_destinationhostname ~= \"\"\"(?is)^.*dl\\\\x2edropboxusercontent\\\\x2ecom$\"\"\" or ev_destinationhostname ~= \"\"\"(?is)^.*ghostbin\\\\x2eco$\"\"\" or ev_destinationhostname ~= \"\"\"(?is)^.*github\\\\x2ecom$\"\"\" or ev_destinationhostname ~= \"\"\"(?is)^.*glitch\\\\x2eme$\"\"\" or ev_destinationhostname ~= \"\"\"(?is)^.*gofile\\\\x2eio$\"\"\" or ev_destinationhostname ~= \"\"\"(?is)^.*hastebin\\\\x2ecom$\"\"\" or ev_destinationhostname ~= \"\"\"(?is)^.*mediafire\\\\x2ecom$\"\"\" or ev_destinationhostname ~= \"\"\"(?is)^.*mega\\\\x2eco\\\\x2enz$\"\"\" or ev_destinationhostname ~= \"\"\"(?is)^.*mega\\\\x2enz$\"\"\" or ev_destinationhostname ~= \"\"\"(?is)^.*onrender\\\\x2ecom$\"\"\" or ev_destinationhostname ~= \"\"\"(?is)^.*pages\\\\x2edev$\"\"\" or ev_destinationhostname ~= \"\"\"(?is)^.*paste\\\\x2eee$\"\"\" or ev_destinationhostname ~= \"\"\"(?is)^.*pastebin\\\\x2ecom$\"\"\" or ev_destinationhostname ~= \"\"\"(?is)^.*pastebin\\\\x2epl$\"\"\" or ev_destinationhostname ~= \"\"\"(?is)^.*pastetext\\\\x2enet$\"\"\" or ev_destinationhostname ~= \"\"\"(?is)^.*pixeldrain\\\\x2ecom$\"\"\" or ev_destinationhostname ~= \"\"\"(?is)^.*privatlab\\\\x2ecom$\"\"\" or ev_destinationhostname ~= \"\"\"(?is)^.*privatlab\\\\x2enet$\"\"\" or ev_destinationhostname ~= \"\"\"(?is)^.*send\\\\x2eexploit\\\\x2ein$\"\"\" or ev_destinationhostname ~= \"\"\"(?is)^.*sendspace\\\\x2ecom$\"\"\" or ev_destinationhostname ~= \"\"\"(?is)^.*storage\\\\x2egoogleapis\\\\x2ecom$\"\"\" or ev_destinationhostname ~= \"\"\"(?is)^.*storjshare\\\\x2eio$\"\"\" or ev_destinationhostname ~= \"\"\"(?is)^.*supabase\\\\x2eco$\"\"\" or ev_destinationhostname ~= \"\"\"(?is)^.*temp\\\\x2esh$\"\"\" or ev_destinationhostname ~= \"\"\"(?is)^.*transfer\\\\x2esh$\"\"\" or ev_destinationhostname ~= \"\"\"(?is)^.*trycloudflare\\\\x2ecom$\"\"\" or ev_destinationhostname ~= \"\"\"(?is)^.*ufile\\\\x2eio$\"\"\" or ev_destinationhostname ~= \"\"\"(?is)^.*w3spaces\\\\x2ecom$\"\"\" or ev_destinationhostname ~= \"\"\"(?is)^.*workers\\\\x2edev$\"\"\" or ev_destinationhostname ~= \"\"\"(?is)^.*x0\\\\x2eat$\"\"\"))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/network_connection/net_connection_win_susp_file_sharing_domains_susp_folders.yml | Autoria Florian Roth (Nextron Systems), Nasreddine Bencherchali (Nextron Systems)",
+    "alert_name": "WIN_Network Communication Initiated To File Sharing Domains From Process Located In Suspicious Folder",
+    "alert_category": "OTHER",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Network Communication Initiated To File Sharing Domains From Process Located In Suspicious Folder. Endpoint $agent_hostname . Autoria da regra Sigma Florian Roth (Nextron Systems), Nasreddine Bencherchali (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0011 - Command and Control": [
+        "T1105 - Ingress Tool Transfer"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

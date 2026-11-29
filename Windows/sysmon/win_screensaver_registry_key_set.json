@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 500456,
+    "name": "WIN_ScreenSaver Registry Key Set",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 13. Campos EventData nomeados: Details, Image, TargetObject.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 13\n| alter ev_details = json_extract_scalar(action_evtlog_data_fields, \"$.Details\")\n| alter ev_image = json_extract_scalar(action_evtlog_data_fields, \"$.Image\")\n| alter ev_targetobject = json_extract_scalar(action_evtlog_data_fields, \"$.TargetObject\")\n| filter ((ev_image != null and ev_image ~= \"\"\"(?is)^.*\\\\x5crundll32\\\\x2eexe$\"\"\") and ((ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cControl Panel\\\\x5cDesktop\\\\x5cSCRNSAVE\\\\x2eEXE.*$\"\"\") and (ev_details != null and ev_details ~= \"\"\"(?is)^.*\\\\x2escr$\"\"\")) and (not ((ev_details != null and (ev_details ~= \"\"\"(?is)^.*C:\\\\x5cWindows\\\\x5cSystem32\\\\x5c.*$\"\"\" or ev_details ~= \"\"\"(?is)^.*C:\\\\x5cWindows\\\\x5cSysWOW64\\\\x5c.*$\"\"\")))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/registry/registry_set/registry_set_scr_file_executed_by_rundll32.yml | Autoria Jose Luis Sanchez Martinez (@Joseliyo_Jstnk)",
+    "alert_name": "WIN_ScreenSaver Registry Key Set",
+    "alert_category": "EVASION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra ScreenSaver Registry Key Set. Endpoint $agent_hostname . Autoria da regra Sigma Jose Luis Sanchez Martinez (@Joseliyo_Jstnk).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0005 - Stealth": [
+        "T1218.011 - System Binary Proxy Execution: Rundll32"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

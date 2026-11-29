@@ -1,2 +1,0 @@
-id_catalogo,titulo,fonte,status,arquivo,licenca,autoria,url_origem
-a22a6fc709c68810,Tracebit Alert,Panther Rules,Avaliar dependências,References/Tracebit/alert/tracebit-alert-a22a6fc709c68810.json,Apache-2.0,,https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/tracebit_rules/tracebit_alert.yml

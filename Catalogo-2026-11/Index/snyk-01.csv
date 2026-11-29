@@ -1,2 +1,0 @@
-id_catalogo,titulo,fonte,status,arquivo,licenca,autoria,url_origem
-5267c01d961db1c1,Snyk System SSO Settings Changed,Panther Rules,Avaliar dependências,References/Snyk/groupaudit/snyk-system-sso-settings-changed-5267c01d961db1c1.json,Apache-2.0,,https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/snyk_rules/snyk_system_sso.yml

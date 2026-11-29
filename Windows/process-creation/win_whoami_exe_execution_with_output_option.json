@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 500311,
+    "name": "WIN_Whoami.EXE Execution With Output Option",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter agent_os_type = ENUM.AGENT_OS_WINDOWS\n| filter event_type = ENUM.PROCESS and event_sub_type = ENUM.PROCESS_START\n| alter pe_original_name = action_process_file_info -> original_name\n| filter ((((action_process_image_path != null and action_process_image_path ~= \"\"\"(?is)^.*\\\\x5cwhoami\\\\x2eexe$\"\"\") or (pe_original_name != null and pe_original_name = \"whoami.exe\")) and (action_process_image_command_line != null and (action_process_image_command_line contains \" /FO CSV\" or action_process_image_command_line contains \" -FO CSV\"))) or (action_process_image_command_line != null and action_process_image_command_line ~= \"\"\"(?is)^.*whoami.*>.*$\"\"\"))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_whoami_output.yml | Autoria Florian Roth (Nextron Systems), Nasreddine Bencherchali (Nextron Systems)",
+    "alert_name": "WIN_Whoami.EXE Execution With Output Option",
+    "alert_category": "DISCOVERY",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Whoami.EXE Execution With Output Option. Endpoint $agent_hostname . Autoria da regra Sigma Florian Roth (Nextron Systems), Nasreddine Bencherchali (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0007 - Discovery": [
+        "T1033 - System Owner/User Discovery"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

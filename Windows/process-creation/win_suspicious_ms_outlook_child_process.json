@@ -1,0 +1,54 @@
+[
+  {
+    "rule_id": 500163,
+    "name": "WIN_Suspicious MS Outlook Child Process",
+    "severity": "SEV_020_LOW",
+    "xql_query": "// Criação de processo em xdr_data. O pai corresponde ao processo pai registrado pelo SO. Validar cobertura do agente, campos nulos, escopo dos índices Elastic e intervalo original no Query Center.\nconfig case_sensitive = true\n| dataset = xdr_data\n| filter event_type = ENUM.PROCESS and event_sub_type = ENUM.PROCESS_START\n| filter (((agent_os_type = ENUM.AGENT_OS_WINDOWS) and (os_actor_process_image_name ~= \"\"\"(?is)\\\\Aoutlook\\\\.exe\\\\z\"\"\")) and (action_process_image_name ~= \"\"\"(?is)\\\\AMicrosoft\\\\.Workflow\\\\.Compiler\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Aarp\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Aatbroker\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Abginfo\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Abitsadmin\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Acdb\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Acertutil\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Acmd\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Acmstp\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Acscript\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Acsi\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Adnx\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Adsget\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Adsquery\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Aforfiles\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Afsi\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Aftp\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Agpresult\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Ahostname\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Aieexec\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Aiexpress\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Ainstallutil\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Aipconfig\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Amshta\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Amsxsl\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Anbtstat\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Anet\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Anet1\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Anetsh\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Anetstat\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Anltest\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Aodbcconf\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Aping\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Apowershell\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Apwsh\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Aqprocess\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Aquser\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Aqwinsta\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Arcsi\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Areg\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Aregasm\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Aregsvcs\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Aregsvr32\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Asc\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Aschtasks\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Asysteminfo\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Atasklist\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Atracert\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Awhoami\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Awmic\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Awscript\\\\.exe\\\\z\"\"\" or action_process_image_name ~= \"\"\"(?is)\\\\Axwizard\\\\.exe\\\\z\"\"\"))\n| fields _time, agent_hostname, agent_os_type, action_process_image_name, action_process_image_path, action_process_image_command_line, os_actor_process_image_name, os_actor_process_image_path, os_actor_process_command_line",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Elastic Detection Rules (Elastic-2.0). Origem https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/initial_access_suspicious_ms_outlook_child_process.toml | Autoria Elastic",
+    "alert_name": "WIN_Suspicious MS Outlook Child Process",
+    "alert_category": "INFILTRATION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Suspicious MS Outlook Child Process.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0001 - Initial Access": [
+        "T1566 - Phishing",
+        "T1566.001 - Phishing: Spearphishing Attachment"
+      ],
+      "TA0002 - Execution": [
+        "T1059 - Command and Scripting Interpreter",
+        "T1059.001 - Command and Scripting Interpreter: PowerShell",
+        "T1059.003 - Command and Scripting Interpreter: Windows Command Shell",
+        "T1204 - User Execution",
+        "T1204.002 - User Execution: Malicious File"
+      ],
+      "TA0005 - Stealth": [
+        "T1218 - System Binary Proxy Execution",
+        "T1218.003 - System Binary Proxy Execution: CMSTP",
+        "T1218.004 - System Binary Proxy Execution: InstallUtil",
+        "T1218.005 - System Binary Proxy Execution: Mshta",
+        "T1218.008 - System Binary Proxy Execution: Odbcconf",
+        "T1218.009 - System Binary Proxy Execution: Regsvcs/Regasm",
+        "T1218.010 - System Binary Proxy Execution: Regsvr32"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

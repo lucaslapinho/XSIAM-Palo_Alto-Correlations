@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 501924,
+    "name": "WIN_Kavremover Dropped Binary LOLBIN Usage",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: CommandLine, ParentImage.\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter event_type = ENUM.EVENT_LOG\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 1\n| alter sm_commandline = json_extract_scalar(action_evtlog_data_fields, \"$.CommandLine\")\n| alter sm_parentimage = json_extract_scalar(action_evtlog_data_fields, \"$.ParentImage\")\n| filter ((sm_commandline != null and sm_commandline contains \" run run-cmd \") and (not ((sm_parentimage != null and (sm_parentimage ~= \"\"\"(?is)^.*\\\\x5ccleanapi\\\\x2eexe$\"\"\" or sm_parentimage ~= \"\"\"(?is)^.*\\\\x5ckavremover\\\\x2eexe$\"\"\")))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_kavremover_uncommon_execution.yml | Autoria Nasreddine Bencherchali (Nextron Systems)",
+    "alert_name": "WIN_Kavremover Dropped Binary LOLBIN Usage",
+    "alert_category": "EXECUTION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Kavremover Dropped Binary LOLBIN Usage. Endpoint $agent_hostname . Autoria da regra Sigma Nasreddine Bencherchali (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0002 - Execution": [
+        "T1127 - Trusted Developer Utilities Proxy Execution"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

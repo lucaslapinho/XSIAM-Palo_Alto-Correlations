@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 501775,
+    "name": "WIN_Windows Defender Configuration Changes",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Windows Defender no preset xdr_event_log, Event ID 5007. Campos EventData nomeados: NewValue.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Windows Defender\"\n| alter ev_newvalue = coalesce(json_extract_scalar(action_evtlog_data_fields, \"$.NewValue\"), to_string(action_evtlog_data_fields -> [\"New Value\"]))\n| filter ((action_evtlog_event_id != null and action_evtlog_event_id = 5007) and (ev_newvalue != null and (ev_newvalue ~= \"\"\"(?is)^.*\\\\x5cWindows Defender\\\\x5cDisableAntiSpyware .*$\"\"\" or ev_newvalue ~= \"\"\"(?is)^.*\\\\x5cWindows Defender\\\\x5cScan\\\\x5cDisableRemovableDriveScanning .*$\"\"\" or ev_newvalue ~= \"\"\"(?is)^.*\\\\x5cWindows Defender\\\\x5cScan\\\\x5cDisableScanningMappedNetworkDrivesForFullScan .*$\"\"\" or ev_newvalue ~= \"\"\"(?is)^.*\\\\x5cWindows Defender\\\\x5cSpyNet\\\\x5cDisableBlockAtFirstSeen .*$\"\"\" or ev_newvalue ~= \"\"\"(?is)^.*\\\\x5cReal-Time Protection\\\\x5cSpyNetReporting .*$\"\"\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/windefend/win_defender_suspicious_features_tampering.yml | Autoria Nasreddine Bencherchali (Nextron Systems)",
+    "alert_name": "WIN_Windows Defender Configuration Changes",
+    "alert_category": "TAMPERING",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Windows Defender Configuration Changes. Endpoint $agent_hostname . Autoria da regra Sigma Nasreddine Bencherchali (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0112 - Defense Impairment": [
+        "T1685 - Disable or Modify Tools"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

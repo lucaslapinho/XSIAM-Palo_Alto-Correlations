@@ -1,0 +1,40 @@
+[
+  {
+    "rule_id": 501652,
+    "name": "WIN_Potentially Suspicious Desktop Background Change Via Registry",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 13. Campos EventData nomeados: Details, Image, TargetObject.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 13\n| alter ev_details = json_extract_scalar(action_evtlog_data_fields, \"$.Details\")\n| alter ev_image = json_extract_scalar(action_evtlog_data_fields, \"$.Image\")\n| alter ev_targetobject = json_extract_scalar(action_evtlog_data_fields, \"$.TargetObject\")\n| filter ((ev_targetobject != null and (ev_targetobject ~= \"\"\"(?is)^.*Control Panel\\\\x5cDesktop.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*CurrentVersion\\\\x5cPolicies\\\\x5cActiveDesktop.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*CurrentVersion\\\\x5cPolicies\\\\x5cSystem.*$\"\"\")) and (((ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*NoChangingWallpaper$\"\"\") and (ev_details != null and ev_details = \"DWORD (0x00000001)\")) or (ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cWallpaper$\"\"\") or ((ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cWallpaperStyle$\"\"\") and (ev_details != null and ev_details = \"2\"))) and (not (((ev_image != null and ev_image ~= \"\"\"(?is)^.*\\\\x5csvchost\\\\x2eexe$\"\"\") or ((ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cControl Panel\\\\x5cDesktop\\\\x5cWallpaper$\"\"\") and (ev_details != null and ev_details = \"(Empty)\")) or (ev_image != null and ev_image ~= \"\"\"(?is)^.*C:\\\\x5cWindows\\\\x5cExplorer\\\\x2eEXE$\"\"\")))) and (not (((ev_image != null and (ev_image ~= \"\"\"(?is)^C:\\\\x5cProgram Files\\\\x5cAmazon\\\\x5cEC2Launch\\\\x5cEC2Launch\\\\x2eexe$\"\"\" or ev_image ~= \"\"\"(?is)^C:\\\\x5cProgram Files \\\\x28x86\\\\x29\\\\x5cAmazon\\\\x5cEC2Launch\\\\x5cEC2Launch\\\\x2eexe$\"\"\")) and (ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cControl Panel\\\\x5cDesktop\\\\x5cWallpaper$\"\"\")))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/registry/registry_set/registry_set_desktop_background_change.yml | Autoria Nasreddine Bencherchali (Nextron Systems), Stephen Lincoln @slincoln-aiq (AttackIQ)",
+    "alert_name": "WIN_Potentially Suspicious Desktop Background Change Via Registry",
+    "alert_category": "PERSISTENCE",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Potentially Suspicious Desktop Background Change Via Registry. Endpoint $agent_hostname . Autoria da regra Sigma Nasreddine Bencherchali (Nextron Systems), Stephen Lincoln @slincoln-aiq (AttackIQ).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0003 - Persistence": [
+        "T1112 - Modify Registry"
+      ],
+      "TA0040 - Impact": [
+        "T1491.001 - Defacement: Internal Defacement"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "cf5a51d3d46f8a62",
+  "titulo": "Nslookup Execution",
+  "origem": {
+    "id": "6172.15053",
+    "fonte": "Anvilogic Forge",
+    "url": "https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/endpoint/nslookup_execution/nslookup_execution-snowflake-crowdstrikefdr_process.yml",
+    "licenca": "GPL-3.0-only"
+  },
+  "plataforma": "Windows",
+  "servico": "Criacao de Processo",
+  "status": "Referência • XQL idêntica",
+  "motivo": "O predicado XQL é idêntico ao da correlação referenciada.",
+  "correlacao_relacionada": "Windows/process-creation/win_multiple_nslookup_commands.json"
+}

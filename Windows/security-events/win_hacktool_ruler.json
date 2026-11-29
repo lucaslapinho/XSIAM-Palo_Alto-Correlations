@@ -1,0 +1,46 @@
+[
+  {
+    "rule_id": 501814,
+    "name": "WIN_Hacktool Ruler",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer o dataset microsoft_windows_raw e ingestão do canal Security com event_id e provider_name. Conferir chaves do payload em event_data/user_data: Workstation, WorkstationName.\nconfig case_sensitive = false\n| dataset = microsoft_windows_raw\n| filter channel = \"Security\"\n| alter ev_id = to_integer(event_id)\n| alter ev_workstation = to_string(coalesce(event_data -> Workstation, user_data -> Workstation))\n| alter ev_workstationname = to_string(coalesce(event_data -> WorkstationName, user_data -> WorkstationName))\n| filter (((ev_id != null and ev_id = 4776) and (ev_workstation != null and ev_workstation = \"RULER\")) or ((ev_id != null and (ev_id = 4624 or ev_id = 4625)) and (ev_workstationname != null and ev_workstationname = \"RULER\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/win_security_alert_ruler.yml | Autoria Florian Roth (Nextron Systems)",
+    "alert_name": "WIN_Hacktool Ruler",
+    "alert_category": "DISCOVERY",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Hacktool Ruler. Autoria da regra Sigma Florian Roth (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0007 - Discovery": [
+        "T1087 - Account Discovery"
+      ],
+      "TA0009 - Collection": [
+        "T1114 - Email Collection"
+      ],
+      "TA0002 - Execution": [
+        "T1059 - Command and Scripting Interpreter"
+      ],
+      "TA0008 - Lateral Movement": [
+        "T1550.002 - Use Alternate Authentication Material: Pass the Hash"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

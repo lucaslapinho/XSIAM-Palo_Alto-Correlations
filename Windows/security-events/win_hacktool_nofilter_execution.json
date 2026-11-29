@@ -1,0 +1,38 @@
+[
+  {
+    "rule_id": 500078,
+    "name": "WIN_HackTool - NoFilter Execution",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer o dataset microsoft_windows_raw e ingestão do canal Security com event_id e provider_name. Conferir chaves do payload em event_data/user_data: FilterName, ProviderContextName.\nconfig case_sensitive = false\n| dataset = microsoft_windows_raw\n| filter channel = \"Security\"\n| alter ev_id = to_integer(event_id)\n| alter ev_filtername = to_string(coalesce(event_data -> FilterName, user_data -> FilterName))\n| alter ev_providercontextname = to_string(coalesce(event_data -> ProviderContextName, user_data -> ProviderContextName))\n| filter (((ev_id != null and ev_id = 5447) and (ev_filtername != null and ev_filtername contains \"RonPolicy\")) or ((ev_id != null and ev_id = 5449) and (ev_providercontextname != null and ev_providercontextname contains \"RonPolicy\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/win_security_hktl_nofilter.yml | Autoria Stamatis Chatzimangou (st0pp3r)",
+    "alert_name": "WIN_HackTool - NoFilter Execution",
+    "alert_category": "PRIVILEGE_ESCALATION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra HackTool - NoFilter Execution. Autoria da regra Sigma Stamatis Chatzimangou (st0pp3r).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0004 - Privilege Escalation": [
+        "T1134 - Access Token Manipulation",
+        "T1134.001 - Access Token Manipulation: Token Impersonation/Theft"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

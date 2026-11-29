@@ -1,0 +1,2 @@
+id_catalogo,titulo,fonte,status,arquivo,licenca,autoria,url_origem
+c11c3c0e7d1a3d02,Suspicious SQL Error Messages,Sigma Rules,Avaliar dependências,docs/catalogo/References/Sql/application/suspicious-sql-error-messages-c11c3c0e7d1a3d02.json,DRL-1.1,Bjoern Kimminich,https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/sql/app_sqlinjection_errors.yml

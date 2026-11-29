@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 502489,
+    "name": "WIN_HackTool - SharpMove Tool Execution",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter agent_os_type = ENUM.AGENT_OS_WINDOWS\n| filter event_type = ENUM.PROCESS and event_sub_type = ENUM.PROCESS_START\n| alter pe_original_name = action_process_file_info -> original_name\n| filter (((action_process_image_path != null and action_process_image_path ~= \"\"\"(?is)^.*\\\\x5cSharpMove\\\\x2eexe$\"\"\") or (pe_original_name != null and pe_original_name = \"SharpMove.exe\")) or ((action_process_image_command_line != null and action_process_image_command_line contains \"computername=\") and (action_process_image_command_line != null and (action_process_image_command_line contains \"action=create\" or action_process_image_command_line contains \"action=dcom\" or action_process_image_command_line contains \"action=executevbs\" or action_process_image_command_line contains \"action=hijackdcom\" or action_process_image_command_line contains \"action=modschtask\" or action_process_image_command_line contains \"action=modsvc\" or action_process_image_command_line contains \"action=query\" or action_process_image_command_line contains \"action=scm\" or action_process_image_command_line contains \"action=startservice\" or action_process_image_command_line contains \"action=taskscheduler\"))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_hktl_sharpmove.yml | Autoria Luca Di Bartolomeo (CrimpSec)",
+    "alert_name": "WIN_HackTool - SharpMove Tool Execution",
+    "alert_category": "LATERAL_MOVEMENT",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra HackTool - SharpMove Tool Execution. Endpoint $agent_hostname . Autoria da regra Sigma Luca Di Bartolomeo (CrimpSec).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0008 - Lateral Movement": [
+        "T1021.002 - Remote Services: SMB/Windows Admin Shares"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

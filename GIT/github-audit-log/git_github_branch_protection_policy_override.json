@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 501760,
+    "name": "GIT_GitHub Branch Protection Policy Override",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// GitHub.Audit em github_github_audit_raw. Predicado de evento conferido com 2 fixtures Panther. Deduplicação e destino do alerta dependem da implantação.\nconfig case_sensitive = true\n| dataset = github_github_audit_raw\n| filter (action != null and action = \"\"\"protected_branch.policy_override\"\"\")",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Panther Rules (Apache-2.0). Origem https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/github_rules/github_branch_policy_override.yml",
+    "alert_name": "GIT_GitHub Branch Protection Policy Override",
+    "alert_category": "INFILTRATION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra GitHub Branch Protection Policy Override.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0001 - Initial Access": [
+        "T1195 - Supply Chain Compromise"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

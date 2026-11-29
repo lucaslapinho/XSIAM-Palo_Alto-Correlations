@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 502528,
+    "name": "EMAIL_Link: Suspicious URL path with binary character sequence",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// REQUER INGESTÃO PERSONALIZADA de uma mensagem Sublime MDM completa por linha no dataset proposto sublime_mdm_raw; _raw_log deve conter o JSON do MDM. A ingestão e o esquema não foram verificados no tenant.\nconfig case_sensitive = true\n| dataset = sublime_mdm_raw\n| alter mdm_type_inbound = json_extract_scalar(_raw_log, \"$.type.inbound\")\n| alter mdm_item = json_extract_array(_raw_log, \"$.body.links\")\n| arrayexpand mdm_item\n| alter mdm_item_href_url_path = json_extract_scalar(mdm_item, \"$.href_url.path\")\n| filter mdm_type_inbound = \"true\" and (mdm_item_href_url_path ~= \"\"\"^(?s:.*)(?:^\\\\/[0-9][A-Z][a-z0-9]+\\\\-[a-z0-9]+[01]{5}$)(?s:.*)$\"\"\")\n| fields _time, _raw_log\n| dedup _raw_log",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sublime Rules (MIT). Origem https://github.com/sublime-security/sublime-rules/blob/3a794509068cd2856dd2e371ce112dc3803e855a/detection-rules/link_sus_binary_path.yml",
+    "alert_name": "EMAIL_Link: Suspicious URL path with binary character sequence",
+    "alert_category": "INFILTRATION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Link: Suspicious URL path with binary character sequence.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0001 - Initial Access": [
+        "T1566 - Phishing"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

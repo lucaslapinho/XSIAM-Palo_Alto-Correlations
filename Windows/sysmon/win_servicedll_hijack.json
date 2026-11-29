@@ -1,0 +1,40 @@
+[
+  {
+    "rule_id": 500082,
+    "name": "WIN_ServiceDll Hijack",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 13. Campos EventData nomeados: Details, Image, TargetObject.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 13\n| alter ev_details = json_extract_scalar(action_evtlog_data_fields, \"$.Details\")\n| alter ev_image = json_extract_scalar(action_evtlog_data_fields, \"$.Image\")\n| alter ev_targetobject = json_extract_scalar(action_evtlog_data_fields, \"$.TargetObject\")\n| filter (((ev_targetobject != null and (ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cSystem\\\\x5c.*$\"\"\" and ev_targetobject contains \"ControlSet\" and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cServices\\\\x5c.*$\"\"\")) and (ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cParameters\\\\x5cServiceDll$\"\"\")) and (not (((ev_details != null and ev_details ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5csystem32\\\\x5cspool\\\\x5cdrivers\\\\x5cx64\\\\x5c3\\\\x5cPrintConfig\\\\x2edll$\"\"\") or ((ev_image != null and ev_image ~= \"\"\"(?is)^.*\\\\x5cregsvr32\\\\x2eexe$\"\"\") and (ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cServices\\\\x5cPrintNotify\\\\x5cParameters\\\\x5cServiceDll$\"\"\") and (ev_details != null and ev_details ~= \"\"\"(?is)^C:\\\\x5cWINDOWS\\\\x5cSystem32\\\\x5cDriverStore\\\\x5cFileRepository\\\\x5c.*$\"\"\") and (ev_details != null and ev_details ~= \"\"\"(?is)^.*\\\\x5carm64\\\\x5cPrintConfig\\\\x2edll$\"\"\")) or ((ev_image != null and ev_image ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5csystem32\\\\x5clsass\\\\x2eexe$\"\"\") and (ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cServices\\\\x5cNTDS\\\\x5cParameters\\\\x5cServiceDll$\"\"\") and (ev_details != null and ev_details ~= \"\"\"(?is)^%%systemroot%%\\\\x5csystem32\\\\x5cntdsa\\\\x2edll$\"\"\")) or (ev_image != null and ev_image ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSystem32\\\\x5cpoqexec\\\\x2eexe$\"\"\")))) and (not (((ev_image != null and ev_image ~= \"\"\"(?is)^.*\\\\x5cregsvr32\\\\x2eexe$\"\"\") and (ev_details != null and ev_details ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSystem32\\\\x5cSTAgent\\\\x2edll$\"\"\")))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/registry/registry_set/registry_set_servicedll_hijack.yml | Autoria frack113",
+    "alert_name": "WIN_ServiceDll Hijack",
+    "alert_category": "PERSISTENCE",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra ServiceDll Hijack. Endpoint $agent_hostname . Autoria da regra Sigma frack113.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0003 - Persistence": [
+        "T1543.003 - Create or Modify System Process: Windows Service"
+      ],
+      "TA0004 - Privilege Escalation": [
+        "T1543.003 - Create or Modify System Process: Windows Service"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

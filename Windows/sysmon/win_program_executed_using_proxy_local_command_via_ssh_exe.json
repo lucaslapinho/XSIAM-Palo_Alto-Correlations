@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 500054,
+    "name": "WIN_Program Executed Using Proxy/Local Command Via SSH.EXE",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: CommandLine, Hashes, Image, ParentImage, Product.\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter event_type = ENUM.EVENT_LOG\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 1\n| alter sm_commandline = json_extract_scalar(action_evtlog_data_fields, \"$.CommandLine\")\n| alter sm_hashes = json_extract_scalar(action_evtlog_data_fields, \"$.Hashes\")\n| alter sm_image = json_extract_scalar(action_evtlog_data_fields, \"$.Image\")\n| alter sm_parentimage = json_extract_scalar(action_evtlog_data_fields, \"$.ParentImage\")\n| alter sm_product = json_extract_scalar(action_evtlog_data_fields, \"$.Product\")\n| filter ((sm_parentimage != null and sm_parentimage ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSystem32\\\\x5cOpenSSH\\\\x5csshd\\\\x2eexe$\"\"\") or (((sm_image != null and sm_image ~= \"\"\"(?is)^.*\\\\x5cssh\\\\x2eexe$\"\"\") or (sm_product != null and sm_product = \"OpenSSH for Windows\") or (sm_hashes != null and (sm_hashes contains \"IMPHASH=55b4964d29aad5438b9e950052dbbbc0\" or sm_hashes contains \"IMPHASH=334d66c33503ccbf647c15b47c27eef4\" or sm_hashes contains \"IMPHASH=27b0da080ef92afb37983d30d839141e\" or sm_hashes contains \"IMPHASH=977eb4c263d384e47daa0712d34713ab\" or sm_hashes contains \"IMPHASH=3eaadce9ae43d5a918bb082065815c3b\" or sm_hashes contains \"IMPHASH=980fe6cf0d996ab1eedf877222e722aa\" or sm_hashes contains \"IMPHASH=5f959422308ac3d721010d66647e100e\" or sm_hashes contains \"IMPHASH=a49aaa3d03d1cd9c8dc7fca60f7f480b\" or sm_hashes contains \"IMPHASH=dd335f759b6d5d6a8382b71dd9d65791\"))) and ((sm_commandline != null and sm_commandline contains \"ProxyCommand=\") or (sm_commandline != null and (sm_commandline contains \"PermitLocalCommand=yes\" and sm_commandline contains \" LocalCommand\")))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_ssh_proxy_execution.yml | Autoria frack113, Nasreddine Bencherchali",
+    "alert_name": "WIN_Program Executed Using Proxy/Local Command Via SSH.EXE",
+    "alert_category": "EVASION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Program Executed Using Proxy/Local Command Via SSH.EXE. Endpoint $agent_hostname . Autoria da regra Sigma frack113, Nasreddine Bencherchali.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0005 - Stealth": [
+        "T1218 - System Binary Proxy Execution"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

@@ -1,2 +1,0 @@
-id_catalogo,titulo,fonte,status,arquivo,licenca,autoria,url_origem
-b9e8aabe8454676f,Python SQL Exceptions,Sigma Rules,Avaliar dependências,References/Python/application/python-sql-exceptions-b9e8aabe8454676f.json,DRL-1.1,Thomas Patzke,https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/python/app_python_sql_exceptions.yml

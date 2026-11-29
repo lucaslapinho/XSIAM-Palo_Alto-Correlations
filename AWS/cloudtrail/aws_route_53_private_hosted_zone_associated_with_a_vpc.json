@@ -1,0 +1,50 @@
+[
+  {
+    "rule_id": 501304,
+    "name": "AWS_Route 53 Private Hosted Zone Associated With a VPC",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// CloudTrail em amazon_aws_raw; confirmar projeção de campos e tipos do JSON. Semântica de event.outcome segundo o pipeline aws.cloudtrail da Elastic; aplicar intervalo original no Query Center.\nconfig case_sensitive = true\n| dataset = amazon_aws_raw\n| filter eventSource != null and eventName != null\n| alter login_result = json_extract_scalar(responseElements, \"$.ConsoleLogin\")\n| alter outcome = if(eventName = \"ConsoleLogin\" and login_result != null, lowercase(login_result), if(errorCode != null or errorMessage != null, \"failure\", \"success\"))\n| filter (eventSource != null and eventSource = \"route53.amazonaws.com\") and (eventName != null and eventName = \"AssociateVPCWithHostedZone\") and outcome = \"success\" and not (((userAgent != null and userAgent contains \"Terraform\") or (userAgent != null and userAgent contains \"Pulumi\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Elastic Detection Rules (Elastic-2.0). Origem https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/persistence_route_53_hosted_zone_associated_with_a_vpc.toml | Autoria Austin Songer, Elastic",
+    "alert_name": "AWS_Route 53 Private Hosted Zone Associated With a VPC",
+    "alert_category": "PERSISTENCE",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra AWS Route 53 Private Hosted Zone Associated With a VPC. Operação $eventName .",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0003 - Persistence": [
+        "T1098 - Account Manipulation"
+      ],
+      "TA0004 - Privilege Escalation": [
+        "T1098 - Account Manipulation"
+      ],
+      "TA0042 - Resource Development": [
+        "T1583 - Acquire Infrastructure",
+        "T1583.001 - Acquire Infrastructure: Domains"
+      ],
+      "TA0006 - Credential Access": [
+        "T1557 - Adversary-in-the-Middle"
+      ],
+      "TA0009 - Collection": [
+        "T1557 - Adversary-in-the-Middle"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

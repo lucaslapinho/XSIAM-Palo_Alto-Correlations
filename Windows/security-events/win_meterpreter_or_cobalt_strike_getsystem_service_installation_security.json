@@ -1,0 +1,38 @@
+[
+  {
+    "rule_id": 500543,
+    "name": "WIN_Meterpreter or Cobalt Strike Getsystem Service Installation - Security",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Security-Auditing no preset xdr_event_log, Event ID 4697. Campos EventData nomeados: ServiceFileName.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Security-Auditing\"\n| alter ev_servicefilename = json_extract_scalar(action_evtlog_data_fields, \"$.ServiceFileName\")\n| filter ((action_evtlog_event_id != null and action_evtlog_event_id = 4697) and (((ev_servicefilename != null and (ev_servicefilename contains \"/c\" and ev_servicefilename contains \"echo\" and ev_servicefilename ~= \"\"\"(?is)^.*\\\\x5cpipe\\\\x5c.*$\"\"\")) and (ev_servicefilename != null and (ev_servicefilename contains \"cmd\" or ev_servicefilename contains \"%COMSPEC%\"))) or (ev_servicefilename != null and (ev_servicefilename contains \"rundll32\" and ev_servicefilename contains \".dll,a\" and ev_servicefilename contains \"/p:\")) or (ev_servicefilename != null and ev_servicefilename ~= \"\"\"(?is)^\\\\x5c\\\\x5c127\\\\x2e0\\\\x2e0\\\\x2e1\\\\x5cADMIN\\\\x24\\\\x5c.*$\"\"\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/win_security_meterpreter_or_cobaltstrike_getsystem_service_install.yml | Autoria Teymur Kheirkhabarov, Ecco, Florian Roth (Nextron Systems)",
+    "alert_name": "WIN_Meterpreter or Cobalt Strike Getsystem Service Installation - Security",
+    "alert_category": "PRIVILEGE_ESCALATION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Meterpreter or Cobalt Strike Getsystem Service Installation - Security. Endpoint $agent_hostname . Autoria da regra Sigma Teymur Kheirkhabarov, Ecco, Florian Roth (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0004 - Privilege Escalation": [
+        "T1134.001 - Access Token Manipulation: Token Impersonation/Theft",
+        "T1134.002 - Access Token Manipulation: Create Process with Token"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

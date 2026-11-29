@@ -1,0 +1,40 @@
+[
+  {
+    "rule_id": 501446,
+    "name": "WIN_New Kernel Driver Via SC.EXE",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Telemetria de início de processo Cortex EDR (windows).\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter agent_os_type = ENUM.AGENT_OS_WINDOWS\n| filter event_type = ENUM.PROCESS and event_sub_type = ENUM.PROCESS_START\n| filter (((action_process_image_path != null and action_process_image_path ~= \"\"\"(?is)^.*\\\\x5csc\\\\x2eexe$\"\"\") and (action_process_image_command_line != null and (action_process_image_command_line contains \"create\" or action_process_image_command_line contains \"config\")) and (action_process_image_command_line != null and (action_process_image_command_line contains \"binPath\" and action_process_image_command_line contains \"type\" and action_process_image_command_line contains \"kernel\"))) and (not (((action_process_image_command_line != null and (action_process_image_command_line contains \"create netprotection_network_filter\" and action_process_image_command_line contains \"type= kernel start= \" and action_process_image_command_line ~= \"\"\"(?is)^.*binPath= System32\\\\x5cdrivers\\\\x5cnetprotection_network_filter.*$\"\"\" and action_process_image_command_line contains \"DisplayName= netprotection_network_filter\" and action_process_image_command_line contains \"group= PNP_TDI tag= yes\")) or (action_process_image_command_line != null and (action_process_image_command_line ~= \"\"\"(?is)^.*create avelam binpath=C:\\\\x5cWindows\\\\x5csystem32\\\\x5cdrivers\\\\x5cavelam\\\\x2esys.*$\"\"\" and action_process_image_command_line contains \"type=kernel start=boot error=critical group=Early-Launch\"))))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_sc_new_kernel_driver.yml | Autoria Nasreddine Bencherchali (Nextron Systems)",
+    "alert_name": "WIN_New Kernel Driver Via SC.EXE",
+    "alert_category": "PERSISTENCE",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra New Kernel Driver Via SC.EXE. Endpoint $agent_hostname . Autoria da regra Sigma Nasreddine Bencherchali (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0003 - Persistence": [
+        "T1543.003 - Create or Modify System Process: Windows Service"
+      ],
+      "TA0004 - Privilege Escalation": [
+        "T1543.003 - Create or Modify System Process: Windows Service"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

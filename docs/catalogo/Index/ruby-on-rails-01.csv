@@ -1,0 +1,2 @@
+id_catalogo,titulo,fonte,status,arquivo,licenca,autoria,url_origem
+d2a986ba0a1a9d95,Ruby on Rails Framework Exceptions,Sigma Rules,Avaliar dependências,docs/catalogo/References/Ruby_On_Rails/application/ruby-on-rails-framework-exceptions-d2a986ba0a1a9d95.json,DRL-1.1,Thomas Patzke,https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/application/ruby/appframework_ruby_on_rails_exceptions.yml

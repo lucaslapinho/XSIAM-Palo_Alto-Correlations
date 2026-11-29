@@ -1,0 +1,33 @@
+[
+  {
+    "rule_id": 500513,
+    "name": "WIN_Mmc LOLBAS Execution Process Spawn",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Predicado por evento no preset; Sysmon Operational EID 1. Requer os campos EventData indicados. Adaptação para uma linha por evento correspondente. O SPL agrupa por chaves e pode suprimir grupos com chave nula; a consulta XQL mantém ocorrências individuais, inclusive com chave de agrupamento ausente. Considera a macro final de tuning padrão sem exclusões locais.\nconfig case_sensitive = true\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 1\n| alter src_parentimage = json_extract_scalar(action_evtlog_data_fields, \"$.ParentImage\"),\n        src_image = json_extract_scalar(action_evtlog_data_fields, \"$.Image\")\n| filter ((src_parentimage != null and (src_parentimage ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?mmc\\\\.exe\\\\z\"\"\")) and (src_image != null and (src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Regsvcs\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Ftp\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?OfflineScannerShell\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Rasautou\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Schtasks\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Xwizard\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Dllhost\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Pnputil\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Atbroker\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Pcwrun\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Ttdinject\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Mshta\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Bitsadmin\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Certoc\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Ieexec\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Microsoft\\\\.Workflow\\\\.Compiler\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Runscripthelper\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Forfiles\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Msbuild\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Register-cimprovider\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Tttracer\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Ie4uinit\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Bash\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Hh\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?SettingSyncHost\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Cmstp\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Mmc\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Stordiag\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Scriptrunner\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Odbcconf\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Extexport\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Msdt\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?WorkFolders\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Diskshadow\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Mavinject\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Regasm\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Gpscript\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Rundll32\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Regsvr32\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Msiexec\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Wuauclt\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Presentationhost\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Wmic\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Runonce\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Syncappvpublishingserver\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Verclsid\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Infdefaultinstall\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Explorer\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Installutil\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Netsh\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Wab\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Dnscmd\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?At\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Pcalua\\\\.exe\\\\z\"\"\" or src_image ~= \"\"\"(?is)\\\\A(?:.*\\\\\\\\)?Msconfig\\\\.exe\\\\z\"\"\")))\n| fields _time, agent_hostname, action_evtlog_provider_name, action_evtlog_event_id, action_evtlog_data_fields",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Splunk Security Content (Apache-2.0). Origem https://github.com/splunk/security_content/blob/c7e80bc553be2e1c18d46e904ff1211343144b95/detections/endpoint/mmc_lolbas_execution_process_spawn.yml | Autoria Mauricio Velazco, Splunk",
+    "alert_name": "WIN_Mmc LOLBAS Execution Process Spawn",
+    "alert_category": "OTHER",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Mmc LOLBAS Execution Process Spawn.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {},
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

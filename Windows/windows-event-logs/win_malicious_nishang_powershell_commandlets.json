@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 500488,
+    "name": "WIN_Malicious Nishang PowerShell Commandlets",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer coleta de Microsoft-Windows-PowerShell/PowerShellCore no preset xdr_event_log, Event ID 4104. Campos EventData nomeados: ScriptBlockText.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name in (\"Microsoft-Windows-PowerShell\", \"PowerShellCore\") and action_evtlog_event_id = 4104\n| alter ev_scriptblocktext = json_extract_scalar(action_evtlog_data_fields, \"$.ScriptBlockText\")\n| filter (ev_scriptblocktext != null and (ev_scriptblocktext contains \"Add-ConstrainedDelegationBackdoor\" or ev_scriptblocktext contains \"Copy-VSS\" or ev_scriptblocktext contains \"Create-MultipleSessions\" or ev_scriptblocktext contains \"DataToEncode\" or ev_scriptblocktext contains \"DNS_TXT_Pwnage\" or ev_scriptblocktext contains \"Do-Exfiltration-Dns\" or ev_scriptblocktext contains \"Download_Execute\" or ev_scriptblocktext contains \"Download-Execute-PS\" or ev_scriptblocktext contains \"DownloadAndExtractFromRemoteRegistry\" or ev_scriptblocktext contains \"DumpCerts\" or ev_scriptblocktext contains \"DumpCreds\" or ev_scriptblocktext contains \"DumpHashes\" or ev_scriptblocktext contains \"Enable-DuplicateToken\" or ev_scriptblocktext contains \"Enable-Duplication\" or ev_scriptblocktext contains \"Execute-Command-MSSQL\" or ev_scriptblocktext contains \"Execute-DNSTXT-Code\" or ev_scriptblocktext contains \"Execute-OnTime\" or ev_scriptblocktext contains \"ExetoText\" or ev_scriptblocktext contains \"exfill\" or ev_scriptblocktext contains \"ExfilOption\" or ev_scriptblocktext contains \"FakeDC\" or ev_scriptblocktext contains \"FireBuster\" or ev_scriptblocktext contains \"FireListener\" or ev_scriptblocktext contains \"Get-Information \" or ev_scriptblocktext contains \"Get-PassHints\" or ev_scriptblocktext contains \"Get-Web-Credentials\" or ev_scriptblocktext contains \"Get-WebCredentials\" or ev_scriptblocktext contains \"Get-WLAN-Keys\" or ev_scriptblocktext contains \"HTTP-Backdoor\" or ev_scriptblocktext contains \"Invoke-AmsiBypass\" or ev_scriptblocktext contains \"Invoke-BruteForce\" or ev_scriptblocktext contains \"Invoke-CredentialsPhish\" or ev_scriptblocktext contains \"Invoke-Decode\" or ev_scriptblocktext contains \"Invoke-Encode\" or ev_scriptblocktext contains \"Invoke-Interceptor\" or ev_scriptblocktext contains \"Invoke-JSRatRegsvr\" or ev_scriptblocktext contains \"Invoke-JSRatRundll\" or ev_scriptblocktext contains \"Invoke-MimikatzWDigestDowngrade\" or ev_scriptblocktext contains \"Invoke-NetworkRelay\" or ev_scriptblocktext contains \"Invoke-PowerShellIcmp\" or ev_scriptblocktext contains \"Invoke-PowerShellUdp\" or ev_scriptblocktext contains \"Invoke-Prasadhak\" or ev_scriptblocktext contains \"Invoke-PSGcat\" or ev_scriptblocktext contains \"Invoke-PsGcatAgent\" or ev_scriptblocktext contains \"Invoke-SessionGopher\" or ev_scriptblocktext contains \"Invoke-SSIDExfil\" or ev_scriptblocktext contains \"LoggedKeys\" or ev_scriptblocktext contains \"Nishang\" or ev_scriptblocktext contains \"NotAllNameSpaces\" or ev_scriptblocktext contains \"Out-CHM\" or ev_scriptblocktext contains \"OUT-DNSTXT\" or ev_scriptblocktext contains \"Out-HTA\" or ev_scriptblocktext contains \"Out-RundllCommand\" or ev_scriptblocktext contains \"Out-SCF\" or ev_scriptblocktext contains \"Out-SCT\" or ev_scriptblocktext contains \"Out-Shortcut\" or ev_scriptblocktext contains \"Out-WebQuery\" or ev_scriptblocktext contains \"Out-Word\" or ev_scriptblocktext contains \"Parse_Keys\" or ev_scriptblocktext contains \"Password-List\" or ev_scriptblocktext contains \"Powerpreter\" or ev_scriptblocktext contains \"Remove-Persistence\" or ev_scriptblocktext contains \"Remove-PoshRat\" or ev_scriptblocktext contains \"Remove-Update\" or ev_scriptblocktext contains \"Run-EXEonRemote\" or ev_scriptblocktext contains \"Set-DCShadowPermissions\" or ev_scriptblocktext contains \"Set-RemotePSRemoting\" or ev_scriptblocktext contains \"Set-RemoteWMI\" or ev_scriptblocktext contains \"Shellcode32\" or ev_scriptblocktext contains \"Shellcode64\" or ev_scriptblocktext contains \"StringtoBase64\" or ev_scriptblocktext contains \"TexttoExe\"))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/powershell/powershell_script/posh_ps_nishang_malicious_commandlets.yml | Autoria Alec Costello",
+    "alert_name": "WIN_Malicious Nishang PowerShell Commandlets",
+    "alert_category": "EXECUTION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Malicious Nishang PowerShell Commandlets. Endpoint $agent_hostname . Autoria da regra Sigma Alec Costello.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0002 - Execution": [
+        "T1059.001 - Command and Scripting Interpreter: PowerShell"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

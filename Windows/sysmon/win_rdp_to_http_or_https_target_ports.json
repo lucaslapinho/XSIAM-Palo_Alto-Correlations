@@ -1,0 +1,40 @@
+[
+  {
+    "rule_id": 501419,
+    "name": "WIN_RDP to HTTP or HTTPS Target Ports",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 3. Campos EventData nomeados: DestinationPort, Image, Initiated, SourcePort.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 3\n| alter ev_destinationport = to_integer(json_extract_scalar(action_evtlog_data_fields, \"$.DestinationPort\"))\n| alter ev_image = json_extract_scalar(action_evtlog_data_fields, \"$.Image\")\n| alter ev_initiated = json_extract_scalar(action_evtlog_data_fields, \"$.Initiated\")\n| alter ev_sourceport = to_integer(json_extract_scalar(action_evtlog_data_fields, \"$.SourcePort\"))\n| filter ((ev_image != null and ev_image ~= \"\"\"(?is)^.*\\\\x5csvchost\\\\x2eexe$\"\"\") and (ev_initiated != null and ev_initiated = \"true\") and (ev_sourceport != null and ev_sourceport = 3389) and (ev_destinationport != null and (ev_destinationport = 80 or ev_destinationport = 443)))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/network_connection/net_connection_win_rdp_to_http.yml | Autoria Florian Roth (Nextron Systems)",
+    "alert_name": "WIN_RDP to HTTP or HTTPS Target Ports",
+    "alert_category": "LATERAL_MOVEMENT",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra RDP to HTTP or HTTPS Target Ports. Endpoint $agent_hostname . Autoria da regra Sigma Florian Roth (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0011 - Command and Control": [
+        "T1572 - Protocol Tunneling"
+      ],
+      "TA0008 - Lateral Movement": [
+        "T1021.001 - Remote Services: Remote Desktop Protocol"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

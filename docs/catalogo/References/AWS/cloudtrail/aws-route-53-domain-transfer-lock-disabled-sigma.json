@@ -1,0 +1,17 @@
+{
+  "schema": "xsiam-catalogue-reference/v1",
+  "id_catalogo": "e3255d0d08e0d01f",
+  "titulo": "AWS Route 53 Domain Transfer Lock Disabled",
+  "origem": {
+    "fonte": "Sigma Rules",
+    "url": "https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/aws/cloudtrail/aws_route_53_domain_transferred_lock_disabled.yml",
+    "licenca": "DRL-1.1",
+    "autoria": "Elastic, Austin Songer @austinsonger"
+  },
+  "plataforma": "AWS",
+  "servico": "cloudtrail",
+  "status": "Referência • variante substituída",
+  "motivo": "A API DisableDomainTransferLock pertence ao Route 53 Domains. O predicado Sigma usava route53.amazonaws.com. A correlação padrão usa route53domains.amazonaws.com e exige resultado bem-sucedido.",
+  "evidencia": "https://docs.aws.amazon.com/eventbridge/latest/ref/events-ref-route53domains.html",
+  "correlacao_relacionada": "AWS/cloudtrail/aws_route_53_domain_transfer_lock_disabled.json"
+}

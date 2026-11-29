@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 500194,
+    "name": "WIN_Rare Remote Thread Creation By Uncommon Source Image",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 8. Campos EventData nomeados: SourceImage, TargetImage.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 8\n| alter ev_sourceimage = json_extract_scalar(action_evtlog_data_fields, \"$.SourceImage\")\n| alter ev_targetimage = json_extract_scalar(action_evtlog_data_fields, \"$.TargetImage\")\n| filter ((ev_sourceimage != null and (ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cbash\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5ccscript\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5ccvtres\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cdefrag\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cdialer\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cdnx\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cesentutl\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cexcel\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cexpand\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cfind\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cfindstr\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cforfiles\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cgpupdate\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5chh\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cinstallutil\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5clync\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cmakecab\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cmDNSResponder\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cmonitoringhost\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cmsbuild\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cmshta\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cmspaint\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5coutlook\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cping\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cprovtool\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cpython\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cregsvr32\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5crobocopy\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5crunonce\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5csapcimc\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5csmartscreen\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cspoolsv\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5ctstheme\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cuserinit\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cvssadmin\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cvssvc\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cw3wp\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cwinscp\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cwinword\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cwmic\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cwscript\\\\x2eexe$\"\"\")) and (not ((((ev_sourceimage != null and (ev_sourceimage ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSystem32\\\\x5cDefrag\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSystem32\\\\x5cmakecab\\\\x2eexe$\"\"\")) and (ev_targetimage != null and ev_targetimage ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSystem32\\\\x5cconhost\\\\x2eexe$\"\"\")) or ((ev_sourceimage != null and ev_sourceimage ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSystem32\\\\x5cprovtool\\\\x2eexe$\"\"\") and (ev_targetimage != null and ev_targetimage ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSystem32\\\\x5csvchost\\\\x2eexe$\"\"\")) or ((ev_sourceimage != null and ev_sourceimage ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSystem32\\\\x5cprovtool\\\\x2eexe$\"\"\") and (ev_targetimage != null and ev_targetimage = \"System\")) or ((ev_sourceimage != null and ev_sourceimage ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSystem32\\\\x5cuserinit\\\\x2eexe$\"\"\") and (ev_targetimage != null and ev_targetimage ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cexplorer\\\\x2eexe$\"\"\")) or ((ev_sourceimage != null and ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cWINWORD\\\\x2eEXE$\"\"\") and (ev_targetimage != null and (ev_targetimage ~= \"\"\"(?is)^C:\\\\x5cProgram Files \\\\x28x86\\\\x29\\\\x5c.*$\"\"\" or ev_targetimage ~= \"\"\"(?is)^C:\\\\x5cProgram Files\\\\x5c.*$\"\"\"))) or ((ev_sourceimage != null and (ev_sourceimage ~= \"\"\"(?is)^C:\\\\x5cProgram Files\\\\x5cMicrosoft Office\\\\x5c.*$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^C:\\\\x5cProgram Files \\\\x28x86\\\\x29\\\\x5cMicrosoft Office\\\\x5c.*$\"\"\")) and (ev_targetimage != null and ev_targetimage = \"System\"))))) and (not (((ev_sourceimage != null and ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cSysWOW64\\\\x5cexplorer\\\\x2eexe$\"\"\") and (ev_targetimage != null and (ev_targetimage ~= \"\"\"(?is)^C:\\\\x5cProgram Files \\\\x28x86\\\\x29\\\\x5cVMware\\\\x5cVMware Tools\\\\x5cvmtoolsd\\\\x2eexe$\"\"\" or ev_targetimage ~= \"\"\"(?is)^C:\\\\x5cProgram Files\\\\x5cVMware\\\\x5cVMware Tools\\\\x5cvmtoolsd\\\\x2eexe$\"\"\"))))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/create_remote_thread/create_remote_thread_win_susp_relevant_source_image.yml | Autoria Perez Diego (@darkquassar), oscd.community",
+    "alert_name": "WIN_Rare Remote Thread Creation By Uncommon Source Image",
+    "alert_category": "PRIVILEGE_ESCALATION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Rare Remote Thread Creation By Uncommon Source Image. Endpoint $agent_hostname . Autoria da regra Sigma Perez Diego (@darkquassar), oscd.community.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0004 - Privilege Escalation": [
+        "T1055 - Process Injection"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

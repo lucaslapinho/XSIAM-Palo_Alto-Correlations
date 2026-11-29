@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 501107,
+    "name": "WIN_Windows Filtering Platform Blocked Connection From EDR Agent Binary",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Security-Auditing no preset xdr_event_log, Event ID 5157. Campos EventData nomeados: Application.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Security-Auditing\"\n| alter ev_application = json_extract_scalar(action_evtlog_data_fields, \"$.Application\")\n| filter ((action_evtlog_event_id != null and action_evtlog_event_id = 5157) and (ev_application != null and (ev_application ~= \"\"\"(?is)^.*\\\\x5cAmSvc\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5ccb\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cCETASvc\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cCNTAoSMgr\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cCrAmTray\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cCrsSvc\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cCSFalconContainer\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cCSFalconService\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cCybereasonAV\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cCylanceSvc\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5ccyserver\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cCyveraService\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cCyvrFsFlt\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cEIConnector\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5celastic-agent\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5celastic-endpoint\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cEndpointBasecamp\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cExecutionPreventionSvc\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cfilebeat\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cfortiedr\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5chmpalert\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5churukai\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cLogProcessorService\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cmcsagent\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cmcsclient\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cMsMpEng\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cMsSense\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cNtrtscan\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cPccNTMon\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cQualysAgent\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cRepMgr\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cRepUtils\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cRepUx\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cRepWAV\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cRepWSC\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5csedservice\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cSenseCncProxy\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cSenseIR\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cSenseNdr\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cSenseSampleUploader\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cSentinelAgent\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cSentinelAgentWorker\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cSentinelBrowserNativeHost\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cSentinelHelperService\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cSentinelServiceHost\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cSentinelStaticEngine\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cSentinelStaticEngineScanner\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5csfc\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5csophos ui\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5csophosfilescanner\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5csophosfs\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5csophoshealth\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5csophosips\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5csophosLivequeryservice\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5csophosnetfilter\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5csophosntpservice\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5csophososquery\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5csspservice\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cTaniumClient\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cTaniumCX\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cTaniumDetectEngine\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cTMBMSRV\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cTmCCSF\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cTmListen\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cTmWSCSvc\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cTraps\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cwinlogbeat\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cWSCommunicator\\\\x2eexe$\"\"\" or ev_application ~= \"\"\"(?is)^.*\\\\x5cxagt\\\\x2eexe$\"\"\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/object_access/win_security_wfp_endpoint_agent_blocked.yml | Autoria @gott_cyber",
+    "alert_name": "WIN_Windows Filtering Platform Blocked Connection From EDR Agent Binary",
+    "alert_category": "TAMPERING",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Windows Filtering Platform Blocked Connection From EDR Agent Binary. Endpoint $agent_hostname . Autoria da regra Sigma @gott_cyber.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0112 - Defense Impairment": [
+        "T1685 - Disable or Modify Tools"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

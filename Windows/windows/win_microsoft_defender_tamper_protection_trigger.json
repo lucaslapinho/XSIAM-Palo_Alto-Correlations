@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 502109,
+    "name": "WIN_Microsoft Defender Tamper Protection Trigger",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Windows Defender no preset xdr_event_log, Event ID 5013. Campos EventData nomeados: Value.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Windows Defender\"\n| alter ev_value = json_extract_scalar(action_evtlog_data_fields, \"$.Value\")\n| filter ((action_evtlog_event_id != null and action_evtlog_event_id = 5013) and (ev_value != null and (ev_value ~= \"\"\"(?is)^.*\\\\x5cWindows Defender\\\\x5cDisableAntiSpyware$\"\"\" or ev_value ~= \"\"\"(?is)^.*\\\\x5cWindows Defender\\\\x5cDisableAntiVirus$\"\"\" or ev_value ~= \"\"\"(?is)^.*\\\\x5cWindows Defender\\\\x5cScan\\\\x5cDisableArchiveScanning$\"\"\" or ev_value ~= \"\"\"(?is)^.*\\\\x5cWindows Defender\\\\x5cScan\\\\x5cDisableScanningNetworkFiles$\"\"\" or ev_value ~= \"\"\"(?is)^.*\\\\x5cReal-Time Protection\\\\x5cDisableRealtimeMonitoring$\"\"\" or ev_value ~= \"\"\"(?is)^.*\\\\x5cReal-Time Protection\\\\x5cDisableBehaviorMonitoring$\"\"\" or ev_value ~= \"\"\"(?is)^.*\\\\x5cReal-Time Protection\\\\x5cDisableIOAVProtection$\"\"\" or ev_value ~= \"\"\"(?is)^.*\\\\x5cReal-Time Protection\\\\x5cDisableScriptScanning$\"\"\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/windefend/win_defender_tamper_protection_trigger.yml | Autoria Bhabesh Raj, Nasreddine Bencherchali",
+    "alert_name": "WIN_Microsoft Defender Tamper Protection Trigger",
+    "alert_category": "TAMPERING",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Microsoft Defender Tamper Protection Trigger. Endpoint $agent_hostname . Autoria da regra Sigma Bhabesh Raj, Nasreddine Bencherchali.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0112 - Defense Impairment": [
+        "T1685 - Disable or Modify Tools"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

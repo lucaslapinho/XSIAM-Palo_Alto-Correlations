@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 501893,
+    "name": "WIN_HackTool - UACMe Akagi Execution",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: Company, Description, Hashes, Image, OriginalFileName, Product.\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter event_type = ENUM.EVENT_LOG\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 1\n| alter sm_company = json_extract_scalar(action_evtlog_data_fields, \"$.Company\")\n| alter sm_description = json_extract_scalar(action_evtlog_data_fields, \"$.Description\")\n| alter sm_hashes = json_extract_scalar(action_evtlog_data_fields, \"$.Hashes\")\n| alter sm_image = json_extract_scalar(action_evtlog_data_fields, \"$.Image\")\n| alter sm_originalfilename = json_extract_scalar(action_evtlog_data_fields, \"$.OriginalFileName\")\n| alter sm_product = json_extract_scalar(action_evtlog_data_fields, \"$.Product\")\n| filter (((sm_product != null and sm_product = \"UACMe\") or (sm_company != null and (sm_company = \"REvol Corp\" or sm_company = \"APT 92\" or sm_company = \"UG North\" or sm_company = \"Hazardous Environments\" or sm_company = \"CD Project Rekt\")) or (sm_description != null and (sm_description = \"UACMe main module\" or sm_description = \"Pentesting utility\")) or (sm_originalfilename != null and (sm_originalfilename = \"Akagi.exe\" or sm_originalfilename = \"Akagi64.exe\"))) or (sm_image != null and (sm_image ~= \"\"\"(?is)^.*\\\\x5cAkagi64\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cAkagi\\\\x2eexe$\"\"\")) or (sm_hashes != null and (sm_hashes contains \"IMPHASH=767637C23BB42CD5D7397CF58B0BE688\" or sm_hashes contains \"IMPHASH=14C4E4C72BA075E9069EE67F39188AD8\" or sm_hashes contains \"IMPHASH=3C782813D4AFCE07BBFC5A9772ACDBDC\" or sm_hashes contains \"IMPHASH=7D010C6BB6A3726F327F7E239166D127\" or sm_hashes contains \"IMPHASH=89159BA4DD04E4CE5559F132A9964EB3\" or sm_hashes contains \"IMPHASH=6F33F4A5FC42B8CEC7314947BD13F30F\" or sm_hashes contains \"IMPHASH=5834ED4291BDEB928270428EBBAF7604\" or sm_hashes contains \"IMPHASH=5A8A8A43F25485E7EE1B201EDCBC7A38\" or sm_hashes contains \"IMPHASH=DC7D30B90B2D8ABF664FBED2B1B59894\" or sm_hashes contains \"IMPHASH=41923EA1F824FE63EA5BEB84DB7A3E74\" or sm_hashes contains \"IMPHASH=3DE09703C8E79ED2CA3F01074719906B\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_hktl_uacme.yml | Autoria Christian Burkard (Nextron Systems), Florian Roth (Nextron Systems)",
+    "alert_name": "WIN_HackTool - UACMe Akagi Execution",
+    "alert_category": "PRIVILEGE_ESCALATION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra HackTool - UACMe Akagi Execution. Endpoint $agent_hostname . Autoria da regra Sigma Christian Burkard (Nextron Systems), Florian Roth (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0004 - Privilege Escalation": [
+        "T1548.002 - Abuse Elevation Control Mechanism: Bypass User Account Control"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

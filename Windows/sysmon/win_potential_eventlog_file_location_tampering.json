@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 502209,
+    "name": "WIN_Potential EventLog File Location Tampering",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 13. Campos EventData nomeados: Details, TargetObject.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 13\n| alter ev_details = json_extract_scalar(action_evtlog_data_fields, \"$.Details\")\n| alter ev_targetobject = json_extract_scalar(action_evtlog_data_fields, \"$.TargetObject\")\n| filter (((ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cSYSTEM\\\\x5cCurrentControlSet\\\\x5cServices\\\\x5cEventLog\\\\x5c.*$\"\"\") and (ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cFile$\"\"\")) and (not ((ev_details != null and ev_details ~= \"\"\"(?is)^.*\\\\x5cSystem32\\\\x5cWinevt\\\\x5cLogs\\\\x5c.*$\"\"\"))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/registry/registry_set/registry_set_evtx_file_key_tamper.yml | Autoria D3F7A5105",
+    "alert_name": "WIN_Potential EventLog File Location Tampering",
+    "alert_category": "TAMPERING",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Potential EventLog File Location Tampering. Endpoint $agent_hostname . Autoria da regra Sigma D3F7A5105.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0112 - Defense Impairment": [
+        "T1685.001 - Disable or Modify Tools: Disable or Modify Windows Event Log"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

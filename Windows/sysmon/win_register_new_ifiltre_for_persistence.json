@@ -1,0 +1,33 @@
+[
+  {
+    "rule_id": 500145,
+    "name": "WIN_Register New IFiltre For Persistence",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 13. Campos EventData nomeados: Image, TargetObject.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 13\n| alter ev_image = json_extract_scalar(action_evtlog_data_fields, \"$.Image\")\n| alter ev_targetobject = json_extract_scalar(action_evtlog_data_fields, \"$.TargetObject\")\n| filter (((ev_targetobject != null and (ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cSOFTWARE\\\\x5cClasses\\\\x5c\\\\x2e.*$\"\"\" and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cPersistentHandler.*$\"\"\")) or (ev_targetobject != null and (ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cSOFTWARE\\\\x5cClasses\\\\x5cCLSID.*$\"\"\" and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cPersistentAddinsRegistered\\\\x5c\\\\x7b89BCB740-6119-101A-BCB7-00DD010655AF\\\\x7d.*$\"\"\"))) and (not (((ev_targetobject != null and (ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cCLSID\\\\x5c\\\\x7b4F46F75F-199F-4C63-8B7D-86D48FE7970C\\\\x7d\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cCLSID\\\\x5c\\\\x7b4887767F-7ADC-4983-B576-88FB643D6F79\\\\x7d\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cCLSID\\\\x5c\\\\x7bD3B41FA1-01E3-49AF-AA25-1D0D824275AE\\\\x7d\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cCLSID\\\\x5c\\\\x7b72773E1A-B711-4d8d-81FA-B9A43B0650DD\\\\x7d\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cCLSID\\\\x5c\\\\x7b098f2470-bae0-11cd-b579-08002b30bfeb\\\\x7d\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cCLSID\\\\x5c\\\\x7b1AA9BF05-9A97-48c1-BA28-D9DCE795E93C\\\\x7d\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cCLSID\\\\x5c\\\\x7b2e2294a9-50d7-4fe7-a09f-e6492e185884\\\\x7d\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cCLSID\\\\x5c\\\\x7b34CEAC8D-CBC0-4f77-B7B1-8A60CB6DA0F7\\\\x7d\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cCLSID\\\\x5c\\\\x7b3B224B11-9363-407e-850F-C9E1FFACD8FB\\\\x7d\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cCLSID\\\\x5c\\\\x7b3DDEB7A4-8ABF-4D82-B9EE-E1F4552E95BE\\\\x7d\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cCLSID\\\\x5c\\\\x7b5645C8C1-E277-11CF-8FDA-00AA00A14F93\\\\x7d\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cCLSID\\\\x5c\\\\x7b5645C8C4-E277-11CF-8FDA-00AA00A14F93\\\\x7d\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cCLSID\\\\x5c\\\\x7b58A9EBF6-5755-4554-A67E-A2467AD1447B\\\\x7d\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cCLSID\\\\x5c\\\\x7b5e941d80-bf96-11cd-b579-08002b30bfeb\\\\x7d\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cCLSID\\\\x5c\\\\x7b698A4FFC-63A3-4E70-8F00-376AD29363FB\\\\x7d\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cCLSID\\\\x5c\\\\x7b7E9D8D44-6926-426F-AA2B-217A819A5CCE\\\\x7d\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cCLSID\\\\x5c\\\\x7b8CD34779-9F10-4f9b-ADFB-B3FAEABDAB5A\\\\x7d\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cCLSID\\\\x5c\\\\x7b9694E38A-E081-46ac-99A0-8743C909ACB6\\\\x7d\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cCLSID\\\\x5c\\\\x7b98de59a0-d175-11cd-a7bd-00006b827d94\\\\x7d\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cCLSID\\\\x5c\\\\x7bAA10385A-F5AA-4EFF-B3DF-71B701E25E18\\\\x7d\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cCLSID\\\\x5c\\\\x7bB4132098-7A03-423D-9463-163CB07C151F\\\\x7d\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cCLSID\\\\x5c\\\\x7bd044309b-5da6-4633-b085-4ed02522e5a5\\\\x7d\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cCLSID\\\\x5c\\\\x7bD169C14A-5148-4322-92C8-754FC9D018D8\\\\x7d\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cCLSID\\\\x5c\\\\x7bDD75716E-B42E-4978-BB60-1497B92E30C4\\\\x7d\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cCLSID\\\\x5c\\\\x7bE2F83EED-62DE-4A9F-9CD0-A1D40DCD13B6\\\\x7d\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cCLSID\\\\x5c\\\\x7bE772CEB3-E203-4828-ADF1-765713D981B8\\\\x7d\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cCLSID\\\\x5c\\\\x7beec97550-47a9-11cf-b952-00aa0051fe20\\\\x7d.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cCLSID\\\\x5c\\\\x7bFB10BD80-A331-4e9e-9EB7-00279903AD99\\\\x7d\\\\x5c.*$\"\"\")) or (ev_image != null and (ev_image ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSystem32\\\\x5c.*$\"\"\" or ev_image ~= \"\"\"(?is)^C:\\\\x5cProgram Files \\\\x28x86\\\\x29\\\\x5c.*$\"\"\" or ev_image ~= \"\"\"(?is)^C:\\\\x5cProgram Files\\\\x5c.*$\"\"\"))))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/registry/registry_set/registry_set_persistence_ifilter.yml | Autoria Nasreddine Bencherchali (Nextron Systems)",
+    "alert_name": "WIN_Register New IFiltre For Persistence",
+    "alert_category": "OTHER",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Register New IFiltre For Persistence. Endpoint $agent_hostname . Autoria da regra Sigma Nasreddine Bencherchali (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {},
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 501699,
+    "name": "AWS_Bedrock Agent Created by IAM User or Root",
+    "severity": "SEV_020_LOW",
+    "xql_query": "// CloudTrail em amazon_aws_raw; confirmar projeção de campos e tipos do JSON. Semântica de event.outcome segundo o pipeline aws.cloudtrail da Elastic; aplicar intervalo original no Query Center.\nconfig case_sensitive = true\n| dataset = amazon_aws_raw\n| filter eventSource != null and eventName != null\n| alter identity_type = json_extract_scalar(userIdentity, \"$.type\")\n| alter login_result = json_extract_scalar(responseElements, \"$.ConsoleLogin\")\n| alter outcome = if(eventName = \"ConsoleLogin\" and login_result != null, lowercase(login_result), if(errorCode != null or errorMessage != null, \"failure\", \"success\"))\n| filter (eventSource != null and eventSource = \"bedrock.amazonaws.com\") and (eventName != null and eventName = \"CreateAgent\") and outcome = \"success\" and ((identity_type != null and identity_type = \"IAMUser\") or (identity_type != null and identity_type = \"Root\"))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Elastic Detection Rules (Elastic-2.0). Origem https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/aws/persistence_bedrock_agent_created.toml | Autoria Elastic",
+    "alert_name": "AWS_Bedrock Agent Created by IAM User or Root",
+    "alert_category": "PERSISTENCE",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra AWS Bedrock Agent Created by IAM User or Root. Operação $eventName .",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0003 - Persistence": [
+        "T1505 - Server Software Component"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

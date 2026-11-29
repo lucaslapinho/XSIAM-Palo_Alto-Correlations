@@ -1,0 +1,43 @@
+[
+  {
+    "rule_id": 500202,
+    "name": "WIN_Copy From Or To Admin Share Or Sysvol Folder",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter agent_os_type = ENUM.AGENT_OS_WINDOWS\n| filter event_type = ENUM.PROCESS and event_sub_type = ENUM.PROCESS_START\n| alter pe_original_name = action_process_file_info -> original_name\n| filter ((action_process_image_command_line != null and (action_process_image_command_line ~= \"\"\"(?is)^.*\\\\x5c\\\\x5c.*\\\\x5c.*\\\\x24.*$\"\"\" or action_process_image_command_line ~= \"\"\"(?is)^.*\\\\x5cSysvol\\\\x5c.*$\"\"\")) and (((action_process_image_path != null and (action_process_image_path ~= \"\"\"(?is)^.*\\\\x5crobocopy\\\\x2eexe$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*\\\\x5cxcopy\\\\x2eexe$\"\"\")) or (pe_original_name != null and (pe_original_name = \"robocopy.exe\" or pe_original_name = \"XCOPY.EXE\"))) or (((action_process_image_path != null and action_process_image_path ~= \"\"\"(?is)^.*\\\\x5ccmd\\\\x2eexe$\"\"\") or (pe_original_name != null and pe_original_name = \"Cmd.Exe\")) and (action_process_image_command_line != null and action_process_image_command_line contains \"copy\")) or (((action_process_image_path != null and (action_process_image_path ~= \"\"\"(?is)^.*\\\\x5cpowershell_ise\\\\x2eexe.*$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*\\\\x5cpowershell\\\\x2eexe.*$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*\\\\x5cpwsh\\\\x2eexe.*$\"\"\")) or (pe_original_name != null and (pe_original_name = \"powershell_ise.exe\" or pe_original_name = \"PowerShell.EXE\" or pe_original_name = \"pwsh.dll\"))) and (action_process_image_command_line != null and (action_process_image_command_line contains \"copy-item\" or action_process_image_command_line contains \"copy \" or action_process_image_command_line contains \"cpi \" or action_process_image_command_line contains \" cp \" or action_process_image_command_line contains \"move \" or action_process_image_command_line contains \" move-item\" or action_process_image_command_line contains \" mi \" or action_process_image_command_line contains \" mv \")))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_susp_copy_lateral_movement.yml | Autoria Florian Roth (Nextron Systems), oscd.community, Teymur Kheirkhabarov @HeirhabarovT, Zach Stanford @svch0st, Nasreddine Bencherchali",
+    "alert_name": "WIN_Copy From Or To Admin Share Or Sysvol Folder",
+    "alert_category": "COLLECTION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Copy From Or To Admin Share Or Sysvol Folder. Endpoint $agent_hostname . Autoria da regra Sigma Florian Roth (Nextron Systems), oscd.community, Teymur Kheirkhabarov @HeirhabarovT, Zach Stanford @svch0st, Nasreddine Bencherchali.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0009 - Collection": [
+        "T1039 - Data from Network Shared Drive"
+      ],
+      "TA0010 - Exfiltration": [
+        "T1048 - Exfiltration Over Alternative Protocol"
+      ],
+      "TA0008 - Lateral Movement": [
+        "T1021.002 - Remote Services: SMB/Windows Admin Shares"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

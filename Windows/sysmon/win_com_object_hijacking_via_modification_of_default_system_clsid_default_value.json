@@ -1,0 +1,40 @@
+[
+  {
+    "rule_id": 502139,
+    "name": "WIN_COM Object Hijacking Via Modification Of Default System CLSID Default Value",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 13. Campos EventData nomeados: Details, TargetObject.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 13\n| alter ev_details = json_extract_scalar(action_evtlog_data_fields, \"$.Details\")\n| alter ev_targetobject = json_extract_scalar(action_evtlog_data_fields, \"$.TargetObject\")\n| filter ((((ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cCLSID\\\\x5c.*$\"\"\") and (ev_targetobject != null and (ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cInprocServer32\\\\x5c\\\\x28Default\\\\x29$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cLocalServer32\\\\x5c\\\\x28Default\\\\x29$\"\"\"))) and (ev_targetobject != null and (ev_targetobject ~= \"\"\"(?is)^.*\\\\x5c\\\\x7b1f486a52-3cb1-48fd-8f50-b8dc300d9f9d\\\\x7d\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5c\\\\x7b2155fee3-2419-4373-b102-6843707eb41f\\\\x7d\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5c\\\\x7b4590f811-1d3a-11d0-891f-00aa004b2e24\\\\x7d\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5c\\\\x7b4de225bf-cf59-4cfc-85f7-68b90f185355\\\\x7d\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5c\\\\x7bddc05a5a-351a-4e06-8eaf-54ec1bc2dcea\\\\x7d\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5c\\\\x7bF56F6FDD-AA9D-4618-A949-C1B91AF43B1A\\\\x7d\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5c\\\\x7bF82B4EF1-93A9-4DDE-8015-F7950A1A6E31\\\\x7d\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5c\\\\x7b7849596a-48ea-486e-8937-a2a3009f31a9\\\\x7d\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5c\\\\x7b0b91a74b-ad7c-4a9d-b563-29eef9167172\\\\x7d\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5c\\\\x7b603D3801-BD81-11d0-A3A5-00C04FD706EC\\\\x7d\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5c\\\\x7b30D49246-D217-465F-B00B-AC9DDD652EB7\\\\x7d\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5c\\\\x7bA7A63E5C-3877-4840-8727-C1EA9D7A4D50\\\\x7d\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5c\\\\x7b2227A280-3AEA-1069-A2DE-08002B30309D\\\\x7d\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5c\\\\x7b2DEA658F-54C1-4227-AF9B-260AB5FC3543\\\\x7d\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5c\\\\x7bAA509086-5Ca9-4C25-8F95-589D3C07B48A\\\\x7d\\\\x5c.*$\"\"\"))) and ((ev_details != null and (ev_details ~= \"\"\"(?is)^.*:\\\\x5cPerflogs\\\\x5c.*$\"\"\" or ev_details ~= \"\"\"(?is)^.*\\\\x5cAppData\\\\x5cLocal\\\\x5c.*$\"\"\" or ev_details ~= \"\"\"(?is)^.*\\\\x5cDesktop\\\\x5c.*$\"\"\" or ev_details ~= \"\"\"(?is)^.*\\\\x5cDownloads\\\\x5c.*$\"\"\" or ev_details ~= \"\"\"(?is)^.*\\\\x5cMicrosoft\\\\x5cWindows\\\\x5cStart Menu\\\\x5cPrograms\\\\x5cStartup\\\\x5c.*$\"\"\" or ev_details ~= \"\"\"(?is)^.*\\\\x5cSystem32\\\\x5cspool\\\\x5cdrivers\\\\x5ccolor\\\\x5c.*$\"\"\" or ev_details ~= \"\"\"(?is)^.*\\\\x5cTemporary Internet.*$\"\"\" or ev_details ~= \"\"\"(?is)^.*\\\\x5cUsers\\\\x5cPublic\\\\x5c.*$\"\"\" or ev_details ~= \"\"\"(?is)^.*\\\\x5cWindows\\\\x5cTemp\\\\x5c.*$\"\"\" or ev_details contains \"%appdata%\" or ev_details contains \"%temp%\" or ev_details contains \"%tmp%\")) or ((ev_details != null and (ev_details ~= \"\"\"(?is)^.*:\\\\x5cUsers\\\\x5c.*$\"\"\" and ev_details ~= \"\"\"(?is)^.*\\\\x5cFavorites\\\\x5c.*$\"\"\")) or (ev_details != null and (ev_details ~= \"\"\"(?is)^.*:\\\\x5cUsers\\\\x5c.*$\"\"\" and ev_details ~= \"\"\"(?is)^.*\\\\x5cFavourites\\\\x5c.*$\"\"\")) or (ev_details != null and (ev_details ~= \"\"\"(?is)^.*:\\\\x5cUsers\\\\x5c.*$\"\"\" and ev_details ~= \"\"\"(?is)^.*\\\\x5cContacts\\\\x5c.*$\"\"\")) or (ev_details != null and (ev_details ~= \"\"\"(?is)^.*:\\\\x5cUsers\\\\x5c.*$\"\"\" and ev_details ~= \"\"\"(?is)^.*\\\\x5cPictures\\\\x5c.*$\"\"\")))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/registry/registry_set/registry_set_persistence_com_hijacking_builtin.yml | Autoria Nasreddine Bencherchali (Nextron Systems)",
+    "alert_name": "WIN_COM Object Hijacking Via Modification Of Default System CLSID Default Value",
+    "alert_category": "PRIVILEGE_ESCALATION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra COM Object Hijacking Via Modification Of Default System CLSID Default Value. Endpoint $agent_hostname . Autoria da regra Sigma Nasreddine Bencherchali (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0004 - Privilege Escalation": [
+        "T1546.015 - Event Triggered Execution: Component Object Model Hijacking"
+      ],
+      "TA0003 - Persistence": [
+        "T1546.015 - Event Triggered Execution: Component Object Model Hijacking"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

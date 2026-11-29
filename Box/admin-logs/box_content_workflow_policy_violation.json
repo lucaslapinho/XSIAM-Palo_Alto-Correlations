@@ -1,0 +1,33 @@
+[
+  {
+    "rule_id": 501173,
+    "name": "BOX_Content Workflow Policy Violation",
+    "severity": "SEV_020_LOW",
+    "xql_query": "// Box.Event em box_admin_logs_raw. Predicado de evento conferido com 3 fixtures Panther. Deduplicação e destino do alerta dependem da implantação.\nconfig case_sensitive = true\n| dataset = box_admin_logs_raw\n| filter ((event_type != null and event_type = \"\"\"CONTENT_WORKFLOW_SHARING_POLICY_VIOLATION\"\"\") or (event_type != null and event_type = \"\"\"CONTENT_WORKFLOW_UPLOAD_POLICY_VIOLATION\"\"\"))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Panther Rules (Apache-2.0). Origem https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/box_rules/box_policy_violation.yml",
+    "alert_name": "BOX_Content Workflow Policy Violation",
+    "alert_category": "OTHER",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Box Content Workflow Policy Violation.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {},
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

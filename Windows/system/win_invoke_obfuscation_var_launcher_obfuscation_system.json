@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 500898,
+    "name": "WIN_Invoke-Obfuscation VAR++ LAUNCHER OBFUSCATION - System",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer o dataset microsoft_windows_raw e ingestão do canal System com event_id e provider_name. Conferir chaves do payload em event_data/user_data: ImagePath.\nconfig case_sensitive = false\n| dataset = microsoft_windows_raw\n| filter channel = \"System\"\n| alter ev_id = to_integer(event_id)\n| alter ev_imagepath = to_string(coalesce(event_data -> ImagePath, user_data -> ImagePath))\n| filter ((provider_name != null and provider_name = \"Service Control Manager\") and (ev_id != null and ev_id = 7045) and (ev_imagepath != null and (ev_imagepath contains \"&&set\" and ev_imagepath contains \"cmd\" and ev_imagepath contains \"/c\" and ev_imagepath contains \"-f\")) and (ev_imagepath != null and (ev_imagepath contains \"{0}\" or ev_imagepath contains \"{1}\" or ev_imagepath contains \"{2}\" or ev_imagepath contains \"{3}\" or ev_imagepath contains \"{4}\" or ev_imagepath contains \"{5}\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/system/service_control_manager/win_system_invoke_obfuscation_via_var_services.yml | Autoria Timur Zinniatullin, oscd.community",
+    "alert_name": "WIN_Invoke-Obfuscation VAR++ LAUNCHER OBFUSCATION - System",
+    "alert_category": "EXECUTION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Invoke-Obfuscation VAR++ LAUNCHER OBFUSCATION - System. Autoria da regra Sigma Timur Zinniatullin, oscd.community.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0002 - Execution": [
+        "T1059.001 - Command and Scripting Interpreter: PowerShell"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "rule_id": 502449,
+    "name": "WIN_Suspicious Usage Of ShellExec_RunDLL",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Telemetria de início de processo Cortex EDR (windows).\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter agent_os_type = ENUM.AGENT_OS_WINDOWS\n| filter event_type = ENUM.PROCESS and event_sub_type = ENUM.PROCESS_START\n| filter ((action_process_image_command_line != null and action_process_image_command_line contains \"ShellExec_RunDLL\") and (action_process_image_command_line != null and (action_process_image_command_line ~= \"\"\"(?is)^.*\\\\x5cDesktop\\\\x5c.*$\"\"\" or action_process_image_command_line ~= \"\"\"(?is)^.*\\\\x5cTemp\\\\x5c.*$\"\"\" or action_process_image_command_line ~= \"\"\"(?is)^.*\\\\x5cUsers\\\\x5cPublic\\\\x5c.*$\"\"\" or action_process_image_command_line contains \"comspec\" or action_process_image_command_line contains \"iex\" or action_process_image_command_line contains \"Invoke-\" or action_process_image_command_line contains \"msiexec\" or action_process_image_command_line contains \"odbcconf\" or action_process_image_command_line contains \"regsvr32\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_rundll32_susp_shellexec_execution.yml | Autoria Nasreddine Bencherchali (Nextron Systems)",
+    "alert_name": "WIN_Suspicious Usage Of ShellExec_RunDLL",
+    "alert_category": "OTHER",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Suspicious Usage Of ShellExec_RunDLL. Endpoint $agent_hostname . Autoria da regra Sigma Nasreddine Bencherchali (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {},
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

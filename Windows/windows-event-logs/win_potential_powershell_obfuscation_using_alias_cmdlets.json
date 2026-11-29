@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 501880,
+    "name": "WIN_Potential PowerShell Obfuscation Using Alias Cmdlets",
+    "severity": "SEV_020_LOW",
+    "xql_query": "// Requer coleta de Microsoft-Windows-PowerShell/PowerShellCore no preset xdr_event_log, Event ID 4104. Campos EventData nomeados: ScriptBlockText.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name in (\"Microsoft-Windows-PowerShell\", \"PowerShellCore\") and action_evtlog_event_id = 4104\n| alter ev_scriptblocktext = json_extract_scalar(action_evtlog_data_fields, \"$.ScriptBlockText\")\n| filter ((ev_scriptblocktext != null and (ev_scriptblocktext contains \"Set-Alias \" or ev_scriptblocktext contains \"New-Alias \")) and (not ((ev_scriptblocktext != null and (ev_scriptblocktext = \"Set-Alias -Name ncms -Value New-CimSession -Option ReadOnly, AllScope -ErrorAction SilentlyContinue\" or ev_scriptblocktext = \"Set-Alias -Name gcls -Value Get-CimClass -Option ReadOnly, AllScope -ErrorAction SilentlyContinue\" or ev_scriptblocktext = \"Set-Alias -Name ncso -Value New-CimSessionOption -Option ReadOnly, AllScope -ErrorAction SilentlyContinue\" or ev_scriptblocktext = \"Set-Alias -Name gcms -Value Get-CimSession -Option ReadOnly, AllScope -ErrorAction SilentlyContinue\" or ev_scriptblocktext = \"Set-Alias -Name rcms -Value Remove-cimSession -Option ReadOnly, AllScope -ErrorAction SilentlyContinue\" or ev_scriptblocktext = \"Set-Alias -Name rcie -Value Register-CimIndicationEvent -Option ReadOnly, AllScope -ErrorAction SilentlyContinue\" or ev_scriptblocktext = \"Set-Alias -Name gcai -Value Get-CimAssociatedInstance -Option ReadOnly, AllScope -ErrorAction SilentlyContinue\" or ev_scriptblocktext = \"Set-Alias -Name gcim -Value Get-CimInstance -Option ReadOnly, AllScope -ErrorAction SilentlyContinue\" or ev_scriptblocktext = \"Set-Alias -Name scim -Value Set-CimInstance -Option ReadOnly, AllScope -ErrorAction SilentlyContinue\" or ev_scriptblocktext = \"Set-Alias -Name ncim -Value New-CimInstance -Option ReadOnly, AllScope -ErrorAction SilentlyContinue\" or ev_scriptblocktext = \"Set-Alias -Name ncim -Value New-CimInstance  -Option ReadOnly, AllScope -ErrorAction SilentlyContinue\" or ev_scriptblocktext = \"Set-Alias -Name rcim -Value Remove-cimInstance -Option ReadOnly, AllScope -ErrorAction SilentlyContinue\" or ev_scriptblocktext = \"Set-Alias -Name icim -Value Invoke-CimMethod -Option ReadOnly, AllScope -ErrorAction SilentlyContinue\")))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/powershell/powershell_script/posh_ps_susp_set_alias.yml | Autoria frack113",
+    "alert_name": "WIN_Potential PowerShell Obfuscation Using Alias Cmdlets",
+    "alert_category": "EXECUTION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Potential PowerShell Obfuscation Using Alias Cmdlets. Endpoint $agent_hostname . Autoria da regra Sigma frack113.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0002 - Execution": [
+        "T1059.001 - Command and Scripting Interpreter: PowerShell"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

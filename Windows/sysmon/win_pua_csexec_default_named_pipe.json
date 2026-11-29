@@ -1,0 +1,40 @@
+[
+  {
+    "rule_id": 500207,
+    "name": "WIN_PUA - CSExec Default Named Pipe",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 17, 18. Campos EventData nomeados: PipeName.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id in (17, 18)\n| alter ev_pipename = json_extract_scalar(action_evtlog_data_fields, \"$.PipeName\")\n| filter (ev_pipename != null and ev_pipename ~= \"\"\"(?is)^.*\\\\x5ccsexecsvc.*$\"\"\")",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/pipe_created/pipe_created_pua_csexec_default_pipe.yml | Autoria Nikita Nazarov, oscd.community, Nasreddine Bencherchali (Nextron Systems)",
+    "alert_name": "WIN_PUA - CSExec Default Named Pipe",
+    "alert_category": "LATERAL_MOVEMENT",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra PUA - CSExec Default Named Pipe. Endpoint $agent_hostname . Autoria da regra Sigma Nikita Nazarov, oscd.community, Nasreddine Bencherchali (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0008 - Lateral Movement": [
+        "T1021.002 - Remote Services: SMB/Windows Admin Shares"
+      ],
+      "TA0002 - Execution": [
+        "T1569.002 - System Services: Service Execution"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 500753,
+    "name": "AWS_ElastiCache Security Group Modified or Deleted",
+    "severity": "SEV_020_LOW",
+    "xql_query": "// CloudTrail em amazon_aws_raw conforme perfil histórico do projeto. Validar tipos, campos e coleta da ação no tenant atual.\nconfig case_sensitive = false\n| dataset = amazon_aws_raw\n| filter eventSource != null and eventName != null\n| filter ((eventSource != null and eventSource = \"elasticache.amazonaws.com\") and (eventName != null and (eventName = \"DeleteCacheSecurityGroup\" or eventName = \"AuthorizeCacheSecurityGroupIngress\" or eventName = \"RevokeCacheSecurityGroupIngress\" or eventName = \"AuthorizeCacheSecurityGroupEgress\" or eventName = \"RevokeCacheSecurityGroupEgress\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/aws/cloudtrail/aws_elasticache_security_group_modified_or_deleted.yml | Autoria Austin Songer @austinsonger",
+    "alert_name": "AWS_ElastiCache Security Group Modified or Deleted",
+    "alert_category": "OTHER",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra AWS ElastiCache Security Group Modified or Deleted. Operação $eventName . Autoria da regra Sigma Austin Songer @austinsonger.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0040 - Impact": [
+        "T1531 - Account Access Removal"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

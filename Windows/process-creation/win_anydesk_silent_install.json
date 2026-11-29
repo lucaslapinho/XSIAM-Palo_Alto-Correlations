@@ -1,0 +1,33 @@
+[
+  {
+    "rule_id": 502273,
+    "name": "WIN_AnyDesk Silent Install",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Adaptação de criação de processo FDR para Cortex EDR. Homologar equivalência de coleta de imagem, argumentos e população de endpoints. Janela móvel original de duas horas.\nconfig case_sensitive = true\n| dataset = xdr_data\n| filter event_type = ENUM.PROCESS and event_sub_type = ENUM.PROCESS_START\n| filter to_epoch(_time, \"MILLIS\") > subtract(to_epoch(time_frame_end(), \"MILLIS\"), 7200000)\n| filter (agent_os_type = ENUM.AGENT_OS_WINDOWS and action_process_image_command_line ~= \"(?i)^(?:.*(anydesk.exe).*(--silent).*)$\")",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Anvilogic Forge (GPL-3.0-only). Origem https://github.com/anvilogic-forge/armory/blob/6677454cadd4f3e4930c68d71933ae27305bfb2e/detections/endpoint/anydesk_silent_install/anydesk_silent_install-snowflake-crowdstrikefdr_process.yml",
+    "alert_name": "WIN_AnyDesk Silent Install",
+    "alert_category": "OTHER",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra AnyDesk Silent Install. Endpoint $agent_hostname .",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "2 hours",
+    "simple_schedule": null,
+    "timezone": "America/Sao_Paulo",
+    "crontab": "0 */2 * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {},
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

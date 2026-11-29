@@ -1,0 +1,41 @@
+[
+  {
+    "rule_id": 501364,
+    "name": "LNX_Potential CVE-2025-32463 Nsswitch File Creation",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Criação/exclusão de arquivo no xdr_data com operação explícita. Processo mapeado ao ator da operação de arquivo. Confirmar cobertura de auditoria, ações registradas e retenção no tenant.\nconfig case_sensitive = true\n| dataset = xdr_data\n| filter event_type = ENUM.FILE\n| filter (((((agent_os_type = ENUM.AGENT_OS_LINUX) and (event_sub_type = ENUM.FILE_CREATE_NEW)) and (action_file_path ~= \"\"\"(?s)\\\\A/.*/etc/nsswitch\\\\.conf\\\\z\"\"\")) and (actor_process_image_name = \"bash\" or actor_process_image_name = \"dash\" or actor_process_image_name = \"sh\" or actor_process_image_name = \"tcsh\" or actor_process_image_name = \"csh\" or actor_process_image_name = \"zsh\" or actor_process_image_name = \"ksh\" or actor_process_image_name = \"fish\")) and (not ((actor_process_image_name = \"bash\" or actor_process_image_name = \"dash\") and (action_file_path ~= \"\"\"(?s)\\\\A/var/tmp/mkinitramfs_.*\\\\z\"\"\" or action_file_path ~= \"\"\"(?s)\\\\A/tmp/tmp\\\\..*/mkinitramfs_.*\\\\z\"\"\" or action_file_path ~= \"\"\"(?s)\\\\A/tmp/petalinux.*/etc/nsswitch\\\\.conf\\\\z\"\"\" or action_file_path ~= \"\"\"(?s)\\\\A/tmp/selfextract\\\\..*/mkinitramfs_.*/etc/nsswitch\\\\.conf\\\\z\"\"\" or action_file_path ~= \"\"\"(?s)\\\\A/var/tmp/dracut\\\\..*/initramfs/etc/nsswitch\\\\.conf\\\\z\"\"\" or action_file_path ~= \"\"\"(?s)\\\\A/tmp/user/0/mkinitramfs_.*/etc/nsswitch\\\\.conf\\\\z\"\"\" or action_file_path ~= \"\"\"(?s)\\\\A/opt/mkinitramfs_.*/etc/nsswitch\\\\.conf\\\\z\"\"\" or action_file_path ~= \"\"\"(?s)\\\\A/opt/dumpling-nxp/.*/etc/nsswitch\\\\.conf\\\\z\"\"\" or action_file_path ~= \"\"\"(?s)\\\\A/tmp/store/vfs/dir/.*\\\\z\"\"\" or action_file_path ~= \"\"\"(?s)\\\\A/opt/tmp/mkinitramfs_.*\\\\z\"\"\" or action_file_path ~= \"\"\"(?s)\\\\A/opt/nvidia_tmpfs/mkinitramfs.*\\\\z\"\"\"))))\n| fields _time, agent_hostname, agent_os_type, event_sub_type, action_file_name, action_file_path, actor_process_image_name, actor_process_image_path, actor_process_command_line",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Elastic Detection Rules (Elastic-2.0). Origem https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/linux/privilege_escalation_cve_2025_32463_nsswitch_file_creation.toml | Autoria Elastic",
+    "alert_name": "LNX_Potential CVE-2025-32463 Nsswitch File Creation",
+    "alert_category": "PRIVILEGE_ESCALATION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Potential CVE-2025-32463 Nsswitch File Creation.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0004 - Privilege Escalation": [
+        "T1068 - Exploitation for Privilege Escalation"
+      ],
+      "TA0002 - Execution": [
+        "T1574 - Hijack Execution Flow",
+        "T1574.006 - Hijack Execution Flow: Dynamic Linker Hijacking"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

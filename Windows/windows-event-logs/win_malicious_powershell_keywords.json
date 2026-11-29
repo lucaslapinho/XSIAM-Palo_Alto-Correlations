@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 501869,
+    "name": "WIN_Malicious PowerShell Keywords",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Requer coleta de Microsoft-Windows-PowerShell/PowerShellCore no preset xdr_event_log, Event ID 4104. Campos EventData nomeados: ScriptBlockText.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name in (\"Microsoft-Windows-PowerShell\", \"PowerShellCore\") and action_evtlog_event_id = 4104\n| alter ev_scriptblocktext = json_extract_scalar(action_evtlog_data_fields, \"$.ScriptBlockText\")\n| filter (ev_scriptblocktext != null and (ev_scriptblocktext contains \"AdjustTokenPrivileges\" or ev_scriptblocktext contains \"IMAGE_NT_OPTIONAL_HDR64_MAGIC\" or ev_scriptblocktext contains \"Metasploit\" or ev_scriptblocktext contains \"Microsoft.Win32.UnsafeNativeMethods\" or ev_scriptblocktext contains \"Mimikatz\" or ev_scriptblocktext contains \"MiniDumpWriteDump\" or ev_scriptblocktext contains \"PAGE_EXECUTE_READ\" or ev_scriptblocktext contains \"ReadProcessMemory.Invoke\" or ev_scriptblocktext contains \"SE_PRIVILEGE_ENABLED\" or ev_scriptblocktext contains \"SECURITY_DELEGATION\" or ev_scriptblocktext contains \"TOKEN_ADJUST_PRIVILEGES\" or ev_scriptblocktext contains \"TOKEN_ALL_ACCESS\" or ev_scriptblocktext contains \"TOKEN_ASSIGN_PRIMARY\" or ev_scriptblocktext contains \"TOKEN_DUPLICATE\" or ev_scriptblocktext contains \"TOKEN_ELEVATION\" or ev_scriptblocktext contains \"TOKEN_IMPERSONATE\" or ev_scriptblocktext contains \"TOKEN_INFORMATION_CLASS\" or ev_scriptblocktext contains \"TOKEN_PRIVILEGES\" or ev_scriptblocktext contains \"TOKEN_QUERY\"))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/powershell/powershell_script/posh_ps_malicious_keywords.yml | Autoria Sean Metcalf (source), Florian Roth (Nextron Systems)",
+    "alert_name": "WIN_Malicious PowerShell Keywords",
+    "alert_category": "EXECUTION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Malicious PowerShell Keywords. Endpoint $agent_hostname . Autoria da regra Sigma Sean Metcalf (source), Florian Roth (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0002 - Execution": [
+        "T1059.001 - Command and Scripting Interpreter: PowerShell"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

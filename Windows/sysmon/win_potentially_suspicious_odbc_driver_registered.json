@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 501928,
+    "name": "WIN_Potentially Suspicious ODBC Driver Registered",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 13. Campos EventData nomeados: Details, TargetObject.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 13\n| alter ev_details = json_extract_scalar(action_evtlog_data_fields, \"$.Details\")\n| alter ev_targetobject = json_extract_scalar(action_evtlog_data_fields, \"$.TargetObject\")\n| filter ((ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cSOFTWARE\\\\x5cODBC\\\\x5cODBCINST\\\\x2eINI\\\\x5c.*$\"\"\") and (ev_targetobject != null and (ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cDriver$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cSetup$\"\"\")) and (ev_details != null and (ev_details ~= \"\"\"(?is)^.*:\\\\x5cPerfLogs\\\\x5c.*$\"\"\" or ev_details ~= \"\"\"(?is)^.*:\\\\x5cProgramData\\\\x5c.*$\"\"\" or ev_details ~= \"\"\"(?is)^.*:\\\\x5cTemp\\\\x5c.*$\"\"\" or ev_details ~= \"\"\"(?is)^.*:\\\\x5cUsers\\\\x5cPublic\\\\x5c.*$\"\"\" or ev_details ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cRegistration\\\\x5cCRMLog.*$\"\"\" or ev_details ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cSystem32\\\\x5ccom\\\\x5cdmp\\\\x5c.*$\"\"\" or ev_details ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cSystem32\\\\x5cFxsTmp\\\\x5c.*$\"\"\" or ev_details ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cSystem32\\\\x5cMicrosoft\\\\x5cCrypto\\\\x5cRSA\\\\x5cMachineKeys\\\\x5c.*$\"\"\" or ev_details ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cSystem32\\\\x5cspool\\\\x5cdrivers\\\\x5ccolor\\\\x5c.*$\"\"\" or ev_details ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cSystem32\\\\x5cspool\\\\x5cPRINTERS\\\\x5c.*$\"\"\" or ev_details ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cSystem32\\\\x5cspool\\\\x5cSERVERS\\\\x5c.*$\"\"\" or ev_details ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cSystem32\\\\x5cTasks_Migrated\\\\x5c.*$\"\"\" or ev_details ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cSystem32\\\\x5cTasks\\\\x5cMicrosoft\\\\x5cWindows\\\\x5cSyncCenter\\\\x5c.*$\"\"\" or ev_details ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cSysWOW64\\\\x5ccom\\\\x5cdmp\\\\x5c.*$\"\"\" or ev_details ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cSysWOW64\\\\x5cFxsTmp\\\\x5c.*$\"\"\" or ev_details ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cSysWOW64\\\\x5cTasks\\\\x5cMicrosoft\\\\x5cWindows\\\\x5cPLA\\\\x5cSystem\\\\x5c.*$\"\"\" or ev_details ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cSysWOW64\\\\x5cTasks\\\\x5cMicrosoft\\\\x5cWindows\\\\x5cSyncCenter\\\\x5c.*$\"\"\" or ev_details ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cTasks\\\\x5c.*$\"\"\" or ev_details ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cTemp\\\\x5c.*$\"\"\" or ev_details ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cTracing\\\\x5c.*$\"\"\" or ev_details ~= \"\"\"(?is)^.*\\\\x5cAppData\\\\x5cLocal\\\\x5cTemp\\\\x5c.*$\"\"\" or ev_details ~= \"\"\"(?is)^.*\\\\x5cAppData\\\\x5cRoaming\\\\x5c.*$\"\"\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/registry/registry_set/registry_set_odbc_driver_registered_susp.yml | Autoria Nasreddine Bencherchali (Nextron Systems)",
+    "alert_name": "WIN_Potentially Suspicious ODBC Driver Registered",
+    "alert_category": "CREDENTIAL_ACCESS",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Potentially Suspicious ODBC Driver Registered. Endpoint $agent_hostname . Autoria da regra Sigma Nasreddine Bencherchali (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0006 - Credential Access": [
+        "T1003 - OS Credential Dumping"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "rule_id": 500304,
+    "name": "WIN_HackTool - Bloodhound/Sharphound Execution",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: CommandLine, Company, Description, Image, Product.\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter event_type = ENUM.EVENT_LOG\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 1\n| alter sm_commandline = json_extract_scalar(action_evtlog_data_fields, \"$.CommandLine\")\n| alter sm_company = json_extract_scalar(action_evtlog_data_fields, \"$.Company\")\n| alter sm_description = json_extract_scalar(action_evtlog_data_fields, \"$.Description\")\n| alter sm_image = json_extract_scalar(action_evtlog_data_fields, \"$.Image\")\n| alter sm_product = json_extract_scalar(action_evtlog_data_fields, \"$.Product\")\n| filter (((sm_product != null and sm_product contains \"SharpHound\") or (sm_description != null and sm_description contains \"SharpHound\") or (sm_company != null and (sm_company contains \"SpecterOps\" or sm_company contains \"evil corp\")) or (sm_image != null and (sm_image ~= \"\"\"(?is)^.*\\\\x5cBloodhound\\\\x2eexe.*$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cSharpHound\\\\x2eexe.*$\"\"\"))) or (sm_commandline != null and (sm_commandline contains \" -CollectionMethod All \" or sm_commandline contains \" --CollectionMethods Session \" or sm_commandline contains \" --Loop --Loopduration \" or sm_commandline contains \" --PortScanTimeout \" or sm_commandline contains \".exe -c All -d \" or sm_commandline contains \"Invoke-Bloodhound\" or sm_commandline contains \"Get-BloodHoundData\")) or (sm_commandline != null and (sm_commandline contains \" -JsonFolder \" and sm_commandline contains \" -ZipFileName \")) or (sm_commandline != null and (sm_commandline contains \" DCOnly \" and sm_commandline contains \" --NoSaveCache \")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_hktl_bloodhound_sharphound.yml | Autoria Florian Roth (Nextron Systems)",
+    "alert_name": "WIN_HackTool - Bloodhound/Sharphound Execution",
+    "alert_category": "DISCOVERY",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra HackTool - Bloodhound/Sharphound Execution. Endpoint $agent_hostname . Autoria da regra Sigma Florian Roth (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0007 - Discovery": [
+        "T1087.001 - Account Discovery: Local Account",
+        "T1087.002 - Account Discovery: Domain Account",
+        "T1482 - Domain Trust Discovery",
+        "T1069.001 - Permission Groups Discovery: Local Groups",
+        "T1069.002 - Permission Groups Discovery: Domain Groups"
+      ],
+      "TA0002 - Execution": [
+        "T1059.001 - Command and Scripting Interpreter: PowerShell"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

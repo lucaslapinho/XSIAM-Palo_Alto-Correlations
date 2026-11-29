@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 501099,
+    "name": "WIN_Suspicious Process Access to LSASS with Dbgcore/Dbghelp DLLs",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 10. Campos EventData nomeados: CallTrace, SourceImage, TargetImage.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 10\n| alter ev_calltrace = json_extract_scalar(action_evtlog_data_fields, \"$.CallTrace\")\n| alter ev_sourceimage = json_extract_scalar(action_evtlog_data_fields, \"$.SourceImage\")\n| alter ev_targetimage = json_extract_scalar(action_evtlog_data_fields, \"$.TargetImage\")\n| filter (((ev_targetimage != null and ev_targetimage ~= \"\"\"(?is)^.*\\\\x5clsass\\\\x2eexe$\"\"\") and (ev_calltrace != null and (ev_calltrace contains \"dbgcore.dll\" or ev_calltrace contains \"dbghelp.dll\"))) and (ev_sourceimage != null and (ev_sourceimage ~= \"\"\"(?is)^.*:\\\\x5cPerflogs\\\\x5c.*$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*:\\\\x5cTemp\\\\x5c.*$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*:\\\\x5cUsers\\\\x5cPublic\\\\x5c.*$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5c\\\\x24Recycle\\\\x2eBin\\\\x5c.*$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cAppData\\\\x5cRoaming\\\\x5c.*$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cContacts\\\\x5c.*$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cDesktop\\\\x5c.*$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cDocuments\\\\x5c.*$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cDownloads\\\\x5c.*$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cFavorites\\\\x5c.*$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cFavourites\\\\x5c.*$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cinetpub\\\\x5cwwwroot\\\\x5c.*$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cMusic\\\\x5c.*$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cPictures\\\\x5c.*$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cStart Menu\\\\x5cPrograms\\\\x5cStartup\\\\x5c.*$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cUsers\\\\x5cDefault\\\\x5c.*$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cVideos\\\\x5c.*$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cWindows\\\\x5cTemp\\\\x5c.*$\"\"\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_access/proc_access_win_susp_dbgcore_dbghelp_load.yml | Autoria Swachchhanda Shrawan Poudel (Nextron Systems)",
+    "alert_name": "WIN_Suspicious Process Access to LSASS with Dbgcore/Dbghelp DLLs",
+    "alert_category": "CREDENTIAL_ACCESS",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Suspicious Process Access to LSASS with Dbgcore/Dbghelp DLLs. Endpoint $agent_hostname . Autoria da regra Sigma Swachchhanda Shrawan Poudel (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0006 - Credential Access": [
+        "T1003.001 - OS Credential Dumping: LSASS Memory"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

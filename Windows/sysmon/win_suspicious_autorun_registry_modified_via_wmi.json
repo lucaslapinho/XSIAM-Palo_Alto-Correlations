@@ -1,0 +1,43 @@
+[
+  {
+    "rule_id": 501721,
+    "name": "WIN_Suspicious Autorun Registry Modified via WMI",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: CommandLine, Image, OriginalFileName, ParentImage.\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter event_type = ENUM.EVENT_LOG\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 1\n| alter sm_commandline = json_extract_scalar(action_evtlog_data_fields, \"$.CommandLine\")\n| alter sm_image = json_extract_scalar(action_evtlog_data_fields, \"$.Image\")\n| alter sm_originalfilename = json_extract_scalar(action_evtlog_data_fields, \"$.OriginalFileName\")\n| alter sm_parentimage = json_extract_scalar(action_evtlog_data_fields, \"$.ParentImage\")\n| filter ((((sm_image != null and sm_image ~= \"\"\"(?is)^.*\\\\x5cwmic\\\\x2eexe$\"\"\") or (sm_originalfilename != null and sm_originalfilename = \"wmic.exe\") or (sm_parentimage != null and sm_parentimage ~= \"\"\"(?is)^.*\\\\x5cwmiprvse\\\\x2eexe$\"\"\")) and ((sm_commandline != null and (sm_commandline contains \"reg\" and sm_commandline contains \" add \")) and (sm_commandline != null and (sm_commandline ~= \"\"\"(?is)^.*\\\\x5cSoftware\\\\x5cMicrosoft\\\\x5cWindows\\\\x5cCurrentVersion\\\\x5cRun.*$\"\"\" or sm_commandline ~= \"\"\"(?is)^.*\\\\x5cSoftware\\\\x5cWOW6432Node\\\\x5cMicrosoft\\\\x5cWindows\\\\x5cCurrentVersion\\\\x5cRun.*$\"\"\" or sm_commandline ~= \"\"\"(?is)^.*\\\\x5cSoftware\\\\x5cMicrosoft\\\\x5cWindows\\\\x5cCurrentVersion\\\\x5cPolicies\\\\x5cExplorer\\\\x5cRun.*$\"\"\")))) and ((sm_commandline != null and (sm_commandline ~= \"\"\"(?is)^.*:\\\\x5cPerflogs.*$\"\"\" or sm_commandline ~= \"\"\"(?is)^.*:\\\\x5cProgramData'.*$\"\"\" or sm_commandline ~= \"\"\"(?is)^.*:\\\\x5cWindows\\\\x5cTemp.*$\"\"\" or sm_commandline ~= \"\"\"(?is)^.*:\\\\x5cTemp.*$\"\"\" or sm_commandline ~= \"\"\"(?is)^.*\\\\x5cAppData\\\\x5cLocal\\\\x5cTemp.*$\"\"\" or sm_commandline ~= \"\"\"(?is)^.*\\\\x5cAppData\\\\x5cRoaming.*$\"\"\" or sm_commandline ~= \"\"\"(?is)^.*:\\\\x5c\\\\x24Recycle\\\\x2ebin.*$\"\"\" or sm_commandline ~= \"\"\"(?is)^.*:\\\\x5cUsers\\\\x5cDefault.*$\"\"\" or sm_commandline ~= \"\"\"(?is)^.*:\\\\x5cUsers\\\\x5cpublic.*$\"\"\" or sm_commandline contains \"%temp%\" or sm_commandline contains \"%tmp%\" or sm_commandline contains \"%Public%\" or sm_commandline contains \"%AppData%\")) or ((sm_commandline != null and sm_commandline ~= \"\"\"(?is)^.*:\\\\x5cUsers\\\\x5c.*$\"\"\") and (sm_commandline != null and (sm_commandline ~= \"\"\"(?is)^.*\\\\x5cFavorites.*$\"\"\" or sm_commandline ~= \"\"\"(?is)^.*\\\\x5cFavourites.*$\"\"\" or sm_commandline ~= \"\"\"(?is)^.*\\\\x5cContacts.*$\"\"\" or sm_commandline ~= \"\"\"(?is)^.*\\\\x5cMusic.*$\"\"\" or sm_commandline ~= \"\"\"(?is)^.*\\\\x5cPictures.*$\"\"\" or sm_commandline ~= \"\"\"(?is)^.*\\\\x5cDocuments.*$\"\"\" or sm_commandline ~= \"\"\"(?is)^.*\\\\x5cPhotos.*$\"\"\")))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_autorun_registry_modified_via_wmic.yml | Autoria Swachchhanda Shrawan Poudel (Nextron Systems)",
+    "alert_name": "WIN_Suspicious Autorun Registry Modified via WMI",
+    "alert_category": "PERSISTENCE",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Suspicious Autorun Registry Modified via WMI. Endpoint $agent_hostname . Autoria da regra Sigma Swachchhanda Shrawan Poudel (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0003 - Persistence": [
+        "T1547.001 - Boot or Logon Autostart Execution: Registry Run Keys / Startup Folder"
+      ],
+      "TA0004 - Privilege Escalation": [
+        "T1547.001 - Boot or Logon Autostart Execution: Registry Run Keys / Startup Folder"
+      ],
+      "TA0002 - Execution": [
+        "T1047 - Windows Management Instrumentation"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

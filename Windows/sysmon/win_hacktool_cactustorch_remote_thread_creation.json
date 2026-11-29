@@ -1,0 +1,41 @@
+[
+  {
+    "rule_id": 501508,
+    "name": "WIN_HackTool - CACTUSTORCH Remote Thread Creation",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 8. Campos EventData nomeados: SourceImage, StartModule, TargetImage.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 8\n| alter ev_sourceimage = json_extract_scalar(action_evtlog_data_fields, \"$.SourceImage\")\n| alter ev_startmodule = json_extract_scalar(action_evtlog_data_fields, \"$.StartModule\")\n| alter ev_targetimage = json_extract_scalar(action_evtlog_data_fields, \"$.TargetImage\")\n| filter ((ev_sourceimage != null and (ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cSystem32\\\\x5ccscript\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cSystem32\\\\x5cwscript\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cSystem32\\\\x5cmshta\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cwinword\\\\x2eexe$\"\"\" or ev_sourceimage ~= \"\"\"(?is)^.*\\\\x5cexcel\\\\x2eexe$\"\"\")) and (ev_targetimage != null and ev_targetimage ~= \"\"\"(?is)^.*\\\\x5cSysWOW64\\\\x5c.*$\"\"\") and ev_startmodule = null)",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/create_remote_thread/create_remote_thread_win_hktl_cactustorch.yml | Autoria @SBousseaden (detection), Thomas Patzke (rule)",
+    "alert_name": "WIN_HackTool - CACTUSTORCH Remote Thread Creation",
+    "alert_category": "PRIVILEGE_ESCALATION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra HackTool - CACTUSTORCH Remote Thread Creation. Endpoint $agent_hostname . Autoria da regra Sigma @SBousseaden (detection), Thomas Patzke (rule).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0004 - Privilege Escalation": [
+        "T1055.012 - Process Injection: Process Hollowing"
+      ],
+      "TA0002 - Execution": [
+        "T1059.005 - Command and Scripting Interpreter: Visual Basic",
+        "T1059.007 - Command and Scripting Interpreter: JavaScript"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

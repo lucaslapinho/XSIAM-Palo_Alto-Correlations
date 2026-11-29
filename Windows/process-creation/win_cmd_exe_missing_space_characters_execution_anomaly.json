@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 500040,
+    "name": "WIN_Cmd.EXE Missing Space Characters Execution Anomaly",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Telemetria de início de processo Cortex EDR (windows).\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter agent_os_type = ENUM.AGENT_OS_WINDOWS\n| filter event_type = ENUM.PROCESS and event_sub_type = ENUM.PROCESS_START\n| filter (((action_process_image_command_line != null and (action_process_image_command_line contains \"cmd.exe/c\" or action_process_image_command_line ~= \"\"\"(?is)^.*\\\\x5ccmd/c.*$\"\"\" or action_process_image_command_line ~= \"\"\"(?is)^.*\\\\x22cmd/c.*$\"\"\" or action_process_image_command_line contains \"cmd.exe/k\" or action_process_image_command_line ~= \"\"\"(?is)^.*\\\\x5ccmd/k.*$\"\"\" or action_process_image_command_line ~= \"\"\"(?is)^.*\\\\x22cmd/k.*$\"\"\" or action_process_image_command_line contains \"cmd.exe/r\" or action_process_image_command_line ~= \"\"\"(?is)^.*\\\\x5ccmd/r.*$\"\"\" or action_process_image_command_line ~= \"\"\"(?is)^.*\\\\x22cmd/r.*$\"\"\")) or (action_process_image_command_line != null and (action_process_image_command_line contains \"/cwhoami\" or action_process_image_command_line contains \"/cpowershell\" or action_process_image_command_line contains \"/cschtasks\" or action_process_image_command_line contains \"/cbitsadmin\" or action_process_image_command_line contains \"/ccertutil\" or action_process_image_command_line contains \"/kwhoami\" or action_process_image_command_line contains \"/kpowershell\" or action_process_image_command_line contains \"/kschtasks\" or action_process_image_command_line contains \"/kbitsadmin\" or action_process_image_command_line contains \"/kcertutil\")) or (action_process_image_command_line != null and (action_process_image_command_line contains \"cmd.exe /c\" or action_process_image_command_line contains \"cmd /c\" or action_process_image_command_line contains \"cmd.exe /k\" or action_process_image_command_line contains \"cmd /k\" or action_process_image_command_line contains \"cmd.exe /r\" or action_process_image_command_line contains \"cmd /r\"))) and (not (((action_process_image_command_line != null and (action_process_image_command_line contains \"cmd.exe /c \" or action_process_image_command_line contains \"cmd /c \" or action_process_image_command_line contains \"cmd.exe /k \" or action_process_image_command_line contains \"cmd /k \" or action_process_image_command_line contains \"cmd.exe /r \" or action_process_image_command_line contains \"cmd /r \")) or ((action_process_image_command_line != null and action_process_image_command_line ~= \"\"\"(?is)^.*AppData\\\\x5cLocal\\\\x5cPrograms\\\\x5cMicrosoft VS Code\\\\x5cresources\\\\x5capp\\\\x5cnode_modules.*$\"\"\") or (action_process_image_command_line != null and action_process_image_command_line ~= \"\"\"(?is)^.*cmd\\\\x2eexe/c \\\\x2e$\"\"\") or (action_process_image_command_line != null and action_process_image_command_line = \"cmd.exe /c\") or (action_process_image_command_line != null and action_process_image_command_line = \"cmd /c\"))))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_cmd_no_space_execution.yml | Autoria Florian Roth (Nextron Systems)",
+    "alert_name": "WIN_Cmd.EXE Missing Space Characters Execution Anomaly",
+    "alert_category": "EXECUTION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Cmd.EXE Missing Space Characters Execution Anomaly. Endpoint $agent_hostname . Autoria da regra Sigma Florian Roth (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0002 - Execution": [
+        "T1059.001 - Command and Scripting Interpreter: PowerShell"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

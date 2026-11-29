@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 501531,
+    "name": "LNX_Clipboard Collection with Xclip Tool",
+    "severity": "SEV_020_LOW",
+    "xql_query": "// Telemetria de início de processo Cortex EDR (linux).\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter agent_os_type = ENUM.AGENT_OS_LINUX\n| filter event_type = ENUM.PROCESS and event_sub_type = ENUM.PROCESS_START\n| filter ((action_process_image_path != null and action_process_image_path contains \"xclip\") and (action_process_image_command_line != null and (action_process_image_command_line contains \"-sel\" and action_process_image_command_line contains \"clip\" and action_process_image_command_line contains \"-o\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/process_creation/proc_creation_lnx_clipboard_collection.yml | Autoria Pawel Mazur, Roberto Rodriguez (Cyb3rWard0g), OTR (Open Threat Research), MSTIC",
+    "alert_name": "LNX_Clipboard Collection with Xclip Tool",
+    "alert_category": "COLLECTION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Clipboard Collection with Xclip Tool. Endpoint $agent_hostname . Autoria da regra Sigma Pawel Mazur, Roberto Rodriguez (Cyb3rWard0g), OTR (Open Threat Research), MSTIC.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0009 - Collection": [
+        "T1115 - Clipboard Data"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

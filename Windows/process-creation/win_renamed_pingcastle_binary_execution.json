@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 502043,
+    "name": "WIN_Renamed PingCastle Binary Execution",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter agent_os_type = ENUM.AGENT_OS_WINDOWS\n| filter event_type = ENUM.PROCESS and event_sub_type = ENUM.PROCESS_START\n| alter pe_original_name = action_process_file_info -> original_name\n| filter (((pe_original_name != null and (pe_original_name = \"PingCastleReporting.exe\" or pe_original_name = \"PingCastleCloud.exe\" or pe_original_name = \"PingCastle.exe\")) or (action_process_image_command_line != null and (action_process_image_command_line contains \"--scanner aclcheck\" or action_process_image_command_line contains \"--scanner antivirus\" or action_process_image_command_line contains \"--scanner computerversion\" or action_process_image_command_line contains \"--scanner foreignusers\" or action_process_image_command_line contains \"--scanner laps_bitlocker\" or action_process_image_command_line contains \"--scanner localadmin\" or action_process_image_command_line contains \"--scanner nullsession\" or action_process_image_command_line contains \"--scanner nullsession-trust\" or action_process_image_command_line contains \"--scanner oxidbindings\" or action_process_image_command_line contains \"--scanner remote\" or action_process_image_command_line contains \"--scanner share\" or action_process_image_command_line contains \"--scanner smb\" or action_process_image_command_line contains \"--scanner smb3querynetwork\" or action_process_image_command_line contains \"--scanner spooler\" or action_process_image_command_line contains \"--scanner startup\" or action_process_image_command_line contains \"--scanner zerologon\")) or (action_process_image_command_line != null and action_process_image_command_line contains \"--no-enum-limit\") or (action_process_image_command_line != null and (action_process_image_command_line contains \"--healthcheck\" and action_process_image_command_line contains \"--level Full\")) or (action_process_image_command_line != null and (action_process_image_command_line contains \"--healthcheck\" and action_process_image_command_line contains \"--server \"))) and (not ((action_process_image_path != null and (action_process_image_path ~= \"\"\"(?is)^.*\\\\x5cPingCastleReporting\\\\x2eexe$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*\\\\x5cPingCastleCloud\\\\x2eexe$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*\\\\x5cPingCastle\\\\x2eexe$\"\"\")))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_renamed_pingcastle.yml | Autoria Nasreddine Bencherchali (Nextron Systems), X__Junior (Nextron Systems)",
+    "alert_name": "WIN_Renamed PingCastle Binary Execution",
+    "alert_category": "EXECUTION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Renamed PingCastle Binary Execution. Endpoint $agent_hostname . Autoria da regra Sigma Nasreddine Bencherchali (Nextron Systems), X__Junior (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0002 - Execution": [
+        "T1059 - Command and Scripting Interpreter"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

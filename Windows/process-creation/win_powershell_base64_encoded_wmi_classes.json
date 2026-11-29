@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 500463,
+    "name": "WIN_PowerShell Base64 Encoded WMI Classes",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter agent_os_type = ENUM.AGENT_OS_WINDOWS\n| filter event_type = ENUM.PROCESS and event_sub_type = ENUM.PROCESS_START\n| alter pe_original_name = action_process_file_info -> original_name\n| filter (((action_process_image_path != null and (action_process_image_path ~= \"\"\"(?is)^.*\\\\x5cpowershell\\\\x2eexe$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*\\\\x5cpwsh\\\\x2eexe$\"\"\")) or (pe_original_name != null and (pe_original_name = \"PowerShell.EXE\" or pe_original_name = \"pwsh.dll\"))) and ((action_process_image_command_line != null and (action_process_image_command_line contains \"VwBpAG4AMwAyAF8AUwBoAGEAZABvAHcAYwBvAHAAeQ\" or action_process_image_command_line contains \"cAaQBuADMAMgBfAFMAaABhAGQAbwB3AGMAbwBwAHkA\" or action_process_image_command_line contains \"XAGkAbgAzADIAXwBTAGgAYQBkAG8AdwBjAG8AcAB5A\" or action_process_image_command_line contains \"V2luMzJfU2hhZG93Y29we\" or action_process_image_command_line contains \"dpbjMyX1NoYWRvd2NvcH\" or action_process_image_command_line contains \"XaW4zMl9TaGFkb3djb3B5\")) or (action_process_image_command_line != null and (action_process_image_command_line contains \"VwBpAG4AMwAyAF8AUwBjAGgAZQBkAHUAbABlAGQASgBvAGIA\" or action_process_image_command_line contains \"cAaQBuADMAMgBfAFMAYwBoAGUAZAB1AGwAZQBkAEoAbwBiA\" or action_process_image_command_line contains \"XAGkAbgAzADIAXwBTAGMAaABlAGQAdQBsAGUAZABKAG8AYg\" or action_process_image_command_line contains \"V2luMzJfU2NoZWR1bGVkSm9i\" or action_process_image_command_line contains \"dpbjMyX1NjaGVkdWxlZEpvY\" or action_process_image_command_line contains \"XaW4zMl9TY2hlZHVsZWRKb2\")) or (action_process_image_command_line != null and (action_process_image_command_line contains \"VwBpAG4AMwAyAF8AUAByAG8AYwBlAHMAcw\" or action_process_image_command_line contains \"cAaQBuADMAMgBfAFAAcgBvAGMAZQBzAHMA\" or action_process_image_command_line contains \"XAGkAbgAzADIAXwBQAHIAbwBjAGUAcwBzA\" or action_process_image_command_line contains \"V2luMzJfUHJvY2Vzc\" or action_process_image_command_line contains \"dpbjMyX1Byb2Nlc3\" or action_process_image_command_line contains \"XaW4zMl9Qcm9jZXNz\")) or (action_process_image_command_line != null and (action_process_image_command_line contains \"VwBpAG4AMwAyAF8AVQBzAGUAcgBBAGMAYwBvAHUAbgB0A\" or action_process_image_command_line contains \"cAaQBuADMAMgBfAFUAcwBlAHIAQQBjAGMAbwB1AG4AdA\" or action_process_image_command_line contains \"XAGkAbgAzADIAXwBVAHMAZQByAEEAYwBjAG8AdQBuAHQA\" or action_process_image_command_line contains \"V2luMzJfVXNlckFjY291bn\" or action_process_image_command_line contains \"dpbjMyX1VzZXJBY2NvdW50\" or action_process_image_command_line contains \"XaW4zMl9Vc2VyQWNjb3Vud\")) or (action_process_image_command_line != null and (action_process_image_command_line contains \"VwBpAG4AMwAyAF8ATABvAGcAZwBlAGQATwBuAFUAcwBlAHIA\" or action_process_image_command_line contains \"cAaQBuADMAMgBfAEwAbwBnAGcAZQBkAE8AbgBVAHMAZQByA\" or action_process_image_command_line contains \"XAGkAbgAzADIAXwBMAG8AZwBnAGUAZABPAG4AVQBzAGUAcg\" or action_process_image_command_line contains \"V2luMzJfTG9nZ2VkT25Vc2Vy\" or action_process_image_command_line contains \"dpbjMyX0xvZ2dlZE9uVXNlc\" or action_process_image_command_line contains \"XaW4zMl9Mb2dnZWRPblVzZX\"))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_powershell_base64_wmi_classes.yml | Autoria Christian Burkard (Nextron Systems), Nasreddine Bencherchali (Nextron Systems)",
+    "alert_name": "WIN_PowerShell Base64 Encoded WMI Classes",
+    "alert_category": "EXECUTION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra PowerShell Base64 Encoded WMI Classes. Endpoint $agent_hostname . Autoria da regra Sigma Christian Burkard (Nextron Systems), Nasreddine Bencherchali (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0002 - Execution": [
+        "T1059.001 - Command and Scripting Interpreter: PowerShell"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

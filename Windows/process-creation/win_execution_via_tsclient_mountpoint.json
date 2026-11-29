@@ -1,0 +1,39 @@
+[
+  {
+    "rule_id": 500097,
+    "name": "WIN_Execution via TSClient Mountpoint",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Criação de processo em xdr_data. O pai corresponde ao processo pai registrado pelo SO. Validar cobertura do agente, campos nulos, escopo dos índices Elastic e intervalo original no Query Center.\nconfig case_sensitive = true\n| dataset = xdr_data\n| filter event_type = ENUM.PROCESS and event_sub_type = ENUM.PROCESS_START\n| filter ((agent_os_type = ENUM.AGENT_OS_WINDOWS) and (action_process_image_path ~= \"\"\"(?is)\\\\A\\\\\\\\Device\\\\\\\\Mup\\\\\\\\tsclient\\\\\\\\.*\\\\.exe\\\\z\"\"\"))\n| fields _time, agent_hostname, agent_os_type, action_process_image_name, action_process_image_path, action_process_image_command_line, os_actor_process_image_name, os_actor_process_image_path, os_actor_process_command_line",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Elastic Detection Rules (Elastic-2.0). Origem https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/lateral_movement_execution_from_tsclient_mup.toml | Autoria Elastic",
+    "alert_name": "WIN_Execution via TSClient Mountpoint",
+    "alert_category": "LATERAL_MOVEMENT",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Execution via TSClient Mountpoint.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0008 - Lateral Movement": [
+        "T1021 - Remote Services",
+        "T1021.001 - Remote Services: Remote Desktop Protocol",
+        "T1570 - Lateral Tool Transfer"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

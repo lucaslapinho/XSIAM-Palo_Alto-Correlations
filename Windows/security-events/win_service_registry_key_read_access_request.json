@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 502234,
+    "name": "WIN_Service Registry Key Read Access Request",
+    "severity": "SEV_020_LOW",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Security-Auditing no preset xdr_event_log, Event ID 4663. Campos EventData nomeados: AccessList, ObjectName.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Security-Auditing\"\n| alter ev_accesslist = json_extract_scalar(action_evtlog_data_fields, \"$.AccessList\")\n| alter ev_objectname = json_extract_scalar(action_evtlog_data_fields, \"$.ObjectName\")\n| filter ((action_evtlog_event_id != null and action_evtlog_event_id = 4663) and (ev_objectname != null and (ev_objectname ~= \"\"\"(?is)^.*\\\\x5cSYSTEM\\\\x5c.*$\"\"\" and ev_objectname ~= \"\"\"(?is)^.*ControlSet\\\\x5cServices\\\\x5c.*$\"\"\")) and (ev_accesslist != null and ev_accesslist contains \"%%1538\"))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/win_security_registry_permissions_weakness_check.yml | Autoria Center for Threat Informed Defense (CTID) Summiting the Pyramid Team",
+    "alert_name": "WIN_Service Registry Key Read Access Request",
+    "alert_category": "EXECUTION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Service Registry Key Read Access Request. Endpoint $agent_hostname . Autoria da regra Sigma Center for Threat Informed Defense (CTID) Summiting the Pyramid Team.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0002 - Execution": [
+        "T1574.011 - Hijack Execution Flow: Services Registry Permissions Weakness"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

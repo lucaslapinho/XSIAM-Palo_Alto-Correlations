@@ -1,0 +1,43 @@
+[
+  {
+    "rule_id": 500963,
+    "name": "WIN_Suspicious Encoded Scripts in a WMI Consumer",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 19, 20, 21. Campos EventData nomeados: Destination.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id in (19, 20, 21)\n| alter ev_destination = json_extract_scalar(action_evtlog_data_fields, \"$.Destination\")\n| filter (ev_destination != null and ((ev_destination contains \"V3JpdGVQcm9jZXNzTWVtb3J5\" or ev_destination contains \"dyaXRlUHJvY2Vzc01lbW9ye\" or ev_destination contains \"Xcml0ZVByb2Nlc3NNZW1vcn\") or (ev_destination contains \"VGhpcyBwcm9ncmFtIGNhbm5vdCBiZSBydW4gaW4gRE9TIG1vZG\" or ev_destination contains \"RoaXMgcHJvZ3JhbSBjYW5ub3QgYmUgcnVuIGluIERPUyBtb2Rl\" or ev_destination contains \"UaGlzIHByb2dyYW0gY2Fubm90IGJlIHJ1biBpbiBET1MgbW9kZ\") or (ev_destination contains \"VGhpcyBwcm9ncmFtIG11c3QgYmUgcnVuIHVuZGVyIFdpbjMy\" or ev_destination contains \"RoaXMgcHJvZ3JhbSBtdXN0IGJlIHJ1biB1bmRlciBXaW4zM\" or ev_destination contains \"UaGlzIHByb2dyYW0gbXVzdCBiZSBydW4gdW5kZXIgV2luMz\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/wmi_event/sysmon_wmi_susp_encoded_scripts.yml | Autoria Florian Roth (Nextron Systems)",
+    "alert_name": "WIN_Suspicious Encoded Scripts in a WMI Consumer",
+    "alert_category": "EXECUTION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Suspicious Encoded Scripts in a WMI Consumer. Endpoint $agent_hostname . Autoria da regra Sigma Florian Roth (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0002 - Execution": [
+        "T1047 - Windows Management Instrumentation"
+      ],
+      "TA0004 - Privilege Escalation": [
+        "T1546.003 - Event Triggered Execution: Windows Management Instrumentation Event Subscription"
+      ],
+      "TA0003 - Persistence": [
+        "T1546.003 - Event Triggered Execution: Windows Management Instrumentation Event Subscription"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

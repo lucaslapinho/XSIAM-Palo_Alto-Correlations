@@ -1,0 +1,33 @@
+[
+  {
+    "rule_id": 500157,
+    "name": "WIN_Potentially Suspicious File Download From ZIP TLD",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 15. Campos EventData nomeados: Contents, TargetFilename.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 15\n| alter ev_contents = json_extract_scalar(action_evtlog_data_fields, \"$.Contents\")\n| alter ev_targetfilename = json_extract_scalar(action_evtlog_data_fields, \"$.TargetFilename\")\n| filter ((ev_contents != null and ev_contents contains \".zip/\") and (ev_targetfilename != null and (ev_targetfilename contains \".bat:Zone\" or ev_targetfilename contains \".dat:Zone\" or ev_targetfilename contains \".dll:Zone\" or ev_targetfilename contains \".doc:Zone\" or ev_targetfilename contains \".docm:Zone\" or ev_targetfilename contains \".exe:Zone\" or ev_targetfilename contains \".hta:Zone\" or ev_targetfilename contains \".pptm:Zone\" or ev_targetfilename contains \".ps1:Zone\" or ev_targetfilename contains \".rar:Zone\" or ev_targetfilename contains \".rtf:Zone\" or ev_targetfilename contains \".sct:Zone\" or ev_targetfilename contains \".vbe:Zone\" or ev_targetfilename contains \".vbs:Zone\" or ev_targetfilename contains \".ws:Zone\" or ev_targetfilename contains \".wsf:Zone\" or ev_targetfilename contains \".xll:Zone\" or ev_targetfilename contains \".xls:Zone\" or ev_targetfilename contains \".xlsm:Zone\" or ev_targetfilename contains \".zip:Zone\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/create_stream_hash/create_stream_hash_zip_tld_download.yml | Autoria Florian Roth (Nextron Systems)",
+    "alert_name": "WIN_Potentially Suspicious File Download From ZIP TLD",
+    "alert_category": "OTHER",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Potentially Suspicious File Download From ZIP TLD. Endpoint $agent_hostname . Autoria da regra Sigma Florian Roth (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {},
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

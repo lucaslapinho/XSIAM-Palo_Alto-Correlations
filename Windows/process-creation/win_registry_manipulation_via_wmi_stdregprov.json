@@ -1,0 +1,40 @@
+[
+  {
+    "rule_id": 502190,
+    "name": "WIN_Registry Manipulation via WMI Stdregprov",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter agent_os_type = ENUM.AGENT_OS_WINDOWS\n| filter event_type = ENUM.PROCESS and event_sub_type = ENUM.PROCESS_START\n| alter pe_original_name = action_process_file_info -> original_name\n| filter (((action_process_image_path != null and action_process_image_path ~= \"\"\"(?is)^.*\\\\x5cwmic\\\\x2eexe$\"\"\") or (pe_original_name != null and pe_original_name = \"wmic.exe\")) and ((action_process_image_command_line != null and (action_process_image_command_line contains \"stdregprov\" and action_process_image_command_line contains \"call\")) and (action_process_image_command_line != null and (action_process_image_command_line contains \"CreateKey\" or action_process_image_command_line contains \"DeleteKey\" or action_process_image_command_line contains \"DeleteValue\" or action_process_image_command_line contains \"SetBinaryValue\" or action_process_image_command_line contains \"SetDWORDValue\" or action_process_image_command_line contains \"SetExpandedStringValue\" or action_process_image_command_line contains \"SetMultiStringValue\" or action_process_image_command_line contains \"SetQWORDValue\" or action_process_image_command_line contains \"SetSecurityDescriptor\" or action_process_image_command_line contains \"SetStringValue\"))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_wmic_stdregprov_reg_modification.yml | Autoria Daniel Koifman (KoifSec)",
+    "alert_name": "WIN_Registry Manipulation via WMI Stdregprov",
+    "alert_category": "EXECUTION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Registry Manipulation via WMI Stdregprov. Endpoint $agent_hostname . Autoria da regra Sigma Daniel Koifman (KoifSec).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0002 - Execution": [
+        "T1047 - Windows Management Instrumentation"
+      ],
+      "TA0003 - Persistence": [
+        "T1112 - Modify Registry"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

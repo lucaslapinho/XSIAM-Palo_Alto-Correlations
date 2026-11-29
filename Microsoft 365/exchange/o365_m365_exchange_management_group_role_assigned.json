@@ -1,0 +1,42 @@
+[
+  {
+    "rule_id": 502392,
+    "name": "O365_M365 Exchange Management Group Role Assigned",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Predicados keyword KQL sobre eventos o365. Confirmar dataset, capitalização e tipos de campos do payload original no tenant. Janela configurada no Query Center.\nconfig case_sensitive = true\n| dataset = msft_o365_exchange_online_raw\n| alter result_normalized = lowercase(to_string(ResultStatus))\n| filter (Workload = \"Exchange\") and (Operation = \"New-ManagementRoleAssignment\") and (result_normalized in (\"succeeded\", \"success\", \"partiallysucceeded\", \"true\"))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Elastic Detection Rules (Elastic-2.0). Origem https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/o365/persistence_exchange_management_role_assignment.toml | Autoria Elastic",
+    "alert_name": "O365_M365 Exchange Management Group Role Assigned",
+    "alert_category": "PERSISTENCE",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra M365 Exchange Management Group Role Assigned.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0003 - Persistence": [
+        "T1098 - Account Manipulation",
+        "T1098.003 - Account Manipulation: Additional Cloud Roles"
+      ],
+      "TA0004 - Privilege Escalation": [
+        "T1098 - Account Manipulation",
+        "T1098.003 - Account Manipulation: Additional Cloud Roles"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

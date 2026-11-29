@@ -1,12 +1,11 @@
 {
   "format": "Cortex XSIAM single-rule import JSON",
   "imported_rules_enabled_by_default": false,
-  "total_correlations_found": 146,
-  "total_importable_files_created": 146,
-  "total_rules_sanitized": 34,
+  "total_correlations_found": 144,
+  "total_importable_files_created": 144,
+  "total_rules_sanitized": 32,
   "total_rules_with_review_notes": 0,
   "vendors": {
-    "Airflow": 2,
     "AWS": 3,
     "BeyondTrust": 10,
     "Cisco": 3,
@@ -177,22 +176,6 @@
       "rule_name": "WIN_Mass Account Disablement by SailPoint Service Account",
       "vendor": "Windows",
       "file": "Windows/win_mass_account_disablement_by_sailpoint_service_account.json",
-      "sanitized": true,
-      "review_required": false
-    },
-    {
-      "source_index": 20,
-      "rule_name": "SLP_Airflow S3 DAG Failure Detected",
-      "vendor": "Airflow",
-      "file": "Airflow/slp_airflow_s3_dag_failure_detected.json",
-      "sanitized": true,
-      "review_required": false
-    },
-    {
-      "source_index": 21,
-      "rule_name": "SLP_Airflow DAG Failure Detected",
-      "vendor": "Airflow",
-      "file": "Airflow/slp_airflow_dag_failure_detected.json",
       "sanitized": true,
       "review_required": false
     },
@@ -1196,5 +1179,12 @@
       "sanitized": false,
       "review_required": false
     }
-  ]
+  ],
+  "scope": "correlações legadas",
+  "expanded_catalogue": {
+    "manifest": "docs/catalogo/manifest.json",
+    "review_candidates": 2513,
+    "conditional_candidates": 52,
+    "repository_correlation_files": 2709
+  }
 }

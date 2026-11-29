@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 500229,
+    "name": "WIN_PUA- IOX Tunneling Tool Execution",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: CommandLine, Hashes, Image.\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter event_type = ENUM.EVENT_LOG\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 1\n| alter sm_commandline = json_extract_scalar(action_evtlog_data_fields, \"$.CommandLine\")\n| alter sm_hashes = json_extract_scalar(action_evtlog_data_fields, \"$.Hashes\")\n| alter sm_image = json_extract_scalar(action_evtlog_data_fields, \"$.Image\")\n| filter ((sm_image != null and sm_image ~= \"\"\"(?is)^.*\\\\x5ciox\\\\x2eexe$\"\"\") or (sm_commandline != null and (sm_commandline contains \".exe fwd -l \" or sm_commandline contains \".exe fwd -r \" or sm_commandline contains \".exe proxy -l \" or sm_commandline contains \".exe proxy -r \")) or (sm_hashes != null and (sm_hashes contains \"MD5=9DB2D314DD3F704A02051EF5EA210993\" or sm_hashes contains \"SHA1=039130337E28A6623ECF9A0A3DA7D92C5964D8DD\" or sm_hashes contains \"SHA256=C6CF82919B809967D9D90EA73772A8AA1C1EB3BC59252D977500F64F1A0D6731\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_pua_iox.yml | Autoria Florian Roth (Nextron Systems)",
+    "alert_name": "WIN_PUA- IOX Tunneling Tool Execution",
+    "alert_category": "OTHER",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra PUA- IOX Tunneling Tool Execution. Endpoint $agent_hostname . Autoria da regra Sigma Florian Roth (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0011 - Command and Control": [
+        "T1090 - Proxy"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

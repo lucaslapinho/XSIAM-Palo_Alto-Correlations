@@ -1,0 +1,40 @@
+[
+  {
+    "rule_id": 501234,
+    "name": "WIN_CurrentVersion NT Autorun Keys Modification",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 13. Campos EventData nomeados: Details, Image, TargetObject.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 13\n| alter ev_details = json_extract_scalar(action_evtlog_data_fields, \"$.Details\")\n| alter ev_image = json_extract_scalar(action_evtlog_data_fields, \"$.Image\")\n| alter ev_targetobject = json_extract_scalar(action_evtlog_data_fields, \"$.TargetObject\")\n| filter (((ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cSOFTWARE\\\\x5cMicrosoft\\\\x5cWindows NT\\\\x5cCurrentVersion.*$\"\"\") and (ev_targetobject != null and (ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cWinlogon\\\\x5cVmApplet.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cWinlogon\\\\x5cUserinit.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cWinlogon\\\\x5cTaskman.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cWinlogon\\\\x5cShell.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cWinlogon\\\\x5cGpExtensions.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cWinlogon\\\\x5cAppSetup.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cWinlogon\\\\x5cAlternateShells\\\\x5cAvailableShells.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cWindows\\\\x5cIconServiceLib.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cWindows\\\\x5cAppinit_Dlls.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cImage File Execution Options.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cFont Drivers.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cDrivers32.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cWindows\\\\x5cRun.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cWindows\\\\x5cLoad.*$\"\"\"))) and (not (((ev_details != null and ev_details = \"(Empty)\") or ev_details = null or (ev_image != null and ev_image ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSystem32\\\\x5cpoqexec\\\\x2eexe$\"\"\") or ((ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cImage File Execution Options\\\\x5c.*$\"\"\") and (ev_targetobject != null and (ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cDisableExceptionChainValidation$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cMitigationOptions$\"\"\"))) or ((ev_image != null and ev_image ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5csystem32\\\\x5csvchost\\\\x2eexe$\"\"\") and (ev_targetobject != null and (ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cWinlogon\\\\x5cGPExtensions\\\\x5c\\\\x7b827D319E-6EAC-11D2-A4EA-00C04F79F83A\\\\x7d\\\\x5cPreviousPolicyAreas.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cWinlogon\\\\x5cGPExtensions\\\\x5c\\\\x7b827D319E-6EAC-11D2-A4EA-00C04F79F83A\\\\x7d\\\\x5cMaxNoGPOListChangesInterval.*$\"\"\")) and (ev_details != null and (ev_details = \"DWORD (0x00000001)\" or ev_details = \"DWORD (0x00000009)\" or ev_details = \"DWORD (0x000003c0)\"))) or ((ev_image != null and ev_image ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSystem32\\\\x5cRuntimeBroker\\\\x2eexe$\"\"\") and (ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cruntimebroker\\\\x2eexe\\\\x5cMicrosoft\\\\x2eWindows\\\\x2eShellExperienceHost.*$\"\"\"))))) and (not ((((ev_image != null and ev_image ~= \"\"\"(?is)^C:\\\\x5cProgram Files \\\\x28x86\\\\x29\\\\x5cMicrosoft\\\\x5cTemp\\\\x5c.*$\"\"\") and (ev_image != null and ev_image ~= \"\"\"(?is)^.*\\\\x5cMicrosoftEdgeUpdate\\\\x2eexe$\"\"\")) or ((ev_image != null and (ev_image ~= \"\"\"(?is)^C:\\\\x5cProgram Files \\\\x28x86\\\\x29\\\\x5cAvira\\\\x5cAntivirus\\\\x5cavguard\\\\x2eexe.*$\"\"\" or ev_image ~= \"\"\"(?is)^C:\\\\x5cProgram Files\\\\x5cAvira\\\\x5cAntivirus\\\\x5cavguard\\\\x2eexe.*$\"\"\")) and (ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*SOFTWARE\\\\x5cWOW6432Node\\\\x5cAvira\\\\x5cAntivirus\\\\x5cOverwrite_Keys\\\\x5cHKEY_LOCAL_MACHINE\\\\x5cSoftware\\\\x5cMicrosoft\\\\x5cWindows NT\\\\x5cCurrentVersion\\\\x5cWinlogon\\\\x5c.*$\"\"\") and (ev_targetobject != null and (ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cuserinit\\\\x5cUseAsDefault$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cshell\\\\x5cUseAsDefault$\"\"\")) and (ev_details != null and (ev_details = \"explorer.exe\" or ev_details ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5csystem32\\\\x5cuserinit\\\\x2eexe,$\"\"\"))) or ((ev_targetobject != null and (ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cClickToRunStore\\\\x5cHKLM\\\\x5cSOFTWARE\\\\x5cMicrosoft\\\\x5cWindows NT\\\\x5cCurrentVersion\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cClickToRun\\\\x5cREGISTRY\\\\x5cMACHINE\\\\x5cSoftware\\\\x5cMicrosoft\\\\x5cWindows NT\\\\x5cCurrentVersion\\\\x5c.*$\"\"\")) or (ev_image != null and (ev_image ~= \"\"\"(?is)^C:\\\\x5cProgram Files\\\\x5cMicrosoft Office\\\\x5croot\\\\x5cintegration\\\\x5cintegrator\\\\x2eexe$\"\"\" or ev_image ~= \"\"\"(?is)^C:\\\\x5cProgram Files \\\\x28x86\\\\x29\\\\x5cMicrosoft Office\\\\x5croot\\\\x5cintegration\\\\x5cintegrator\\\\x2eexe$\"\"\"))) or ((ev_image != null and (ev_image ~= \"\"\"(?is)^C:\\\\x5cProgram Files\\\\x5cCommon Files\\\\x5cMicrosoft Shared\\\\x5cClickToRun\\\\x5c.*$\"\"\" or ev_image ~= \"\"\"(?is)^C:\\\\x5cProgram Files\\\\x5cCommon Files\\\\x5cMicrosoft Shared\\\\x5cClickToRun\\\\x5cUpdates\\\\x5c.*$\"\"\")) and (ev_image != null and ev_image ~= \"\"\"(?is)^.*\\\\x5cOfficeClickToRun\\\\x2eexe$\"\"\")) or ((ev_image != null and ev_image ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cMicrosoft\\\\x2eNET\\\\x5cFramework.*$\"\"\") and (ev_image != null and ev_image ~= \"\"\"(?is)^.*\\\\x5cngen\\\\x2eexe$\"\"\")) or ((ev_image != null and ev_image ~= \"\"\"(?is)^.*\\\\x5cAppData\\\\x5cLocal\\\\x5cMicrosoft\\\\x5cOneDrive\\\\x5cStandaloneUpdater\\\\x5cOneDriveSetup\\\\x2eexe$\"\"\") and (ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cMicrosoft\\\\x5cWindows\\\\x5cCurrentVersion\\\\x5cRunOnce\\\\x5cDelete Cached Update Binary$\"\"\") and (ev_details != null and ev_details ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5csystem32\\\\x5ccmd\\\\x2eexe /q /c del /q \\\\x22C:\\\\x5cUsers\\\\x5c.*$\"\"\") and (ev_details != null and ev_details ~= \"\"\"(?is)^.*\\\\x5cAppData\\\\x5cLocal\\\\x5cMicrosoft\\\\x5cOneDrive\\\\x5cUpdate\\\\x5cOneDriveSetup\\\\x2eexe\\\\x22$\"\"\"))))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/registry/registry_set/registry_set_asep_reg_keys_modification_currentversion_nt.yml | Autoria Victor Sergeev, Daniil Yugoslavskiy, Gleb Sukhodolskiy, Timur Zinniatullin, oscd.community, Tim Shelton, frack113 (split)",
+    "alert_name": "WIN_CurrentVersion NT Autorun Keys Modification",
+    "alert_category": "PERSISTENCE",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra CurrentVersion NT Autorun Keys Modification. Endpoint $agent_hostname . Autoria da regra Sigma Victor Sergeev, Daniil Yugoslavskiy, Gleb Sukhodolskiy, Timur Zinniatullin, oscd.community, Tim Shelton, frack113 (split).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0003 - Persistence": [
+        "T1547.001 - Boot or Logon Autostart Execution: Registry Run Keys / Startup Folder"
+      ],
+      "TA0004 - Privilege Escalation": [
+        "T1547.001 - Boot or Logon Autostart Execution: Registry Run Keys / Startup Folder"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

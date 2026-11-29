@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 500279,
+    "name": "WIN_Non-privileged Usage of Reg or Powershell",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: CommandLine, IntegrityLevel.\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter event_type = ENUM.EVENT_LOG\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 1\n| alter sm_commandline = json_extract_scalar(action_evtlog_data_fields, \"$.CommandLine\")\n| alter sm_integritylevel = json_extract_scalar(action_evtlog_data_fields, \"$.IntegrityLevel\")\n| filter (((sm_commandline != null and (sm_commandline contains \"reg \" and sm_commandline contains \"add\")) or (sm_commandline != null and (sm_commandline contains \"powershell\" or sm_commandline contains \"set-itemproperty\" or sm_commandline contains \" sp \" or sm_commandline contains \"new-itemproperty\"))) and ((sm_integritylevel != null and (sm_integritylevel = \"Medium\" or sm_integritylevel = \"S-1-16-8192\")) and (sm_commandline != null and (sm_commandline contains \"ControlSet\" and sm_commandline contains \"Services\")) and (sm_commandline != null and (sm_commandline contains \"ImagePath\" or sm_commandline contains \"FailureCommand\" or sm_commandline contains \"ServiceDLL\"))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_susp_non_priv_reg_or_ps.yml | Autoria Teymur Kheirkhabarov (idea), Ryan Plas (rule), oscd.community",
+    "alert_name": "WIN_Non-privileged Usage of Reg or Powershell",
+    "alert_category": "PERSISTENCE",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Non-privileged Usage of Reg or Powershell. Endpoint $agent_hostname . Autoria da regra Sigma Teymur Kheirkhabarov (idea), Ryan Plas (rule), oscd.community.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0003 - Persistence": [
+        "T1112 - Modify Registry"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

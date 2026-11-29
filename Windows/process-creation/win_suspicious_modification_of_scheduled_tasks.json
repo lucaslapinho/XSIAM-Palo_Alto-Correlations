@@ -1,0 +1,43 @@
+[
+  {
+    "rule_id": 502167,
+    "name": "WIN_Suspicious Modification Of Scheduled Tasks",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Telemetria de início de processo Cortex EDR (windows).\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter agent_os_type = ENUM.AGENT_OS_WINDOWS\n| filter event_type = ENUM.PROCESS and event_sub_type = ENUM.PROCESS_START\n| filter (((action_process_image_path != null and action_process_image_path ~= \"\"\"(?is)^.*\\\\x5cschtasks\\\\x2eexe$\"\"\") and (action_process_image_command_line != null and (action_process_image_command_line contains \" /Change \" and action_process_image_command_line contains \" /TN \"))) and (action_process_image_command_line != null and (action_process_image_command_line ~= \"\"\"(?is)^.*\\\\x5cAppData\\\\x5cLocal\\\\x5cTemp.*$\"\"\" or action_process_image_command_line ~= \"\"\"(?is)^.*\\\\x5cAppData\\\\x5cRoaming\\\\x5c.*$\"\"\" or action_process_image_command_line ~= \"\"\"(?is)^.*\\\\x5cUsers\\\\x5cPublic\\\\x5c.*$\"\"\" or action_process_image_command_line ~= \"\"\"(?is)^.*\\\\x5cWINDOWS\\\\x5cTemp\\\\x5c.*$\"\"\" or action_process_image_command_line ~= \"\"\"(?is)^.*\\\\x5cDesktop\\\\x5c.*$\"\"\" or action_process_image_command_line ~= \"\"\"(?is)^.*\\\\x5cDownloads\\\\x5c.*$\"\"\" or action_process_image_command_line ~= \"\"\"(?is)^.*\\\\x5cTemporary Internet.*$\"\"\" or action_process_image_command_line ~= \"\"\"(?is)^.*C:\\\\x5cProgramData\\\\x5c.*$\"\"\" or action_process_image_command_line ~= \"\"\"(?is)^.*C:\\\\x5cPerflogs\\\\x5c.*$\"\"\" or action_process_image_command_line contains \"%ProgramData%\" or action_process_image_command_line contains \"%appdata%\" or action_process_image_command_line contains \"%comspec%\" or action_process_image_command_line contains \"%localappdata%\")) and (action_process_image_command_line != null and (action_process_image_command_line contains \"regsvr32\" or action_process_image_command_line contains \"rundll32\" or action_process_image_command_line contains \"cmd /c \" or action_process_image_command_line contains \"cmd /k \" or action_process_image_command_line contains \"cmd /r \" or action_process_image_command_line contains \"cmd.exe /c \" or action_process_image_command_line contains \"cmd.exe /k \" or action_process_image_command_line contains \"cmd.exe /r \" or action_process_image_command_line contains \"powershell\" or action_process_image_command_line contains \"mshta\" or action_process_image_command_line contains \"wscript\" or action_process_image_command_line contains \"cscript\" or action_process_image_command_line contains \"certutil\" or action_process_image_command_line contains \"bitsadmin\" or action_process_image_command_line contains \"bash.exe\" or action_process_image_command_line contains \"bash \" or action_process_image_command_line contains \"scrcons\" or action_process_image_command_line contains \"wmic \" or action_process_image_command_line contains \"wmic.exe\" or action_process_image_command_line contains \"forfiles\" or action_process_image_command_line contains \"scriptrunner\" or action_process_image_command_line contains \"hh.exe\" or action_process_image_command_line contains \"hh \")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_schtasks_change.yml | Autoria Nasreddine Bencherchali (Nextron Systems)",
+    "alert_name": "WIN_Suspicious Modification Of Scheduled Tasks",
+    "alert_category": "EXECUTION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Suspicious Modification Of Scheduled Tasks. Endpoint $agent_hostname . Autoria da regra Sigma Nasreddine Bencherchali (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0002 - Execution": [
+        "T1053.005 - Scheduled Task/Job: Scheduled Task"
+      ],
+      "TA0003 - Persistence": [
+        "T1053.005 - Scheduled Task/Job: Scheduled Task"
+      ],
+      "TA0004 - Privilege Escalation": [
+        "T1053.005 - Scheduled Task/Job: Scheduled Task"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

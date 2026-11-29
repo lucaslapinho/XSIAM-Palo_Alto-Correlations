@@ -1,0 +1,41 @@
+[
+  {
+    "rule_id": 501633,
+    "name": "WIN_HackTool - SharpView Execution",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter agent_os_type = ENUM.AGENT_OS_WINDOWS\n| filter event_type = ENUM.PROCESS and event_sub_type = ENUM.PROCESS_START\n| alter pe_original_name = action_process_file_info -> original_name\n| filter ((pe_original_name != null and pe_original_name = \"SharpView.exe\") or (action_process_image_path != null and action_process_image_path ~= \"\"\"(?is)^.*\\\\x5cSharpView\\\\x2eexe$\"\"\") or (action_process_image_command_line != null and (action_process_image_command_line contains \"Add-RemoteConnection\" or action_process_image_command_line contains \"Convert-ADName\" or action_process_image_command_line contains \"ConvertFrom-SID\" or action_process_image_command_line contains \"ConvertFrom-UACValue\" or action_process_image_command_line contains \"Convert-SidToName\" or action_process_image_command_line contains \"Export-PowerViewCSV\" or action_process_image_command_line contains \"Find-DomainObjectPropertyOutlier\" or action_process_image_command_line contains \"Find-DomainProcess\" or action_process_image_command_line contains \"Find-DomainShare\" or action_process_image_command_line contains \"Find-DomainUserEvent\" or action_process_image_command_line contains \"Find-DomainUserLocation\" or action_process_image_command_line contains \"Find-ForeignGroup\" or action_process_image_command_line contains \"Find-ForeignUser\" or action_process_image_command_line contains \"Find-GPOComputerAdmin\" or action_process_image_command_line contains \"Find-GPOLocation\" or action_process_image_command_line contains \"Find-Interesting\" or action_process_image_command_line contains \"Find-LocalAdminAccess\" or action_process_image_command_line contains \"Find-ManagedSecurityGroups\" or action_process_image_command_line contains \"Get-CachedRDPConnection\" or action_process_image_command_line contains \"Get-DFSshare\" or action_process_image_command_line contains \"Get-DomainComputer\" or action_process_image_command_line contains \"Get-DomainController\" or action_process_image_command_line contains \"Get-DomainDFSShare\" or action_process_image_command_line contains \"Get-DomainDNSRecord\" or action_process_image_command_line contains \"Get-DomainFileServer\" or action_process_image_command_line contains \"Get-DomainForeign\" or action_process_image_command_line contains \"Get-DomainGPO\" or action_process_image_command_line contains \"Get-DomainGroup\" or action_process_image_command_line contains \"Get-DomainGUIDMap\" or action_process_image_command_line contains \"Get-DomainManagedSecurityGroup\" or action_process_image_command_line contains \"Get-DomainObject\" or action_process_image_command_line contains \"Get-DomainOU\" or action_process_image_command_line contains \"Get-DomainPolicy\" or action_process_image_command_line contains \"Get-DomainSID\" or action_process_image_command_line contains \"Get-DomainSite\" or action_process_image_command_line contains \"Get-DomainSPNTicket\" or action_process_image_command_line contains \"Get-DomainSubnet\" or action_process_image_command_line contains \"Get-DomainTrust\" or action_process_image_command_line contains \"Get-DomainUserEvent\" or action_process_image_command_line contains \"Get-ForestDomain\" or action_process_image_command_line contains \"Get-ForestGlobalCatalog\" or action_process_image_command_line contains \"Get-ForestTrust\" or action_process_image_command_line contains \"Get-GptTmpl\" or action_process_image_command_line contains \"Get-GroupsXML\" or action_process_image_command_line contains \"Get-LastLoggedOn\" or action_process_image_command_line contains \"Get-LoggedOnLocal\" or action_process_image_command_line contains \"Get-NetComputer\" or action_process_image_command_line contains \"Get-NetDomain\" or action_process_image_command_line contains \"Get-NetFileServer\" or action_process_image_command_line contains \"Get-NetForest\" or action_process_image_command_line contains \"Get-NetGPO\" or action_process_image_command_line contains \"Get-NetGroupMember\" or action_process_image_command_line contains \"Get-NetLocalGroup\" or action_process_image_command_line contains \"Get-NetLoggedon\" or action_process_image_command_line contains \"Get-NetOU\" or action_process_image_command_line contains \"Get-NetProcess\" or action_process_image_command_line contains \"Get-NetRDPSession\" or action_process_image_command_line contains \"Get-NetSession\" or action_process_image_command_line contains \"Get-NetShare\" or action_process_image_command_line contains \"Get-NetSite\" or action_process_image_command_line contains \"Get-NetSubnet\" or action_process_image_command_line contains \"Get-NetUser\" or action_process_image_command_line contains \"Get-PathAcl\" or action_process_image_command_line contains \"Get-PrincipalContext\" or action_process_image_command_line contains \"Get-RegistryMountedDrive\" or action_process_image_command_line contains \"Get-RegLoggedOn\" or action_process_image_command_line contains \"Get-WMIRegCachedRDPConnection\" or action_process_image_command_line contains \"Get-WMIRegLastLoggedOn\" or action_process_image_command_line contains \"Get-WMIRegMountedDrive\" or action_process_image_command_line contains \"Get-WMIRegProxy\" or action_process_image_command_line contains \"Invoke-ACLScanner\" or action_process_image_command_line contains \"Invoke-CheckLocalAdminAccess\" or action_process_image_command_line contains \"Invoke-Kerberoast\" or action_process_image_command_line contains \"Invoke-MapDomainTrust\" or action_process_image_command_line contains \"Invoke-RevertToSelf\" or action_process_image_command_line contains \"Invoke-Sharefinder\" or action_process_image_command_line contains \"Invoke-UserImpersonation\" or action_process_image_command_line contains \"Remove-DomainObjectAcl\" or action_process_image_command_line contains \"Remove-RemoteConnection\" or action_process_image_command_line contains \"Request-SPNTicket\" or action_process_image_command_line contains \"Set-DomainObject\" or action_process_image_command_line contains \"Test-AdminAccess\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_hktl_sharpview.yml | Autoria frack113",
+    "alert_name": "WIN_HackTool - SharpView Execution",
+    "alert_category": "DISCOVERY",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra HackTool - SharpView Execution. Endpoint $agent_hostname . Autoria da regra Sigma frack113.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0007 - Discovery": [
+        "T1049 - System Network Connections Discovery",
+        "T1069.002 - Permission Groups Discovery: Domain Groups",
+        "T1482 - Domain Trust Discovery",
+        "T1135 - Network Share Discovery",
+        "T1033 - System Owner/User Discovery"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

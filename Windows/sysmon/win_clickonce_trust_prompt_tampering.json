@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 500622,
+    "name": "WIN_ClickOnce Trust Prompt Tampering",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 13. Campos EventData nomeados: Details, TargetObject.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 13\n| alter ev_details = json_extract_scalar(action_evtlog_data_fields, \"$.Details\")\n| alter ev_targetobject = json_extract_scalar(action_evtlog_data_fields, \"$.TargetObject\")\n| filter ((ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cSOFTWARE\\\\x5cMICROSOFT\\\\x5c\\\\x2eNETFramework\\\\x5cSecurity\\\\x5cTrustManager\\\\x5cPromptingLevel\\\\x5c.*$\"\"\") and (ev_targetobject != null and (ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cInternet$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cLocalIntranet$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cMyComputer$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cTrustedSites$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cUntrustedSites$\"\"\")) and (ev_details != null and ev_details = \"Enabled\"))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/registry/registry_set/registry_set_clickonce_trust_prompt.yml | Autoria @SerkinValery, Nasreddine Bencherchali (Nextron Systems)",
+    "alert_name": "WIN_ClickOnce Trust Prompt Tampering",
+    "alert_category": "PERSISTENCE",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra ClickOnce Trust Prompt Tampering. Endpoint $agent_hostname . Autoria da regra Sigma @SerkinValery, Nasreddine Bencherchali (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0003 - Persistence": [
+        "T1112 - Modify Registry"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

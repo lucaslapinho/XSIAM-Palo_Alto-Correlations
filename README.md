@@ -1,82 +1,56 @@
 # Cortex XSIAM Correlation Rules
 
-Import-ready, documented, and sanitized Cortex XSIAM correlation rules organized by technology vendor.
+Base de correlações para Palo Alto Cortex XSIAM. As pastas de plataforma ficam na raiz. Os arquivos de correlação contêm uma regra por JSON e vêm com `is_enabled: false`.
 
-## GitHub Description
+O repositório contém **2.709 correlações**. São 144 legadas, 2.513 candidatas para homologação e 52 que dependem de ingestão do Sublime MDM.
 
-Import-ready and sanitized Palo Alto Cortex XSIAM correlation rules organized by technology vendor for the Detection Engineering community.
+## Plataformas
 
-## November 2026 rule catalogue
+| Plataforma | Legadas | Para homologação | Ingestão personalizada | Total |
+| --- | ---: | ---: | ---: | ---: |
+| [AWS](<AWS/>) | 3 | 94 | 0 | 97 |
+| [BeyondTrust](<BeyondTrust/>) | 10 | 0 | 0 | 10 |
+| [Box](<Box/>) | 0 | 4 | 0 | 4 |
+| [Cisco](<Cisco/>) | 3 | 0 | 0 | 3 |
+| [Cortex](<Cortex/>) | 24 | 0 | 0 | 24 |
+| [Email](<Email/>) | 0 | 0 | 52 | 52 |
+| [Fortigate](<Fortigate/>) | 12 | 0 | 0 | 12 |
+| [GIT](<GIT/>) | 3 | 20 | 0 | 23 |
+| [Imperva](<Imperva/>) | 4 | 0 | 0 | 4 |
+| [Keycloak](<Keycloak/>) | 2 | 0 | 0 | 2 |
+| [Linux](<Linux/>) | 4 | 105 | 0 | 109 |
+| [macOS](<macOS/>) | 0 | 54 | 0 | 54 |
+| [Microsoft 365](<Microsoft 365/>) | 11 | 4 | 0 | 15 |
+| [Microsoft Defender](<Microsoft Defender/>) | 1 | 0 | 0 | 1 |
+| [Microsoft EntraID](<Microsoft EntraID/>) | 13 | 0 | 0 | 13 |
+| [Multiplataforma](<Multiplataforma/>) | 0 | 12 | 0 | 12 |
+| [Okta](<Okta/>) | 0 | 23 | 0 | 23 |
+| [OpenCTI](<OpenCTI/>) | 1 | 0 | 0 | 1 |
+| [Palo Alto NGFW](<Palo Alto NGFW/>) | 1 | 0 | 0 | 1 |
+| [SailPoint](<SailPoint/>) | 3 | 0 | 0 | 3 |
+| [Slack](<Slack/>) | 0 | 16 | 0 | 16 |
+| [Tenable](<Tenable/>) | 5 | 0 | 0 | 5 |
+| [Trend Micro](<Trend Micro/>) | 5 | 0 | 0 | 5 |
+| [Windows](<Windows/>) | 38 | 2181 | 0 | 2219 |
+| [Wiz](<Wiz/>) | 1 | 0 | 0 | 1 |
 
-The [November 2026 catalogue](Catalogo-2026-11/) adds 2,514 standalone correlation candidates and 52 conditional integrations, sorted by platform and service. The catalogue also records the disposition of the remaining 9,407 source rules, including native Analytics coverage and items requiring review. All new correlations are disabled by default and await tenant validation.
+## Organização
 
-## Original collection
+As novas correlações seguem o padrão `Plataforma/servico/prefixo_nome_da_regra.json`. Por exemplo, [Exchange PowerShell Cmdlet History Deleted](<Microsoft 365/exchange/o365_exchange_powershell_cmdlet_history_deleted.json>) fica na pasta Microsoft 365. O nome de exibição e o nome do arquivo usam títulos descritivos. O ID estável de origem fica no índice.
 
-The repository contains 146 standalone correlation rules across 20 vendors. Every rule is stored as a single-element JSON array so it can be reviewed and imported independently.
-All rules are delivered with `is_enabled: false` to prevent activation before environment-specific review and testing.
+Os [índices por plataforma](docs/catalogo/Index/) cobrem as 11.973 regras de origem, incluindo as [9.408 referências](docs/catalogo/References/) que ficaram fora da homologação. Cada referência indica a origem e a decisão, inclusive cobertura por Analytics, possível sobreposição e dependências de telemetria. O [catálogo](docs/catalogo/) detalha esses critérios, os requisitos e as licenças. O [manifesto legado](manifest.json) indexa os arquivos anteriores.
 
-## Repository Structure
+## Homologação no Cortex XSIAM
 
-```text
-.
-|-- Airflow/
-|-- AWS/
-|-- BeyondTrust/
-|-- Cisco/
-|-- Cortex/
-|-- Fortigate/
-|-- GIT/
-|-- Imperva/
-|-- Keycloak/
-|-- Linux/
-|-- Microsoft 365/
-|-- Microsoft Defender/
-|-- Microsoft EntraID/
-|-- OpenCTI/
-|-- Palo Alto NGFW/
-|-- SailPoint/
-|-- Tenable/
-|-- Trend Micro/
-|-- Windows/
-|-- Wiz/
-|-- manifest.json
-|-- sanitization_report.md
-`-- README.md
-```
+1. Abra a pasta da plataforma e escolha o JSON da regra.
+2. Teste a XQL no Query Center, confira os campos disponíveis e verifique a cobertura no Analytics do tenant.
+3. Para importar uma candidata, acesse **Threat Management → Detection Rules → Correlations → Import**. Revise agenda, supressão, mapeamento e severidade antes de habilitar.
+4. As regras de [Sublime MDM](Email/sublime-mdm/) exigem a fonte de dados descrita no [catálogo](docs/catalogo/#homologação).
 
-## Vendors
+A estrutura dos arquivos foi validada localmente. A compilação e a importação das novas correlações no tenant continuam pendentes.
 
-| Vendor | Description | Rules |
-|---|---|---:|
-| AWS | AWS CloudTrail, IAM, EC2, and cloud activity detections | 3 |
-| BeyondTrust | BeyondTrust EPM and Password Safe detections | 10 |
-| Cisco | Cisco network device and switch detections | 3 |
-| Cortex | Cortex XDR and XSIAM platform detections | 24 |
-| Fortigate | Fortinet FortiGate security detections | 12 |
-| GIT | GitHub repository activity detections | 3 |
-| Imperva | Imperva WAF detections | 4 |
-| Keycloak | Keycloak authentication detections | 2 |
-| Linux | Linux host and authentication detections | 4 |
-| Microsoft 365 | Microsoft 365, Teams, Exchange, and SharePoint detections | 11 |
-| Microsoft Defender | Microsoft Defender alert ingestion detections | 1 |
-| Microsoft EntraID | Microsoft Entra ID identity and authentication detections | 13 |
-| OpenCTI | OpenCTI threat intelligence workflow detections | 1 |
-| Palo Alto NGFW | Palo Alto Networks NGFW operational detections | 1 |
-| SailPoint | SailPoint IdentityNow detections | 3 |
-| Tenable | Tenable cloud exposure detections | 5 |
-| Trend Micro | Trend Micro Vision One detections | 5 |
-| Windows | Windows endpoint and Active Directory detections | 38 |
-| Wiz | Wiz cloud security alert detections | 1 |
+## Índice das correlações legadas
 
-## Importing a Rule
-
-1. Open **Cortex XSIAM > Detection > Correlation Rules**.
-2. Choose the import option and select one rule JSON file.
-3. Replace every `<PLACEHOLDER>` with a value appropriate for the target environment.
-4. Review the dataset, fields, schedule, suppression, severity, and MITRE ATT&CK mapping.
-5. Test the query before enabling alert generation.
-
-## Correlation Rules
 
 ### AWS
 

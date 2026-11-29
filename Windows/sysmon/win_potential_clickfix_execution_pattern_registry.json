@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 500535,
+    "name": "WIN_Potential ClickFix Execution Pattern - Registry",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 13. Campos EventData nomeados: Details, TargetObject.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 13\n| alter ev_details = json_extract_scalar(action_evtlog_data_fields, \"$.Details\")\n| alter ev_targetobject = json_extract_scalar(action_evtlog_data_fields, \"$.TargetObject\")\n| filter ((ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cSOFTWARE\\\\x5cMicrosoft\\\\x5cWindows\\\\x5cCurrentVersion\\\\x5cExplorer\\\\x5cRunMRU\\\\x5c.*$\"\"\") and (ev_details != null and (ev_details contains \"http://\" or ev_details contains \"https://\")) and ((ev_details != null and (ev_details contains \"account\" or ev_details contains \"anti-bot\" or ev_details contains \"botcheck\" or ev_details contains \"captcha\" or ev_details contains \"challenge\" or ev_details contains \"confirmation\" or ev_details contains \"fraud\" or ev_details contains \"human\" or ev_details contains \"identification\" or ev_details contains \"identificator\" or ev_details contains \"identity\" or ev_details contains \"robot\" or ev_details contains \"validation\" or ev_details contains \"verification\" or ev_details contains \"verify\")) or (ev_details != null and (ev_details contains \"%comspec%\" or ev_details contains \"bitsadmin\" or ev_details contains \"certutil\" or ev_details contains \"cmd\" or ev_details contains \"cscript\" or ev_details contains \"curl\" or ev_details contains \"finger\" or ev_details contains \"mshta\" or ev_details contains \"powershell\" or ev_details contains \"pwsh\" or ev_details contains \"regsvr32\" or ev_details contains \"rundll32\" or ev_details contains \"schtasks\" or ev_details contains \"wget\" or ev_details contains \"wscript\"))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/registry/registry_set/registry_set_potential_clickfix_execution.yml | Autoria Swachchhanda Shrawan Poudel (Nextron Systems)",
+    "alert_name": "WIN_Potential ClickFix Execution Pattern - Registry",
+    "alert_category": "EXECUTION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Potential ClickFix Execution Pattern - Registry. Endpoint $agent_hostname . Autoria da regra Sigma Swachchhanda Shrawan Poudel (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0002 - Execution": [
+        "T1204.001 - User Execution: Malicious Link"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

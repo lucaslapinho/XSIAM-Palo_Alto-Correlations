@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 502394,
+    "name": "WIN_Suspicious FileFix Execution Pattern",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: CommandLine, ParentImage.\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter event_type = ENUM.EVENT_LOG\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 1\n| alter sm_commandline = json_extract_scalar(action_evtlog_data_fields, \"$.CommandLine\")\n| alter sm_parentimage = json_extract_scalar(action_evtlog_data_fields, \"$.ParentImage\")\n| filter (((sm_parentimage != null and (sm_parentimage ~= \"\"\"(?is)^.*\\\\x5cbrave\\\\x2eexe$\"\"\" or sm_parentimage ~= \"\"\"(?is)^.*\\\\x5cchrome\\\\x2eexe$\"\"\" or sm_parentimage ~= \"\"\"(?is)^.*\\\\x5cfirefox\\\\x2eexe$\"\"\" or sm_parentimage ~= \"\"\"(?is)^.*\\\\x5cmsedge\\\\x2eexe$\"\"\")) and (sm_commandline != null and sm_commandline contains \"#\")) and ((sm_commandline != null and (sm_commandline contains \"%comspec%\" or sm_commandline contains \"bitsadmin\" or sm_commandline contains \"certutil\" or sm_commandline contains \"cmd\" or sm_commandline contains \"cscript\" or sm_commandline contains \"curl\" or sm_commandline contains \"finger\" or sm_commandline contains \"mshta\" or sm_commandline contains \"powershell\" or sm_commandline contains \"pwsh\" or sm_commandline contains \"regsvr32\" or sm_commandline contains \"rundll32\" or sm_commandline contains \"schtasks\" or sm_commandline contains \"wget\" or sm_commandline contains \"wscript\")) or (sm_commandline != null and (sm_commandline contains \"account\" or sm_commandline contains \"anti-bot\" or sm_commandline contains \"botcheck\" or sm_commandline contains \"captcha\" or sm_commandline contains \"challenge\" or sm_commandline contains \"confirmation\" or sm_commandline contains \"fraud\" or sm_commandline contains \"human\" or sm_commandline contains \"identification\" or sm_commandline contains \"identificator\" or sm_commandline contains \"identity\" or sm_commandline contains \"robot\" or sm_commandline contains \"validation\" or sm_commandline contains \"verification\" or sm_commandline contains \"verify\"))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_susp_filefix_execution_pattern.yml | Autoria 0xFustang, Swachchhanda Shrawan Poudel (Nextron Systems)",
+    "alert_name": "WIN_Suspicious FileFix Execution Pattern",
+    "alert_category": "EXECUTION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Suspicious FileFix Execution Pattern. Endpoint $agent_hostname . Autoria da regra Sigma 0xFustang, Swachchhanda Shrawan Poudel (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0002 - Execution": [
+        "T1204.004 - User Execution: Malicious Copy and Paste"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

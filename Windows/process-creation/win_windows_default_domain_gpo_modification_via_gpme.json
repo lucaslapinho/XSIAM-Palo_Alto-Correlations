@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 501110,
+    "name": "WIN_Windows Default Domain GPO Modification via GPME",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter agent_os_type = ENUM.AGENT_OS_WINDOWS\n| filter event_type = ENUM.PROCESS and event_sub_type = ENUM.PROCESS_START\n| alter pe_original_name = action_process_file_info -> original_name\n| filter (((action_process_image_path != null and action_process_image_path ~= \"\"\"(?is)^.*\\\\x5cmmc\\\\x2eexe$\"\"\") or (pe_original_name != null and pe_original_name = \"MMC.exe\")) and (action_process_image_command_line != null and (action_process_image_command_line contains \"gpme.msc\" and action_process_image_command_line contains \"gpobject:\")) and (action_process_image_command_line != null and (action_process_image_command_line contains \"31B2F340-016D-11D2-945F-00C04FB984F9\" or action_process_image_command_line contains \"6AC1786C-016F-11D2-945F-00C04FB984F9\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_mmc_default_domain_gpo_modification_via_gpme.yml | Autoria TropChaud",
+    "alert_name": "WIN_Windows Default Domain GPO Modification via GPME",
+    "alert_category": "PRIVILEGE_ESCALATION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Windows Default Domain GPO Modification via GPME. Endpoint $agent_hostname . Autoria da regra Sigma TropChaud.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0004 - Privilege Escalation": [
+        "T1484.001 - Domain or Tenant Policy Modification: Group Policy Modification"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

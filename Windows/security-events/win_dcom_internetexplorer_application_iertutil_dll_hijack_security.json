@@ -1,0 +1,38 @@
+[
+  {
+    "rule_id": 500342,
+    "name": "WIN_DCOM InternetExplorer.Application Iertutil DLL Hijack - Security",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Security-Auditing no preset xdr_event_log, Event ID 5145. Campos EventData nomeados: RelativeTargetName, SubjectUserName.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Security-Auditing\"\n| alter ev_relativetargetname = json_extract_scalar(action_evtlog_data_fields, \"$.RelativeTargetName\")\n| alter ev_subjectusername = json_extract_scalar(action_evtlog_data_fields, \"$.SubjectUserName\")\n| filter (((action_evtlog_event_id != null and action_evtlog_event_id = 5145) and (ev_relativetargetname != null and ev_relativetargetname ~= \"\"\"(?is)^.*\\\\x5cInternet Explorer\\\\x5ciertutil\\\\x2edll$\"\"\")) and (not ((ev_subjectusername != null and ev_subjectusername ~= \"\"\"(?is)^.*\\\\x24$\"\"\"))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/win_security_dcom_iertutil_dll_hijack.yml | Autoria Roberto Rodriguez @Cyb3rWard0g, Open Threat Research (OTR)",
+    "alert_name": "WIN_DCOM InternetExplorer.Application Iertutil DLL Hijack - Security",
+    "alert_category": "LATERAL_MOVEMENT",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra DCOM InternetExplorer.Application Iertutil DLL Hijack - Security. Endpoint $agent_hostname . Autoria da regra Sigma Roberto Rodriguez @Cyb3rWard0g, Open Threat Research (OTR).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0008 - Lateral Movement": [
+        "T1021.002 - Remote Services: SMB/Windows Admin Shares",
+        "T1021.003 - Remote Services: Distributed Component Object Model"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

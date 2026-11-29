@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 501813,
+    "name": "WIN_Unusual File Download from Direct IP Address",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 15. Campos EventData nomeados: Contents, TargetFilename.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 15\n| alter ev_contents = json_extract_scalar(action_evtlog_data_fields, \"$.Contents\")\n| alter ev_targetfilename = json_extract_scalar(action_evtlog_data_fields, \"$.TargetFilename\")\n| filter ((ev_contents != null and ev_contents ~= \"\"\"(?-i)http[s]?://[0-9]{1,3}\\\\.[0-9]{1,3}\\\\.[0-9]{1,3}\\\\.[0-9]{1,3}\"\"\") and (ev_targetfilename != null and (ev_targetfilename contains \".ps1:Zone\" or ev_targetfilename contains \".bat:Zone\" or ev_targetfilename contains \".exe:Zone\" or ev_targetfilename contains \".vbe:Zone\" or ev_targetfilename contains \".vbs:Zone\" or ev_targetfilename contains \".dll:Zone\" or ev_targetfilename contains \".one:Zone\" or ev_targetfilename contains \".cmd:Zone\" or ev_targetfilename contains \".hta:Zone\" or ev_targetfilename contains \".xll:Zone\" or ev_targetfilename contains \".lnk:Zone\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/create_stream_hash/create_stream_hash_susp_ip_domains.yml | Autoria Nasreddine Bencherchali (Nextron Systems), Florian Roth (Nextron Systems)",
+    "alert_name": "WIN_Unusual File Download from Direct IP Address",
+    "alert_category": "EVASION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Unusual File Download from Direct IP Address. Endpoint $agent_hostname . Autoria da regra Sigma Nasreddine Bencherchali (Nextron Systems), Florian Roth (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0005 - Stealth": [
+        "T1564.004 - Hide Artifacts: NTFS File Attributes"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

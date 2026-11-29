@@ -1,0 +1,52 @@
+[
+  {
+    "rule_id": 500221,
+    "name": "OKTA_New Okta Identity Provider (IdP) Added by Admin",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Predicados keyword KQL sobre eventos okta. Confirmar dataset, capitalização e tipos de campos do payload original no tenant. Janela configurada no Query Center.\nconfig case_sensitive = true\n| dataset = okta_sso_raw\n| alter okta_result = json_extract_scalar(outcome, \"$.result\")\n| filter (eventType = \"system.idp.lifecycle.create\") and (okta_result = \"SUCCESS\")",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Elastic Detection Rules (Elastic-2.0). Origem https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/okta/persistence_new_idp_successfully_added_by_admin.toml | Autoria Elastic",
+    "alert_name": "OKTA_New Okta Identity Provider (IdP) Added by Admin",
+    "alert_category": "TAMPERING",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra New Okta Identity Provider (IdP) Added by Admin.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "30 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0112 - Defense Impairment": [
+        "T1556 - Modify Authentication Process",
+        "T1556.007 - Modify Authentication Process: Hybrid Identity",
+        "T1484 - Domain or Tenant Policy Modification",
+        "T1484.002 - Domain or Tenant Policy Modification: Trust Modification"
+      ],
+      "TA0003 - Persistence": [
+        "T1556 - Modify Authentication Process",
+        "T1556.007 - Modify Authentication Process: Hybrid Identity"
+      ],
+      "TA0006 - Credential Access": [
+        "T1556 - Modify Authentication Process",
+        "T1556.007 - Modify Authentication Process: Hybrid Identity"
+      ],
+      "TA0004 - Privilege Escalation": [
+        "T1484 - Domain or Tenant Policy Modification",
+        "T1484.002 - Domain or Tenant Policy Modification: Trust Modification"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

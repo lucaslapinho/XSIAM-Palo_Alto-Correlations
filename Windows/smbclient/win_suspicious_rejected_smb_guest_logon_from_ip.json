@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 502436,
+    "name": "WIN_Suspicious Rejected SMB Guest Logon From IP",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Requer coleta de Microsoft-Windows-SMBClient no preset xdr_event_log, Event ID 31017. Campos EventData nomeados: ServerName, UserName.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-SMBClient\"\n| alter ev_servername = json_extract_scalar(action_evtlog_data_fields, \"$.ServerName\")\n| alter ev_username = json_extract_scalar(action_evtlog_data_fields, \"$.UserName\")\n| filter ((action_evtlog_event_id != null and action_evtlog_event_id = 31017) and (ev_username != null and ev_username = \"\") and (ev_servername != null and ev_servername ~= \"\"\"(?is)^\\\\x5c1.*$\"\"\"))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/smbclient/security/win_smbclient_security_susp_failed_guest_logon.yml | Autoria Florian Roth (Nextron Systems), KevTheHermit, fuzzyf10w",
+    "alert_name": "WIN_Suspicious Rejected SMB Guest Logon From IP",
+    "alert_category": "CREDENTIAL_ACCESS",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Suspicious Rejected SMB Guest Logon From IP. Endpoint $agent_hostname . Autoria da regra Sigma Florian Roth (Nextron Systems), KevTheHermit, fuzzyf10w.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0006 - Credential Access": [
+        "T1110.001 - Brute Force: Password Guessing"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

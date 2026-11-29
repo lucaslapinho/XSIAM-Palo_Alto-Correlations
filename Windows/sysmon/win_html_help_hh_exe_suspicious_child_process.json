@@ -1,0 +1,45 @@
+[
+  {
+    "rule_id": 500108,
+    "name": "WIN_HTML Help HH.EXE Suspicious Child Process",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: Image, ParentImage.\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter event_type = ENUM.EVENT_LOG\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 1\n| alter sm_image = json_extract_scalar(action_evtlog_data_fields, \"$.Image\")\n| alter sm_parentimage = json_extract_scalar(action_evtlog_data_fields, \"$.ParentImage\")\n| filter ((sm_parentimage != null and sm_parentimage ~= \"\"\"(?is)^.*\\\\x5chh\\\\x2eexe$\"\"\") and (sm_image != null and (sm_image ~= \"\"\"(?is)^.*\\\\x5cCertReq\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cCertUtil\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5ccmd\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5ccscript\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cinstallutil\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cMSbuild\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cMSHTA\\\\x2eEXE$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cmsiexec\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cpowershell\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cpwsh\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cregsvr32\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5crundll32\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cschtasks\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cwmic\\\\x2eexe$\"\"\" or sm_image ~= \"\"\"(?is)^.*\\\\x5cwscript\\\\x2eexe$\"\"\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_hh_html_help_susp_child_process.yml | Autoria Maxim Pavlunin, Nasreddine Bencherchali (Nextron Systems)",
+    "alert_name": "WIN_HTML Help HH.EXE Suspicious Child Process",
+    "alert_category": "EXECUTION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra HTML Help HH.EXE Suspicious Child Process. Endpoint $agent_hostname . Autoria da regra Sigma Maxim Pavlunin, Nasreddine Bencherchali (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0002 - Execution": [
+        "T1047 - Windows Management Instrumentation",
+        "T1059.001 - Command and Scripting Interpreter: PowerShell",
+        "T1059.003 - Command and Scripting Interpreter: Windows Command Shell",
+        "T1059.005 - Command and Scripting Interpreter: Visual Basic",
+        "T1059.007 - Command and Scripting Interpreter: JavaScript"
+      ],
+      "TA0001 - Initial Access": [
+        "T1566 - Phishing",
+        "T1566.001 - Phishing: Spearphishing Attachment"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

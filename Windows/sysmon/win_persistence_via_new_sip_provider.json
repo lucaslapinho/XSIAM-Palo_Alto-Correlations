@@ -1,0 +1,33 @@
+[
+  {
+    "rule_id": 500113,
+    "name": "WIN_Persistence Via New SIP Provider",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 13. Campos EventData nomeados: Details, Image, TargetObject.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 13\n| alter ev_details = json_extract_scalar(action_evtlog_data_fields, \"$.Details\")\n| alter ev_image = json_extract_scalar(action_evtlog_data_fields, \"$.Image\")\n| alter ev_targetobject = json_extract_scalar(action_evtlog_data_fields, \"$.TargetObject\")\n| filter (((ev_targetobject != null and (ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cSOFTWARE\\\\x5cMicrosoft\\\\x5cCryptography\\\\x5cProviders\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cSOFTWARE\\\\x5cMicrosoft\\\\x5cCryptography\\\\x5cOID\\\\x5cEncodingType.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cSOFTWARE\\\\x5cWOW6432Node\\\\x5cMicrosoft\\\\x5cCryptography\\\\x5cProviders\\\\x5c.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cSOFTWARE\\\\x5cWOW6432Node\\\\x5cMicrosoft\\\\x5cCryptography\\\\x5cOID\\\\x5cEncodingType.*$\"\"\")) and (ev_targetobject != null and (ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cDll.*$\"\"\" or ev_targetobject ~= \"\"\"(?is)^.*\\\\x5c\\\\x24DLL.*$\"\"\"))) and (not (((ev_details != null and (ev_details = \"WINTRUST.DLL\" or ev_details = \"mso.dll\")) or ((ev_image != null and ev_image ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSystem32\\\\x5cpoqexec\\\\x2eexe$\"\"\") and (ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cCryptSIPDll.*$\"\"\") and (ev_details != null and ev_details ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSystem32\\\\x5cPsfSip\\\\x2edll$\"\"\"))))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/registry/registry_set/registry_set_sip_persistence.yml | Autoria Nasreddine Bencherchali (Nextron Systems)",
+    "alert_name": "WIN_Persistence Via New SIP Provider",
+    "alert_category": "OTHER",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Persistence Via New SIP Provider. Endpoint $agent_hostname . Autoria da regra Sigma Nasreddine Bencherchali (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {},
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

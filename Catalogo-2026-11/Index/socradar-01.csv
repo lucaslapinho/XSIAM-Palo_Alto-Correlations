@@ -1,2 +1,0 @@
-id_catalogo,titulo,fonte,status,arquivo,licenca,autoria,url_origem
-4a75d01eac785895,SOCRadar Alert Passthrough,Panther Rules,Avaliar dependências,References/SOCRadar/incidents/socradar-alert-passthrough-4a75d01eac785895.json,Apache-2.0,,https://github.com/panther-labs/panther-analysis/blob/e9c67b0820fda3031778b116b58bc660bf7f2d03/rules/socradar_rules/socradar_alert_passthrough.yml

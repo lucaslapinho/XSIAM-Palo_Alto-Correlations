@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 500670,
+    "name": "WIN_Windows Event Auditing Disabled",
+    "severity": "SEV_020_LOW",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Security-Auditing no preset xdr_event_log, Event ID 4719. Campos EventData nomeados: AuditPolicyChanges, SubcategoryGuid.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Security-Auditing\"\n| alter ev_auditpolicychanges = json_extract_scalar(action_evtlog_data_fields, \"$.AuditPolicyChanges\")\n| alter ev_subcategoryguid = json_extract_scalar(action_evtlog_data_fields, \"$.SubcategoryGuid\")\n| filter (((action_evtlog_event_id != null and action_evtlog_event_id = 4719) and (ev_auditpolicychanges != null and (ev_auditpolicychanges contains \"%%8448\" or ev_auditpolicychanges contains \"%%8450\"))) and (not ((ev_subcategoryguid != null and (ev_subcategoryguid = \"{0CCE9210-69AE-11D9-BED3-505054503030}\" or ev_subcategoryguid = \"{0CCE9211-69AE-11D9-BED3-505054503030}\" or ev_subcategoryguid = \"{0CCE9212-69AE-11D9-BED3-505054503030}\" or ev_subcategoryguid = \"{0CCE9215-69AE-11D9-BED3-505054503030}\" or ev_subcategoryguid = \"{0CCE9217-69AE-11D9-BED3-505054503030}\" or ev_subcategoryguid = \"{0CCE921B-69AE-11D9-BED3-505054503030}\" or ev_subcategoryguid = \"{0CCE922B-69AE-11D9-BED3-505054503030}\" or ev_subcategoryguid = \"{0CCE922F-69AE-11D9-BED3-505054503030}\" or ev_subcategoryguid = \"{0CCE9230-69AE-11D9-BED3-505054503030}\" or ev_subcategoryguid = \"{0CCE9235-69AE-11D9-BED3-505054503030}\" or ev_subcategoryguid = \"{0CCE9236-69AE-11D9-BED3-505054503030}\" or ev_subcategoryguid = \"{0CCE9237-69AE-11D9-BED3-505054503030}\" or ev_subcategoryguid = \"{0CCE923F-69AE-11D9-BED3-505054503030}\" or ev_subcategoryguid = \"{0CCE9240-69AE-11D9-BED3-505054503030}\" or ev_subcategoryguid = \"{0CCE9242-69AE-11D9-BED3-505054503030}\")))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/win_security_disable_event_auditing.yml | Autoria @neu5ron, Nasreddine Bencherchali (Nextron Systems)",
+    "alert_name": "WIN_Windows Event Auditing Disabled",
+    "alert_category": "TAMPERING",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Windows Event Auditing Disabled. Endpoint $agent_hostname . Autoria da regra Sigma @neu5ron, Nasreddine Bencherchali (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0112 - Defense Impairment": [
+        "T1685.001 - Disable or Modify Tools: Disable or Modify Windows Event Log"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

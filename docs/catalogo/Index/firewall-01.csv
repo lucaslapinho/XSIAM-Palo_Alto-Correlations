@@ -1,0 +1,2 @@
+id_catalogo,titulo,fonte,status,arquivo,licenca,autoria,url_origem
+f9abfce79516a1e4,Cleartext Protocol Usage,Sigma Rules,Avaliar dependências,docs/catalogo/References/Firewall/firewall/cleartext-protocol-usage-f9abfce79516a1e4.json,DRL-1.1,"Alexandr Yampolskyi, SOC Prime, Tim Shelton",https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/network/firewall/net_firewall_cleartext_protocols.yml

@@ -1,0 +1,40 @@
+[
+  {
+    "rule_id": 501927,
+    "name": "WIN_Add Port Monitor Persistence in Registry",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 13. Campos EventData nomeados: Details, Image, TargetObject, User.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 13\n| alter ev_details = json_extract_scalar(action_evtlog_data_fields, \"$.Details\")\n| alter ev_image = json_extract_scalar(action_evtlog_data_fields, \"$.Image\")\n| alter ev_targetobject = json_extract_scalar(action_evtlog_data_fields, \"$.TargetObject\")\n| alter ev_user = json_extract_scalar(action_evtlog_data_fields, \"$.User\")\n| filter (((ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cControl\\\\x5cPrint\\\\x5cMonitors\\\\x5c.*$\"\"\") and (ev_details != null and ev_details ~= \"\"\"(?is)^.*\\\\x2edll$\"\"\")) and (not ((((ev_image != null and ev_image ~= \"\"\"(?is)^C:\\\\x5cWindows\\\\x5cSystem32\\\\x5cspoolsv\\\\x2eexe$\"\"\") and (ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cControl\\\\x5cPrint\\\\x5cMonitors\\\\x5cCutePDF Writer Monitor v4\\\\x2e0\\\\x5cDriver.*$\"\"\") and (ev_details != null and ev_details = \"cpwmon64_v40.dll\") and (ev_user != null and (ev_user contains \"AUTHORI\" or ev_user contains \"AUTORI\"))) or (ev_targetobject != null and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cControl\\\\x5cPrint\\\\x5cMonitors\\\\x5cMONVNC\\\\x5cDriver.*$\"\"\") or (ev_targetobject != null and (ev_targetobject ~= \"\"\"(?is)^.*Control\\\\x5cPrint\\\\x5cEnvironments\\\\x5c.*$\"\"\" and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cDrivers\\\\x5c.*$\"\"\" and ev_targetobject ~= \"\"\"(?is)^.*\\\\x5cVNC Printer.*$\"\"\"))))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/registry/registry_set/registry_set_add_port_monitor.yml | Autoria frack113",
+    "alert_name": "WIN_Add Port Monitor Persistence in Registry",
+    "alert_category": "PERSISTENCE",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Add Port Monitor Persistence in Registry. Endpoint $agent_hostname . Autoria da regra Sigma frack113.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0003 - Persistence": [
+        "T1547.010 - Boot or Logon Autostart Execution: Port Monitors"
+      ],
+      "TA0004 - Privilege Escalation": [
+        "T1547.010 - Boot or Logon Autostart Execution: Port Monitors"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

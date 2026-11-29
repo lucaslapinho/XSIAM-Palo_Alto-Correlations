@@ -1,0 +1,40 @@
+[
+  {
+    "rule_id": 501841,
+    "name": "WIN_Potential Kerberos Coercion by Spoofing SPNs via DNS Manipulation",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer o dataset microsoft_windows_raw e ingestão do canal Security com event_id e provider_name. Conferir chaves do payload em event_data/user_data: AdditionalInfo, ObjectClass, ObjectDN.\nconfig case_sensitive = false\n| dataset = microsoft_windows_raw\n| filter channel = \"Security\"\n| alter ev_id = to_integer(event_id)\n| alter ev_additionalinfo = to_string(coalesce(event_data -> AdditionalInfo, user_data -> AdditionalInfo))\n| alter ev_objectclass = to_string(coalesce(event_data -> ObjectClass, user_data -> ObjectClass))\n| alter ev_objectdn = to_string(coalesce(event_data -> ObjectDN, user_data -> ObjectDN))\n| filter (((ev_id != null and (ev_id = 5136 or ev_id = 5137)) and (ev_objectclass != null and ev_objectclass = \"dnsNode\") and (ev_objectdn != null and (ev_objectdn contains \"UWhRCA\" and ev_objectdn contains \"BAAAA\" and ev_objectdn contains \"CN=MicrosoftDNS\"))) or ((ev_id != null and ev_id = 4662) and (ev_additionalinfo != null and (ev_additionalinfo contains \"UWhRCA\" and ev_additionalinfo contains \"BAAAA\" and ev_additionalinfo contains \"CN=MicrosoftDNS\"))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/security/win_security_kerberos_coercion_via_dns_object.yml | Autoria Swachchhanda Shrawan Poudel (Nextron Systems)",
+    "alert_name": "WIN_Potential Kerberos Coercion by Spoofing SPNs via DNS Manipulation",
+    "alert_category": "CREDENTIAL_ACCESS",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Potential Kerberos Coercion by Spoofing SPNs via DNS Manipulation. Autoria da regra Sigma Swachchhanda Shrawan Poudel (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0006 - Credential Access": [
+        "T1557.003 - Adversary-in-the-Middle: DHCP Spoofing"
+      ],
+      "TA0009 - Collection": [
+        "T1557.003 - Adversary-in-the-Middle: DHCP Spoofing"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

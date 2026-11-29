@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 500948,
+    "name": "LNX_Linux HackTool Execution",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Telemetria de início de processo Cortex EDR (linux).\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter agent_os_type = ENUM.AGENT_OS_LINUX\n| filter event_type = ENUM.PROCESS and event_sub_type = ENUM.PROCESS_START\n| filter ((action_process_image_path != null and (action_process_image_path ~= \"\"\"(?is)^.*/crackmapexec$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/havoc$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/merlin-agent$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/merlinServer-Linux-x64$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/msfconsole$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/msfvenom$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/ps-empire server$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/ps-empire$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/sliver-client$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/sliver-server$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/Villain\\\\x2epy$\"\"\")) or (action_process_image_path != null and (action_process_image_path contains \"/cobaltstrike\" or action_process_image_path contains \"/teamserver\")) or (action_process_image_path != null and (action_process_image_path ~= \"\"\"(?is)^.*/autorecon$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/httpx$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/legion$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/naabu$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/netdiscover$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/nuclei$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/recon-ng$\"\"\")) or (action_process_image_path != null and action_process_image_path contains \"/sniper\") or (action_process_image_path != null and (action_process_image_path ~= \"\"\"(?is)^.*/dirb$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/dirbuster$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/eyewitness$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/feroxbuster$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/ffuf$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/gobuster$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/wfuzz$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/whatweb$\"\"\")) or (action_process_image_path != null and (action_process_image_path ~= \"\"\"(?is)^.*/joomscan$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/nikto$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/wpscan$\"\"\")) or (action_process_image_path != null and (action_process_image_path ~= \"\"\"(?is)^.*/aircrack-ng$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/bloodhound-python$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/bpfdos$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/ebpfki$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/evil-winrm$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/hashcat$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/hoaxshell\\\\x2epy$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/hydra$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/john$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/ncrack$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/nxc-ubuntu-latest$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/pidhide$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/pspy32$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/pspy32s$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/pspy64$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/pspy64s$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/setoolkit$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/sqlmap$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/writeblocker$\"\"\")) or (action_process_image_path != null and action_process_image_path contains \"/linpeas\"))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/process_creation/proc_creation_lnx_susp_hktl_execution.yml | Autoria Nasreddine Bencherchali (Nextron Systems), Georg Lauenstein (sure[secure])",
+    "alert_name": "LNX_Linux HackTool Execution",
+    "alert_category": "OTHER",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Linux HackTool Execution. Endpoint $agent_hostname . Autoria da regra Sigma Nasreddine Bencherchali (Nextron Systems), Georg Lauenstein (sure[secure]).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0042 - Resource Development": [
+        "T1587 - Develop Capabilities"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

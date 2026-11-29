@@ -1,0 +1,38 @@
+[
+  {
+    "rule_id": 500526,
+    "name": "WIN_Unusual File Creation - Alternate Data Stream",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Criação/exclusão de arquivo no xdr_data com operação explícita. Processo mapeado ao ator da operação de arquivo. Confirmar cobertura de auditoria, ações registradas e retenção no tenant.\nconfig case_sensitive = true\n| dataset = xdr_data\n| filter event_type = ENUM.FILE\n| filter ((((((agent_os_type = ENUM.AGENT_OS_WINDOWS) and (event_sub_type = ENUM.FILE_CREATE_NEW)) and (actor_process_image_name ~= \"\"\"(?is)\\\\Acmd\\\\.exe\\\\z\"\"\" or actor_process_image_name ~= \"\"\"(?is)\\\\Apowershell\\\\.exe\\\\z\"\"\" or actor_process_image_name ~= \"\"\"(?is)\\\\Apwsh\\\\.exe\\\\z\"\"\" or actor_process_image_name ~= \"\"\"(?is)\\\\Amshta\\\\.exe\\\\z\"\"\" or actor_process_image_name ~= \"\"\"(?is)\\\\Awscript\\\\.exe\\\\z\"\"\" or actor_process_image_name ~= \"\"\"(?is)\\\\Acscript\\\\.exe\\\\z\"\"\" or actor_process_image_name ~= \"\"\"(?is)\\\\Anode\\\\.exe\\\\z\"\"\" or actor_process_image_name ~= \"\"\"(?is)\\\\Apython.*\\\\.exe\\\\z\"\"\")) and (action_file_extension ~= \"\"\"(?is)\\\\Apdf\\\\z\"\"\" or action_file_extension ~= \"\"\"(?is)\\\\Adll\\\\z\"\"\" or action_file_extension ~= \"\"\"(?is)\\\\Aexe\\\\z\"\"\" or action_file_extension ~= \"\"\"(?is)\\\\Adat\\\\z\"\"\" or action_file_extension ~= \"\"\"(?is)\\\\Acom\\\\z\"\"\" or action_file_extension ~= \"\"\"(?is)\\\\Abat\\\\z\"\"\" or action_file_extension ~= \"\"\"(?is)\\\\Acmd\\\\z\"\"\" or action_file_extension ~= \"\"\"(?is)\\\\Asys\\\\z\"\"\" or action_file_extension ~= \"\"\"(?is)\\\\Avbs\\\\z\"\"\" or action_file_extension ~= \"\"\"(?is)\\\\Avbe\\\\z\"\"\" or action_file_extension ~= \"\"\"(?is)\\\\Aps1\\\\z\"\"\" or action_file_extension ~= \"\"\"(?is)\\\\Ahta\\\\z\"\"\" or action_file_extension ~= \"\"\"(?is)\\\\Atxt\\\\z\"\"\" or action_file_extension ~= \"\"\"(?is)\\\\Ajs\\\\z\"\"\" or action_file_extension ~= \"\"\"(?is)\\\\Ajse\\\\z\"\"\" or action_file_extension ~= \"\"\"(?is)\\\\Awsh\\\\z\"\"\" or action_file_extension ~= \"\"\"(?is)\\\\Awsf\\\\z\"\"\" or action_file_extension ~= \"\"\"(?is)\\\\Asct\\\\z\"\"\" or action_file_extension ~= \"\"\"(?is)\\\\Adocx\\\\z\"\"\" or action_file_extension ~= \"\"\"(?is)\\\\Adoc\\\\z\"\"\" or action_file_extension ~= \"\"\"(?is)\\\\Axlsx\\\\z\"\"\" or action_file_extension ~= \"\"\"(?is)\\\\Axls\\\\z\"\"\" or action_file_extension ~= \"\"\"(?is)\\\\Apptx\\\\z\"\"\" or action_file_extension ~= \"\"\"(?is)\\\\Appt\\\\z\"\"\" or action_file_extension ~= \"\"\"(?is)\\\\Artf\\\\z\"\"\" or action_file_extension ~= \"\"\"(?is)\\\\Agif\\\\z\"\"\" or action_file_extension ~= \"\"\"(?is)\\\\Ajpg\\\\z\"\"\" or action_file_extension ~= \"\"\"(?is)\\\\Apng\\\\z\"\"\" or action_file_extension ~= \"\"\"(?is)\\\\Abmp\\\\z\"\"\" or action_file_extension ~= \"\"\"(?is)\\\\Aimg\\\\z\"\"\" or action_file_extension ~= \"\"\"(?is)\\\\Aiso\\\\z\"\"\")) and (action_file_path ~= \"\"\"(?is)\\\\AC:\\\\\\\\.*:.*\\\\z\"\"\")) and (not (action_file_name ~= \"\"\"(?is)\\\\A.*:\\\\$DATA\\\\z\"\"\" or action_file_name ~= \"\"\"(?is)\\\\A.*PG\\\\$Secure\\\\z\"\"\" or action_file_name ~= \"\"\"(?is)\\\\A.*Zone\\\\.Identifier\\\\z\"\"\" or action_file_name ~= \"\"\"(?is)\\\\A.*com\\\\.apple\\\\.lastuseddate#PS\\\\z\"\"\" or action_file_name ~= \"\"\"(?is)\\\\A.*com\\\\.apple\\\\.provenance\\\\z\"\"\")))\n| fields _time, agent_hostname, agent_os_type, event_sub_type, action_file_name, action_file_path, actor_process_image_name, actor_process_image_path, actor_process_command_line",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Elastic Detection Rules (Elastic-2.0). Origem https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/windows/defense_evasion_unusual_ads_file_creation.toml | Autoria Elastic",
+    "alert_name": "WIN_Unusual File Creation - Alternate Data Stream",
+    "alert_category": "EVASION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Unusual File Creation - Alternate Data Stream.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0005 - Stealth": [
+        "T1564 - Hide Artifacts",
+        "T1564.004 - Hide Artifacts: NTFS File Attributes"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

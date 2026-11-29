@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 500554,
+    "name": "WIN_Potential PowerShell Execution Via DLL",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter agent_os_type = ENUM.AGENT_OS_WINDOWS\n| filter event_type = ENUM.PROCESS and event_sub_type = ENUM.PROCESS_START\n| alter pe_original_name = action_process_file_info -> original_name\n| filter (((action_process_image_path != null and (action_process_image_path ~= \"\"\"(?is)^.*\\\\x5cInstallUtil\\\\x2eexe$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*\\\\x5cRegAsm\\\\x2eexe$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*\\\\x5cRegSvcs\\\\x2eexe$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*\\\\x5cregsvr32\\\\x2eexe$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*\\\\x5crundll32\\\\x2eexe$\"\"\")) or (pe_original_name != null and (pe_original_name = \"InstallUtil.exe\" or pe_original_name = \"RegAsm.exe\" or pe_original_name = \"RegSvcs.exe\" or pe_original_name = \"REGSVR32.EXE\" or pe_original_name = \"RUNDLL32.EXE\"))) and (action_process_image_command_line != null and (action_process_image_command_line contains \"Default.GetString\" or action_process_image_command_line contains \"DownloadString\" or action_process_image_command_line contains \"FromBase64String\" or action_process_image_command_line contains \"ICM \" or action_process_image_command_line contains \"IEX \" or action_process_image_command_line contains \"Invoke-Command\" or action_process_image_command_line contains \"Invoke-Expression\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_susp_powershell_execution_via_dll.yml | Autoria Markus Neis, Nasreddine Bencherchali (Nextron Systems)",
+    "alert_name": "WIN_Potential PowerShell Execution Via DLL",
+    "alert_category": "EVASION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Potential PowerShell Execution Via DLL. Endpoint $agent_hostname . Autoria da regra Sigma Markus Neis, Nasreddine Bencherchali (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0005 - Stealth": [
+        "T1218.011 - System Binary Proxy Execution: Rundll32"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

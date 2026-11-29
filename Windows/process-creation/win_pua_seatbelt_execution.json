@@ -1,0 +1,39 @@
+[
+  {
+    "rule_id": 501212,
+    "name": "WIN_PUA - Seatbelt Execution",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para Description, OriginalFileName.\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter agent_os_type = ENUM.AGENT_OS_WINDOWS\n| filter event_type = ENUM.PROCESS and event_sub_type = ENUM.PROCESS_START\n| alter pe_description = action_process_file_info -> description\n| alter pe_original_name = action_process_file_info -> original_name\n| filter (((action_process_image_path != null and action_process_image_path ~= \"\"\"(?is)^.*\\\\x5cSeatbelt\\\\x2eexe$\"\"\") or (pe_original_name != null and pe_original_name = \"Seatbelt.exe\") or (pe_description != null and pe_description = \"Seatbelt\") or (action_process_image_command_line != null and (action_process_image_command_line contains \" DpapiMasterKeys\" or action_process_image_command_line contains \" InterestingProcesses\" or action_process_image_command_line contains \" InterestingFiles\" or action_process_image_command_line contains \" CertificateThumbprints\" or action_process_image_command_line contains \" ChromiumBookmarks\" or action_process_image_command_line contains \" ChromiumHistory\" or action_process_image_command_line contains \" ChromiumPresence\" or action_process_image_command_line contains \" CloudCredentials\" or action_process_image_command_line contains \" CredEnum\" or action_process_image_command_line contains \" CredGuard\" or action_process_image_command_line contains \" FirefoxHistory\" or action_process_image_command_line contains \" ProcessCreationEvents\"))) or ((action_process_image_command_line != null and (action_process_image_command_line contains \" -group=misc\" or action_process_image_command_line contains \" -group=remote\" or action_process_image_command_line contains \" -group=chromium\" or action_process_image_command_line contains \" -group=slack\" or action_process_image_command_line contains \" -group=system\" or action_process_image_command_line contains \" -group=user\" or action_process_image_command_line contains \" -group=all\")) and (action_process_image_command_line != null and action_process_image_command_line contains \" -outputfile=\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_pua_seatbelt.yml | Autoria Nasreddine Bencherchali (Nextron Systems)",
+    "alert_name": "WIN_PUA - Seatbelt Execution",
+    "alert_category": "DISCOVERY",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra PUA - Seatbelt Execution. Endpoint $agent_hostname . Autoria da regra Sigma Nasreddine Bencherchali (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0007 - Discovery": [
+        "T1526 - Cloud Service Discovery",
+        "T1087 - Account Discovery",
+        "T1083 - File and Directory Discovery"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

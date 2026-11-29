@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 502503,
+    "name": "WIN_RemCom Service Installation",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Requer o dataset microsoft_windows_raw e ingestão do canal System com event_id e provider_name. Conferir chaves do payload em event_data/user_data: ImagePath, ServiceName.\nconfig case_sensitive = false\n| dataset = microsoft_windows_raw\n| filter channel = \"System\"\n| alter ev_id = to_integer(event_id)\n| alter ev_imagepath = to_string(coalesce(event_data -> ImagePath, user_data -> ImagePath))\n| alter ev_servicename = to_string(coalesce(event_data -> ServiceName, user_data -> ServiceName))\n| filter (((provider_name != null and provider_name = \"Service Control Manager\") and (ev_id != null and ev_id = 7045)) and ((ev_servicename != null and ev_servicename = \"RemComSvc\") or (ev_imagepath != null and ev_imagepath ~= \"\"\"(?is)^.*\\\\x5cRemComSvc\\\\x2eexe$\"\"\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/builtin/system/service_control_manager/win_system_service_install_remcom.yml | Autoria Nasreddine Bencherchali (Nextron Systems)",
+    "alert_name": "WIN_RemCom Service Installation",
+    "alert_category": "EXECUTION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra RemCom Service Installation. Autoria da regra Sigma Nasreddine Bencherchali (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0002 - Execution": [
+        "T1569.002 - System Services: Service Execution"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

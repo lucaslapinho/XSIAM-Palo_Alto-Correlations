@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 501317,
+    "name": "WIN_PUA - AdFind.EXE Execution",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Requer Sysmon Event ID 1 coletado em xdr_data, com os campos EventData nomeados: Hashes, Image, OriginalFileName.\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter event_type = ENUM.EVENT_LOG\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 1\n| alter sm_hashes = json_extract_scalar(action_evtlog_data_fields, \"$.Hashes\")\n| alter sm_image = json_extract_scalar(action_evtlog_data_fields, \"$.Image\")\n| alter sm_originalfilename = json_extract_scalar(action_evtlog_data_fields, \"$.OriginalFileName\")\n| filter ((sm_image != null and sm_image ~= \"\"\"(?is)^.*\\\\x5cAdFind\\\\x2eexe$\"\"\") or (sm_originalfilename != null and sm_originalfilename = \"AdFind.exe\") or (sm_hashes != null and (sm_hashes contains \"IMPHASH=d144de8117df2beceaba2201ad304764\" or sm_hashes contains \"IMPHASH=12ce1c0f3f5837ecc18a3782408fa975\" or sm_hashes contains \"IMPHASH=bca5675746d13a1f246e2da3c2217492\" or sm_hashes contains \"IMPHASH=4fbf3f084fbbb2470b80b2013134df35\" or sm_hashes contains \"IMPHASH=49b639b4acbecc49d72a01f357aa4930\" or sm_hashes contains \"IMPHASH=53e117a96057eaf19c41380d0e87f1c2\" or sm_hashes contains \"IMPHASH=680dad9e300346e05a85023965867201\" or sm_hashes contains \"IMPHASH=21aa085d54992511b9f115355e468782\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_pua_adfind_execution.yml | Autoria Swachchhanda Shrawan Poudel (Nextron Systems)",
+    "alert_name": "WIN_PUA - AdFind.EXE Execution",
+    "alert_category": "DISCOVERY",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra PUA - AdFind.EXE Execution. Endpoint $agent_hostname . Autoria da regra Sigma Swachchhanda Shrawan Poudel (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0007 - Discovery": [
+        "T1087.002 - Account Discovery: Domain Account"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

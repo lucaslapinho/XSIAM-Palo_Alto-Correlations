@@ -1,0 +1,46 @@
+[
+  {
+    "rule_id": 501415,
+    "name": "OKTA_Modification or Removal of an Okta Application Sign-On Policy",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Predicados keyword KQL sobre eventos okta. Confirmar dataset, capitalização e tipos de campos do payload original no tenant. Janela configurada no Query Center.\nconfig case_sensitive = true\n| dataset = okta_sso_raw\n| filter (eventType in (\"application.policy.sign_on.update\", \"application.policy.sign_on.rule.delete\"))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Elastic Detection Rules (Elastic-2.0). Origem https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/okta/persistence_okta_attempt_to_modify_or_delete_application_sign_on_policy.toml | Autoria Elastic",
+    "alert_name": "OKTA_Modification or Removal of an Okta Application Sign-On Policy",
+    "alert_category": "TAMPERING",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Modification or Removal of an Okta Application Sign-On Policy.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0112 - Defense Impairment": [
+        "T1556 - Modify Authentication Process",
+        "T1556.009 - Modify Authentication Process: Conditional Access Policies"
+      ],
+      "TA0003 - Persistence": [
+        "T1556 - Modify Authentication Process",
+        "T1556.009 - Modify Authentication Process: Conditional Access Policies"
+      ],
+      "TA0006 - Credential Access": [
+        "T1556 - Modify Authentication Process",
+        "T1556.009 - Modify Authentication Process: Conditional Access Policies"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

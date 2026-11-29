@@ -1,2 +1,0 @@
-id_catalogo,titulo,fonte,status,arquivo,licenca,autoria,url_origem
-41061e78f2613b4a,Huawei BGP Authentication Failures,Sigma Rules,Avaliar dependências,References/Huawei/bgp/huawei-bgp-authentication-failures-41061e78f2613b4a.json,DRL-1.1,Tim Brown,https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/network/huawei/bgp/huawei_bgp_auth_failed.yml

@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 500810,
+    "name": "LNX_Inline Python Execution - Spawn Shell Via OS System Library",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Telemetria de início de processo Cortex EDR (linux).\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter agent_os_type = ENUM.AGENT_OS_LINUX\n| filter event_type = ENUM.PROCESS and event_sub_type = ENUM.PROCESS_START\n| filter (((action_process_image_path != null and (action_process_image_path ~= \"\"\"(?is)^.*/python$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/python2$\"\"\" or action_process_image_path ~= \"\"\"(?is)^.*/python3$\"\"\")) or (action_process_image_path != null and (action_process_image_path contains \"/python2.\" or action_process_image_path contains \"/python3.\"))) and ((action_process_image_command_line != null and (action_process_image_command_line contains \" -c \" and action_process_image_command_line contains \"os.system(\")) and (action_process_image_command_line != null and (action_process_image_command_line contains \"/bin/bash\" or action_process_image_command_line contains \"/bin/dash\" or action_process_image_command_line contains \"/bin/fish\" or action_process_image_command_line contains \"/bin/sh\" or action_process_image_command_line contains \"/bin/zsh\"))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/process_creation/proc_creation_lnx_python_shell_os_system.yml | Autoria Li Ling, Andy Parkidomo, Robert Rakowski, Blake Hartstein (Bloomberg L.P.)",
+    "alert_name": "LNX_Inline Python Execution - Spawn Shell Via OS System Library",
+    "alert_category": "EXECUTION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Inline Python Execution - Spawn Shell Via OS System Library. Endpoint $agent_hostname . Autoria da regra Sigma Li Ling, Andy Parkidomo, Robert Rakowski, Blake Hartstein (Bloomberg L.P.).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0002 - Execution": [
+        "T1059 - Command and Scripting Interpreter"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

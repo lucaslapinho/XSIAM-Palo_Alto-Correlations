@@ -1,0 +1,42 @@
+[
+  {
+    "rule_id": 502266,
+    "name": "O365_M365 Exchange Federated Domain Created or Modified",
+    "severity": "SEV_020_LOW",
+    "xql_query": "// Predicados keyword KQL sobre eventos o365. Confirmar dataset, capitalização e tipos de campos do payload original no tenant. Janela configurada no Query Center.\nconfig case_sensitive = true\n| dataset = msft_o365_exchange_online_raw\n| alter result_normalized = lowercase(to_string(ResultStatus))\n| filter (Workload = \"Exchange\") and (Operation in (\"Set-AcceptedDomain\", \"Set-MsolDomainFederationSettings\", \"Add-FederatedDomain\", \"New-AcceptedDomain\", \"Remove-AcceptedDomain\", \"Remove-FederatedDomain\")) and (result_normalized in (\"succeeded\", \"success\", \"partiallysucceeded\", \"true\"))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Elastic Detection Rules (Elastic-2.0). Origem https://github.com/elastic/detection-rules/blob/519d9836ea706cb452fc77defd9da31b23805625/rules/integrations/o365/privilege_escalation_exchange_new_or_modified_federation_domain.toml | Autoria Austin Songer",
+    "alert_name": "O365_M365 Exchange Federated Domain Created or Modified",
+    "alert_category": "TAMPERING",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra M365 Exchange Federated Domain Created or Modified.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0112 - Defense Impairment": [
+        "T1484 - Domain or Tenant Policy Modification",
+        "T1484.002 - Domain or Tenant Policy Modification: Trust Modification"
+      ],
+      "TA0004 - Privilege Escalation": [
+        "T1484 - Domain or Tenant Policy Modification",
+        "T1484.002 - Domain or Tenant Policy Modification: Trust Modification"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

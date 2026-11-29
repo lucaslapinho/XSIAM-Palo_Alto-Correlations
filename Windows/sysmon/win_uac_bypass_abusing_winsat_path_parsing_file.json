@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 501914,
+    "name": "WIN_UAC Bypass Abusing Winsat Path Parsing - File",
+    "severity": "SEV_040_HIGH",
+    "xql_query": "// Requer coleta de Microsoft-Windows-Sysmon no preset xdr_event_log, Event ID 11. Campos EventData nomeados: TargetFilename.\nconfig case_sensitive = false\n| preset = xdr_event_log\n| filter action_evtlog_provider_name = \"Microsoft-Windows-Sysmon\" and action_evtlog_event_id = 11\n| alter ev_targetfilename = json_extract_scalar(action_evtlog_data_fields, \"$.TargetFilename\")\n| filter ((ev_targetfilename != null and ev_targetfilename ~= \"\"\"(?is)^C:\\\\x5cUsers\\\\x5c.*$\"\"\") and (ev_targetfilename != null and (ev_targetfilename ~= \"\"\"(?is)^.*\\\\x5cAppData\\\\x5cLocal\\\\x5cTemp\\\\x5csystem32\\\\x5cwinsat\\\\x2eexe$\"\"\" or ev_targetfilename ~= \"\"\"(?is)^.*\\\\x5cAppData\\\\x5cLocal\\\\x5cTemp\\\\x5csystem32\\\\x5cwinmm\\\\x2edll$\"\"\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/file/file_event/file_event_win_uac_bypass_winsat.yml | Autoria Christian Burkard (Nextron Systems)",
+    "alert_name": "WIN_UAC Bypass Abusing Winsat Path Parsing - File",
+    "alert_category": "PRIVILEGE_ESCALATION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra UAC Bypass Abusing Winsat Path Parsing - File. Endpoint $agent_hostname . Autoria da regra Sigma Christian Burkard (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0004 - Privilege Escalation": [
+        "T1548.002 - Abuse Elevation Control Mechanism: Bypass User Account Control"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

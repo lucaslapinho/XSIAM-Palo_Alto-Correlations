@@ -1,0 +1,83 @@
+{
+  "catalogue_id": "rulehound-2026-11-28",
+  "rule_files": 11973,
+  "references": 9408,
+  "correlations": 2513,
+  "conditional": 52,
+  "default_enabled": false,
+  "statuses": {
+    "Arquivar predicado inativo": 1,
+    "Avaliar dependências": 7334,
+    "Homologar XQL": 2513,
+    "Ignorar • Analytics": 37,
+    "Referência • XQL idêntica": 1,
+    "Referência • regra descontinuada": 11,
+    "Referência • variante substituída": 1,
+    "Reter • revisar Analytics": 2023,
+    "Validar ingestão personalizada": 52
+  },
+  "inputs": {
+    "SigmaHQ/sigma": {
+      "commit": "ddf1d4f87fd283513ac1dbf7e178c8a4064047df",
+      "archive_sha256": "4774ebc12bf874dd6e0b589e3fca55d5c7a42c9ff6741a56e1c8fcd451d661ab"
+    },
+    "anvilogic-forge/armory": {
+      "commit": "6677454cadd4f3e4930c68d71933ae27305bfb2e",
+      "archive_sha256": "133ace64b9b48ca9d0d116c598167c9ac0c18c68458c556bc8ff1ac5e826bbe0"
+    },
+    "elastic/detection-rules": {
+      "commit": "519d9836ea706cb452fc77defd9da31b23805625",
+      "archive_sha256": "111bcad7ea1d4d24c7f254f477413c629732971f9cdd9920e12dc7ca6543d03c"
+    },
+    "panther-labs/panther-analysis": {
+      "commit": "e9c67b0820fda3031778b116b58bc660bf7f2d03",
+      "archive_sha256": "e9e0ffda87799746a3322ce165fadb2d054593ce827c3066773e3d301996aced"
+    },
+    "splunk/security_content": {
+      "commit": "c7e80bc553be2e1c18d46e904ff1211343144b95",
+      "archive_sha256": "fb7e067464166bc81dafa848ec9cbe5d8903d55dcf1c98e50c7d199604b86cd7"
+    },
+    "sublime-security/sublime-rules": {
+      "commit": "3a794509068cd2856dd2e371ce112dc3803e855a",
+      "archive_sha256": "e8c51ccd024adb193fe5bb47427ed87572a91aadda587ee6d18b22dbb9c70e7e"
+    }
+  },
+  "by_platform": {
+    "AWS": {
+      "Homologar XQL": 94
+    },
+    "Box": {
+      "Homologar XQL": 4
+    },
+    "Email": {
+      "Validar ingestão personalizada": 52
+    },
+    "GIT": {
+      "Homologar XQL": 20
+    },
+    "Linux": {
+      "Homologar XQL": 105
+    },
+    "Microsoft 365": {
+      "Homologar XQL": 4
+    },
+    "Multiplataforma": {
+      "Homologar XQL": 12
+    },
+    "Okta": {
+      "Homologar XQL": 23
+    },
+    "Slack": {
+      "Homologar XQL": 16
+    },
+    "Windows": {
+      "Homologar XQL": 2181
+    },
+    "macOS": {
+      "Homologar XQL": 54
+    }
+  },
+  "references_directory": "docs/catalogo/References",
+  "index_directory": "docs/catalogo/Index",
+  "paths_relative_to": "repository root"
+}

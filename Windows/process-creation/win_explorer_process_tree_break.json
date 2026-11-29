@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": 502476,
+    "name": "WIN_Explorer Process Tree Break",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Telemetria de início de processo Cortex EDR (windows).\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter agent_os_type = ENUM.AGENT_OS_WINDOWS\n| filter event_type = ENUM.PROCESS and event_sub_type = ENUM.PROCESS_START\n| filter ((action_process_image_command_line != null and action_process_image_command_line contains \"/factory,{75dff2b7-6936-4c06-a8bb-676a7b00b24b}\") or ((action_process_image_command_line != null and action_process_image_command_line contains \"explorer.exe\") and (action_process_image_command_line != null and action_process_image_command_line ~= \"\"\"(?is)^.* [-/–—―]root,.*$\"\"\")))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_explorer_break_process_tree.yml | Autoria Florian Roth (Nextron Systems), Nasreddine Bencherchali (Nextron Systems), @gott_cyber",
+    "alert_name": "WIN_Explorer Process Tree Break",
+    "alert_category": "EVASION",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Explorer Process Tree Break. Endpoint $agent_hostname . Autoria da regra Sigma Florian Roth (Nextron Systems), Nasreddine Bencherchali (Nextron Systems), @gott_cyber.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0005 - Stealth": [
+        "T1036 - Masquerading"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

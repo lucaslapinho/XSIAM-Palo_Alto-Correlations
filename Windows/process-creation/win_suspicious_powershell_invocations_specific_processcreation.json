@@ -1,0 +1,33 @@
+[
+  {
+    "rule_id": 500660,
+    "name": "WIN_Suspicious PowerShell Invocations - Specific - ProcessCreation",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Telemetria de início de processo Cortex EDR (windows).\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter agent_os_type = ENUM.AGENT_OS_WINDOWS\n| filter event_type = ENUM.PROCESS and event_sub_type = ENUM.PROCESS_START\n| filter (((action_process_image_command_line != null and (action_process_image_command_line contains \"-nop\" and action_process_image_command_line contains \" -w \" and action_process_image_command_line contains \"hidden\" and action_process_image_command_line contains \" -c \" and action_process_image_command_line contains \"[Convert]::FromBase64String\")) or (action_process_image_command_line != null and (action_process_image_command_line contains \" -w \" and action_process_image_command_line contains \"hidden\" and action_process_image_command_line contains \"-noni\" and action_process_image_command_line contains \"-nop\" and action_process_image_command_line contains \" -c \" and action_process_image_command_line contains \"iex\" and action_process_image_command_line contains \"New-Object\")) or (action_process_image_command_line != null and (action_process_image_command_line contains \" -w \" and action_process_image_command_line contains \"hidden\" and action_process_image_command_line contains \"-ep\" and action_process_image_command_line contains \"bypass\" and action_process_image_command_line contains \"-Enc\")) or (action_process_image_command_line != null and (action_process_image_command_line contains \"powershell\" and action_process_image_command_line contains \"reg\" and action_process_image_command_line contains \"add\" and action_process_image_command_line ~= \"\"\"(?is)^.*\\\\x5csoftware\\\\x5c.*$\"\"\")) or (action_process_image_command_line != null and (action_process_image_command_line contains \"bypass\" and action_process_image_command_line contains \"-noprofile\" and action_process_image_command_line contains \"-windowstyle\" and action_process_image_command_line contains \"hidden\" and action_process_image_command_line contains \"new-object\" and action_process_image_command_line contains \"system.net.webclient\" and action_process_image_command_line contains \".download\")) or (action_process_image_command_line != null and (action_process_image_command_line contains \"iex\" and action_process_image_command_line contains \"New-Object\" and action_process_image_command_line contains \"Net.WebClient\" and action_process_image_command_line contains \".Download\"))) and (not ((action_process_image_command_line != null and (action_process_image_command_line contains \"(New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1\" or action_process_image_command_line contains \"Write-ChocolateyWarning\")))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_powershell_invocation_specific.yml | Autoria Nasreddine Bencherchali (Nextron Systems)",
+    "alert_name": "WIN_Suspicious PowerShell Invocations - Specific - ProcessCreation",
+    "alert_category": "OTHER",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Suspicious PowerShell Invocations - Specific - ProcessCreation. Endpoint $agent_hostname . Autoria da regra Sigma Nasreddine Bencherchali (Nextron Systems).",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {},
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]

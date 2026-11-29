@@ -1,0 +1,38 @@
+[
+  {
+    "rule_id": 500479,
+    "name": "WIN_Potential Recon Activity Via Nltest.EXE",
+    "severity": "SEV_030_MEDIUM",
+    "xql_query": "// Telemetria de início de processo Cortex EDR (windows). Requer PE VERSIONINFO no evento para OriginalFileName.\nconfig case_sensitive = false\n| dataset = xdr_data\n| filter agent_os_type = ENUM.AGENT_OS_WINDOWS\n| filter event_type = ENUM.PROCESS and event_sub_type = ENUM.PROCESS_START\n| alter pe_original_name = action_process_file_info -> original_name\n| filter (((action_process_image_path != null and action_process_image_path ~= \"\"\"(?is)^.*\\\\x5cnltest\\\\x2eexe$\"\"\") or (pe_original_name != null and pe_original_name = \"nltestrk.exe\")) and ((action_process_image_command_line != null and (action_process_image_command_line contains \"server\" and action_process_image_command_line contains \"query\")) or (action_process_image_command_line != null and (action_process_image_command_line contains \"/user\" or action_process_image_command_line contains \"all_trusts\" or action_process_image_command_line contains \"dclist:\" or action_process_image_command_line contains \"dnsgetdc:\" or action_process_image_command_line contains \"domain_trusts\" or action_process_image_command_line contains \"dsgetdc:\" or action_process_image_command_line contains \"parentdomain\" or action_process_image_command_line contains \"trusted_domains\"))))",
+    "is_enabled": false,
+    "description": "Adaptada para XQL de Sigma Rules (DRL-1.1). Origem https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_nltest_recon.yml | Autoria Craig Young, oscd.community, Georg Lauenstein",
+    "alert_name": "WIN_Potential Recon Activity Via Nltest.EXE",
+    "alert_category": "DISCOVERY",
+    "alert_type": null,
+    "alert_description": "Evento compatível com a regra Potential Recon Activity Via Nltest.EXE. Endpoint $agent_hostname . Autoria da regra Sigma Craig Young, oscd.community, Georg Lauenstein.",
+    "alert_domain": "DOMAIN_SECURITY",
+    "alert_fields": {},
+    "execution_mode": "SCHEDULED",
+    "search_window": "10 minutes",
+    "simple_schedule": "10 minutes",
+    "timezone": "America/Sao_Paulo",
+    "crontab": "*/10 * * * *",
+    "suppression_enabled": false,
+    "suppression_duration": null,
+    "suppression_fields": null,
+    "dataset": "alerts",
+    "user_defined_severity": null,
+    "user_defined_category": null,
+    "mitre_defs": {
+      "TA0007 - Discovery": [
+        "T1016 - System Network Configuration Discovery",
+        "T1482 - Domain Trust Discovery"
+      ]
+    },
+    "investigation_query_link": "",
+    "drilldown_query_timeframe": "ALERT",
+    "mapping_strategy": "AUTO",
+    "action": "ALERTS",
+    "lookup_mapping": []
+  }
+]
